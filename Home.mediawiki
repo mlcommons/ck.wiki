@@ -16,4 +16,4 @@
 * Miscellaneous
 ** [[Description|Description of shared entries]]
 * [[Development|Development]]
-* [[Contact|Contact]]
+* [[Contacts|Contacts]]
