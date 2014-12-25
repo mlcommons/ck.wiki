@@ -1,1 +1,1 @@
-This project is supported by the [http://cTuning.org cTuning foundation]. We would like to thank [http://www.tetracom.eu EU FP7 609491 TETRACOM project] and [http://www.arm.com ARM] for initial funding. We are also very thankful to all volunteers for their feedback and support.
+Current development is supported by the [http://cTuning.org cTuning foundation]. We would like to thank [http://www.tetracom.eu EU FP7 609491 TETRACOM project] and [http://www.arm.com ARM] for initial funding. We are also very thankful to all volunteers for their feedback and support.
