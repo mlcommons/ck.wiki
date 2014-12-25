@@ -1,4 +1,18 @@
 '''Collective Knowledge Documentation'''
 
-* [[Usage|CK usage guide]]
-* [[Description|CK data descriptions]]
+* [[Concept|Concept]]
+* [[Installation|Installation]]
+* CK basic usage
+** [[Basic_usage_entries|Creating/deleting/updating entries]]
+** [[Basic_usage_repos|Creating/deleting/importing/syncing repositories]]
+** [[Basic_usage_search|Searching entries]]
+** [[Basic_usage_web_service|Accessing CK as a web service]]
+* CK extensions
+** [[Extensions_indexing|Indexing with powerful search using third-party ElasticSearch engine]]
+* CK real-world usage scenarios
+** [[Advanced_usage_experiments|Collaborative and systematic experimentation]]
+** [[Advanced_usage_analytics|Simplified predictive analytics]]
+* Miscellaneous
+** [[Description|Description of shared entries]]
+* [[Development|Development]]
+* [[Contact|Contact]]
