@@ -1,0 +1,3 @@
+* Questions related to the concept, long-term vision, participation in joint projects, and sponsorship: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (cTuning foundation)]
+* Public R&D discussions: [http://groups.google.com/group/collective-mind Google group]
+* If needed, we can have a discussion on IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may need to ping us in advance).
