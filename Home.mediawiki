@@ -1,4 +1,4 @@
-Welcome to the CK wiki!
+'''Collective Knowledge Documentation'''
 
 * [[Usage|CK usage guide]]
 * [[Description|CK data descriptions]]
