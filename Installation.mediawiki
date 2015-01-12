@@ -2,33 +2,17 @@
 
 ''[[|Home]]''
 
-= Obtaining CK =
-== As source code ==
-=== Development version from GIT ===
-* Get from GIT
-** git pull https://github.com/ctuning/ck.git ck-dev
-=== Latest release ===
-* Download version 1.0.1214: 
-** [https://github.com/ctuning/ck/archive/V1.0.1214.zip zip], [https://github.com/ctuning/ck/archive/V1.0.1214.zip tar.gz]
-== As package ==
-=== Debian ===
-'''TBD'''
-
-= Installing CK =
-== As source code ==
+* Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
 * Set environment variable ''CK_ROOT'' pointing to the CK root directory
+** Linux: ''export CK_ROOT=<PATH_TO_CK>/ck-dev''
+** Windows: ''set CK_ROOT=<PATH_TO_CK>\ck-dev''
 * Add CK to default path as following:
 ** Linux: ''export PATH=$CK_ROOT/bin:$PATH''
 ** Windows: ''set PATH=%CK_ROOT%/bin;%PATH%''
-* If you would like to use CK as a python package (rather than from CMD), invoke the following command as root:
-** python setup.py install
-
-= Testing installation =
-
-* Now you should be able to execute CK from command line and see internal commands:
- ck
-
-In case you use international characters, you can test your console for UTF-8 unicode by viewing the following test entry:
- ck load test:unicode
-
-= Configuring CK =
+* Test CK installation: 
+** ''ck help'' - should print internal CK commands
+** ''ck load test:unicode'' - should load test entry with unicode characters
+* Run CK configuration: ''ck setup kernel''
+** You will be asked various common questions about your CK installation
+** You can re-run this configuration any time
+** You may skip it and use default parameters
