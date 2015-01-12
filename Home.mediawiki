@@ -17,5 +17,5 @@
 ** [[Description|Description of shared entries]]
 * [[Publications|Publications]]
 * [[Development|Development]]
-* [[Acknowledgments|Acknowledgments]
+* [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
