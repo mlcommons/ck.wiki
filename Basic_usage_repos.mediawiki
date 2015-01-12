@@ -1,16 +1,35 @@
-= Managing local cK repositories =
+== Managing local cK repositories ==
 
 
 
 
 
-== Import GIT repository ==
-When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it using the following command:
- ck add repo:'''repo_name''' --share --url='''git_url''' --quiet
+=== Importing GIT repository ===
+When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
+ ck add repo:[repo_name] --share --url=[git_url] --quiet
 
 where
-* '''repo_name''' - local alias for this repository (to allow user easily reference this repo by alias)
-* '''git_url''' - URL of the GIT repository
+* ''repo_name'' - local alias for this repository (to allow user easily reference this repo by alias)
+* ''git_url'' - URL of the GIT repository
 
 Note, that we already have several shared repositories with modules for collaborative experimentation, predictive analytics and auto-tuning at http://github.com/ctuning (ck-analytics, ck-auto-tuning). To import such repositories, simply use the following command:
- ck add repo:ck-analytics --share --quiet 
+ ck add repo:[name_of_ctuning_github_repo] --share --quiet 
+
+Example:
+ ck add repo:ck-analytics --share --quiet
+
+=== Pulling from shared repositories ===
+
+A user can update a given shared cK repository as following:
+ ck pull repo:[repo_name]
+
+A user can update all repositories as following:
+ ck pull repo:
+
+=== Pushing to shared repositories ===
+
+A user can push local updates for a given repo to server as following:
+ ck push repo:[repo_name]
+
+A user can push local updates for all repos to servers as following:
+ ck push repo:
