@@ -1,6 +1,6 @@
 '''Managing local cK repositories'''
 
-[[|''Home'']]
+''[[|Home]]''
 
 
 
