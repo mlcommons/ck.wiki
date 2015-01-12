@@ -42,6 +42,3 @@ A user can delete a reference to a shared repository locally in a same way as a 
 
 Note, that since repository itself is physically not deleted, and user decide to import it, GIT will complain saying that directory already exists and non-empty. Therefore, a user has to delete such directory. The path to this directory (before reference is deleted in cK) can be found using the following command:
  ck path 
-
-=== Future work ===
-* Add dependencies on other repositories/tools to cK repo json description
