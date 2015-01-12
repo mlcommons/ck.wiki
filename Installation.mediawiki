@@ -37,6 +37,6 @@
 
 * Set up CK indexing through ElasticSearch (to speed up queries)
 
-== Update CK and all shared repositories ==
+== Update ==
 * Update CK: Go to ''CK_ROOT'' directory and execute ''git pull''
 * Update all shared repositories: ck pull repo
