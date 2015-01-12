@@ -2,17 +2,40 @@
 
 ''[[|Home]]''
 
+= Minimal installation =
+
 * Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
+
 * Set environment variable ''CK_ROOT'' pointing to the CK root directory
 ** Linux: ''export CK_ROOT='''PATH_TO_CK'''/ck-dev''
 ** Windows: ''set CK_ROOT='''PATH_TO_CK'''\ck-dev''
+
 * Add CK to default path as following:
 ** Linux: ''export PATH=$CK_ROOT/bin:$PATH''
 ** Windows: ''set PATH=%CK_ROOT%\bin;%PATH%''
+
 * Test CK installation: 
 ** ''ck help'' - should print internal CK commands
 ** ''ck load test:unicode'' - should load test entry with unicode characters
+
+* Install CK as standard python package (must be root):
+** python setup.py install
+
+= Advanced installation and configuration =
 * Run advanced CK configuration: ''ck setup kernel''
-** You will be asked various common questions about your CK installation
+** You will be asked various questions to configure your CK
 ** You can re-run this configuration any time
 ** You may skip it and use default parameters
+
+* Run CK web service: ''ck start web''
+** The web service will be waiting for http commands on the localhost:3344
+
+* Test CK web service from another machine:
+
+
+* Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning:
+** ck import 
+
+* Set up CK indexing through ElasticSearch (to speed up queries)
+
+
