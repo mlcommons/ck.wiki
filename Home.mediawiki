@@ -9,6 +9,7 @@
 ** [[Extensions_indexing|Indexing with powerful search using third-party ElasticSearch engine]]
 ** [[Extensions_sharing|Sharing repositories through GitHub]]
 * CK practical usage scenarios
+** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative and systematic experimentation]]
 ** [[Advanced_usage_analytics|Simplified predictive analytics]]
 * Miscellaneous
