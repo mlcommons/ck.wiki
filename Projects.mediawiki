@@ -1,4 +1,7 @@
 ''[[|Home]]''
 
-* Personal knowledge manager
+* Grigori Fursin uses it as a personal knowledge manager:
+** Organize, cross-link and share code and data from all past R&D: [http://c-mind.org/repo Link]
+** Create CV: [http://ctuning.org/data/people/gfursin/cv.html HTML], [http://ctuning.org/data/people/gfursin/cv.pdf PDF]
+** Create personal web page: [http://cTuning.org/lab/people/gfursin Link]
 * TETRACOM project with [http://www.arm.com ARM] on systematic benchmarking and auto-tuning
