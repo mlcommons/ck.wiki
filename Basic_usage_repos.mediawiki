@@ -4,7 +4,7 @@
 
 
 
-=== Importing GIT repository ===
+= Importing GIT repository =
 When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
  ck add repo:[repo_name] --share --url=[git_url] [--share] --quiet
 
@@ -19,7 +19,7 @@ Note, that we already have several shared repositories with modules for collabor
 Example:
  ck add repo:ck-analytics --share --quiet
 
-=== Pulling from shared repositories ===
+= Pulling from shared repositories =
 
 A user can update a given shared cK repository as following:
  ck pull repo:[repo_name]
@@ -27,7 +27,7 @@ A user can update a given shared cK repository as following:
 A user can update all repositories as following:
  ck pull repo:
 
-=== Pushing to shared repositories ===
+= Pushing to shared repositories =
 
 A user can push local updates for a given repo to server as following:
  ck push repo:[repo_name]
