@@ -2,6 +2,10 @@
 
 ''[[|Home]]''
 
+== Minimal requirements ==
+* Python: >=2.6 (Python 2.x may have some issues with Unicode support)
+* OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1
+
 == Minimal installation ==
 
 * Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
@@ -25,6 +29,12 @@
 ** You will be asked various questions to configure your CK
 ** You can re-run this configuration any time
 ** You may skip it and use default parameters
+
+* Check CK installation as package (from ipython for reproducible experiments and interactive papers):
+ ipython
+ import ck.kernel as ck
+ ck.test()
+ ck.access('load kernel default')
 
 * Run CK web service: ''ck start web''
 ** The web service will be waiting for http commands on the localhost:3344
