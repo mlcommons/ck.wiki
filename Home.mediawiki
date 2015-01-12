@@ -6,7 +6,7 @@
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service]]
 * CK extensions
-** [[Extensions_indexing|Indexing with powerful search using third-party ElasticSearch engine]]
+** [[Indexing|Indexing to speed up queries using third-party ElasticSearch]]
 ** [[Extensions_sharing|Sharing repositories through GitHub]]
 * CK practical usage scenarios
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
