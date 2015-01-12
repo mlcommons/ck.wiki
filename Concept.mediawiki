@@ -7,4 +7,5 @@ CK (including previous Collective Mind/cTuning) concepts have been described in:
 
 * Grigori Fursin, "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''
 
+
 If you found CK useful, you may reference above papers in the reports.
