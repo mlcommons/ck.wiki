@@ -30,11 +30,21 @@
 ** The web service will be waiting for http commands on the localhost:3344
 
 * Test CK web service from another machine:
+** Add 
 
-* Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning:
-** ck import 
 
-* Set up CK indexing through ElasticSearch (to speed up queries)
+* Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning from cTuning foundation github:
+** ''ck add repo:ck-analytics''
+** ''ck add repo:ck-auto-tuning''
+
+* Set up CK indexing through [http://www.elasticsearch.org ElasticSearch] (to speed up queries)
+** We expect that [http://www.elasticsearch.org ElasticSearch] is installed and running
+** Test indexing server: ''ck test index''
+** Start using indexing: ''ck on index''
+** Stop using indexing: ''ck off index''
+** See status of indexing: ''ck show index''
+** Delete all indexes: ''ck clean index''
+** (Re)index all entries: ''ck add_index''
 
 == Update ==
 * Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
