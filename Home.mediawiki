@@ -13,7 +13,7 @@
 ** [[Advanced_usage_analytics|Simplified predictive analytics]]
 * Miscellaneous
 ** [[Description|Description of shared entries]]
-* [[Publications|Publications]]
+* [[Projects|Projects]]
 * [[Development|Development]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
