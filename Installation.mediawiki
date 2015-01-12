@@ -40,8 +40,8 @@
 ** The web service will be waiting for http commands on the localhost:3344
 
 * Test CK web service from another machine:
-** Add 
-
+** Add remote repository with some alias (say ''remote-ck-test'') : ''ck add repo:remote-ck-test --remote --url=http://'''REMOTE_HOST''':3344/ck? --quiet''
+** Load test unicode entry from the remote repo: ''ck load remote-ck-test:test:unicode''
 
 * Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning from cTuning foundation github:
 ** ''ck add repo:ck-analytics''
