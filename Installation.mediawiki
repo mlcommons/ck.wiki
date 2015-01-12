@@ -56,6 +56,6 @@
 ** Delete all indexes: ''ck clean index''
 ** (Re)index all entries: ''ck add_index''
 
-== Update ==
+== Updating CK and all shared repositories ==
 * Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
 * Update all shared repositories: ''ck pull repo''
