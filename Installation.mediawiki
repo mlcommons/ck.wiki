@@ -12,7 +12,7 @@
 * Test CK installation: 
 ** ''ck help'' - should print internal CK commands
 ** ''ck load test:unicode'' - should load test entry with unicode characters
-* Run CK configuration: ''ck setup kernel''
+* Run advanced CK configuration: ''ck setup kernel''
 ** You will be asked various common questions about your CK installation
 ** You can re-run this configuration any time
 ** You may skip it and use default parameters
