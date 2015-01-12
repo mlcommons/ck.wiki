@@ -4,8 +4,8 @@
 
 * Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
 * Set environment variable ''CK_ROOT'' pointing to the CK root directory
-** Linux: ''export CK_ROOT=<PATH_TO_CK>/ck-dev''
-** Windows: ''set CK_ROOT=<PATH_TO_CK>\ck-dev''
+** Linux: ''export CK_ROOT='''''PATH_TO_CK'''''/ck-dev''
+** Windows: ''set CK_ROOT='''''PATH_TO_CK'''''\ck-dev''
 * Add CK to default path as following:
 ** Linux: ''export PATH=$CK_ROOT/bin:$PATH''
 ** Windows: ''set PATH=%CK_ROOT%/bin;%PATH%''
