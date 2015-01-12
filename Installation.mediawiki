@@ -21,6 +21,7 @@
 * Test CK installation: 
 ** ''ck help'' - should print internal CK commands
 ** ''ck load test:unicode'' - should load test entry with unicode characters
+** ''ck guide'' - should open a wiki page with user/developer guide
 
 * Install CK as standard python package (must be root): ''python setup.py install''
 
