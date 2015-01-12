@@ -1,3 +1,4 @@
 
 === Future work ===
+* Add CK to Debian distribution
 * Add dependencies on other repositories/tools to cK repo json description
