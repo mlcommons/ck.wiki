@@ -8,7 +8,7 @@
 * CK extensions
 ** [[Extensions_indexing|Indexing with powerful search using third-party ElasticSearch engine]]
 ** [[Extensions_sharing|Sharing repositories through GitHub]]
-* CK real-world usage scenarios
+* CK practical usage scenarios
 ** [[Advanced_usage_experiments|Collaborative and systematic experimentation]]
 ** [[Advanced_usage_analytics|Simplified predictive analytics]]
 * Miscellaneous
