@@ -1,3 +1,4 @@
+''[[|Home]]''
 
 === Future work ===
 * Add CK to Debian distribution
