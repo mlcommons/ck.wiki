@@ -2,7 +2,7 @@
 
 ''[[|Home]]''
 
-= Minimal installation =
+== Minimal installation ==
 
 * Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
 
@@ -21,7 +21,7 @@
 * Install CK as standard python package (must be root):
 ** python setup.py install
 
-= Advanced installation and configuration =
+== Advanced installation and configuration ==
 * Run advanced CK configuration: ''ck setup kernel''
 ** You will be asked various questions to configure your CK
 ** You can re-run this configuration any time
@@ -32,10 +32,11 @@
 
 * Test CK web service from another machine:
 
-
 * Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning:
 ** ck import 
 
 * Set up CK indexing through ElasticSearch (to speed up queries)
 
-
+== Update CK and all shared repositories ==
+* Update CK: Go to ''CK_ROOT'' directory and execute ''git pull''
+* Update all shared repositories: ck pull repo
