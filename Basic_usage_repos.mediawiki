@@ -4,7 +4,7 @@
 
 
 
-= Importing GIT repository =
+=== Importing GIT repository ===
 When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
  ck add repo:[repo_name] --share --url=[git_url] [--share] --quiet
 
@@ -19,7 +19,7 @@ Note, that we already have several shared repositories with modules for collabor
 Example:
  ck add repo:ck-analytics --share --quiet
 
-= Pulling from shared repositories =
+=== Pulling from shared repositories ===
 
 A user can update a given shared cK repository as following:
  ck pull repo:[repo_name]
@@ -27,10 +27,21 @@ A user can update a given shared cK repository as following:
 A user can update all repositories as following:
  ck pull repo:
 
-= Pushing to shared repositories =
+=== Pushing to shared repositories ===
 
 A user can push local updates for a given repo to server as following:
  ck push repo:[repo_name]
 
 A user can push local updates for all repos to servers as following:
  ck push repo:
+
+=== Deleting shared repositories ===
+
+A user can delete a reference to a shared repository locally in a same way as a deleting non-shared repository as following:
+ ck rm repo:[repo_name]
+
+Note, that since repository itself is physically not deleted, and user decide to import it, GIT will complain saying that directory already exists and non-empty. Therefore, a user has to delete such directory. The path to this directory (before reference is deleted in cK) can be found using the following command:
+ ck path 
+
+=== Future work ===
+* Add dependencies on other repositories/tools to cK repo json description
