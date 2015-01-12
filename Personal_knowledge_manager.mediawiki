@@ -1,0 +1,6 @@
+''[[|Home]]''
+
+* Grigori Fursin uses CK for every-day tasks to:
+** organize, cross-link and share code and data from all past and on-going R&D: [http://c-mind.org/repo Link]
+** create CV: [http://ctuning.org/data/people/gfursin/cv.html HTML], [http://ctuning.org/data/people/gfursin/cv.pdf PDF]
+** create personal web page: [http://cTuning.org/lab/people/gfursin Link]
