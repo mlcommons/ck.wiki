@@ -18,8 +18,7 @@
 ** ''ck help'' - should print internal CK commands
 ** ''ck load test:unicode'' - should load test entry with unicode characters
 
-* Install CK as standard python package (must be root):
-** python setup.py install
+* Install CK as standard python package (must be root): ''python setup.py install''
 
 == Advanced installation and configuration ==
 * Run advanced CK configuration: ''ck setup kernel''
@@ -38,5 +37,5 @@
 * Set up CK indexing through ElasticSearch (to speed up queries)
 
 == Update ==
-* Update CK: Go to ''CK_ROOT'' directory and execute ''git pull''
-* Update all shared repositories: ck pull repo
+* Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
+* Update all shared repositories: ''ck pull repo''
