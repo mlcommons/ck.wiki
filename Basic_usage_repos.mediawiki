@@ -4,6 +4,16 @@
 
 
 
+=== Obtaining path to a repository ===
+A user can obtain a path to a repository as following:
+ ck where repo:[repo_name]
+
+A user can obtain a path to a cK entry describing a given repository using the following command:
+ ck find repo:[repo_name]
+
+=== Re-caching all paths to all repositories ===
+Descriptions and paths of all repositories are transparently cached in cK (to speed up search). In case of faults, some descriptions/paths may become corrupted. In such case, it is possible to recache all descriptions and paths of all local repositories using the following command:
+ ck recache repo
 
 === Importing GIT repository ===
 When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
@@ -42,4 +52,4 @@ A user can delete a reference to a shared repository locally in a same way as a 
  ck rm repo:[repo_name]
 
 Note, that since repository itself is physically not deleted, and user decide to import it, GIT will complain saying that directory already exists and non-empty. Therefore, a user has to delete such directory. The path to this directory (before reference is deleted in cK) can be found using the following command:
- ck path 
+ ck where repo:[repo_name]
