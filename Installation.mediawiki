@@ -8,7 +8,7 @@
 ** Windows: ''set CK_ROOT='''PATH_TO_CK'''\ck-dev''
 * Add CK to default path as following:
 ** Linux: ''export PATH=$CK_ROOT/bin:$PATH''
-** Windows: ''set PATH=%CK_ROOT%/bin;%PATH%''
+** Windows: ''set PATH=%CK_ROOT%\bin;%PATH%''
 * Test CK installation: 
 ** ''ck help'' - should print internal CK commands
 ** ''ck load test:unicode'' - should load test entry with unicode characters
