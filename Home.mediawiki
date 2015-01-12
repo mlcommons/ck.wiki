@@ -1,4 +1,4 @@
-* [[Concept|CK Concept]]
+* [[Concept|Concept]]
 * [[Installation|Installation and configuration]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
