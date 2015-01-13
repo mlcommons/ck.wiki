@@ -45,6 +45,7 @@
 * Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning from cTuning foundation github:
 ** ''ck add repo:ck-analytics''
 ** ''ck add repo:ck-auto-tuning''
+** ''ck add repo:ck-web''
 
 * Set up CK indexing through [http://www.elasticsearch.org ElasticSearch] (to speed up queries)
 ** We expect that [http://www.elasticsearch.org ElasticSearch] is installed and running
