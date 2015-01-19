@@ -15,7 +15,7 @@ Descriptions and paths of all repositories are transparently cached in cK (to sp
 
 === Importing GIT repository ===
 When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
- ck add repo:[repo_name] --share --quiet (--url=[git_url]) (--sync) --quiet
+ ck add repo:[repo_name] --share --quiet (--url=[git_url]) (--sync)
 
 where
 * ''repo_name'' - local alias for this repository (to allow user easily reference this repo by alias)
