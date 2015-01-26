@@ -8,8 +8,7 @@ During past 20 years of our own research and development, we had to spend more a
 
 === Organizing and cross-linking own code and data ===
 
-We start from gradual organization and systematization of existing or new code and data on local machines. 
-
+The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users have to classify and slightly restructure their files and directories as schematically shown in the following figure:
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
