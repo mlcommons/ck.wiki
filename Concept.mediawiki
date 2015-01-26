@@ -29,11 +29,11 @@ Such relatively simple approach already allowed us to gradually abstract and org
 
 === Proxying multiple tools ===
 
-
-. Modules are also used as a proxy to call existing tools while abstracting their API, unifying input and output information flow as a Python dictionary, and setting up appropriate environment. 
-
+Another major issue that user commonly face are changing APIs of own or third-party scripts and tools together with their data formats. CK can help solve this problem by using CK modules as a proxy to call existing tools while abstracting their API (exposing only functions required by a user), unifying input and output information flow as a Python dictionary, and setting up appropriate environment for a given version as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
+
+
 
 === Assembling research and experimental workflows ===
 
