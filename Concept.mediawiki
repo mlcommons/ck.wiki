@@ -64,7 +64,7 @@ Above organization allows users to convert previous ad-hoc and hardwired analysi
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
-Furthermore, such pipelines can be replayed anytime later provided a given JSON input, module_uoa and action thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior and improve reproducibility. See http://c-mind.org/reproducibility for more details.
+Furthermore, such pipelines can be replayed anytime later provided a given JSON input, module_uoa and action thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior, ensure reproducibility and improve collective knowledge. See http://cTuning.org and http://c-mind.org/reproducibility for more details.
 
 === Publications ===
 You may consult the following publications for more details about above concepts:
