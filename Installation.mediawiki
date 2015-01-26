@@ -56,6 +56,11 @@
 ** Delete all indexes: ''ck clean index''
 ** (Re)index all entries: ''ck add_index''
 
+== Changing paths to (default) repositories ==
+By default, when downloading shared repositories or creating new ones, CK creates such repositories in the user space directory ''$HOME/CK''. It is possible to change this directory using environment variable ''CK_REPOS''.
+
+CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to change this directory using environment variable ''CK_LOCAL_REPO''. 
+
 == Updating CK and all shared repositories ==
 * Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
 * Update all shared repositories: ''ck pull repo''
