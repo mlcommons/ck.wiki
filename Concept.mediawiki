@@ -15,11 +15,11 @@ Modules and related data entries are always assigned a unique identifier (UID) a
 All data entries are kept on a native file system thus ensuring compatibility between any operating system. Users can add or gradually update meta-description of any data entry in a popular and human readable JSON format (supported by python as standard dictionary) that can be edited using native editors. This meta-description can be transparently indexed by third-party ElasticSearch enabling fast and powerful search capabilities. Furthermore, data entries can be now easily archived, shared via GIT or moved between different local repositories and user machines.
 
 CK uses the following directory structure:
-* .cmr - CK repository root directory
-* module_uoa - directory with module UOA
-* data_uoa - directory with data UOA containing any files and sub-directories
-* .cm/meta.json - meta description of a given data entry including cross-links to other data entries (can be directly edited)
-* .cm/info.json - CK information about entry (author, date of creation, etc)
+* ''.cmr'' - CK repository root directory
+* ''module_uoa'' - directory with module UOA
+* ''data_uoa'' - directory with data UOA containing any files and sub-directories
+* ''.cm/meta.json'' - meta description of a given data entry including cross-links to other data entries (can be directly edited)
+* ''.cm/info.json'' - CK information about entry (author, date of creation, etc)
 
 Note, that CK modules are also kept inside a repository under ''module_uoa=module'' thus allowing to preserve and share data entries together with their wrappers. Furthermore, multiple repositories can also be added to the system under ''module_uoa=repo'' thus allowing users to manage their knowledge across different local repositories. Therefore, CK can find any data entry referenced by ''CID=module_uoa:data_uoa'' by quickly searching through existing repositories. Alternatively, it is possible to directly reference a given entry as ''CID=repo_uoa:module_uoa:data_uoa'', but it may also break compatibility if users later move their data to different repository. 
 
