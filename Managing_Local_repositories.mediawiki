@@ -1,5 +1,17 @@
 ''[[|Home]]''
 
-By default, new data entries are added in the repository, automatically created in the local user space: ''$HOME/CK/local'' (unless changed using environment variable ''CK_LOCAL_REPO''). CK allows to create arbitrary number of repositories using the following command:
- ck add repo:xyz 
-where xyz is the user-friendly alias of this repository (note, that CK will also assign a UID).
+By default, new data entries are added to the CK repository, automatically created in the local user space: ''$HOME/CK/local'' (unless changed using environment variable ''CK_LOCAL_REPO''). CK allows to create other repositories using the following command:
+ ck add repo:my-repo --quiet
+where ''my-repo'' is the user-friendly alias of this repository (note, that CK will also assign a UID). Option ''--quiet'' skips various additional questions.
+
+It is possible to check where repository is physically created using the following command:
+ ck where repo:my-repo
+
+At the same time, description of such repository with a path is still created inside a default repository to let CK search for data entries in all repositories. 
+
+Now, it is possible to add new entries (for example, data entry ''xyz'' for a module ''test'') to a given repository as following:
+ ck add my-repo:test:xyz
+
+It is possible to delete repository description (repository itself is not deleted) using the following command:
+ ck rm repo:my-repo
+
