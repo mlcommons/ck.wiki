@@ -2,6 +2,11 @@
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
+
+
 === Publications ===
 CK (including previous Collective Mind/cTuning) concepts have been described in:
 
