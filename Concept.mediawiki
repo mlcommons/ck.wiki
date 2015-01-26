@@ -60,11 +60,11 @@ A few examples:
 
 === Assembling research and experimental workflows ===
 
-Above organization allows users convert previous ad-hoc analysis and experimental setups into pipelines (or workflows) of interconnected CK modules. Furthermore, simple API with unified input and output allows to expose information flow to existing and powerful statistical analysis, classification and predictive modeling tools including R and SciPy. For example, CK helped us to convert and share all hardwired and script-based experimental setups from our past and current R&D on program auto-tuning and machine learning into the following universal CK pipelines:
+Above organization allows users to convert previous ad-hoc and hardwired analysis and experimental setups into unified pipelines (or workflows) assembled as LEGO (R) from interconnected CK modules and data entries. Furthermore, simple CK API with unified input and output allows to expose information flow to existing and powerful statistical analysis, classification and predictive modeling tools including R and SciPy. For example, CK helped us to convert and share all hardwired and script-based experimental setups from our past and current R&D on program auto-tuning and machine learning into the shareable CK pipelines conceptually presented in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
-Furthermore, such pipelines can be replayed anytime later provided a given JSON input, module_uoa and action thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is (automatically) detected, community can improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior and improve reproducibility. See http://c-mind.org/reproducibility for more details.
+Furthermore, such pipelines can be replayed anytime later provided a given JSON input, module_uoa and action thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior and improve reproducibility. See http://c-mind.org/reproducibility for more details.
 
 === Publications ===
 You may consult the following publications for more details about above concepts:
