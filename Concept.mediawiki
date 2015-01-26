@@ -66,6 +66,10 @@ Above organization allows users to convert previous ad-hoc and hardwired analysi
 
 Furthermore, such pipelines can be replayed anytime later provided a given JSON input, module_uoa and action thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior, ensure reproducibility and improve collective knowledge. See http://cTuning.org and http://c-mind.org/reproducibility for more details.
 
+=== Implementing high-level knowledge management and exchange ===
+
+CK is a low-level knowledge management framework similar to low-level repositories, SVN, GIT, etc. It can be easily integrated with existing tools such as iPython, Django, MediaWiki, Drupal, etc. We envision that community will continue such developments as well as create more advanced and user-friendly tools on top of CK similar to TortoiseGIT, iPython, phpmyadmin, etc.
+
 === Publications ===
 You may consult the following publications for more details about above concepts:
 
