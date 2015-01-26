@@ -3,6 +3,7 @@
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
+** [[Basic_usage_modules|Adding modules]]
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service]]
 * CK extensions
