@@ -35,13 +35,12 @@ Another major issue that users commonly face are changing APIs of own or third-p
 
 Eventually, any CK module can be invoked in a simple and unified way using:
 * a unified CK command line front-end as following
-> ck action module_UOA @input.json
+ ck action module_UOA @input.json
 * from another CK module as following
-> r=ck.access({'action':'...', 'module_uoa':'...', ...})
-
-> if r['return']>0: return r
+ r=ck.access({'action':'...', 'module_uoa':'...', ...})
+ if r['return']>0: return r
 * as a web service when running internal CK web server (also implemented as CK module and invoked as ck start web) as following
-> wget http://localhost:3344/json?action=load&module_uoa=test&data_uoa=unicode -O output.json
+ wget http://localhost:3344/json?action=load&module_uoa=test&data_uoa=unicode -O output.json
 
 === Assembling research and experimental workflows ===
 
