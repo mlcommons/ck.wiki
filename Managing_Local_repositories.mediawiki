@@ -15,3 +15,5 @@ Now, it is possible to add new entries (for example, data entry ''xyz'' for a mo
 It is possible to delete repository description (repository itself is not deleted) using the following command:
  ck rm repo:my-repo
 
+It is also possible to delete repository description with all entries at the same time (''be careful''):
+ ck rm repo:my-repo --with_files
