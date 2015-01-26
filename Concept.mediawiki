@@ -4,15 +4,15 @@
 
 === Introduction ===
 
-During past 20 years of our own research and development, we had to spend more and more time on somehow managing vast amounts of continuously growing knowledge including numerous and ever changing tools, scripts, benchmarks, datasets, platforms, predictive models, experimental results and publications, rather than on innovation. At the same time, working with continuously changing, competitive and often incompatible hardware and software (Windows, Linux, Android, Mac, cloud), we were struggling finding convenient ways to preserve, share, analyze, reuse and reproduce knowledge from the community. Furthermore, we wanted to have a possibility to keep, change and systematize our knowledge locally or in workgroups rather than being forced to use numerous online services or fixed-schema SQL databases. At the end, we decided to develop our own light-weight and technology neutral knowledge manager that could evolve together with the changing hardware and software while taking advantage of recent techniques and tools including GIT(HUB), schema-free repositories, ElasticSearch, web services, and agile R&D methodology.
+During past 20 years of our own research and development, we had to spend more and more time on ad-hoc management of vast amounts of continuously growing knowledge including numerous and ever changing tools, scripts, benchmarks, datasets, platforms, predictive models, experimental results and publications, rather than on innovation. At the same time, working with continuously changing, competitive and often incompatible hardware and software (Windows, Linux, Android, Mac, cloud), we were struggling finding convenient ways to preserve, share, analyze, reuse and reproduce knowledge from the community. Furthermore, we wanted to have a possibility to keep, change and systematize our knowledge locally or in workgroups rather than being forced to use numerous online services or fixed-schema SQL databases. At the end, we decided to develop our own light-weight and technology neutral knowledge manager that could evolve together with the changing hardware and software while taking advantage of recent techniques and tools including GIT(HUB), schema-free repositories, ElasticSearch, web services, and agile R&D methodology.
 
 === Organizing and cross-linking own code and data ===
 
-The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users need to gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers to abstract, describe and manage all related data (using some specific actions). Modules are also used as a proxy to call existing tools while abstracting their API, unifying input and output information flow as a Python dictionary, and setting up appropriate environment. 
+The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 
 
-Modules and related data entries are always assigned a unique identifier (UID) and may also have user-friendly alias (referenced by UOA - UID Or Alias). Eventually, any data entry in the system can be found and cross-linked using CID which consists of <module_uoa>:<data_uoa>. 
+Modules and related data entries are always assigned a unique identifier (UID) and may also have a user-friendly alias (referenced by UOA - UID Or Alias) and brief description. Any data entry in the system can be found and cross-linked using ''CID=<module_uoa>:<data_uoa>''. 
 
-All data entries are kept on native file system thus ensuring compatibility between any operating system and allowing easy data management using native commands or several basic CK functions such as ''add, delete, load, rename, find''. Data entries can be moved between different CK repositories.
+All data entries are kept on a native file system thus ensuring compatibility between any operating system. Users can add or gradually update meta-description of any data entry in a popular and human readable JSON format (supported by python as standard dictionary) that can be edited using native editors. This meta-description can be transparently indexed by third-party ElasticSearch enabling fast and powerful search capabilities. Furthermore, data entries can be now easily archived, shared via GIT or moved between different local repositories and user machines.
 
 CK uses the following directory structure:
 * .cmr - CK repository root directory
@@ -21,13 +21,17 @@ CK uses the following directory structure:
 * .cm/meta.json - meta description of a given data entry including cross-links to other data entries (can be directly edited)
 * .cm/info.json - CK information about entry (author, date of creation, etc)
 
-Such repositories are easy to index and share using third-party tools such as GIT and ElasticSearch.
-
-CK modules are also kept inside repository under ''module_uoa=module'' thus allowing to preserve and share not only data entries but also their wrapper.
+Note, that CK modules are also kept inside a repository under ''module_uoa=module'' thus allowing to preserve and share data entries together with their wrappers.
 
 Such relatively simple approach allows to gradually abstract and organize all user knowledge, protect it from continuous changes in the system, make it searchable and sharable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+=== Proxying multiple tools ===
+
+
+. Modules are also used as a proxy to call existing tools while abstracting their API, unifying input and output information flow as a Python dictionary, and setting up appropriate environment. 
+
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
