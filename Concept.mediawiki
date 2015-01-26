@@ -68,7 +68,7 @@ Furthermore, such pipelines can be replayed anytime later provided a given JSON 
 
 === Implementing high-level knowledge management and exchange ===
 
-CK is a simple and low-level knowledge management framework conceptually similar to other low-level tools such as MySQL, SVN, GIT, etc. It can be easily integrated with existing tools such as iPython, Django, MediaWiki, Drupal, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We expect that cTuning foundation and the community will continue improving CK and and develop extensions for various practical research and experimentation scenarios.
+CK is a simple and low-level knowledge management framework conceptually similar to other low-level tools such as MySQL, SVN, GIT, etc. It can be easily integrated with existing tools such as iPython, Django, MediaWiki, Drupal, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We hope that cTuning foundation and the community will continue improving CK and and develop extensions for various practical research and experimentation scenarios.
 
 === Publications ===
 You may consult the following publications for more details about above concepts:
