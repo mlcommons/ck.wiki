@@ -1,4 +1,4 @@
 ''[[|Home]]''
 
-Current development is coordinated by the [http://cTuning.org cTuning foundation]. We would like to thank [http://www.tetracom.eu TETRACOM 609491 project] and [http://www.arm.com ARM] for initial funding. We are also very thankful to all volunteers for their feedback and support including:
+Current development is coordinated by the [http://cTuning.org cTuning foundation]. We would like to thank [http://www.tetracom.eu TETRACOM 609491 project] for initial funding. We are also very thankful to all volunteers for their feedback and support including:
 * Davide Del Vento, Alexey Kravetz, Vincent Grevendonk, Arash Ashari, Zbigniew Chamski, Hal Finkel, Renato Miceli, Michael Gerndt, Marc Baboulin, Allen D. Malony, Diego Novillo, Anton Lokhmotov.
