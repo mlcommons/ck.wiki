@@ -17,3 +17,6 @@ It is possible to delete repository description (repository itself is not delete
 
 It is also possible to delete repository description with all entries at the same time (''be careful''):
  ck rm repo:my-repo --with_files
+
+Information about each new repository is cached in CK to speed up search. If something goes wrong, it is possible to recache all repositories as following:
+ ck recache repo
