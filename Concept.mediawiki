@@ -23,9 +23,11 @@ CK uses the following directory structure:
 
 Note, that CK modules are also kept inside a repository under ''module_uoa=module'' thus allowing to preserve and share data entries together with their wrappers. Furthermore, multiple repositories can also be added to the system under ''module_uoa=repo'' thus allowing users to manage their knowledge across different local repositories. Therefore, CK can find any data entry referenced by ''CID=module_uoa:data_uoa'' by quickly searching through existing repositories. Alternatively, it is possible to directly reference a given entry as ''CID=repo_uoa:module_uoa:data_uoa'', but it may also break compatibility if users later move their data to different repository. 
 
-Such relatively simple approach already allowed us to gradually abstract and organize all our past knowledge, protect it from continuous changes in the system, make it searchable and sharable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
+Such relatively simple approach already allowed us to gradually abstract, organize and share all our past knowledge (not only results and data but also code) along with publications, protect it from continuous changes in the system, make it searchable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+At the end, CK is just a small kernel and API written in python that glues together code and data in various repositories.
 
 === Proxying multiple tools ===
 
@@ -68,7 +70,7 @@ Furthermore, such pipelines can be replayed anytime later provided a given JSON 
 
 === Implementing high-level knowledge management and exchange ===
 
-CK is a simple and low-level knowledge management framework conceptually similar to other low-level tools such as MySQL, SVN, GIT, etc. It can be easily integrated with existing tools such as iPython, Django, MediaWiki, Drupal, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We hope that cTuning foundation and the community will continue improving CK and and develop extensions for various practical research and experimentation scenarios.
+CK is a simple and low-level knowledge management framework conceptually similar to other low-level tools such as MySQL, SVN, GIT, etc. It can be easily integrated with existing tools such as iPython, web services, GUI frameworks, MediaWiki, Drupal, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We hope that cTuning foundation and the community will continue improving CK and and develop extensions for various practical research and experimentation scenarios.
 
 === Publications ===
 You may consult the following publications for more details about above concepts:
