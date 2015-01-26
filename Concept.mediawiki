@@ -42,6 +42,22 @@ Eventually, any CK module can be invoked in a simple and unified way using:
 * as a web service when running internal CK web server (also implemented as CK module and invoked as ck start web) as following
  wget http://localhost:3344/json?action=load&module_uoa=test&data_uoa=unicode -O output.json
 
+A few examples:
+* load meta-description of a test entry
+ ck load test:unicode
+* add another test entry with alias xyz:
+ ck add test:xyz
+* delete this entry
+ ck delete test:xyz
+* list existing modules
+ ck list module
+* add new module my_test
+ ck add module:my_test
+* add new entry under module my_test
+ ck add my_test:abc
+* find path to the new entry:
+ ck find my_test:abc
+
 === Assembling research and experimental workflows ===
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
