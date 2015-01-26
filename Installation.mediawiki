@@ -29,7 +29,7 @@
 ** You can re-run this configuration any time
 ** You may skip it and use default parameters
 
-* Check CK installation as package (from ipython for reproducible experiments and interactive papers):
+* Check CK installation as Python package (from ipython for reproducible experiments and interactive papers):
  ipython
  import ck.kernel as ck
  ck.test()
