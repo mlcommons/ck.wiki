@@ -43,9 +43,9 @@
 ** Load test unicode entry from the remote repo: ''ck load remote-ck-test:test:unicode''
 
 * Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning from cTuning foundation github:
-** ''ck add repo:ck-analytics''
-** ''ck add repo:ck-auto-tuning''
-** ''ck add repo:ck-web''
+** ''ck add repo:ck-analytics --share --quiet''
+** ''ck add repo:ck-auto-tuning --share --quiet''
+** ''ck add repo:ck-web --share --quiet''
 
 * Set up CK indexing through [http://www.elasticsearch.org ElasticSearch] (to speed up queries)
 ** We expect that [http://www.elasticsearch.org ElasticSearch] is installed and running
