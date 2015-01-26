@@ -8,13 +8,9 @@ During past 20 years of our own research and development, we had to spend more a
 
 === Organizing and cross-linking own code and data ===
 
-The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users are gradually classifying their local knowledge as conceptually shown in the figure below:
+The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users need to gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers to abstract, describe and manage all related data (using some specific actions). Modules are also used as a proxy to call existing tools while abstracting their API, unifying input and output information flow as a Python dictionary, and setting up appropriate environment. 
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
-
-A user assigns a new or existing CK module written in Python for each class. Such modules are used as wrappers to abstract, describe and manage all related data. Modules are also used as a proxy to call existing tools while abstracting their API, unifying input and output information flow as a Python dictionary, and setting up appropriate environment. 
-
-Modules and related data entries are always assigned a unique identifier (UID) and may also have user-friendly alias (referenced by UOA - UID Or Alias). Eventually, any data entry in the system can now be found and cross-linked using CID which consists of <module_uoa>:<data_uoa>. 
+Modules and related data entries are always assigned a unique identifier (UID) and may also have user-friendly alias (referenced by UOA - UID Or Alias). Eventually, any data entry in the system can be found and cross-linked using CID which consists of <module_uoa>:<data_uoa>. 
 
 All data entries are kept on native file system thus ensuring compatibility between any operating system and allowing easy data management using native commands or several basic CK functions such as ''add, delete, load, rename, find''. Data entries can be moved between different CK repositories.
 
@@ -27,11 +23,12 @@ CK uses the following directory structure:
 
 Such repositories are easy to index and share using third-party tools such as GIT and ElasticSearch.
 
-CK modules are also kept inside repository under ''module_uoa=module'' thus allowing to share not only data entries but their wrapper.
+CK modules are also kept inside repository under ''module_uoa=module'' thus allowing to preserve and share not only data entries but also their wrapper.
 
-Such relatively simple approach allows to gradually abstract and organize all user knowledge, protect it from continuous changes in the system, make it searchable and sharable, and connect it together to implement various research scenarios.
+Such relatively simple approach allows to gradually abstract and organize all user knowledge, protect it from continuous changes in the system, make it searchable and sharable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
 
-  
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
 === Assembling research and experimental workflows ===
