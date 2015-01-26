@@ -1,7 +1,10 @@
 ''[[|Home]]''
 
+'''Collective Knowledge - light-weight knowledge manager'''
+
 === Current problems ===
 
+During past 20 years of our own research and development, we had to spend more and more time on somehow managing vast amounts of continuously growing knowledge including numerous and ever changing tools, scripts, benchmarks, datasets, platforms, predictive models and experimental results, rather than on innovation. At the same time, working with continuously changing and often competitive and incompatible hardware and software (Windows, Linux, Android, Mac, cloud), we were struggling finding convenient ways of preserving, sharing, reusing and reproducing knowledge from the community. At the end, we decided to develop our own light-weight and technology neutral knowledge manager that could evolve together with the changing hardware and software while taking advantage of recent techniques and tools including GIT(HUB), NoSQL repositories, ElasticSearch, web services, containers and agile development methodology.
 
 === Organizing own code and data ===
 
