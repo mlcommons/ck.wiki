@@ -3,13 +3,34 @@
 === Directory structure ===
 * '''''/bin''''' - Unix and Windows scripts to invoke CK python kernel
 * '''''/ck/kernel.py''''' - CK main kernel in python 
-* '''''/repo''''' - CK repository with main CK modules: ''kernel'', ''module'', ''repo'', ''test''
+* '''''/repo''''' - CK repository with main CK modules: ''index'', ''kernel'', ''module'', ''repo'', ''test'', ''web''
 * '''''/test''''' - some scripts to manually test CK functionality - we gradually move these scripts to CK ''test'' module
 
-=== Updating CK kernel ===
+=== CK kernel updates ===
 * Open a ticket with issues or suggestions here: https://github.com/ctuning/ck/issues
 * Send patches with a description to the mailing list: https://groups.google.com/forum/#!forum/collective-mind
 
+=== CK entry information ===
+
+Information about any CK entry is stored in ''<entry_path>/.cm/info.json''
+
+The format is the following:
+
+ {
+  "control": {
+    "engine": "CK", 
+    "version": [...] # engine version as a list of values from high to low number
+    "copyright": # brief copyright text
+    "license": # brief license text
+    "iso_datetime": # creation date and time in ISO format
+    "author": # author (if defined)
+    "author_email": # author email, if defined using "ck setup kernel"
+    "author_webpage": # author webpage, if defined using "ck setup kernel"
+  }, 
+  "data_name": # user friendly name of the entry (most of the time copy of alias)
+  "backup_module_uid": # uid of the module that created this entry
+  "backup_module_uoa": # uoa of the module that created this entry
+ }
 === Future work ===
 * Add CK to Debian distribution
 * Add dependencies on other repositories/tools to cK repo json description
