@@ -6,6 +6,11 @@
 * '''''/repo''''' - CK repository with main CK modules: ''kernel'', ''module'', ''repo'', ''test''
 * '''''/test''''' - some scripts to manually test CK functionality - we gradually move these scripts to CK ''test'' module
 
+=== Updating CK kernel ===
+* Open a ticket with issues or suggestions here: https://github.com/ctuning/ck/issues
+* Send patches with a description to the mailing list: https://groups.google.com/forum/#!forum/collective-mind
+
 === Future work ===
 * Add CK to Debian distribution
 * Add dependencies on other repositories/tools to cK repo json description
+* Improve test coverage
