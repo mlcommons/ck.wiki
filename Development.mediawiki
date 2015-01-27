@@ -31,6 +31,10 @@ The format is the following:
   "backup_module_uid": # uid of the module that created this entry
   "backup_module_uoa": # uoa of the module that created this entry
  }
+
+Any further updates are recorded in the file ''<entry_path>/.cm/updates.json''
+This file is not loaded during standard search thus speeding up queries ...
+
 === Future work ===
 * Add CK to Debian distribution
 * Add dependencies on other repositories/tools to cK repo json description
