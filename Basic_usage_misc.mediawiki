@@ -20,5 +20,5 @@
 * Print CK version
  ck version
 
-* Generating CK UID
+* Generate CK UID
  ck uid
