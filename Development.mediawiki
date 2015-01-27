@@ -12,7 +12,7 @@
 
 === CK entry information ===
 
-Information about any CK entry is stored in ''<entry_path>/.cm/info.json''
+Information about any CK entry is stored in ''<entry_path>/.cm/info.json''.
 
 The format is the following:
 
