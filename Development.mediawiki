@@ -2,7 +2,7 @@
 
 === Directory structure ===
 * '''''/bin''''' - Unix and Windows scripts to invoke CK python kernel
-* '''''/ck/kernel.py'''''' - CK main kernel in python 
+* '''''/ck/kernel.py''''' - CK main kernel in python 
 * '''''/repo''''' - CK repository with main CK modules: ''kernel'', ''module'', ''repo'', ''test''
 * '''''/test''''' - some scripts to manually test CK functionality - we gradually move these scripts to CK ''test'' module
 
