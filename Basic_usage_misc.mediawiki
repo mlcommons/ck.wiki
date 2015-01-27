@@ -1,0 +1,7 @@
+''[[|Home]]''
+
+=== Obtaining help ===
+* Brief list of CK internal actions and common actions for all modules :
+ ck help
+
+
