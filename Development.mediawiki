@@ -16,7 +16,7 @@ Information about any CK entry is stored in ''<entry_path>/.cm/info.json''.
 
 The format is the following:
 
- {
+  {
   "control": {
     "engine": "CK", 
     "version": [...] # engine version as a list of values from high to low number
@@ -30,7 +30,7 @@ The format is the following:
   "data_name": # user friendly name of the entry (most of the time copy of alias)
   "backup_module_uid": # uid of the module that created this entry
   "backup_module_uoa": # uoa of the module that created this entry
- }
+  }
 
 Any further updates are recorded in the file ''<entry_path>/.cm/updates.json''.
 
