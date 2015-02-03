@@ -18,6 +18,7 @@
 * CK practical usage scenarios
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative and systematic experimentation]]
+** [[Advanced_usage_auto_tuning|Basic program auto-tuning]]
 ** [[Advanced_usage_analytics|Simplified predictive analytics]]
 ** [[Advanced_usage_reproducibility|Reproducible research]]
 * Miscellaneous
