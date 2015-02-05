@@ -39,7 +39,7 @@ See [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.ht
 
 Such search can be very slow since it involves loading meta-description for each entry and recursive search through each key/value pair.
 
-= Speeding up search using indexing =
+= Speeding up search using ElasticSearch indexing =
 To considerably speed up above search we decided to use third-party [http://elasticsearch.org ElasticSearch] tool. It requires Java and can be installed on a separate and specially dedicated server. It is possible to turn on usage of ElasticSearch in CK as following:
  ck on index
 
