@@ -24,6 +24,7 @@ Concept and possible usage scenarios are briefly described in the following pape
 ** [[Advanced_usage_auto_tuning|Basic program auto-tuning]]
 ** [[Advanced_usage_analytics|Simplified predictive analytics]]
 ** [[Advanced_usage_reproducibility|Reproducible research]]
+** [[Advanced_usage_repos|External CK repositories]]
 * Miscellaneous
 ** [[Description|Description of shared entries]]
 * [[Development|Development]]
