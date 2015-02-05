@@ -1,5 +1,5 @@
 ''[[|Home]]''
 
-* [[Description_032630d041b4fd8a_e9a4bb5e10b91e40 module:module|Module 'module']] - can be also invoked using ''ck webhelp module''
+* [[Description_032630d041b4fd8a_e9a4bb5e10b91e40|Module 'module']] - can be also invoked using ''ck webhelp module''
 
 ''We will be gradually adding user-friendly description of various module actions or meta-description of important data entries.''
