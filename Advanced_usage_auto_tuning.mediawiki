@@ -1,2 +1,2 @@
 == Shared repositories with benchmarks and data sets for auto-tuning and crowd-tuning ==
-* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Grigori Fursin's Google Drive]
+* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Grigori Fursin's Shared CK repositories with programs and data sets on Google Drive]
