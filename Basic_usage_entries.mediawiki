@@ -38,4 +38,25 @@ Hence if you navigate to my-repo-path/test, you can add abc entry as following
 If you skip alias, CK will create an directory with a UID.
 
 = Listing entries =
-It is possible to view meta description of the entry using
+It is possible to list all entries in the system as following:
+ ck list
+or as full CID (repo_uoa:module_uoa:data_uoa)
+ ck list --print_full
+or with brief description
+ ck list --print_full --print_name 
+
+It is possible to prune list by fixing repo_uoa, module_uoa and data_uoa or using wildcards * and ? as following:
+ ck list my-repo::
+ ck list my-repo:test:
+ ck list test:
+ ck list t*:
+ ck list :uni*
+
+= Loading entries =
+It is possible to load meta-description of the any entry as following:
+ ck load CID 
+For example:
+ ck load my-repo:test:abc
+will print a json with meta description (meta) and various info. The full description of the output is available in CK API that can be accessed as following (see def [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a33e323b3e1873b41815fe42aa2a0b8ff ck.kernel.load]):
+ ck webapi
+
