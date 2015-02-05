@@ -34,3 +34,5 @@ Common actions for all modules:
 * update - <CID> update entry
 * webapi - <CID> open browser with online API for a given module, if exists
 * webhelp - <CID> open browser with online help (description) for a data (module) entry
+
+See [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html CK kernel API] for more details (can be invoked using ''ck webapi'').
