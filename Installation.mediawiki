@@ -1,7 +1,7 @@
 ''[[|Home]]''
 
 == Minimal requirements ==
-* Python: >=2.6 (Python 2.x may have some issues with Unicode support)
+* Python: >=2.6 (Python 2.x may have some issues with Unicode support; Python 3.x is supported but not thoroughly tested yet)
 * OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1
 
 == Minimal installation ==
@@ -18,7 +18,7 @@
 
 * Test CK installation: 
 ** ''ck help'' - should print internal CK commands
-** ''ck load test:unicode'' - should load test entry with unicode characters
+** ''ck load test:unicode'' - should load test entry with unicode characters in UTF-8
 ** ''ck guide'' - should open a wiki page with user/developer guide
 
 * Install CK as standard python package (must be root): ''python setup.py install''
@@ -29,7 +29,8 @@
 ** You can re-run this configuration any time
 ** You may skip it and use default parameters
 
-* Check CK installation as Python package (from ipython for reproducible experiments and interactive papers):
+* Check CK installation as a Python package (for example, to use CK interactively from ''ipython'' and enable reproducible experiments and interactive papers):
+
  ipython
  import ck.kernel as ck
  ck.test()
@@ -43,9 +44,12 @@
 ** Load test unicode entry from the remote repo: ''ck load remote-ck-test:test:unicode''
 
 * Import several existing shared repositories for collaborative experiments, predictive analytics and auto-tuning from cTuning foundation github:
+** ''ck add repo:ck-web --share --quiet''
 ** ''ck add repo:ck-analytics --share --quiet''
 ** ''ck add repo:ck-auto-tuning --share --quiet''
-** ''ck add repo:ck-web --share --quiet''
+
+* Use internal web-based repository browser (from ck-web repository)
+** http://localhost:3344/web?
 
 * Set up CK indexing through [http://www.elasticsearch.org ElasticSearch] (to speed up queries)
 ** We expect that [http://www.elasticsearch.org ElasticSearch] is installed and running
@@ -59,8 +63,8 @@
 == Changing paths to (default) repositories ==
 By default, when downloading shared repositories or creating new ones, CK creates such repositories in the user space directory ''$HOME/CK''. It is possible to change this directory using environment variable ''CK_REPOS''.
 
-CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to change this directory using environment variable ''CK_LOCAL_REPO''. 
+CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to point to another directory using environment variable ''CK_LOCAL_REPO''. 
 
 == Updating CK and all shared repositories ==
 * Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
-* Update all shared repositories: ''ck pull repo''
+* Automatically update all shared repositories: ''ck pull repo''
