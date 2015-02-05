@@ -1,0 +1,8 @@
+''[[|Home]]''
+
+Available actions:
+
+* start - start web service
+* test - test web
+
+See [http://cknowledge.org/soft/docs/ck_modules_api/html/web_2module_8py.html CK web API] for more details (can be invoked using ''ck webapi web'').
