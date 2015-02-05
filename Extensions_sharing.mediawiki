@@ -4,6 +4,9 @@ It is possible to add external repository shared via GIT to CK as following:
  ck add repo:[repo_name] --share --quiet
 This command will pull repository from https://github.com/ctuning/repo_name.git
 
+For example, it is possible to get CK web front-end from shared repository as following:
+ ck add repo:ck-web --share --quiet
+
 A user can add repository from any other URL using the following command:
  ck add repo:[repo_name] --share --quiet --URL=[full URL to the GIT repository]
 
