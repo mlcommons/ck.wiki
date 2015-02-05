@@ -2,7 +2,7 @@
 
 = Adding entries =
 It is possible to add an entry for a given module using the following command:
- ck add (repo_uoa:)module_uoa:data_uoa
+ ck add (repo_alias:)module_alias:data_alias
 
 For example, 'ck add test:abc' will create the following directory in the default repository:
  ''DEFAULT_REPOSITORY_PATH''/test/abc
@@ -42,12 +42,12 @@ Note, that if CK indexing is turned on, the meta description will be automatical
 = Listing entries =
 It is possible to list all entries in the system as following:
  ck list
-or as full CID (repo_uoa:module_uoa:data_uoa)
+or as full CID (repo_alias:module_alias:data_alias)
  ck list --print_full
 or with brief description
  ck list --print_full --print_name 
 
-It is possible to prune list by fixing repo_uoa, module_uoa and data_uoa or using wildcards * and ? as following:
+It is possible to prune list by fixing repo_alias, module_alias and data_alias or using wildcards * and ? as following:
  ck list my-repo::
  ck list my-repo:test:
  ck list test:
@@ -62,7 +62,7 @@ For example:
 will print a json with meta description (meta) and various info. The full description of the output is available in CK API that can be accessed as following (see def [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a33e323b3e1873b41815fe42aa2a0b8ff ck.kernel.load]):
  ck webapi
 
-If repo_uoa is omitted, CK will automatically search through all available repositories to find an entry. It allows to easily move entries between various repositories (for example, for archiving purposes) while being able to find them by CID.
+If repo_alias is omitted, CK will automatically search through all available repositories to find an entry. It allows to easily move entries between various repositories (for example, for archiving purposes) while being able to find them by CID.
 
 An important feature of CK are remote repositories that are accessed just as local ones. For example, it is possible to load meta description of a test:unicode entry from remote-ck repository (points to cknowledge.org/repo) as following:
  ck load remote-ck:test:unicode
