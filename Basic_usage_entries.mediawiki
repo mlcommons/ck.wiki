@@ -1,2 +1,41 @@
 ''[[|Home]]''
 
+= Adding entries =
+It is possible to add an entry for a given module using the following command:
+ ck add (repo_uoa:)module_uoa:data_uoa
+
+For example, 'ck add test:abc' will create the following directory in the default repository:
+ ''DEFAULT_REPOSITORY_PATH''/test/abc
+
+It is possible to find the path to this entry as following:
+ ck find test:abc
+
+Note, that since 'abc' is an alias, CK will also assign a unique ID. This information will be stored in two files in ''DEFAULT_REPOSITORY_PATH''/.cm:
+* ''alias-a-abc'' - text file with UID
+* ''alias-u-UID'' - text file with alias (abc)
+Such organization allows CK to considerably speed up search for entries while using native file system.
+
+Directory test/abc will contain another sub-directory '.cm' with files
+* info.json - description of the entry (including authorship, copyright, date/time of creation, etc)
+* meta.json - meta description of the entry (empty by default)
+* (updates.json) - date/time and authorshop whenever entry is updated
+
+It is possible to add meta description from some json file (say meta.json) as following:
+ ck add test:abc @meta.json
+
+It is also possible to sort keys in this meta description:
+ ck add test:abc @meta.json --sort_keys
+
+It is possible to add an entry to another repository available in the system. Let's say we already added ''my-repo'' repository. Then we can add entry to this repository as following:
+ ck add my-repo:test:abc @meta.json
+
+Note, that if you navigated to your repository directory, you can add a given entry using
+ ck add #test:abc
+Here ''#'' tells CK to detect current CK repo as well as module and entry.
+Hence if you navigate to my-repo-path/test, you can add abc entry as following
+ ck add #abc
+
+If you skip alias, CK will create an directory with a UID.
+
+= Listing entries =
+It is possible to view meta description of the entry using
