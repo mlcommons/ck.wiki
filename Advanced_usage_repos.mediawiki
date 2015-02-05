@@ -16,4 +16,4 @@ Here we or users can list various external CK repositories, that can be added to
 Here we list repositories shared as zip archive. They can be downloaded and added to ck using the following command:
  ck add repo:<repo_name> --zip=[zip archive name] --quiet
 
-* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing CK Grigori Fursin's shared CK repositories in zip with programs and data sets on Google Drive]
+* https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing - CK Grigori Fursin's shared CK repositories in zip with programs and data sets on Google Drive
