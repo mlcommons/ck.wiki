@@ -1,0 +1,5 @@
+''[[|Home]]''
+
+CK can open up many interesting, collaborative and reproducible research and development opportunities. We will be adding new scenarios here, or open [https://github.com/ctuning/ck/issues tickets] for enhancement here. You are very welcome to suggest your own scenarios or use our [https://groups.google.com/forum/#!forum/collective-mind mailing list] for discussions.
+
+''Note: we are currently looking for universities interested to host our lab and develop advanced MS and PhD courses based on this technology. If you are interested or want to know more, do not hesitate to [[contact|get in touch]].''
