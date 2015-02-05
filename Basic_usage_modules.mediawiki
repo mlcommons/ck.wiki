@@ -1,4 +1,85 @@
 ''[[|Home]]''
 
+= Adding modules =
+
 Data and tools in CK are abstracted using CK modules. A user can create any number of CK modules using:
- ck add module:<module_name>
+ ck add (repo_name):module:[module_alias]
+
+For example,
+ ck add module:my_module
+will create a CK dummy Python module module.py in a default repo with an entry name my_module (technically speaking, it will be possible to create CK modules in any language but it's a future work).
+
+Now users can add new entries (or use all common actions such as 'load', 'update', 'mv', etc) under this module name such as:
+ ck add my_module:abc
+
+This allows to systematize, classify and organize user data.
+
+Note, that this module will also be assigned a unique ID thus ensuring unique referencing for the data abstracted by this module.
+
+= Executing module with a given action =
+
+Basic CK module has the following implementation:
+
+ cfg={}  # Will be updated by CK (meta description of this module)
+ work={} # Will be updated by CK (temporal data)
+ ck=None # Will be updated by CK (initialized CK kernel) 
+
+ # Local settings
+
+ ##############################################################################
+ # Initialize module 
+ def init(i):
+     """
+     Input:  {}
+      Output: {
+               return       - return code =  0, if successful
+                                          >  0, if error
+               (error)      - error text if return > 0
+             }
+
+     """
+     return {'return':0}
+
+Whenever a user wants to convert some of the ad-hoc scripts into CK module (to be able to access other CK entries or share it), it is necessary to add a new action using the following command:
+ ck add_action module:my_module
+A user will be asked a few questions about the name of the function (say, my_func), etc. At the end, a new dummy function will be added to above code:
+
+ def my_func(i)
+ return {'return':0}
+
+Now, it is possible to call the module with this action as following:
+ ck my_func my_module
+
+= Simplified API =
+Whenever a module is executed with given action via CMD, all parameters are converted to a dictionary i as following:
+ ck action [module_uoa, i.e. module UID Or Alias] (param_i=value_i -param_j --param_k @file.json -- unparsed_command_line)
+
+ i={'action':action,
+    'module_uoa':module_uoa,
+    'param_i':value_i,
+    'param_j':'yes',
+    'param_k':'yes',
+    'unparsed_cmd':unparsed_command_line}
+
+JSON dictionary from the file 'file.json' is also added this this dictionary.
+
+This dictionary is passed to the function 'action' in module.py inside a CK entry module:[module_uoa] such as function 'my_func' in the above example.
+
+Any function should always return a dictionary of format:
+ {'return':[return code]
+  'error': 'error text if return>0,
+  other key, value pairs specified by function}
+
+See more details about this function [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a54e7fb5c4d682332db2329c239f69e67 here].
+
+Inside a python function, it is possible to call any other module as following:
+ r=ck.access({'action':'load',
+              'module_uoa':'test',
+              'data_uoa':'unicode'})
+ if r['return']>0: return r
+
+'ck' is the CK kernel object, always available in all CK modules. The module also has 'cfg' dictionary which is a meta description of the module (for example, dependencies on other modules and data can be described there together with their UIDs). Dictionary 'work' also provides some run-time information about the module, such as 'self_module_uoa' and 'self_module_uid' - alias and UID of the module.
+
+See more details about CK API and common functions that can be used inside user modules for productivity [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html here].
+
+Such a simple API allows users to easily connect various shared CK modules and data together to implement various research and experimentation scenarios as LEGO(R).
