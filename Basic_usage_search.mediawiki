@@ -41,7 +41,28 @@ Such search can be very slow since it involves loading meta-description for each
 
 = Speeding up search using indexing =
 To considerably speed up above search we decided to use third-party [http://elasticsearch.org ElasticSearch] tool. It requires Java and can be installed on a separate and specially dedicated server. It is possible to turn on usage of ElasticSearch in CK as following:
- ck 
+ ck on index
+
+If there were periods of time, when indexing was not used, a user should reindex all entries as following:
+ ck add_index 
+
+Whenever indexing is on, CK will forward all search requests to the ElasticSearch engine thus speeding up queries sometimes by several orders of magnitude!
+
+It is possible to turn off indexing as following:
+ ck off index
+
+It is possible to test indexing server as following:
+ ck test index
+
+It is possible to see the status of CK indexing as following:
+ ck status index
+
+It is possible to clean the whole index (before reindexing for example), as following:
+ ck clean index
+
+Finally, it is possible to add or delete index of individual entries manually as following:
+ ck add_index CID
+ ck delete_index CID
 
 
 = Example of search in a pilot live repo =
