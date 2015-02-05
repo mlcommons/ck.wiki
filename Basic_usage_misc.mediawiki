@@ -1,5 +1,9 @@
 ''[[|Home]]''
 
+=== Checking if CK is up-to-date ===
+* Check latest version of CK:
+ ck status
+
 === Obtaining help ===
 * List CK internal actions and common actions for all modules:
  ck help
@@ -25,3 +29,6 @@
 
 * Detect CID in the current directory:
  ck cid
+
+* Copy current directory to a clipboard (if supported by OS):
+ ck copy_path_to_clipboard
