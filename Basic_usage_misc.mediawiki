@@ -22,3 +22,6 @@
 
 * Generate CK UID
  ck uid
+
+* Detect CID in the current directory:
+ ck cid
