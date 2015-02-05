@@ -1,4 +1,4 @@
-'''Note that this documentation can be considerably improved - please, be patient or [https://groups.google.com/forum/#!forum/collective-mind get in touch], if you have questions!''
+''Note that this documentation can be considerably improved - please, be patient or [https://groups.google.com/forum/#!forum/collective-mind get in touch], if you have questions!''
 
 * [[Concept|Concept]]
 * [[Installation|Installation and configuration]]
