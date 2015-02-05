@@ -3,6 +3,8 @@
 User can access module description using the following command:
  ck webhelp [module_name]
 
+''Note: we will be gradually adding user-friendly description of various module actions or meta-description of important data entries. Please, be patient or help us improve documentation.''
+
 = Modules from default distribution =
 * [[Description_032630d041b4fd8a_b1e99f6461424276|Module 'kernel']]
 * [[Description_032630d041b4fd8a_e9a4bb5e10b91e40|Module 'module']]
@@ -17,5 +19,3 @@ This repo is available [http://github.com/ck/ck-web here]. It can be downloaded 
  ck add repo:ck-web --share --quiet
 
 * [[Description_e9a4bb5e10b91e40_1e4e644996b7f2a0|Module 'wfe' (web front-end)]] - to develop user-friendly web-based services (see [http://cknowledge.org/repo cknowledge.org/repo])
-
-''We will be gradually adding user-friendly description of various module actions or meta-description of important data entries. Please, be patient or help us improve documentation.''
