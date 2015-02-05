@@ -89,3 +89,45 @@ and even add meta description:
  ck pull remote-ck:test:unicode --archive --all
 
 = Updating meta-description =
+It is possible to edit meta-description of any entry directly using any editor. Just find path to the entry using:
+ ck find CID
+and then edit [path_to_entry]/.cm/meta.json
+
+You can also use CK to invoke local editor as following:
+ ck edit test:abc
+
+However, if CK indexing is on, you will need to manually update index in ElasticSearch as following:
+ ck add_index CID
+
+Therefore, the most proper way (particularly in workflows or for remote repositories that will also automatically invoke indexing), is to use the following CK command:
+ ck update test:abc @new_meta.json
+In such case, the meta description from new_meta file will be merged with the existing one in test:abc.
+It is possible to substitute meta-description as following:
+ ck update test:abc @new_meta.json --substitute
+
+= Locking entries =
+When updating entries on remote repositories (for example, when aggregating experimental results), there may be natural concurrent accesses. We provided a simple and coarse-grain locking mechanism to allow concurrent read/writes.
+
+A user can lock a given entry as following:
+ ck load test:abc --get_lock
+This command will set a lock for this entry for some time (usually 30 sec.) while blocking other users from writing. This command will also return a ''lock_uid=X''.
+Now, user can update an entry and unlock it as following:
+ ck update test:abc --unlock_uid=X
+
+= Renaming entries =
+It is possible to rename a given entry as following:
+ ck ren test:abc test:abc1
+If user is already inside a current repository and module alias, it is possible to rename a given entry as following:
+ ck ren #abc #abc1
+
+= Moving entries =
+Moving entries between repositories is performed using the following command:
+ ck mv test:abc local:test:abc
+
+= Copying entries =
+It is possible to copy a given entry to be used as a template:
+ ck copy test:abc test:abc1
+
+= Detecting CK entry in a current directory =
+User can detect if current directory belongs to some entry as following:
+ ck cid
