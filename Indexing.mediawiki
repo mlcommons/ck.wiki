@@ -1,5 +1,7 @@
 ''[[|Home]]''
 
+It is possible to considerably speed up CK search by transparently using third-party ElasticSearch (which index meta-description and information about all CK entries).
+
 == Minimal requirements ==
 * Java RT or JAVA SDK (see [http://www.elasticsearch.org ElasticSearch] requirements)
 * [http://www.elasticsearch.org ElasticSearch] running as web-service in background
