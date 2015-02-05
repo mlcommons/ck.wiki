@@ -83,3 +83,14 @@ Inside a python function, it is possible to call any other module as following:
 See more details about CK API and common functions that can be used inside user modules for productivity [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html here].
 
 Such a simple API allows users to easily connect various shared CK modules and data together to implement various research and experimentation scenarios as LEGO(R).
+
+= Available modules =
+Default CK distribution has only several modules:
+* kernel - some high level functions
+* module - abstraction of the CK modules 
+* repo - high-level functionality to deal with repositories (adding, sharing, etc)
+* index - CK indexing via ElastiSearch
+* web - CK web service
+* test - CK test (under development - we hope to provide various coarse-grain and fine-grain self-tests)
+
+All other functionality is added via shared CK repositories (via GitHub or workgroup GIT servers, for example).
