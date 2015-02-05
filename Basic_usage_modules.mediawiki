@@ -1,1 +1,4 @@
 ''[[|Home]]''
+
+Data and tools in CK are abstracted using CK modules. A user can create any number of CK modules using:
+ ck add module:<module_name>
