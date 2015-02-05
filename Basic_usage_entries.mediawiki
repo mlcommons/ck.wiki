@@ -81,5 +81,11 @@ It is possible to list available files in a given entry as following:
 
 It is possible to pull file from a given entry (even in a remote server) to a current directory as following:
  ck pull test:unicode ck_logo.png
+ ck pull remote-ck:test:unicode ck_logo.png
 
-= Updating entries =
+It is possible to pull all files as zip archive from a given entry:
+ ck pull remote-ck:test:unicode --archive
+and even add meta description:
+ ck pull remote-ck:test:unicode --archive --all
+
+= Updating meta-description =
