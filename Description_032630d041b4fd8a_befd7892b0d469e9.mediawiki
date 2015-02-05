@@ -14,4 +14,4 @@ Available actions:
 * where - find path to a local repository
 * zip - archive repository
 
-See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html CK kernel API] for more details (can be invoked using ''ck webapi repo'').
+See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html CK repo API] for more details (can be invoked using ''ck webapi repo'').
