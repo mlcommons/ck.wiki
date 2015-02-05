@@ -1,5 +1,7 @@
 ''Note that this documentation can be considerably improved - please, be patient or [https://groups.google.com/forum/#!forum/collective-mind get in touch], if you have questions!''
 
+Concept and possible usage scenarios are briefly described in the following papers: [http://hal.inria.fr/hal-01054763 2014], [http://scholar.google.com/citations?view_op=view_citation&citation_for_view=IwcnpkwAAAAJ:8k81kl-MbHgC 2009].
+
 * [[Concept|Concept]]
 * [[Installation|Installation and configuration]]
 * CK basic usage
