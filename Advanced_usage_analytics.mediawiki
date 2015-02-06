@@ -1,0 +1,3 @@
+''[[|Home]]''
+
+Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. Please, check out our [https://hal.inria.fr/hal-01054763 vision paper] and follow announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!
