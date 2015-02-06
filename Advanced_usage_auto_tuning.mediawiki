@@ -7,6 +7,6 @@ Researchers can already take advantage of the following shared material:
  ck add repo:ctuning-programs --share --quiet
  ck add repo:ctuning-dataset-min --share --quiet
 
-Users can also download data sets from our past R&D and import to CK from [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing shared Google Drive].
+Users can also download data sets from our past R&D and import to CK from [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing shared Google Drive].
 
 ''Note that it's a very heavily evolving project - we are currently converting outdated Collective Mind auto-tuning pipelines into new CK format and plan to release stable auto-tuning version in spring 2015. Please, follow our announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!''
