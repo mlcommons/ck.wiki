@@ -1,6 +1,6 @@
 ''[[|Home]]''
 
-CK can be used as a personal knowledge manager. We successfully use CK for every-day tasks to organize, describe and cross-link various code and data on Linux, Windows and Android devices from all our past and on-going R&D while easily sharing it with our collaborators and community. See our live pilot repositories of knowledge: [http://c-mind.org/repo V1 (outdated)] and [http://cknowledge.org/repo V2].
+We currently use CK as our own personal knowledge manager. It helps us organize, describe and cross-link various code and data on Linux, Windows and Android devices from all our past and on-going R&D while easily sharing it with our collaborators and the community. See our live pilot repositories of knowledge: [http://c-mind.org/repo V1 (outdated)] and [http://cknowledge.org/repo V2].
 
 As a side effect, we also use CK to automatically generate CV and personal pages with cross-linked CK entries:
 * [http://ctuning.org/data/people/gfursin/cv.html HTML]
