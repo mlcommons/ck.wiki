@@ -8,4 +8,5 @@ As a side effect, we also use CK to automatically generate CV and personal pages
 * [http://cTuning.org/lab/people/gfursin Web page]
 
 
+
 We would like to provide GUI and user-friendly support tools on top of CK for various operating systems - community help will be greatly appreciated!
