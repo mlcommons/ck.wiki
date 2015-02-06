@@ -1,0 +1,14 @@
+''[[|Home]]''
+
+Since CK uses a unified API with dictionary as input and output, it is possible to replay any execution (experiment) as following:
+ ck action [module_name] @input.json --out=json --out_file=output.json
+
+Naturally, there are 2 possible problems: missing software/hardware dependencies and stochastic behavior. Our vision is that users will be gradually adding dependencies as meta-description to their modules/entries, and provide modules for better statistical analysis of empirical results. Users may also add and share missing features and better/simpler models to improve predictions. You may also look at our related vision papers for more details: ([http://arxiv.org/abs/1406.4020 2014a], [https://hal.inria.fr/hal-01054763 2014b], [https://hal.inria.fr/inria-00436029 2009]).
+
+We are gradually adding related functionality to CK (it was already partially available in the previous Collective Mind version and we gradually moving it to new CK format) and plan to release stable version in Spring 2015. 
+
+Note that it's an on-going initiative. Please, follow our news and announcements at:
+* [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
+* [http://cknowledge.org/reproducibility Our collection of links and events related to collaborative and reproducible R&D]
+* [https://groups.google.com/forum/#!forum/collective-mind mailing list]
+* Artifact evaluation for conferences and journals: [http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-ppopp2015 PPoPP'15]
