@@ -1,2 +1,12 @@
-== Shared repositories with benchmarks and data sets for auto-tuning and crowd-tuning ==
-* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Grigori Fursin's Shared CK repositories with programs and data sets on Google Drive]
+''[[|Home]]''
+
+We gradually share various benchmarks, kernels, codelets together with available data sets in CK format to enable collaborative research and experimentation on program and architecture benchmarking, optimization, run-time adaptation and co-design. Our vision is that community will be gradually adding more benchmarks, data sets, optimization tools, features and predictive models to make machine-learning based auto-tuning practical. See our vision papers ([https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009]) for more details.
+
+Researchers can already take advantage of the following shared material:
+
+ ck add repo:ctuning-programs --share --quiet
+ ck add repo:ctuning-dataset-min --share --quiet
+
+Users can also download data sets from our past R&D and import to CK from [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing shared Google Drive].
+
+''Note that it's a very heavily evolving project - we are currently converting outdated Collective Mind auto-tuning pipelines into new CK format and plan to release stable auto-tuning version in spring 2015. Please, follow our announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!''
