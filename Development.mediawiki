@@ -35,5 +35,13 @@ Any further updates are recorded in the file ''<entry_path>/.cm/updates.json''.
 
 This file is not loaded during standard search thus speeding up queries ...
 
+=== Flat format to reference keys in dictionaries ===
+
+We specially use no-schema data representation in CK to allow researchers quickly prototype ideas rather than spending their time and effort on preparing strict typed data that can evolve over time. Instead, if prototype is successful and is planned to be shared with the community, only then users can provide description of the data. 
+
+CK uses our own ''flat key format'' to reference any key in the dictionary. Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
+
+For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
+
 === Future work ===
 * Add CK to Debian distribution
