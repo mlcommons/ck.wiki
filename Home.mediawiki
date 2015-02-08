@@ -15,7 +15,7 @@ Concept and possible usage scenarios are briefly described in the following pape
 * CK extensions
 ** [[Indexing|Indexing entries to speed up queries using third-party ElasticSearch]]
 ** [[Extensions_sharing|Sharing repositories via GitHub]]
-** [[Extensions_openme|Accessing CK from programs and tools through OpenME]]
+** [[Extensions_openme|Accessing CK from programs and tools via OpenME]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 ** [[Extensions_todo|Future plans]]
 * CK practical usage scenarios
