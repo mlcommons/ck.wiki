@@ -10,4 +10,5 @@ Basic idea behind predictive analytics, is to speed up exploration of large and 
 This functionality requires various scientific packages. We recently found [https://store.continuum.io/cshop/anaconda/anaconda python distribution] that contains most of the necessary functionality. You may also need [http://www.r-project.org R language].
 
 
+
 It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!
