@@ -12,12 +12,13 @@ Users can also download data sets from our past R&D and import to CK from [https
 Some preliminary plugins (at the moment quite hardwired) are available in ck-auto-tuning repository:
  ck add repo:ck-auto-tuning --share --quiet
 
-We plan to add our machine learning based focused search (to speed up exploration of large and multi-dimensional design and optimization spaces) that was partially available in Collective Mind:
+Random and some basic probabilistic focused search can work without any external packages. 
+
+However, we are gradually moving our past techniques on machine learning based focused search (to speed up exploration of large and multi-dimensional design and optimization spaces) that was partially available in Collective Mind to the new CK format:
 * [http://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC paper 1]
 * [http://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:2osOgNQ5qMEC paper 2]
 * [https://hal.inria.fr/hal-01054763 paper 3]
 
-== Dependencies ==
-Some of the functionality requires various scientific packages. We recently found Anaconda python distribution that contains most of the necessary functionality. You may also need R language.
+This functionality requires various scientific packages. We recently found [https://store.continuum.io/cshop/anaconda/anaconda python distribution] that contains most of the necessary functionality. You may also need [http://www.r-project.org R language].
 
 ''Note that it's a very heavily evolving project - we are currently converting outdated Collective Mind auto-tuning pipelines into new CK format and plan to release stable auto-tuning version in spring 2015. Please, follow our announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!''
