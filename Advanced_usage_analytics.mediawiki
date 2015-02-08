@@ -1,3 +1,12 @@
 ''[[|Home]]''
 
-Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. Please, check out our [https://hal.inria.fr/hal-01054763 vision paper], [http://scholar.google.com/citations?view_op=view_citation&citation_for_view=6M9HDRAAAAAJ:u5HHmVD_uO8C plugin-based self-tuning compiler article], and follow announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!
+Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. 
+
+Basic idea behind predictive analytics, is to speed up exploration of large and multi-dimensional optimization spaces by focusing search on areas where speed up is most likely (either using similarities between objects based on some features, or using probabilistic focused exploration):
+* [http://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC paper 1]
+* [http://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:2osOgNQ5qMEC paper 2]
+* [https://hal.inria.fr/hal-01054763 paper 3]
+
+This functionality requires various scientific packages. We recently found [https://store.continuum.io/cshop/anaconda/anaconda python distribution] that contains most of the necessary functionality. You may also need [http://www.r-project.org R language].
+
+It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!
