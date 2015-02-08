@@ -21,4 +21,11 @@ However, we are gradually moving our past techniques on machine learning based f
 
 This functionality requires various scientific packages. We recently found [https://store.continuum.io/cshop/anaconda/anaconda python distribution] that contains most of the necessary functionality. You may also need [http://www.r-project.org R language].
 
+When using auto-tuning, users can define various parameters to be tuned (either in CMD or in the source code, such as tiling parameters in skeleton kernels) using the following special characters:
+ $#param#$
+
+Users later provide description of such parameters as choice (selected from a list) or a range. Importantly, we plan to add support for order in the list (to support optimization phase ordering) and even substitution of source code pieces (to implement different algorithms for a given problem).
+
+CK will then be automatically substituting them with a given value during auto-tuning. 
+
 ''Note that it's a very heavily evolving project - we are currently converting outdated Collective Mind auto-tuning pipelines into new CK format and plan to release stable auto-tuning version in spring 2015. Please, follow our announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!''
