@@ -8,7 +8,7 @@ Here we or users can list various external CK repositories, that can be added to
 
 * https://github.com/ctuning/ck-auto-tuning.git - CK program auto-tuning and crowd-tuning (on-going)
 * https://github.com/ctuning/ctuning-programs.git - CK repository with shared benchmarks and codelets for universal benchmarking and auto-tuning.git
-* https://github.com/ctuning/ctuning-dataset-min.git - CK repository with shared data sets for universal benchmarking and auto-tuning
+* https://github.com/ctuning/ctuning-datasets-min.git - CK repository with shared data sets for universal benchmarking and auto-tuning
 
 * https://github.com/gfursin/ck-dissemination-modules.git - Grigori Fursin's modules to systematize and disseminate his past R&D
 * https://github.com/gfursin/ck-dissemination.git - Grigori Fursin's modules to systematize and disseminate his past R&D
