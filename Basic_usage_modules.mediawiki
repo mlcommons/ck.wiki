@@ -84,8 +84,12 @@ See more details about CK API and common functions that can be used inside user 
 
 Such a simple API allows users to easily connect various shared CK modules and data together to implement various research and experimentation scenarios as LEGO(R).
 
+= Web service API =
+
+Unified API makes it possible to provide a very simple web service. When CK web service is used (''ck start web''), it can be accessed using ''http://localhost:3344/web?param1=value1&param2=value2''. Such request is simply converted into ''ck.access({'param1':'value1', 'param2':'value2'...})'' making it possible to create powerful web GUI from shared CK modules.
+
 = Available modules =
-Default CK distribution has only several modules:
+Default CK distribution has only a few modules (all other modules are distributed via separate CK repositories):
 * kernel - some high level functions
 * module - abstraction of the CK modules 
 * repo - high-level functionality to deal with repositories (adding, sharing, etc)
