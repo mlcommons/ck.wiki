@@ -24,6 +24,7 @@ Concept and possible usage scenarios are briefly described in the following pape
 *** [[Advanced_usage_auto_tuning|Basic program auto-tuning]]
 *** [[Advanced_usage_analytics|Predictive analytics]]
 *** [[Advanced_usage_reproducibility|Reproducibility]]
+*** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments]]
 ** [[Advanced_usage_repos|External CK repositories]]
 * Miscellaneous
 ** [[Description|Description of shared entries]]
