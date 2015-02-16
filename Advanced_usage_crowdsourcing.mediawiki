@@ -1,0 +1,5 @@
+''[[|Home]]''
+
+Unified API and web services in CK make it possible to crowdsource experimentation using spare mobile phones, tablets, PCs, cloud services and so on aka [http://setiathome.ssl.berkeley.edu SETI@home]. 
+
+For example, we are now working on a new version of crowdsourcing tuning of compiler optimization heuristics using CK. Previous cM-based version for Android mobiles (Collective Mind Node) is available in [https://play.google.com/store/apps/details?id=com.collective_mind.node Google Play Store].
