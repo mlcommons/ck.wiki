@@ -1,5 +1,16 @@
 ''[[|Home]]''
 
+== Dependencies ==
+* No dependencies for minimal version with experimentation
+* Additional modeling and t-test
+** R
+*** SVM E1071 package: install.packages("e1071", dep = TRUE)
+** Python MatPlotLib
+** Python Pandas
+
+Note: we use Anaconda python distribution that includes most of the needed scientific packages
+
+== Description ==
 We gradually share various benchmarks, kernels, codelets together with available data sets in CK format to enable collaborative research and experimentation on program and architecture benchmarking, optimization, run-time adaptation and co-design. Our vision is that community will be gradually adding more benchmarks, data sets, optimization tools, features and predictive models to make machine-learning based auto-tuning practical. See our vision papers ([https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009]) for more details.
 
 Researchers can already take advantage of the following shared material:
