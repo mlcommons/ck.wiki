@@ -10,7 +10,7 @@ checking dependencies, providing a unified interface to call them,
 and exchange information. 
 
 We provided this functionality as a separate CK repository,
-available at http://github.com/ctuning/ck-env
+available at http://github.com/ctuning/ck-env/wiki
 
 It can be easily installed in CK using:
 * ck add repo:ck-env --shared --quiet
