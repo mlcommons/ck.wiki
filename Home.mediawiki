@@ -21,6 +21,7 @@ Concept and possible usage scenarios are briefly described in the following pape
 * CK practical usage scenarios
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
+*** [[Advanced_usage_software|Proxing software via CK]]
 *** [[Advanced_usage_auto_tuning|Basic program auto-tuning]]
 *** [[Advanced_usage_analytics|Predictive analytics]]
 *** [[Advanced_usage_reproducibility|Reproducibility]]
