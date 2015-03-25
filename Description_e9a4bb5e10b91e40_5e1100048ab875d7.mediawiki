@@ -1,13 +1,26 @@
-= Module 'soft' from package 'ck-env' =
+= Module "soft" from package "ck-env" =
 
-Provide abstraction to setup up environment for various tools and their versions. Package can be obtained using
+Provides abstraction to setup up environment for various tools and their versions. Package can be obtained using
  ck add repo:ck-env --shared --quiet
 
-== Action 'setup' ==
- ck setup soft(:soft_uoa)
+== Action "setup" ==
+ ck setup soft(:soft_uoa) (host_os=...) (target_os=...)
 
 Interactively sets up environment for a given software on a host platform and possibly for a target platform. It is possible to see available software descriptions using
  ck list soft
+
+By default, soft modules detects host OS and uses the same as target OS. It is possible to change that and retarget soft to another platform (useful for compilers and libraries). It is possible to see available OSes using:
+ ck list os
+
+Currently available OS:
+* android-32, android-64
+* linux-32, linux-64
+* macos-32, macos-64
+* mingw-32, mingw-64
+* windows-32, windows-64
+
+For example, setting up GCC for Android can be done as following:
+ ck setup soft:compiler.gcc target_os=android-32
 
 Available options (add --option=XYZ to command line or to dictionary if calling from other CK modules):
               (host_os)           - host OS (detect, if omitted)
@@ -52,3 +65,6 @@ Available options (add --option=XYZ to command line or to dictionary if calling 
               (package_uoa)       - if called from package, record package_uoa just in case
 
               (reset_env)         - if 'yes', do not use environment from existing entry, but use original one
+
+A new ''env'' entry will be created inside a local CK repository, providing path and setup up for various environment variables for a given soft as well as host and target OS. It is possible to see available environments inside CK using:
+ ck show env (host_os=...) (target_os=...)
