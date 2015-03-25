@@ -1,1 +1,54 @@
 = Module 'soft' from package 'ck-env' =
+
+Provide abstraction to setup up environment for various tools and their versions. Package can be obtained using
+ ck add repo:ck-env --shared --quiet
+
+== Action 'setup' ==
+ ck setup soft(:soft_uoa)
+
+Interactively sets up environment for a given software on a host platform and possibly for a target platform. It is possible to see available software descriptions using
+ ck list soft
+
+Available options (add --option=XYZ to command line or to dictionary if calling from other CK modules):
+              (host_os)           - host OS (detect, if omitted)
+              (target_os)         - target OS (detect, if omitted)
+              (target_device_id)  - target device ID (detect, if omitted)
+
+              (data_uoa) or (uoa) - soft configuration UOA
+               or
+              (tags)              - search UOA by tags (separated by comma)
+
+              (soft_name)         - use this user friendly name for environment entry
+
+              (customize)         - dict with custom parameters 
+                                    (usually passed to customize script)
+
+                                    skip_add_dirs
+                                    skip_add_to_path
+                                    skip_add_to_bin
+                                    skip_add_to_ld_path
+                                    add_include_path
+
+                                    skip_path - skiping installation path (for local versions)
+
+                                    version      - add this version
+                                    skip_version - if 'yes', do not add version
+
+              (env)               - update default env with this dict
+
+              (deps)              - list with dependencies (in special format, possibly resolved (from package))
+
+              (install_path)      - path with soft is installed
+
+              (bat_file)          - if !='', record environment to this bat file, 
+                                    instead of creating env entry
+
+              (quiet)             - if 'yes', minimize questions
+
+              (env_data_uoa)      - use this data UOA to record (new) env
+              (env_repo_uoa)      - use this repo to record new env
+              (env_new)           - if 'yes', do not search for environment (was already done in package, for example)
+
+              (package_uoa)       - if called from package, record package_uoa just in case
+
+              (reset_env)         - if 'yes', do not use environment from existing entry, but use original one
