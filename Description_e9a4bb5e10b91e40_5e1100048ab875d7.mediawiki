@@ -47,6 +47,8 @@ Available options (add --option=XYZ to command line or to dictionary if calling 
                                     version      - add this version
                                     skip_version - if 'yes', do not add version
 
+              (skip_path)         - skiping installation path (for local versions)
+
               (env)               - update default env with this dict
 
               (deps)              - list with dependencies (in special format, possibly resolved (from package))
