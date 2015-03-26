@@ -33,7 +33,7 @@ Note, that repository will not be deleted itself. You may add --with_files to de
 After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
  ck add repo:[some name] --here --quiet
 
-== Archiving repo to a zip file ==
+== Archiving CK repo to a zip file ==
 Besides GIT/GITHUB, you can share archives as zip files. You can archive a given repo using the following command:
  ck zip repo:ck-experiments
 It will create an archive ck-experiments.zip in your current directory.
