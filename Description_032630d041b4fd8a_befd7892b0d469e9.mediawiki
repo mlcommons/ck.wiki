@@ -1,6 +1,6 @@
 ''[[|Home]]''
 
-Available actions:
+= Available actions =
 
 * add - register repository in CK
 * create - register repository in CK
@@ -15,3 +15,29 @@ Available actions:
 * zip - archive repository
 
 See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html CK repo API] for more details (can be invoked using ''ck webapi repo'').
+
+= Examples =
+
+== Creating empty repo ==
+Creating empty "ck-experiments" repo for some experiments:
+ ck add repo:ck-experiments --quiet
+
+== Unregistering repo from CK ==
+Removing link to "ck-experiments" repo from CK (for example, when it is outdated and needs to be replaced or deleted)
+ ck rm repo:ck-experiments
+
+Note, that repository will not be deleted itself. You may add --with_files to delete files as well
+ ck rm repo:ck-experiments --with_files
+
+== Importing repository to CK from current directory ==
+After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
+ ck add repo:[some name] --here --quiet
+
+== Archiving repo to a zip file ==
+Besides GIT/GITHUB, you can share archives as zip files. You can archive a given repo using the following command:
+ ck zip repo:ck-experiments
+It will create an archive ck-experiments.zip in your current directory.
+
+== Importing zip archive as repo ==
+If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo as following:
+ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
