@@ -57,4 +57,4 @@ Note, that you can also automatically download zip archive from the web and impo
 You may import zip archive to an existing CK repo using 
  ck unzip repo:[CK repo UOA] --zip=[archive or ULR]
 
-This is useful when you share some individual entries (such as experiment results or models) between users.
+This is useful when sharing some individual entries (such as experiment results or models) between users.
