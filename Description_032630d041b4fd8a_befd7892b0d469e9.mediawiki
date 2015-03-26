@@ -46,6 +46,15 @@ For example, you can archive and share all CK modules as following:
 or
  ck zip repo data=module:
 
-== Importing CK zip archive as repo ==
-If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo as following:
+== Importing zip archive as a new CK repo ==
+If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
  ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
+
+Note, that you can also automatically download zip archive from the web and import it as CK repo as following:
+ ck add repo:ck-experiments --zip=http://[url with zip archive] --quiet 
+
+== Importing zip archive to an existing CK repo ==
+You may import zip archive to an existing CK repo using 
+ ck unzip repo:[CK repo UOA] --zip=[archive or ULR]
+
+This is useful when you share some individual entries (such as experiment results or models) between users.
