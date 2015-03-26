@@ -38,6 +38,6 @@ Besides GIT/GITHUB, you can share archives as zip files. You can archive a given
  ck zip repo:ck-experiments
 It will create an archive ck-experiments.zip in your current directory.
 
-== Importing zip archive as repo ==
+== Importing CK zip archive as repo ==
 If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo as following:
  ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
