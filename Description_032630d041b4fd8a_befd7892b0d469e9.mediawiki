@@ -38,6 +38,9 @@ The following command will pull repo with experiments from gfursin GITHUB user (
 
  ck pull repo:cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3 --githubuser=gfursin
 
+It is also possible to clone or pull repo from any GIT repo accessible via HTTP:
+ ck pull repo:[name] --url=[GIT url]
+
 If repo already cloned and registered in CK, it will be updated.
 
 It is possible to update all repos at the same time using:
