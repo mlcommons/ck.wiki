@@ -18,7 +18,7 @@ See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html C
 
 = Examples =
 
-== Creating empty repo ==
+== Creating empty local repo ==
 Creating empty "ck-experiments" repo for some experiments:
  ck add repo:ck-experiments --quiet
 
@@ -28,6 +28,23 @@ Removing link to "ck-experiments" repo from CK (for example, when it is outdated
 
 Note, that repository will not be deleted itself. You may add --with_files to delete files as well
  ck rm repo:ck-experiments --with_files
+
+== Pulling repo from GIT or GITHUB ==
+Pulling shared repos from GITHUB can be done as following:
+ ck pull repo:ck-datasets-min
+This command will clone and register in CK or pull a repo from https://github.com/ctuning/ck-datasets-min.git
+
+The following command will pull repo with experiments from gfursin GITHUB user (https://github.com/gfursin/cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3.git)
+
+ ck pull repo:cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3 --githubuser=gfursin
+
+If repo already cloned and registered in CK, it will be updated.
+
+It is possible to update all repos at the same time using:
+ ck pull repo
+
+It is also possible to update the whole CK using:
+ ck pull all
 
 == Importing repository to CK from current directory ==
 After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
