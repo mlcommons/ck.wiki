@@ -23,9 +23,6 @@
 
 * Install CK as standard python package (must be root): ''python setup.py install''
 
-* Update CK with all repos:
-** ''ck pull all''
-
 == Advanced installation and configuration ==
 * Run advanced CK configuration: ''ck setup kernel''
 ** You will be asked various questions to configure your CK
@@ -43,14 +40,16 @@
 ** The web service will be waiting for http commands on the localhost:3344
 
 * Test CK web service from another machine:
-** Add remote repository with some alias (say ''remote-ck-test'') : ''ck add repo:remote-ck-test --remote --url=http://'''REMOTE_HOST''':3344/ck? --quiet''
+** Add remote repository with some alias (say ''remote-ck-test'') : ''ck pull add repo:remote-ck-test --remote --url=http://'''REMOTE_HOST''':3344/ck? --quiet''
 ** Load test unicode entry from the remote repo: ''ck load remote-ck-test:test:unicode''
 
 * Import several existing shared repositories for CK-based web visualization, handling of numerous software and their versions, collaborative experiments wit predictive analytics, and auto-tuning from cTuning foundation github:
-** ''ck add repo:ck-web --share --quiet''
-** ''ck add repo:ck-env --share --quiet''
-** ''ck add repo:ck-analytics --share --quiet''
-** ''ck add repo:ck-auto-tuning --share --quiet''
+** ''ck pull repo:ck-web'' or ''ck add repo:ck-web --share --quiet''
+** ''ck pull repo:ck-env''
+** ''ck pull repo:ck-analytics''
+** ''ck pull repo:ck-auto-tuning''
+** ''ck pull repo:ck-programs''
+** ''ck pull repo:ck-datasets-min''
 
 * Use internal web-based repository browser (from ck-web repository)
 ** http://localhost:3344/web?
@@ -70,5 +69,7 @@ By default, when downloading shared repositories or creating new ones, CK create
 CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to point to another directory using environment variable ''CK_LOCAL_REPO''. 
 
 == Updating CK and all shared repositories ==
-* Update CK: go to ''CK_ROOT'' directory and execute ''git pull''
-* Automatically update all shared repositories: ''ck pull repo''
+* Automatically update CK and all shared repositories: ''ck pull all''
+
+* Update only shared repositories: ''ck pull repo''
+* Update only CK: go to ''CK_ROOT'' directory and execute ''git pull''
