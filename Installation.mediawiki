@@ -23,6 +23,9 @@
 
 * Install CK as standard python package (must be root): ''python setup.py install''
 
+* Update CK with all repos:
+** ''ck pull all''
+
 == Advanced installation and configuration ==
 * Run advanced CK configuration: ''ck setup kernel''
 ** You will be asked various questions to configure your CK
