@@ -1,4 +1,5 @@
-### Program:slambench-1.1-opencl
+# program:slambench-1.1-opencl
+## program.species:kfusion
 
 Validated compilation by the community:
 * * Ubuntu 14.04 32/Ubuntu 14.04 32/ARM-MALI/GCC 4.9 (Samsung Chromebook 2)
