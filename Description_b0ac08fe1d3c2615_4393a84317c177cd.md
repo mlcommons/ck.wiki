@@ -5,6 +5,7 @@ Validated compilation by the community:
 * Ubuntu 14.04 32/Ubuntu 14.04 32/ARM-MALI/GCC 4.9 (Samsung Chromebook 2)
 * Linux 32 / Linux 32/ARM-MALI/GCC 4.9 (Odroid)
 * Windows 7 64/Windows 7 64/Intel GPU 4400/Microsoft Visual Studio compiler 18.00
+* Windows 7 64/Windows 7 64/Intel/Intel compiler 2015
 
 Failed to compile:
 * Ubuntu 14.04 64/Ubuntu 14.04 64/Intel-GPU OpenCV/GCC 4.9 (Lenovo x240)
