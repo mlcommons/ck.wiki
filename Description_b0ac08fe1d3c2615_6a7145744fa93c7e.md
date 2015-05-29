@@ -29,4 +29,4 @@ Large datasets in CK format are available at Grigori Fursin's Google Drive
 * [Medium dataset - 55Mb](https://drive.google.com/open?id=0B-wXENVfIO82SXR2eXN2ZlMxTUE&authuser=0)
 * [Large dataset in png - 2GB](https://drive.google.com/open?id=0B-wXENVfIO82ckFzOXV3a2YxaDg&authuser=0)
 
-__Note: download these zips and then add to CK using ck add repo --zip=<full_path_to_zip)
+_Note: download these zips and then add to CK using ck add repo --zip=<full_path_to_zip>_
