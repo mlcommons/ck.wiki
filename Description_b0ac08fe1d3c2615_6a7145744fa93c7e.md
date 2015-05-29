@@ -17,11 +17,11 @@ Failed to compile:
 * * Windows 7 64/Windows 7 64/Intel compiler 2011
 
 Ran on the following platforms:
-** Lenovo X240
-** Odroid
-** Dragon Board
-** Huawei Y330
-** Samsung Chromebook2
+* * Lenovo X240
+* * Odroid
+* * Dragon Board
+* * Huawei Y330
+* * Samsung Chromebook2
 
 
 Large datasets in CK format are available at Grigori Fursin's Google Drive
