@@ -41,6 +41,9 @@ The following command will pull repo with experiments from gfursin GITHUB user (
 It is also possible to clone or pull repo from any GIT repo accessible via HTTP:
  ck pull repo:[name] --url=[GIT url]
 
+or via GIT:
+ ck pull repo:ck-env --url=git@github.com:ctuning/ck-env.git
+
 If repo already cloned and registered in CK, it will be updated.
 
 It is possible to update all repos at the same time using:
