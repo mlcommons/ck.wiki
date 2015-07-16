@@ -1,4 +1,4 @@
-''Note: we are currently actively working to improve this documentation!''
+''Note: we are currently actively working to improve this documentation and would like to apologize in advance in case of some inconsistencies - if you find issues, please tell us!''
 
 * [[Motivation|Motivation]]
 ** [[Getting_started_guide|Getting Started Guide]]
