@@ -112,8 +112,6 @@ Eventually, we simply convert local project directories with ad-hoc files
 commonly structured repositories with interconnected code and data,
 each with own UID and meta-description. 
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
-
 More importantly, we use native file system and human readable JSON 
 to be able to load or modify files and descriptions simply and directly 
 without being locked on third-party and possibly proprietary tools.
@@ -136,6 +134,8 @@ compatible version was Collective Mind).
 As a result, CK is now just a small python library of around 200Kb with 
 a unified API and some commonly used functions to manage local data and 
 execute modules.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
 === Understanding CK command line front-end ===
 
