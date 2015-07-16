@@ -137,6 +137,8 @@ execute modules.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-repos.png]]
+
 === Understanding CK command line front-end ===
 
 
