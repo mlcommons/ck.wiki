@@ -5,4 +5,4 @@
 
 * Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (non-profit cTuning foundation)]
 
-* We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We sometimes demonstrate there how to use CK for example for program/hardware autotuning.
+* We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate there how to use CK (for example for program/hardware autotuning and performance/energy modeling) or answer questions. 
