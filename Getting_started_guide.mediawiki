@@ -58,4 +58,7 @@ You should normally see at least the following sub-directories there:
 
 Each directory has its own ''.ckr.json'' file with a UID of a given repository, alias, notes, URL (if shared) and dependencies on other repositories.
 
-In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. For examples, programs has associated CK module ''program'', data sets - ''dataset'', etc. 
+In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. For examples, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir.
+
+For example, in ''ctuning-programs/program'' you will see sub-directories with all shared benchmarks including ''cbench-automotive-susan'' that we have been heavily using in our past research. At the same time, in ''ctuning-datasets-min/dataset'' you will see sub-directories with shared data sets for above programs including ''image-pgm-0001'' that can be used as an input for ''cbench-automotive-susan''.
+
