@@ -67,7 +67,7 @@ At the same time, in ''ctuning-datasets-min/dataset'' you will see sub-directori
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
-Note, that individual module and entry always have a unique ID beside an auxiliary alias: 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''. 
+Note, that individual module and entry always have a unique ID (besides an auxiliary alias): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''. 
 
 Whenever alias is used, a ''.cm' sub-directory is created with 2 text files:
 * ''.cm/alias-a-<UID>'', containing alias 
