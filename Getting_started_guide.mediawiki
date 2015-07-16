@@ -1,6 +1,6 @@
 ''[[|Home]]''
 
-== Getting started guide (via autotuning example) ==
+== Getting started guide (via reproducing shared autotuning example) ==
 
 === Installing Collective Knowledge Framework ===
 You may check if CK is already installed on your machine via command line (CMD)
