@@ -105,6 +105,8 @@ or to unify some common functions.
 Basically, become a container with description
 
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 === Understanding CK command line front-end ===
 
 
