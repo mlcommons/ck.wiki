@@ -1,9 +1,7 @@
 ''Note: we are currently actively working to improve this documentation and would like to apologize in advance in case of some inconsistencies - if you find issues, please tell us!''
 
 * [[Motivation|Motivation]]
-** [[Getting_started_guide|Getting Started Guide]]
-** [[Motivation_autotune_flags|Reproducing program execution time autotuning via compiler flags]]
-** [[Motivation_autotune_opencl_hog|Reproducing autotuning of real OpenCL HOG program]]
+** [[Getting_started_guide|Getting Started Guide via reproducing simple program autotuning scenario]]
 
 
 * [[Concept|Concept]]
