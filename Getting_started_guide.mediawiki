@@ -67,6 +67,27 @@ At the same time, in ''ctuning-datasets-min/dataset'' you will see sub-directori
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
+Note, that individual module and entry always have a unique ID beside an auxiliary alias: 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''. 
+
+Whenever alias is used, a ''.cm' sub-directory is created with 2 text files:
+* ''.cm/alias-a-<UID>'', containing alias 
+* ''.cm/alias-u-<alias>'', containing UID
+
+For example, directory with ''cbench-automotive-susan'' has two files:
+* ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
+* ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
+
+This is needed to be able to directly reference and quickly find any CK entry by CID 
+(Collective ID) = <module UID>:<data UID> similar to DOI (Digital Object Identifier).
+For example, we can reference above program
+using ''b0ac08fe1d3c2615:ffbf51c23a91343c'' or equally ''program:cbench-automotive-susan''.
+You can test it via:
+> ck find b0ac08fe1d3c2615:ffbf51c23a91343c
+> ck find program:cbench-automotive-susan
+
+
+
+=== Understanding CK command line front-end ===
 
 
 
