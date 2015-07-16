@@ -1,8 +1,8 @@
 ''[[|Home]]''
 
-'''Getting started guide (via autotuning example)'''
+=== Getting started guide (via autotuning example) ===
 
-=== Installing Collective Knowledge Framework ===
+= Installing Collective Knowledge Framework =
 You may check if CK is already installed on your machine via command line (CMD)
  > ck version
 
