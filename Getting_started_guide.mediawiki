@@ -28,7 +28,12 @@ Then simply add ck-master/bin (full path) to your PATH environment variable (che
 
 === Obtaining shared experimental setup (workflow) for program autotuning ===
 
-We use CK to share our code and data packed in so-called CK repositories via GITHUB (or any other public/private GIT repository). For example, we released most of public programs used in our recent [http://arxiv.org/abs/1506.06256 papers] on autotuning in ''ctuning-programs'' repository available at https://github.com/ctuning/ctuning-programs . It is possible to install it in CK with all the dependent CK repositories simply as following:
+We use CK to share our code and data packed in so-called CK repositories via GITHUB (or any other public/private GIT repository). For example, we released most of public programs used in our recent [http://arxiv.org/abs/1506.06256 papers] on autotuning in ''ctuning-programs'' repository available at https://github.com/ctuning/ctuning-programs . It is possible to install it in CK simply via
  > ck pull repo:ctuning-programs
 
+Note, that CK will also automatically and recursively install or update all dependent CK repositories including:
+* ''ctuning-datasets-min'' (data sets required for above programs)
+* ''ck-autotuning'' (CK modules to perform autotuning)
+* ''ck-env'' (CK modules to work with multiple version of tools such as compilers, profilers, etc)
+* ''ck-analytics'' (CK modules to perform statistical analysis of experiments, visualization and machine learning)
 
