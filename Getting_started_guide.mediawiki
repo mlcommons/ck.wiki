@@ -79,6 +79,8 @@ For example, directory with ''cbench-automotive-susan'' has two files:
 
 This is needed to be able to directly reference and quickly find any CK entry by CID 
 (Collective ID) = /module UID/:/data UID/ similar to DOI (Digital Object Identifier).
+Furthermore, whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
+
 For example, we can reference above program
 using ''b0ac08fe1d3c2615:ffbf51c23a91343c'' or equally ''program:cbench-automotive-susan''.
 You can test it via:
@@ -90,11 +92,21 @@ while in ''ck find dataset:image-pgm-0001'' you will see
 data.pgm image that we often used as input to susan program
 during our autotuning research.
 
-Note, that whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
+Interestingly, we consider and preserve CK modules just like any
+other CK entry, i.e. under module ''module'' (UID=''032630d041b4fd8a'').
+For example, ''program'' module is shared in ''ck-autotuning'' repository
+and can be found via
+ > ck find module:program
+
+This directory contains module.py which provides an API to access program entries
+or to unify some common functions.
+
+
+Basically, become a container with description
+
 
 === Understanding CK command line front-end ===
 
 
 
 
-Basically, become a container with description
