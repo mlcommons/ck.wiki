@@ -6,9 +6,14 @@
 You may check if CK is already installed on your machine via command line (CMD)
  > ck version
 
-If ck is not found, you can easily download and install it yourself.
-Either download and unpack zip archive from https://github.com/ctuning/ck/archive/master.zip
-or clone GIT repository via
+If ck is not found, you can easily download and install it yourself. 
+
+First, make sure that you have python with version > 2.6 installed (3.x is natively supported) via:
+ > python --version
+
+If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as Anaconda if you plan to actively use predictive analytics.
+
+After validating python, you can either download and unpack CK zip archive from https://github.com/ctuning/ck/archive/master.zip or clone development repository from GITHUB via
  > git clone https://github.com/ctuning/ck.git ck-master
 
 Then simply add ck-master/bin (full path) to your PATH environment variable (check your Linux/MacOS/Windows procedure). If everything is correct, you can repeat above step and check ck version via
@@ -16,3 +21,6 @@ Then simply add ck-master/bin (full path) to your PATH environment variable (che
 
 ''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help, please get in touch - it will be very appreciated!''
 
+=== Obtaining shared autotuning repositories ===
+
+Now, you can 
