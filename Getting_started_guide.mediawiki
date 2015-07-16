@@ -37,3 +37,25 @@ Note, that CK will also automatically and recursively install or update all depe
 * ''ck-env'' (CK modules to work with multiple version of tools such as compilers, profilers, etc)
 * ''ck-analytics'' (CK modules to perform statistical analysis of experiments, visualization and machine learning)
 
+You can update all these repositories at once using via
+ > ck pull all
+or together with CK kernel
+ > ck pull all --kernel
+
+=== Understanding CK repository structure ===
+Before running shared autotuning experimental workflows, we would like to briefly introduce CK repository structure. 
+
+You may find above CK repositories in the following local directories:
+* $HOME/CK (on Linux)
+* %USERPROFILE%\CK (on Windows)
+
+You should normally see at least the following sub-directories there:
+* ck-analytics
+* ck-autotuning
+* ck-env
+* ctuning-datasets-min
+* ctuning-programs
+
+Each directory has its own ''.ckr.json'' file with a UID of a given repository, alias, notes, URL (if shared) and dependencies on other repositories.
+
+In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. For examples, programs has associated CK module ''program'', data sets - ''dataset'', etc. 
