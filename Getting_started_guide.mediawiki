@@ -1,3 +1,18 @@
 ''[[|Home]]''
 
 '''Getting started guide (via autotuning example)'''
+
+=== Installing Collective Knowledge Framework ===
+You may check if CK is already installed on your machine via command line (CMD)
+ > ck version
+
+If ck is not found, you can easily download and install it yourself.
+Either download and unpack zip archive from https://github.com/ctuning/ck/archive/master.zip
+or clone GIT repository via
+ > git clone https://github.com/ctuning/ck.git ck-master
+
+Then simply add ck-master/bin (full path) to your PATH environment variable (check your Linux/MacOS/Windows procedure). If everything is correct, you can repeat above step and check ck version via
+ > ck version
+
+''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help, please get in touch - it will be very appreciated!''
+
