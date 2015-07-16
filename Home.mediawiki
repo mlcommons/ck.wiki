@@ -1,10 +1,9 @@
 ''Note: we are currently actively working to improve this documentation and would like to apologize in advance in case of some inconsistencies - if you find issues, please tell us!''
 
 * Introduction
-** [[Motivation|Motivation]]
-** [[Getting_started_guide|Getting Started Guide via reproducing simple program autotuning scenario]]
-** [[Installation|Installation and configuration]]
-** [[Concept|Concept]]
+** [[Motivation|Motivation and Concept]]
+** [[Getting_started_guide|Quick Getting Started Guide via reproducing simple program autotuning scenario]]
+** [[Installation|Full installation and configuration]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
