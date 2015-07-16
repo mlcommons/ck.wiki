@@ -3,8 +3,8 @@
 == Getting started guide (via reproducing shared autotuning example) ==
 
 The purpose of this tutorial is to give you a high-level overview of CK capabilities.
-If you will find CK useful and will have further questions about internals, you can
-read further sections of this documentation or even get in touch with authors via
+If you will find CK useful and you find more details about CK internals in the next 
+sections of this documentation or even get in touch with authors via
 [[Contacts|email, IRC or public mailing list]].
 
 === Installing Collective Knowledge Framework ===
