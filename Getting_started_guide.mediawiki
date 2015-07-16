@@ -21,6 +21,9 @@ Then simply add ck-master/bin (full path) to your PATH environment variable (che
 
 ''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help, please get in touch - it will be very appreciated!''
 
-=== Obtaining shared autotuning repositories ===
+=== Obtaining shared experimental setup (workflow) for program autotuning ===
 
-Now, you can 
+We use CK to share our code and data packed in so-called CK repositories via GITHUB (or any other public/private GIT repository). For example, we released most of public programs used in our recent [http://arxiv.org/abs/1506.06256 papers] on autotuning in ''ctuning-programs'' repository available at https://github.com/ctuning/ctuning-programs . It is possible to install it in CK with all the dependent CK repositories simply as following:
+ > ck pull repo:ctuning-programs
+
+
