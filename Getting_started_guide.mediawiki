@@ -87,22 +87,39 @@ You can test it via:
 > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
 > ck find program:cbench-automotive-susan
 
-In this directory you will see various source files of a program,
+In this directory, you will see various source files of a program,
 while in ''ck find dataset:image-pgm-0001'' you will see
 data.pgm image that we often used as input to susan program
 during our autotuning research.
 
 Interestingly, we consider and preserve CK modules just like any
-other CK entry, i.e. under module ''module'' (UID=''032630d041b4fd8a'').
+other CK entry, i.e. using module ''module'' (UID=''032630d041b4fd8a'').
 For example, ''program'' module is shared in ''ck-autotuning'' repository
 and can be found via
  > ck find module:program
 
-This directory contains module.py which provides an API to access program entries
-or to unify some common functions.
+This directory contains module.py with a unified API to access program entries
+or to implement some specific functions (such as compile or run program).
+
+Basically, we simply convert local project directories with ad-hoc files 
+(that are usually scatered all over disks and often lost) into a 
+commonly structured and interconnected modules and data with meta-description.
+
+
+
+CK becomes a tiny kernel with some common functions to manage data and 
+execute modules.
+
+
+More importantly, use of native file system and human readable JSON allows
+user not to be locked on third-party tools 
+
+open, not locked on other technology
 
 
 Basically, become a container with description
+Unlike VM
+Instead it can be complementary ...
 
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
