@@ -102,23 +102,24 @@ This directory contains module.py with a unified API to access program entries
 or to implement some specific functions (such as compile or run program).
 
 Basically, we simply convert local project directories with ad-hoc files 
-(that are usually scatered all over disks and often lost) into a 
-commonly structured and interconnected modules and data with meta-description.
+(that are usually scattered all over disks and often lost) into a 
+commonly structured repositories with interconnected code and data,
+each with own UID and meta-description. 
 
+More importantly, we use native file system and human readable JSON 
+to be able to change files and descriptions simply and directly without 
+being locked on third-party and possibly proprietary tools.
 
+Interestingly, we gradually came to this repository structure over many years 
+and did not radically change it in the past 5 years, even though the framework 
+to access them has been rewritten twice from scratch (previous backwards
+compatible version was Collective Mind). 
 
-CK becomes a tiny kernel with some common functions to manage data and 
-execute modules.
-
-
-More importantly, use of native file system and human readable JSON allows
-user not to be locked on third-party tools 
-
-open, not locked on other technology
-
+As a result, CK is now just a small python library with a unified API
+and some commonly used functions to manage CK data and execute modules.
 
 Basically, become a container with description
-Unlike VM
+Unlike VM, Docker
 Instead it can be complementary ...
 
 
