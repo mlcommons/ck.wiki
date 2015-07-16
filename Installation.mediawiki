@@ -43,11 +43,11 @@
 ** Add remote repository with some alias (say ''remote-ck-test'') : ''ck pull add repo:remote-ck-test --remote --url=http://'''REMOTE_HOST''':3344/ck? --quiet''
 ** Load test unicode entry from the remote repo: ''ck load remote-ck-test:test:unicode''
 
-* Import several existing shared repositories for CK-based web visualization, handling of numerous software and their versions, collaborative experiments wit predictive analytics, and auto-tuning from cTuning foundation github:
+* Import several existing shared repositories for CK-based web visualization, handling of numerous software and their versions, collaborative experiments wit predictive analytics, and autotuning from non-profit cTuning foundation github:
 ** ''ck pull repo:ck-web'' or ''ck add repo:ck-web --share --quiet''
 ** ''ck pull repo:ck-env''
 ** ''ck pull repo:ck-analytics''
-** ''ck pull repo:ck-auto-tuning''
+** ''ck pull repo:ck-autotuning''
 ** ''ck pull repo:ck-programs''
 ** ''ck pull repo:ck-datasets-min''
 
