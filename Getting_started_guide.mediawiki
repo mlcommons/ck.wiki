@@ -58,7 +58,7 @@ You should normally see at least the following sub-directories there:
 
 Each directory has its own ''.ckr.json'' file with a UID of a given repository, alias, notes, URL (if shared) and dependencies on other repositories.
 
-In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. For examples, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir.
+In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. To some extent module becomes a container for its data. For example, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir.
 
 For example, in ''ctuning-programs/program'' you will see sub-directories with so-called CK entries, i.e. all shared benchmarks including ''cbench-automotive-susan'' that we have been heavily using in our past research. 
 
@@ -78,18 +78,24 @@ For example, directory with ''cbench-automotive-susan'' has two files:
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
 This is needed to be able to directly reference and quickly find any CK entry by CID 
-(Collective ID) = /module UID/:/data UID/ similar to DOI (Digital Object Identifier).
-Furthermore, whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
+(Collective ID) = /module UID/:/data UID/. 
+
+CID is similar to distributed DOI (Digital Object Identifier).
+
+Note that whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
+
 
 For example, we can reference above program
 using ''b0ac08fe1d3c2615:ffbf51c23a91343c'' or equally ''program:cbench-automotive-susan''.
 You can test it via:
-> ck find b0ac08fe1d3c2615:ffbf51c23a91343c
-> ck find program:cbench-automotive-susan
 
-In this directory, you will see various source files of a program,
-while in ''ck find dataset:image-pgm-0001'' you will see
-data.pgm image that we often used as input to susan program
+ > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
+
+ > ck find program:cbench-automotive-susan
+
+In this directory, you will see multiple source files of a program
+and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001'' 
+you will see data.pgm image that we often used as input to the susan program
 during our autotuning research.
 
 Interestingly, we consider and preserve CK modules just like any
@@ -101,29 +107,35 @@ and can be found via
 This directory contains module.py with a unified API to access program entries
 or to implement some specific functions (such as compile or run program).
 
-Basically, we simply convert local project directories with ad-hoc files 
+Eventually, we simply convert local project directories with ad-hoc files 
 (that are usually scattered all over disks and often lost) into a 
 commonly structured repositories with interconnected code and data,
 each with own UID and meta-description. 
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 More importantly, we use native file system and human readable JSON 
-to be able to change files and descriptions simply and directly without 
-being locked on third-party and possibly proprietary tools.
+to be able to load or modify files and descriptions simply and directly 
+without being locked on third-party and possibly proprietary tools.
+
+Furthermore, we can easily share the whole repository including data 
+and code using existing and popular sharing technology such as GIT, and
+public/private servers such as GITHUB or Bitbucket.
+
+In contrast with Virtual Machine or Docker monolithic images, 
+we provide a lighter and portable containers (works on both
+Linux and Windows) that can be reused and extended via common API.
+In fact, we envision that CK can complement VM or Docker technology
+particularly for sharing reusable components along with publications.
 
 Interestingly, we gradually came to this repository structure over many years 
 and did not radically change it in the past 5 years, even though the framework 
 to access them has been rewritten twice from scratch (previous backwards
 compatible version was Collective Mind). 
 
-As a result, CK is now just a small python library with a unified API
-and some commonly used functions to manage CK data and execute modules.
-
-Basically, become a container with description
-Unlike VM, Docker
-Instead it can be complementary ...
-
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+As a result, CK is now just a small python library of around 200Kb with 
+a unified API and some commonly used functions to manage local data and 
+execute modules.
 
 === Understanding CK command line front-end ===
 
