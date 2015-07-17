@@ -3,6 +3,7 @@
 * Introduction
 ** [[Motivation|Motivation and Concept]]
 ** [[Getting_started_guide|Quick Getting Started Guide via reproducing simple program autotuning scenario]]
+** [[Getting_started_guide_more|More complex example of an exploration and performance modeling of OpenCL HOG program]]
 ** [[Installation|Full installation and configuration]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
