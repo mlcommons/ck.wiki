@@ -264,6 +264,17 @@ We use it to reduce OS noise in small programs (however we need to be careful si
 
 === Autotuning program and recording experiments (via experimental workflow) ===
 
+combining workflows 
+
+add image
+
+pipeline:program
+
+extend (see paper)
+
+compiler descriptions
+
+
 === Visualizing experimental results ===
 
 === Replaying experiments ===
