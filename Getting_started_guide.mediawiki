@@ -243,7 +243,7 @@ compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI
 parameters, CPU/GPU frequency, and so on) simply via JSON meta description,
 as shown in the next sections.
 
-=== Support of multiple compilers and their versions; cross-compilation ===
+=== Supporting multiple compilers and their versions; cross-compiling for Android ===
 
 
 
