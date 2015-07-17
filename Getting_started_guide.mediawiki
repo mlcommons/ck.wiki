@@ -283,16 +283,14 @@ compiler descriptions
 
 === Aggregating results in remote CK repository ===
 
-=== Adding multiple compilers, tools, libraries and their versions; cross-compiling for Android ===
-
-
-
+=== Adding multiple compilers, tools, libraries and their versions; ; cross-compiling and autotuning for Android ===
 
 
 host_os
 target_os
 target_device_id=
 
+W
 Android
 Windows (CL)
 
