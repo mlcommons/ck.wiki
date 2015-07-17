@@ -272,7 +272,7 @@ We use it to reduce OS noise in small programs (however we need to be careful si
 
 === Aggregating results in remote CK repository ===
 
-=== Supporting multiple compilers and their versions; cross-compiling for Android ===
+=== Adding multiple compilers, tools, libraries and their versions; cross-compiling for Android ===
 
 
 
