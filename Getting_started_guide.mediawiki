@@ -226,6 +226,15 @@ If compilation succeeded, you should see similar to
 the following string at the end:
  > Compilation time: 5.200 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
 
+It is also possible to add compilation flags via
+ > ck compile program:cbench-automotive-susan --flags="-O3 -fno-if-conversion"
+
+Note, that when using command line interpreter you switch your current directory
+to the one of the cbench-automotive-susan (''ck find program:cbench-automotive-susan''),
+you can omit module and data alias, and compile program simply as:
+ > ck compile --speed
+
+
 
 
 
