@@ -262,6 +262,16 @@ i.e. automatically increasing the number of repetitions of the most time-consumi
 (via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
 This is useful to reduce OS noise.
 
+=== Autotuning program (exploring parameters) ===
+
+--energy (thus having a possibility to add it to multi-objective optimizations)
+
+=== Visualizing experimental results ===
+
+=== Applying Pareto filter during multi-objective autotuning ===
+
+=== Aggregating results in remote CK repository ===
+
 === Supporting multiple compilers and their versions; cross-compiling for Android ===
 
 
@@ -274,14 +284,4 @@ target_device_id=
 
 Android
 Windows (CL)
-
-=== Autotuning program (exploring parameters) ===
-
---energy (thus having a possibility to add it to multi-objective optimizations)
-
-=== Visualizing experimental results ===
-
-=== Applying Pareto filter during multi-objective autotuning ===
-
-=== Aggregating results in centralized CK repositries ===
 
