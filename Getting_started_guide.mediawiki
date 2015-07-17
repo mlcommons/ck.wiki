@@ -255,3 +255,5 @@ target_device_id=
 
 Android
 Windows (CL)
+
+=== Autotuning program for multiple objectives (say, execution time and code size) ===
