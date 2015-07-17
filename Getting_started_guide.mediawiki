@@ -260,7 +260,7 @@ description, as shown in the next sections.
 Also note, that some programs, such cbench-automotive-susan, also support execution time calibration, 
 i.e. automatically increasing the number of repetitions of the most time-consuming kernel 
 (via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
-This is useful to reduce OS noise.
+We use it to reduce OS noise in small programs (however we need to be careful since it may also alter memory hierarchy utilization across iterations).
 
 === Autotuning program and recording experiments (via experimental workflow) ===
 
