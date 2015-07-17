@@ -262,9 +262,9 @@ i.e. automatically increasing the number of repetitions of the most time-consumi
 (via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
 This is useful to reduce OS noise.
 
-=== Autotuning program (exploring parameters) ===
+=== Autotuning program (via experimental workflow) ===
 
---energy (thus having a possibility to add it to multi-objective optimizations)
+
 
 === Visualizing experimental results ===
 
@@ -285,3 +285,5 @@ target_device_id=
 Android
 Windows (CL)
 
+
+--energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
