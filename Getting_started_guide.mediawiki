@@ -264,6 +264,9 @@ We use it to reduce OS noise in small programs (however we need to be careful si
 
 === Autotuning program and recording experiments (via experimental workflow) ===
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
+
+
 combining workflows 
 
 add image
