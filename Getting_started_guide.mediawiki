@@ -16,7 +16,7 @@ If ck is not found, you can easily download and install it yourself.
 First, make sure that you have python with version > 2.6 installed (3.x is natively supported) via:
  > python --version
 
-If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as Anaconda if you plan to actively use predictive analytics.
+If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as Anaconda if you plan to actively use statistical analysis and predictive analytics for experimental results.
 
 After validating python, you can either download and unpack CK zip archive from https://github.com/ctuning/ck/archive/master.zip or clone development repository from GITHUB via
  > git clone https://github.com/ctuning/ck.git ck-master
@@ -78,7 +78,7 @@ For example, directory with ''cbench-automotive-susan'' has two files:
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
 This is needed to be able to directly reference and very quickly find any CK entry 
-referenced by CID (Collective ID) = /module UID/:/data UID/. To some extent 
+referenced by CID (Collective ID) = [module UID]:[data UID]. To some extent 
 CID is similar to DOI (Digital Object Identifier) though decentralized.
 
 Note that whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
@@ -141,11 +141,25 @@ compatible version was Collective Mind).
 === Understanding CK command line front-end ===
 
 CK command line front-end ''ck'' always has the following format:
- > ck /function/ /module UID or alias/ (parameters) (@input.json)
+ > ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
 
-CK calls ''[CK installation dir]/ck/kernel.py'', converts all input parameters into Python dictionary, finds module.py
-[] []
-in module entry with a given UID or alias, 
+CK calls ''access'' function in ''[CK installation dir]/ck/kernel.py'', 
+converts all command line parameters into input dictionary, 
+merges multiple input JSON files if specified in command line, 
+finds ''module_function'' in module.py (from CK module entry 
+referenced by a given UID or alias), and executes this function 
+with prepared input dictionary.
+
+Notes, that command line parameters are converted to input dictionary as following:
+ > ck list program uoa key1=value1 key2=value2 --key3 --key4=value4
+will results in the following internal input dictionary:
+ > input={"action":"list", "module_uoa":"program", "key1":"value1", "key2":"value2", "key3":"yes", "key4":"value4"}
+
+
+         
+
+common functions ...
+
 
 === Compiling and running shared program ===
 
