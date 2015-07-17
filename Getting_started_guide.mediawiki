@@ -204,8 +204,30 @@ to easily compile and run susan benchmark on any user platform,
 and then autotune it with execution time and size using
 GCC compiler flags. 
 
+Besides using CK module ''program'' as a container to share program 
+source code, we also implemented a simple workflow (pipeline) 
+to compile and run any program following instructions provided
+in JSON meta-description.
 
-CK module ''program'' not only serves 
+You can check susan's meta-description via
+ > ck load program:cbench-automotive-susan
+or
+ > ck find program:cbench-automotive-susan
+and then check [entry path]/.cm/meta.json
+
+You can now compile susan benchmark simply via
+ > ck compile program:cbench-automotive-susan --speed
+
+By default, susan will be compiled using available GCC
+with the default optimization flag that should minimize
+execution time (usually -O3 for GCC).
+
+If compilation succeeded, you should see similar to 
+the following string at the end:
+ > Compilation time: 5.200 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
+
+
+
 
 host_os
 target_os
