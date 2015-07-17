@@ -150,17 +150,54 @@ finds ''module_function'' in module.py (from CK module entry
 referenced by a given UID or alias), and executes this function 
 with prepared input dictionary.
 
-Notes, that command line parameters are converted to input dictionary as following:
+Command line parameters are converted to input dictionary as following:
  > ck list program uoa key1=value1 key2=value2 --key3 --key4=value4
 will results in the following internal input dictionary:
  > input={"action":"list", "module_uoa":"program", "key1":"value1", 
  >        "key2":"value2", "key3":"yes", "key4":"value4"}
 
+Note, that any function in CK always returns dictionary too with at least
+one key set:
+ > return       # return code =  0, if successful
+                #             >  0, if error
+ > (error)      - error text if return > 0
 
-         
+When using command line, CK will not show return dictionary by default. 
+In order to see it, you can add --out=json to the command line. For example,
+ > ck find module:program --out=json
+or to save it to file
+ > ck find module:program --out=json_file --out_file=tmp-output.json
 
-common functions ...
+Such simple and extensible calling convention allows us to gradually 
+assemble various experimental workflows or extend functionality 
+from "lower level" modules in agile way as LEGO (TM).
 
+It is possible to obtain information about input and output dictionary
+for a given function and a module (if omitted, a common function from CK
+kernel is used) via:
+ > ck list --help
+
+Importantly, CK kernel implements some auxiliary (productivity) functions
+or common across all modules. It is possible to list them all via:
+ > ck
+or 
+ > ck help
+
+For example, it is possible to generate CK UID via:
+ > ck uid
+
+It is also possible to add, remove, rename, find, copy, load entries.
+
+For example, it is possible to load meta description of a susan benchmark
+via:
+ > ck load program:cbench-automotive-susan
+We can also find all CK dataset entries by tags (recorded in meta description):
+ > ck search dataset --tags=image,ppm
+
+This should be enough to give you high-level idea behind CK.
+Next, we will proceed with an example to compile, run and autotune 
+susan benchmark, while more details are available in the CK specification 
+in this wiki.
 
 === Compiling and running shared program ===
 
