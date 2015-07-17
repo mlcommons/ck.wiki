@@ -234,6 +234,10 @@ to the one of the cbench-automotive-susan (''ck find program:cbench-automotive-s
 you can omit module and data alias, and compile program simply as:
  > ck compile --speed
 
+Now, it is possible to run compiled program via
+ > ck run program:cbench-automotive-susan
+or if you are in command line interpreter and 
+
 
 
 
@@ -256,4 +260,13 @@ target_device_id=
 Android
 Windows (CL)
 
-=== Autotuning program for multiple objectives (say, execution time and code size) ===
+=== Autotuning program (exploring parameters) ===
+
+--energy (thus having a possibility to add it to multi-objective optimizations)
+
+=== Visualizing experimental results ===
+
+=== Applying Pareto filter during multi-objective autotuning ===
+
+=== Aggregating results in centralized CK repositries ===
+
