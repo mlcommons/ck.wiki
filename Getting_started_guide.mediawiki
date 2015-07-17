@@ -1,6 +1,6 @@
 ''[[|Home]]''
 
-== Getting started guide (via reproducing shared autotuning example) ==
+== Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
 
 The purpose of this tutorial is to give you a high-level overview of CK capabilities.
 If you will find CK useful and you find more details about CK internals in the next 
@@ -77,16 +77,15 @@ For example, directory with ''cbench-automotive-susan'' has two files:
 * ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
-This is needed to be able to directly reference and quickly find any CK entry by CID 
-(Collective ID) = /module UID/:/data UID/. 
-
-CID is similar to distributed DOI (Digital Object Identifier).
+This is needed to be able to directly reference and very quickly find any CK entry 
+referenced by CID (Collective ID) = /module UID/:/data UID/. To some extent 
+CID is similar to DOI (Digital Object Identifier) though decentralized.
 
 Note that whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
 
-
-For example, we can reference above program
-using ''b0ac08fe1d3c2615:ffbf51c23a91343c'' or equally ''program:cbench-automotive-susan''.
+For example, we can reference above program using 
+''b0ac08fe1d3c2615:ffbf51c23a91343c'' or 
+equally ''program:cbench-automotive-susan''.
 You can test it via:
 
  > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
@@ -98,8 +97,8 @@ and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001''
 you will see data.pgm image that we often used as input to the susan program
 during our autotuning research.
 
-Interestingly, we consider and preserve CK modules just like any
-other CK entry, i.e. using module ''module'' (UID=''032630d041b4fd8a'').
+Interestingly, we consider and preserve CK modules inside repositories too 
+just like any other CK entry, i.e. using module ''module'' (UID=''032630d041b4fd8a'').
 For example, ''program'' module is shared in ''ck-autotuning'' repository
 and can be found via
  > ck find module:program
@@ -112,13 +111,21 @@ Eventually, we simply convert local project directories with ad-hoc files
 commonly structured repositories with interconnected code and data,
 each with own UID and meta-description. 
 
+CK is mere a small python library of around 200Kb with a unified API 
+and some commonly used functions to help users manage such data 
+and execute modules.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 More importantly, we use native file system and human readable JSON 
-to be able to load or modify files and descriptions simply and directly 
+to be able to view or modify files and descriptions simply and directly 
 without being locked on third-party and possibly proprietary tools.
 
 Furthermore, we can easily share the whole repository including data 
 and code using existing and popular sharing technology such as GIT, and
 public/private servers such as GITHUB or Bitbucket.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-repos.png]]
 
 In contrast with Virtual Machine or Docker monolithic images, 
 we provide a lighter and portable containers (works on both
@@ -130,14 +137,6 @@ Interestingly, we gradually came to this repository structure over many years
 and did not radically change it in the past 5 years, even though the framework 
 to access them has been rewritten twice from scratch (previous backwards
 compatible version was Collective Mind). 
-
-As a result, CK is now just a small python library of around 200Kb with 
-a unified API and some commonly used functions to manage local data and 
-execute modules.
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-repos.png]]
 
 === Understanding CK command line front-end ===
 
