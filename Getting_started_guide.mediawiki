@@ -236,16 +236,31 @@ you can omit module and data alias, and compile program simply as:
 
 Now, it is possible to run compiled program via
  > ck run program:cbench-automotive-susan
-or if you are in command line interpreter and 
+or simply as following if your current directory is within CK entry cbench-automotive-susan:
+ > ck run
 
+Note, that module ''program'' will read meta-description of ''cbench-automotive-susan''
+and attempt to assemble command line using meta["run_cmds"] dictionary. If more than
+one command line is available (there are three algorithms in this benchmark and hence
+three command lines to detect edges and corners or smooth a given image), user will
+be asked to select a given command line. 
 
+Next, if CK data set is required (such an image), it will be automatically searched
+via tags, also specified in meta["run_cmds"]. If more than one data set if found,
+user will be also asked to select a given data set. 
 
+It is possible to define command line and data set via command line (for automation) as following:
+ > ck run program:cbench-automotive-susan --cmd_key=edges --dataset_uoa=image-pgm-0001
 
-Note, that unification of experimental workflows in CK allows user 
-to change, customize, extend and share any other program, data set,
-compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI 
-parameters, CPU/GPU frequency, and so on) simply via JSON meta description,
-as shown in the next sections.
+Some programs, such cbench-automotive-susan, also support execution time calibration, 
+i.e. automatically increasing the number of repetitions of the most time-consuming kernel 
+(via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
+This is useful to reduce OS noise.
+
+Note, that CK approach allows users to add, change, customize, extend and share 
+any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters 
+(OpenCL/CUDA/MPI  parameters, CPU/GPU frequency, and so on) simply via JSON meta 
+description, as shown in the next sections.
 
 === Supporting multiple compilers and their versions; cross-compiling for Android ===
 
