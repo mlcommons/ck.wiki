@@ -117,9 +117,9 @@ and execute modules.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
-More importantly, we use native file system and human readable JSON 
-to be able to view or modify files and descriptions simply and directly 
-without being locked on third-party and possibly proprietary tools.
+More importantly, we use native file system, human and schema free 
+readable JSON  to be able to view or modify files and descriptions easily 
+and directly without being locked on third-party and possibly proprietary tools.
 
 Furthermore, we can easily share the whole repository including data 
 and code using existing and popular sharing technology such as GIT, and
@@ -140,6 +140,20 @@ compatible version was Collective Mind).
 
 === Understanding CK command line front-end ===
 
+CK command line front-end ''ck'' always has the following format:
+ > ck /function/ /module UID or alias/ (parameters) (@input.json)
+
+CK calls ''<<CK installation dir>>/ck/kernel.py'', converts all input parameters into Python dictionary, finds module.py
+\>\<
+in module entry with a given UID or alias, 
+
+=== Compiling and running shared program ===
+
+host_os
+target_os
+target_device_id=
+
+Android
 
 
 
