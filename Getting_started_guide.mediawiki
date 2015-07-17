@@ -252,15 +252,15 @@ user will be also asked to select a given data set.
 It is possible to define command line and data set via command line (for automation) as following:
  > ck run program:cbench-automotive-susan --cmd_key=edges --dataset_uoa=image-pgm-0001
 
-Some programs, such cbench-automotive-susan, also support execution time calibration, 
-i.e. automatically increasing the number of repetitions of the most time-consuming kernel 
-(via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
-This is useful to reduce OS noise.
-
-Note, that CK approach allows users to add, change, customize, extend and share 
+Such approach allows users to add, change, customize, extend and share 
 any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters 
 (OpenCL/CUDA/MPI  parameters, CPU/GPU frequency, and so on) simply via JSON meta 
 description, as shown in the next sections.
+
+Also note, that some programs, such cbench-automotive-susan, also support execution time calibration, 
+i.e. automatically increasing the number of repetitions of the most time-consuming kernel 
+(via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
+This is useful to reduce OS noise.
 
 === Supporting multiple compilers and their versions; cross-compiling for Android ===
 
