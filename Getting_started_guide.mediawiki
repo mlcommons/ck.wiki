@@ -262,11 +262,11 @@ i.e. automatically increasing the number of repetitions of the most time-consumi
 (via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
 This is useful to reduce OS noise.
 
-=== Autotuning program (via experimental workflow) ===
-
-
+=== Autotuning program and recording experiments (via experimental workflow) ===
 
 === Visualizing experimental results ===
+
+=== Replaying experiments ===
 
 === Applying Pareto filter during multi-objective autotuning ===
 
