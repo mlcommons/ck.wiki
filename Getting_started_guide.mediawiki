@@ -143,8 +143,8 @@ compatible version was Collective Mind).
 CK command line front-end ''ck'' always has the following format:
  > ck /function/ /module UID or alias/ (parameters) (@input.json)
 
-CK calls ''<<CK installation dir>>/ck/kernel.py'', converts all input parameters into Python dictionary, finds module.py
-\>\<
+CK calls ''[CK installation dir]/ck/kernel.py'', converts all input parameters into Python dictionary, finds module.py
+[] []
 in module entry with a given UID or alias, 
 
 === Compiling and running shared program ===
