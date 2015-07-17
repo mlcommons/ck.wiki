@@ -204,15 +204,8 @@ to easily compile and run susan benchmark on any user platform,
 and then autotune it with execution time and size using
 GCC compiler flags. 
 
-Note, that unification of experimental workflows in CK allows user 
-to change, customize, extend and share any other program, data set,
-compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI 
-parameters, CPU/GPU frequency, and so on) simply via JSON meta description.
 
-
-
-
-
+CK module ''program'' not only serves 
 
 host_os
 target_os
@@ -222,3 +215,8 @@ Android
 
 
 
+Note, that unification of experimental workflows in CK allows user 
+to change, customize, extend and share any other program, data set,
+compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI 
+parameters, CPU/GPU frequency, and so on) simply via JSON meta description,
+as shown in the next sections.
