@@ -237,17 +237,21 @@ you can omit module and data alias, and compile program simply as:
 
 
 
+Note, that unification of experimental workflows in CK allows user 
+to change, customize, extend and share any other program, data set,
+compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI 
+parameters, CPU/GPU frequency, and so on) simply via JSON meta description,
+as shown in the next sections.
+
+=== Support of multiple compilers and their versions; cross-compilation ===
+
+
+
+
 
 host_os
 target_os
 target_device_id=
 
 Android
-
-
-
-Note, that unification of experimental workflows in CK allows user 
-to change, customize, extend and share any other program, data set,
-compiler (GCC, LLVM, ICC), flags and parameters (OpenCL/CUDA/MPI 
-parameters, CPU/GPU frequency, and so on) simply via JSON meta description,
-as shown in the next sections.
+Windows (CL)
