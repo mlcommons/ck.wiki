@@ -262,15 +262,15 @@ i.e. automatically increasing the number of repetitions of the most time-consumi
 (via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
 We use it to reduce OS noise in small programs (however we need to be careful since it may also alter memory hierarchy utilization across iterations).
 
-=== Autotuning program and recording experiments (via experimental workflow) ===
-
-
+=== Assembling experimental workflows from shared components ===
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
  > ck run pipeline:program --speed 
 
-combining workflows 
+
+=== Autotuning program and recording experiments ===
+
 
 extend (see paper)
 
