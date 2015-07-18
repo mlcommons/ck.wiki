@@ -257,10 +257,14 @@ any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters
 (OpenCL/CUDA/MPI  parameters, CPU/GPU frequency, and so on) simply via JSON meta 
 description, as shown in the next sections.
 
-Also note, that some programs, such cbench-automotive-susan, also support execution time calibration, 
-i.e. automatically increasing the number of repetitions of the most time-consuming kernel 
-(via environment variable ''CT_REPEAT_MAIN'') until execution time is around 5 seconds. 
-We use it to reduce OS noise in small programs (however we need to be careful since it may also alter memory hierarchy utilization across iterations).
+Also note, that some programs, such cbench-automotive-susan, 
+support execution time calibration, i.e. automatically increasing 
+the number of repetitions of the most time-consuming kernel 
+(exposed by programmer) via environment variable ''CT_REPEAT_MAIN'' 
+until execution time is around 5 seconds. 
+We use it to reduce OS noise in small programs 
+(however we need to be careful since it may also alter memory 
+hierarchy utilization across iterations).
 
 === Assembling experimental workflows from shared components ===
 
