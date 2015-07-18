@@ -257,7 +257,7 @@ any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters
 (OpenCL/CUDA/MPI  parameters, CPU/GPU frequency, and so on) simply via JSON meta 
 description, as shown in the next sections.
 
-Also note, that some programs, such cbench-automotive-susan, 
+Also note, that some programs, such as ''cbench-automotive-susan'', 
 support execution time calibration, i.e. automatically increasing 
 the number of repetitions of the most time-consuming kernel 
 (exposed by programmer) via environment variable ''CT_REPEAT_MAIN'' 
@@ -266,7 +266,14 @@ We use it to reduce OS noise in small programs
 (however we need to be careful since it may also alter memory 
 hierarchy utilization across iterations).
 
-=== Assembling experimental workflows from shared components ===
+=== Assembling experimental workflows from unified and shared components ===
+
+
+
+Having such unified components to compile and run programs allows 
+
+extensible, agile, keeping complexity under control, 
+
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
