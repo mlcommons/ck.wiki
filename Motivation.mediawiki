@@ -28,10 +28,10 @@ in the following publications:
 
 * "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015, <br>''PDF/BIBTEX: [http://arxiv.org/abs/1506.06256]''
 
-* "Collective mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014<br>''PDF/BIBTEX: [http://hal.inria.fr/hal-01054763]''
+* "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014<br>''PDF/BIBTEX: [http://hal.inria.fr/hal-01054763]''
 
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014<br>''PDF/BIBTEX: [http://arxiv.org/abs/1406.4020]''
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''
 
-If you found CK useful, you can reference any of the above publications in your reports.
+If you found CK useful, feel free to reference any of the above publications in your reports.
