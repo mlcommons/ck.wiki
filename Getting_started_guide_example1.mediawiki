@@ -4,6 +4,6 @@ We expect that you already read [[Getting_started_guide|Getting Started Guide]],
 
 Here we will demonstrate how to reproduce performance/energy autotuning, modeling and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based library HOG used in EU FP7 CARP project via CK.
 
-You can obtain shared components (source code, data set, packages) via
+You can obtain shared components from GITHUB (source code, data set, packages) via
  > ck pull repo:reproduce-carp-project
 
