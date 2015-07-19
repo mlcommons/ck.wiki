@@ -5,11 +5,11 @@ CK uses ''cfg'' dictionary with self-descriptive keys in [http://cknowledge.org/
 These parameters can be overridden by meta description from the entry local:kernel:default. 
 
 It is possible to customize main CK parameters as following:
- > ck setup kernel
+ ck setup kernel
 or by directly editing meta-description of this entry via
- > ck find local:kernel:default
- > Now edit file with [returned path]/.cm/meta.json
+ ck find local:kernel:default
+ Now edit file with [returned path]/.cm/meta.json
 or by editing meta-description of this entry via internal editor:
- > ck edit local:kernel:default
+ ck edit local:kernel:default
 
 We hope to provide more comprehensive description in the future.
