@@ -1,19 +1,23 @@
 ''[[|Home]]''
 
-User can access module description using the following command:
- ck webhelp [module_name]
+It is possible to obtain API of any function of any module via
+ ck function (module_uoa) --help
 
-''Note: we will be gradually adding user-friendly description of various module actions or meta-description of important data entries. Please, be patient or help us improve documentation.''
+For example, one can get a JSON API of a kernel search function via
+ ck search --help
 
+Note, that module_uoa is omitted since it's a kernel function. 
 
+User can also access module wiki description provided by the community using the following command:
+ ck webhelp [module_uoa]
 
+''Note: we are gradually adding user-friendly description of various module actions or meta-description of important data entries. Please, be patient or help us improve documentation.''
 
-
-= Modules from default distribution =
-* [[Description_032630d041b4fd8a_b1e99f6461424276|Module 'kernel']]
-* [[Description_032630d041b4fd8a_e9a4bb5e10b91e40|Module 'module']]
-* [[Description_032630d041b4fd8a_befd7892b0d469e9|Module 'repo']]
-* [[Description_032630d041b4fd8a_fe44df6a05a4e937|Module 'index']]
-* [[Description_032630d041b4fd8a_c480461384765c78|Module 'web']]
-* [[Description_032630d041b4fd8a_942e180ee60b2d72|Module 'test']]
+= Description of some available modules =
+* [[ckb_032630d041b4fd8a_b1e99f6461424276|Module 'kernel']]
+* [[ckb_032630d041b4fd8a_e9a4bb5e10b91e40|Module 'module']]
+* [[ckb_032630d041b4fd8a_befd7892b0d469e9|Module 'repo']]
+* [[ckb_032630d041b4fd8a_fe44df6a05a4e937|Module 'index']]
+* [[ckb_032630d041b4fd8a_c480461384765c78|Module 'web']]
+* [[ckb_032630d041b4fd8a_942e180ee60b2d72|Module 'test']]
 
