@@ -39,6 +39,7 @@
 
 * Run CK web service: ''ck start web''
 ** The web service will be waiting for http commands on the localhost:3344
+** It can be used to expose repository to outside world or for P2P aggregation of results. See example of our [http://cknowledge.org/repo live public CK repository].
 
 * Test CK web service from another machine:
 ** Add remote repository with some alias (say ''remote-ck-test'') : ''ck pull add repo:remote-ck-test --remote --url=http://'''REMOTE_HOST''':3344/ck? --quiet''
@@ -71,6 +72,14 @@ CK configuration as well as new data entries, modules or repository descriptions
 
 == Changing path to tools installed via CK ==
 By default, tools from CK packages are installed in ''$HOME/CK-TOOLS''. It is possible to change it using environment variable ''CK_TOOLS''.
+
+== Setting up web access to CK via standard web server ==
+It is possible to access CK repository via standard web server such as apache2 or Microsoft IIS and without starting CK web server. Just copy ''web.php'' from ${CK_ROOT}/module/web/php/server-side to you web server sub-directory, add ''index.html'' file and change redirect your sub-directory with web.php, and add ''local_env.php'' where provide at least path to CK via CK_ROOT (required if local environment is not passed to php):
+
+ >putenv("CK_ROOT=...");
+ >#putenv("CK_LOCAL_REPO=...");
+ >#putenv("CK_REPOS=D:\\Work1\\CK\\ck-repos-custom-test");
+ >#putenv("CK_LOCAL_KERNEL_UOA=ck-web-adapt-workshop");
 
 == Updating CK and all shared repositories ==
 * Automatically update all shared repositories: ''ck pull all''
