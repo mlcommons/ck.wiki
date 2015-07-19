@@ -10,6 +10,7 @@
 ** [[Concept|More details about the concept]]
 ** [[Installation|Full installation and configuration]]
 *** [[Customization|CK kernel customization]]
+** [[Description|Description of shared entries including modules]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
@@ -32,8 +33,6 @@
 *** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments]]
 *** [[Advanced_usage_reproducibility|Reproducibility and artifact evaluation]]
 ** [[Advanced_usage_repos|External CK repositories]]
-* Miscellaneous
-** [[Description|Description of shared entries]]
 * [[Development|Development]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
