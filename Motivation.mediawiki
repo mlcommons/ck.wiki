@@ -22,7 +22,7 @@ At the end, we decided to develop our own light-weight and technology neutral kn
 that could evolve together with the changing hardware and software while taking advantage of recent techniques and tools including GIT(HUB), schema-free repositories, ElasticSearch, web services, 
 and agile R&D methodology.
 
-You may find out more about motivation behind Collective Knowledge and previous version
+You may find out more about motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks (Collective Mind, cTuning)
 in the following publications:
 
