@@ -2,6 +2,6 @@
 
 We expect that you already read [[Getting_started_guide|Getting Started Guide]] and familiar with the main CK concepts.
 
-Here we will demonstrate how to reproduce experiments for performance/energy autotuning and modeling of a real image processing library HOG.
+Here we will demonstrate how to reproduce performance/energy autotuning and modeling experiments of a real image processing OpenCL-based library HOG used in EU FP7 CARP project via CK.
 
 
