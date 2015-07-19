@@ -271,8 +271,6 @@ We use it to reduce OS noise in small programs
 (however we need to be careful since it may also alter memory 
 hierarchy utilization across iterations).
 
-
-
 === Assembling experimental workflows from unified and shared components ===
 
 Having such unified and shared components with code, data, meta information 
@@ -294,15 +292,31 @@ from the JSON information flow the following keys:
 
 Interestingly, our approach allows to keep backward compatibility for modules 
 during agile developments by adding new keys and later dropping old ones (
-unifying interfaces by the community to some extent similar to Wikipedia).
+unifying interfaces by the community to some extent similar to Wikipedia) 
+as shown below.
 
-Such approach proved very convenient for our own research on machine-learning
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
+
+Eventually, we implemented a program pipeline that we gradually extend when new 
+technology is being available or some unexpected behavior is detected (see our publications).
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-program-pipeline.png]]
+
+This pipeline can be executed via:
+ > ck run pipeline:program data_uoa=cbench-automotive-susan --speed
+
+It resolves all dependencies, asks which command line and data set to use, compiles 
+program with the best available flag using GCC (or other compilers registered
+with CK), and runs program.
+
+Such approach considerably simplified and accelerated our own research on machine-learning
 based performance modeling, autotuning and run-time adaptation. We managed
 to easily expose information flow to existing and powerful statistical analysis, 
 classification and predictive modeling tools including R and SciPy, as conceptually
 shown below. 
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
+
 
 === Autotuning program and recording experiments ===
 
