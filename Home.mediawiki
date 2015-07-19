@@ -35,7 +35,7 @@
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
 *** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
 ** [[Advanced_usage_websites| Creating websites powered by CK]]
-** [[Advanced_usage_repos|Shared CK repositories]]
+** [[Advanced_usage_repos|List of shared CK repositories]]
 * [[Development|Development]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
