@@ -318,7 +318,7 @@ during agile developments by adding new keys and later dropping old ones
 
 To provide schema, we use our own ''flat key'' format that is able to reference
 any key in the complex JSON hierarchy as one string. Such ''flat key'' always starts 
-with ''#'' followed by ''#key'' if it is a dictionary key or ''@position\_in\_a\_list'' 
+with ''#'' followed by ''#key'' if it is a dictionary key or ''@position_in_a_list'' 
 if it is a value in a list. Using these flat keys, users can gradually describe
 API as shown in figure above.
 
