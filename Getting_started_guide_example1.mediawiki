@@ -1,7 +1,9 @@
 ''[[|Home]]''
 
-We expect that you already read [[Getting_started_guide|Getting Started Guide]] and familiar with the main CK concepts.
+We expect that you already read [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
 
 Here we will demonstrate how to reproduce performance/energy autotuning, modeling and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based library HOG used in EU FP7 CARP project via CK.
 
+You can obtain shared components (source code, data set, packages) via
+ > ck pull repo:reproduce-carp-project
 
