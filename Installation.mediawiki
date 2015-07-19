@@ -81,6 +81,8 @@ It is possible to access CK repository via standard web server such as apache2 o
  >#putenv("CK_REPOS=D:\\Work1\\CK\\ck-repos-custom-test");
  >#putenv("CK_LOCAL_KERNEL_UOA=ck-web-adapt-workshop");
 
+In such case, requests to CK command line will be forwarded via web.php. Our [http://cknowledge.org/repo public live CK repository] uses such installation.
+
 == Updating CK and all shared repositories ==
 * Automatically update all shared repositories: ''ck pull all''
 * Automatically update all shared repositories and CK (if installed from GIT): ''ck pull all --kernel''
