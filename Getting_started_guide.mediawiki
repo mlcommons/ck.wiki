@@ -322,6 +322,9 @@ with ''#'' followed by ''#key'' if it is a dictionary key or ''@position_in_a_li
 if it is a value in a list. Using these flat keys, users can gradually describe
 API as shown in figure above.
 
+We also convert ''characteristics'', ''features'' and ''choices'' to vectors using 
+flat format to be able to immediately use predictive analytics.
+
 === Autotuning program and recording experiments ===
 
 Above organization of experiments in pipelines with exposed characteristics, choices, 
