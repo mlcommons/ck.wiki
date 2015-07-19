@@ -1,0 +1,30 @@
+''[[|Home]]''
+
+We expect that you already read [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
+
+Here we will demonstrate how to reproduce performance/energy exploration of various algorithmic and OpenCL parameters of a real image processing OpenCL-based application SLAMBENCH used in the [http://apt.cs.manchester.ac.uk/projects/PAMELA UK PAMELA project] via CK.
+
+=== Obtaining repository with shared artifacts ===
+
+You can obtain shared components from GITHUB (source code, data set, packages) via
+ > ck pull repo:reproduce-carp-project
+
+You can check that you now have HOG program via:
+ > ck list program:*hog*
+ or
+ > ck search program --tags=hog
+
+Normally, you should see:
+* realeyes-hog-opencl ''- CPU version does not use parallelization''
+* realeyes-hog-opencl-tbb ''- CPU version uses Intel TBB for parallelization''
+
+Note, that HOG requires C++ compiler with C++11 capabilities. We tested it successfully
+with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
+ > ck wiki program:realeyes-hog-opencl
+
+=== Installing software dependencies ===
+We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 3 third-party libraries: 
+* OpenCL
+* Intel TBB
+* OpenCV 
+
