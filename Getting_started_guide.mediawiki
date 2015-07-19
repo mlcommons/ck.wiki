@@ -192,10 +192,18 @@ or
 For example, it is possible to generate CK UID via:
  > ck uid
 
-It is also possible to add, remove, rename, find, copy, load entries.
+It is also possible to add, remove, rename, find, copy, load entries. For example,
+ > ck add test:xyz
+ > ck add test
+ > ck ren test:xyz test:xyz1
+ > ck cp test:xyz1 test:xyz2
+ > ck find test:xyz2
+ > ck rm test:xyz1
 
-For example, it is possible to load meta description of a susan benchmark
-via:
+All above entries will be created in the ''local'' CK repository 
+(which is created by default in ''$HOME/CK/local'').
+
+It is also possible to print meta description of a susan benchmark via:
  > ck load program:cbench-automotive-susan
 We can also find all CK dataset entries by tags (recorded in meta description):
  > ck search dataset --tags=image,ppm
