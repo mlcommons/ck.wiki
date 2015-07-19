@@ -338,7 +338,11 @@ compiler descriptions
 
 === Visualizing experimental results ===
 
-=== Replaying experiments ===
+
+
+=== Reproducing experiments ===
+
+
 
 === Applying Pareto filter during multi-objective autotuning ===
 
