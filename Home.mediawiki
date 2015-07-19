@@ -1,12 +1,13 @@
 ''Note: we are currently actively working to improve this documentation and would like to apologize in advance in case of some inconsistencies - if you find issues or have feedback, please get in touch!''
 
 * Introduction
-** [[Motivation|Motivation and Concept]]
+** [[Motivation|Brief motivation]]
 ** [[Getting_started_guide|Quick Getting Started Guide via reproducing simple program autotuning scenario]]
 *** [[Getting_started_guide_example1|Reproducing example 2 of autotuning and performance modeling of an OpenCL HOG program]]
 *** [[Getting_started_guide_example2|Reproducing example 3 of OpenCL slambench DSE]]
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
 *** [[Getting_started_guide_ae|Creating GITHUB CK repository and sharing artifacts]]
+** [[Concept|Concept]]
 ** [[Installation|Full installation and configuration]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
