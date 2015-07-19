@@ -2,7 +2,8 @@
 
 * Introduction
 ** [[Motivation|Motivation and related publications]]
-** [[Getting_started_guide|Getting Started Guide (via reproducing simple program autotuning)]]
+** Getting Started Guide by example
+*** [[Getting_started_guide|Example 1: reproducing simple compiler flag autotuning]]
 *** [[Getting_started_guide_example1|Example 2: autotuning and performance modeling of an OpenCL HOG program]]
 *** [[Getting_started_guide_example2|Example 3: DSE of OpenCL slambench]]
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
