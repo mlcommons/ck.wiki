@@ -279,26 +279,9 @@ rather than wasting time on (re)developing own infrastructure.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
-In our concept, schema is added to JSON only when module
-becomes relatively stable or idea is validated by the community.
-For example, in our research on software and hardware optimization and co-design, 
-we use top-down methodology originating from physics, where we gradually expose
-from the JSON information flow the following keys:
-
-* ''choices'' - available design and optimization choices (compiler flags, OpenCL parameters, hardware configurations, run-time info, algorithm precision, ...''
-* ''characteristics'' - measurable characteristics such as execution time, energy, code size, error rate, hardware cost, ...)
-* ''features'' - software, hardware and data set properties that are usually not changing (image size, number of instructions in a loop, cache size, etc)
-* ''state'' - run-time state of the system (state of the network, cold/hot cache, etc)
-
-Interestingly, our approach allows to keep backward compatibility for modules 
-during agile developments by adding new keys and later dropping old ones (
-unifying interfaces by the community to some extent similar to Wikipedia) 
-as shown below.
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
-
-Eventually, we implemented a program pipeline that we gradually extend when new 
-technology is being available or some unexpected behavior is detected (see our publications).
+For example, we implemented a program pipeline that we gradually extend when new 
+technology is being available or users report some unexpected behavior 
+that has to be fixed (see our publications).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-program-pipeline.png]]
 
@@ -309,6 +292,23 @@ It resolves all dependencies, asks which command line and data set to use, compi
 program with the best available flag using GCC (or other compilers registered
 with CK), and runs program.
 
+Note, that in our concept, schema is added to JSON only when module
+becomes relatively stable or idea is validated by the community.
+Nevertheless, we are able to keep backward compatibility for modules 
+during agile developments by adding new keys and later dropping old ones 
+(unifying interfaces by the community to some extent similar to Wikipedia).
+
+For example, to systematize computer engineering, we use top-down methodology 
+originating from physics, where we gradually expose from the JSON information 
+flow the following keys:
+
+* ''choices'' - available design and optimization choices (compiler flags, OpenCL parameters, hardware configurations, run-time info, algorithm precision, ...''
+* ''characteristics'' - measurable characteristics such as execution time, energy, code size, error rate, hardware cost, ...)
+* ''features'' - software, hardware and data set properties that are usually not changing (image size, number of instructions in a loop, cache size, etc)
+* ''state'' - run-time state of the system (state of the network, cold/hot cache, etc)
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
+
 Such approach considerably simplified and accelerated our own research on machine-learning
 based performance modeling, autotuning and run-time adaptation. We managed
 to easily expose information flow to existing and powerful statistical analysis, 
@@ -317,6 +317,10 @@ shown below.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
+We can now collaboratively model behavior of various components of computer systems,
+correlate multiple characteristics with choices and features, and predict better
+optimizations or hardware designs when enough knowledge is collected 
+(see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
 
 === Autotuning program and recording experiments ===
 
