@@ -268,6 +268,39 @@ hierarchy utilization across iterations).
 
 === Assembling experimental workflows from unified and shared components ===
 
+Having such unified and shared components with code, data, meta information 
+and schema-free JSON API allow users to quickly prototype their ideas rather than 
+wasting time on (re)developing own infrastructure. 
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
+
+Besides calling CK via command line from some scripts, 
+it is possible to access all CK functionality from CK modules via 
+''ck'' module that is automatically loaded. For example, the code to 
+find ''cbench-automotive-susan'' is the following:
+
+ > r=ck.access({'action':'find', 'module_uoa':'program', 'data_uoa':'cbench-automotive-susan'})
+ > if r['return']>0: return r
+ > path=r['path']
+
+Alternatively, it is possible to install CK as a standard python module as following
+ > [CK root directory] sudo python setup.py install
+
+and then call CK from user own python modules and scripts via
+ > import ck.kernel as ck
+ > r=ck.access({'action':'find', 'module_uoa':'program', 'data_uoa':'cbench-automotive-susan'})
+ > if r['return']>0: ck.err(r)
+ > path=r['path']
+
+agile
+backwards compatible
+no problem for now
+systematize and provide schema when research idea is validated similar to wikipedia
+
+
+
+
+
 Above organization and shared components with JSON API allow users to gradually 
 convert their ad-hoc and hardwired analysis and experimental setups into unified 
 pipelines (or workflows) assembled as LEGO (R) from interconnected CK modules 
@@ -278,12 +311,6 @@ and data entries. Furthermore, simple CK API with unified input and output allow
 Furthermore, such pipelines can be replayed anytime later provided a given ''JSON input'', ''module_uoa'' and ''action'' thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior, ensure reproducibility and improve collective knowledge. See http://cTuning.org and http://cknowledge.org/reproducibility for more details.
 
 
-Having such unified components to compile and run programs allows 
-
-extensible, agile, keeping complexity under control, 
-
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
  > ck run pipeline:program --speed 
 
