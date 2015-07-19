@@ -9,6 +9,7 @@
 *** [[Getting_started_guide_ae|Creating GITHUB CK repository and sharing artifacts]]
 ** [[Concept|More details about the concept]]
 ** [[Installation|Full installation and configuration]]
+*** [[Customization|CK kernel customization]]
 * CK basic usage
 ** [[Managing_Local_repositories|Managing local repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
@@ -16,7 +17,6 @@
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service (including remote repositories)]]
 ** [[Basic_usage_misc|Improving productivity (misc commands)]]
-* [[Customization|CK kernel customization]]
 * CK extensions
 ** [[Indexing|Indexing entries to speed up queries using third-party ElasticSearch]]
 ** [[Extensions_sharing|Sharing repositories via GitHub]]
