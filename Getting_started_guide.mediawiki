@@ -310,28 +310,62 @@ flow the following keys:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
 
-Such approach considerably simplified and accelerated our own research on machine-learning
-based performance modeling, autotuning and run-time adaptation. We managed
-to easily expose information flow to existing and powerful statistical analysis, 
-classification and predictive modeling tools including R and SciPy, as conceptually
-shown below. 
+=== Autotuning program and recording experiments ===
+
+Above organization of experiments in pipelines with exposed characteristics, choices, 
+features and a state helped us unify, simplify and accelerated our own research on 
+machine-learning based performance modeling, autotuning and run-time adaptation. 
+
+We can now develop higher-level modules to automatically explore available choices, 
+monitor characteristics, apply Pareto frontier and expose information flow to existing 
+statistical analysis, classification and predictive modeling tools including R and SciPy, 
+as conceptually shown below. 
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
-We can now collaboratively explore and model behavior of various components of computer 
-systems, correlate multiple characteristics with choices and features, and predict better
-optimizations or hardware designs when enough knowledge is collected 
-(see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
+This allows us to collaboratively explore large design and optimization spaces,
+model behavior of various components of computer systems, correlate multiple 
+characteristics with choices and features, and predict better optimizations or hardware 
+designs when enough knowledge is collected (as described in [http://hal.inria.fr/hal-01054763 1] 
+and [http://arxiv.org/abs/1506.06256 2]).
 
-=== Autotuning program and recording experiments ===
+For this purpose, we developed a new CK module ''pipeline'' which currently has 2 functions:
+* ''run''
+* ''autotune''
+
+The first function allows to run any other module with a ''pipeline'' function, 
+i.e. you can compile and run program ''cbench-automotive-susan'' via:
+ > ck run pipeline:program data_uoa=cbench-automotive-susan --speed 
+
+The ''autotune'' function takes various parameters as input describing
+* keys in ''choices'' dictionary to explore
+* exploration strategy (exhaustive, random, machine-learning based (requires extra module - under development))
+* which characteristics to tune
+* how many times repeat the same experiments and which statistical analysis to apply
+(min, max, mean, expected values via histogram)
+* whether to apply Pareto frontier filter and which characteristics to use (execution time,
+energy, code size, errors, costs)
+* where to record experimental results.
+
+To demonstrate basic autotuning, we decided to implement an old but yet unsolved
+compiler flag tuning scenario. For simplicity, we added all Linux scripts to 
+the entry ''demo:autotuning-compiler-flags-susan-linux'' in ''ck-autotuning'' repository
+(there are also demos available for Windows or exploring behavior of various kernels 
+including OpenCL-based versus multiple data sets [https://hal.inria.fr/inria-00436034 Paper]).
+
+You can find this entry simply as:
+ > ck find ck-autotuning:demo:autotuning-compiler-flags-susan-linux
+or just
+ > ck find demo:autotuning-compiler-flags-susan-linux
+
+Note, that in order to find any entry in CK, it is also possible to explicitly specify
+repository alias as above. Furthermore, whenever new repositories are added to the CK,
+they also get their own entry inside default CK repository under ''repo'' module.
+Hence, it is possible to see all repositories registered in CK via
+ > ck list repo
 
 
 
-
- > ck run pipeline:program --speed 
-
-
-extend (see paper)
 
 compiler descriptions
 
