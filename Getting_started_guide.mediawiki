@@ -177,6 +177,12 @@ for a given function and a module (if omitted, a common function from CK
 kernel is used) via:
  > ck list --help
 
+It is also possible to share usage examples or improve API using GITHUB wiki via:
+ > ck webhelp [module_uoa]
+
+For example, check out usage examples for the kernel via
+ > ck webhelp kernel
+
 Importantly, CK kernel implements some auxiliary (productivity) functions
 or common across all modules. It is possible to list them all via:
  > ck
