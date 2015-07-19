@@ -1,8 +1,8 @@
-''Note: we are currently actively working to improve this documentation and would like to apologize in advance in case of some inconsistencies - if you find issues or have feedback, please get in touch!''
+''Note: we are currently actively writing documentation for CK - if you have feedback, please get in touch!''
 
 * Introduction
 ** [[Motivation|Motivation and related publications]]
-** [[Getting_started_guide|Quick Getting Started Guide via reproducing simple program autotuning scenario]]
+** [[Getting_started_guide|Quick Getting Started Guide (via reproducing simple program autotuning)]]
 *** [[Getting_started_guide_example1|Reproducing example 2 of autotuning and performance modeling of an OpenCL HOG program]]
 *** [[Getting_started_guide_example2|Reproducing example 3 of OpenCL slambench DSE]]
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
