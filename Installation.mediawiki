@@ -69,6 +69,9 @@ By default, when downloading shared repositories or creating new ones, CK create
 
 CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to point to another directory using environment variable ''CK_LOCAL_REPO''. 
 
+== Changing path to tools installed via CK ==
+By default, tools from CK packages are installed in ''$HOME/CK-TOOLS''. It is possible to change it using environment variable ''CK_TOOLS''.
+
 == Updating CK and all shared repositories ==
 * Automatically update all shared repositories: ''ck pull all''
 * Automatically update all shared repositories and CK (if installed from GIT): ''ck pull all --kernel''
