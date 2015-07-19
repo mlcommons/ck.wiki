@@ -22,4 +22,8 @@ Note, that HOG requires C++ compiler with C++11 capabilities. We tested it succe
 with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
  > ck wiki program:realeyes-hog-opencl
 
-We will perform further experiments on ''realeyes-hog-opencl-tbb''. This version has a dependency on 2 third-party libraries: Intel TBB and OpenCV. 
+We will perform further experiments on ''realeyes-hog-opencl-tbb''. This version has a dependency on 2 third-party libraries: 
+* OpenCL
+* Intel TBB
+* OpenCV 
+
