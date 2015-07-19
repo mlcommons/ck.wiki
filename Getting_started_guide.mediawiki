@@ -279,14 +279,15 @@ rather than wasting time on (re)developing own infrastructure.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
-For example, we implemented a program pipeline that we gradually extend when new 
+For example, we implemented a program pipeline (i.e. function ''pipeline''
+in module ''program'') that we gradually extend when new 
 technology is being available or users report some unexpected behavior 
 that has to be fixed (see our publications).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-program-pipeline.png]]
 
 This pipeline can be executed via:
- > ck run pipeline:program data_uoa=cbench-automotive-susan --speed
+ > ck pipeline program:cbench-automotive-susan --speed
 
 It resolves all dependencies, asks which command line and data set to use, compiles 
 program with the best available flag using GCC (or other compilers registered
@@ -317,12 +318,13 @@ shown below.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
-We can now collaboratively model behavior of various components of computer systems,
-correlate multiple characteristics with choices and features, and predict better
+We can now collaboratively explore and model behavior of various components of computer 
+systems, correlate multiple characteristics with choices and features, and predict better
 optimizations or hardware designs when enough knowledge is collected 
 (see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
 
 === Autotuning program and recording experiments ===
+
 
 
 
