@@ -299,12 +299,6 @@ It resolves all dependencies, asks which command line and data set to use, compi
 program with the best available flag using GCC (or other compilers registered
 with CK), and runs program.
 
-Note, that in our concept, schema is added to JSON only when module
-becomes relatively stable or idea is validated by the community.
-Nevertheless, we are able to keep backward compatibility for modules 
-during agile developments by adding new keys and later dropping old ones 
-(unifying interfaces by the community to some extent similar to Wikipedia).
-
 For example, to systematize computer engineering, we use top-down methodology 
 originating from physics, where we gradually expose from the JSON information 
 flow the following keys:
@@ -315,6 +309,18 @@ flow the following keys:
 * ''state'' - run-time state of the system (state of the network, cold/hot cache, etc)
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
+
+Note, that in our concept, schema is added to JSON only when module
+becomes relatively stable or idea is validated by the community.
+Nevertheless, we are able to keep backward compatibility for modules 
+during agile developments by adding new keys and later dropping old ones 
+(unifying interfaces by the community to some extent similar to Wikipedia).
+
+To provide schema, we use our own ''flat key'' format that is able to reference
+any key in the complex JSON hierarchy as one string. Such ''flat key'' always starts 
+with ''#'' followed by ''#key'' if it is a dictionary key or ''@position\_in\_a\_list'' 
+if it is a value in a list. Using these flat keys, users can gradually describe
+API as shown in figure above.
 
 === Autotuning program and recording experiments ===
 
