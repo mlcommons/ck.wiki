@@ -2,8 +2,24 @@
 
 We expect that you already read [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
 
-Here we will demonstrate how to reproduce performance/energy autotuning, modeling and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based library HOG used in EU FP7 CARP project via CK.
+Here we will demonstrate how to reproduce performance/energy autotuning, modeling 
+and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
+library HOG used in EU FP7 CARP project via CK.
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
  > ck pull repo:reproduce-carp-project
 
+You can check that you now have HOG program via:
+ > ck list program:*hog*
+ or
+ > ck search program --tags=hog
+
+Normally, you should see:
+* realeyes-hog-opencl ''- CPU version does not use parallelization''
+* realeyes-hog-opencl-tbb ''- CPU version uses Intel TBB for parallelization''
+
+Note, that HOG requires C++ compiler with C++11 capabilities. We tested it successfully
+with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
+ > ck wiki program:realeyes-hog-opencl
+
+We will perform further experiments on ''realeyes-hog-opencl-tbb''. This version has a dependency on 2 third-party libraries: Intel TBB and OpenCV. 
