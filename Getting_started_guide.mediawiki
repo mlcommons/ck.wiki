@@ -257,6 +257,11 @@ any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters
 (OpenCL/CUDA/MPI  parameters, CPU/GPU frequency, and so on) simply via JSON meta 
 description, as shown in the next sections.
 
+We also provided a way to easily share notes about any entry in CK using
+ > ck wiki [module UOA]:[data UOA]
+For example, you can check notes about ''cbench-automotive-susan'' via
+ > ck wiki program:cbench-automotive-susan
+
 Also note, that some programs, such as ''cbench-automotive-susan'', 
 support execution time calibration, i.e. automatically increasing 
 the number of repetitions of the most time-consuming kernel 
@@ -265,6 +270,8 @@ until execution time is around 5 seconds.
 We use it to reduce OS noise in small programs 
 (however we need to be careful since it may also alter memory 
 hierarchy utilization across iterations).
+
+
 
 === Assembling experimental workflows from unified and shared components ===
 
