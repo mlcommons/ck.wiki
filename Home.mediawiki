@@ -2,9 +2,9 @@
 
 * Introduction
 ** [[Motivation|Motivation and related publications]]
-** [[Getting_started_guide|Quick Getting Started Guide (via reproducing simple program autotuning)]]
-*** [[Getting_started_guide_example1|Reproducing example 2 of autotuning and performance modeling of an OpenCL HOG program]]
-*** [[Getting_started_guide_example2|Reproducing example 3 of OpenCL slambench DSE]]
+** [[Getting_started_guide|Getting Started Guide (via reproducing simple program autotuning)]]
+*** [[Getting_started_guide_example1|Example 2: autotuning and performance modeling of an OpenCL HOG program]]
+*** [[Getting_started_guide_example2|Example 3: DSE of OpenCL slambench]]
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
 *** [[Getting_started_guide_ae|Creating GITHUB CK repository and sharing artifacts]]
 ** [[Concept|Concept]]
