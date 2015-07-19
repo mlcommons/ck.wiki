@@ -7,24 +7,21 @@ Here we will demonstrate how to reproduce performance/energy exploration of vari
 === Obtaining repository with shared artifacts ===
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
- > ck pull repo:reproduce-carp-project
+ > ck pull repo:reproduce-pamela-project
 
 You can check that you now have HOG program via:
- > ck list program:*hog*
+ > ck list program:slambench*
  or
- > ck search program --tags=hog
+ > ck search program --tags=slambench
 
-Normally, you should see:
-* realeyes-hog-opencl ''- CPU version does not use parallelization''
-* realeyes-hog-opencl-tbb ''- CPU version uses Intel TBB for parallelization''
+Normally, you will see several entries with various implementations of SLAMBench
 
-Note, that HOG requires C++ compiler with C++11 capabilities. We tested it successfully
-with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
- > ck wiki program:realeyes-hog-opencl
+You may also check out our public notes about compilation and execution of these programs via
+ > ck wiki program:slambench-1.1-cpu
+ > ck wiki program:slambench-1.1-opencl
 
 === Installing software dependencies ===
-We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 3 third-party libraries: 
+OpenCL version of slambench has the following dependencies:
 * OpenCL
-* Intel TBB
-* OpenCV 
+* TooN
 
