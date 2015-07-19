@@ -3,6 +3,7 @@
 == Minimal requirements ==
 * Python: >=2.6 (Python 2.x may have some issues with Unicode support; Python 3.x is supported but not thoroughly tested yet)
 * OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1
+* Mobile OS: tested on Android >=2.2 via CK client and OpenME library
 
 == Minimal installation ==
 
@@ -52,10 +53,10 @@
 ** ''ck pull repo:ck-datasets-min''
 
 * Use internal web-based repository browser (from ck-web repository)
-** http://localhost:3344/web?
+** http://localhost:3344
 
-* Set up CK indexing through [http://www.elasticsearch.org ElasticSearch] (to speed up queries)
-** We expect that [http://www.elasticsearch.org ElasticSearch] is installed and running
+* Set up transparent CK indexing through [http://www.elasticsearch.org ElasticSearch] (meta information of each CK entry is transparently updated in ElasticSearch Hadoop-based repository to considerably speed up queries when there are many entries/experiments).
+** We expect that third-party [http://www.elasticsearch.org ElasticSearch] is installed and running
 ** Test indexing server: ''ck test index''
 ** Start using indexing: ''ck on index''
 ** Stop using indexing: ''ck off index''
@@ -69,7 +70,6 @@ By default, when downloading shared repositories or creating new ones, CK create
 CK configuration as well as new data entries, modules or repository descriptions are stored inside a ''default'' repository in a user space directory ''$HOME/CK/local''. It is possible to point to another directory using environment variable ''CK_LOCAL_REPO''. 
 
 == Updating CK and all shared repositories ==
-* Automatically update CK and all shared repositories: ''ck pull all''
-
-* Update only shared repositories: ''ck pull repo''
-* Update only CK: go to ''CK_ROOT'' directory and execute ''git pull''
+* Automatically update all shared repositories: ''ck pull all''
+* Automatically update all shared repositories and CK (if installed from GIT): ''ck pull all --kernel''
+* Update only CK (if installed from GIT): go to ''CK_ROOT'' directory and execute ''git pull''
