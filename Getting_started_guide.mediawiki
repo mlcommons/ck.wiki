@@ -340,6 +340,7 @@ flow the following keys:
 * ''characteristics'' - measurable characteristics such as execution time, energy, code size, error rate, hardware cost, ...)
 * ''features'' - software, hardware and data set properties that are usually not changing (image size, number of instructions in a loop, cache size, etc)
 * ''state'' - run-time state of the system (state of the network, cold/hot cache, etc)
+* ''dependencies'' - information about software dependencies (resolved via special semantic tags)
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-json-schema.png]]
 
@@ -358,7 +359,7 @@ API as shown in figure above.
 We also convert ''characteristics'', ''features'' and ''choices'' to vectors using 
 flat format to be able to immediately use predictive analytics.
 
-=== Autotuning program and recording experiments ===
+=== Preparing workflow for autotuning ===
 
 Above organization of experiments in pipelines with exposed characteristics, choices, 
 features and a state helped us unify, simplify and accelerated our own research on 
@@ -419,9 +420,22 @@ It is possible to set up such pipeline for ''cbench-automotive-susan'' and
 ''edges'' algorithm via
  > ck pipeline program:cbench-automotive-susan --cmd_key=edges --prepare --save_to_file=_setup_program_pipeline_tmp.json
 
-xyz
+You will be asked one question about which data set to use -
+any can be selected.
 
+If pipeline was prepared successfully (i.e. no error messages),
+a pipeline input file ''_setup_program_pipeline_tmp.json'' will be created.
 
+It is now possible to execute this pipeline via
+ > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json
+
+Note, that at this stage researchers can reuse this pipeline in their own scripts
+and tools for autotuning and predictive analytics as described at the end 
+of this section.
+
+=== Autotuning program and recording experiments ===
+
+ 
 compiler descriptions
 
 
@@ -450,3 +464,5 @@ Windows (CL)
 
 
 --energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
+
+=== Using program pipeline in third-party scripts ===
