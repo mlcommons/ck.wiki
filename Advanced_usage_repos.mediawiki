@@ -8,11 +8,11 @@ it is possible to install them using their name simply as:
 
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis and predictive analytics
-* '''ck-autotuning''' - CK universal software and hardware autotuning/exploration
-* '''ck-env''' - support for multiple versions of used tools and libraries during experimentation
-* '''ctuning-programs''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
-* '''ctuning-datasets-min''' - CK repository with shared data sets (for above programs)
-* '''ck-ae'' - CK modules to describe and share experimental workflows for Artifact Evaluation
+* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - CK universal software and hardware autotuning/exploration
+* '''[https://github.com/ctuning/ck-env ck-env]''' - support for multiple versions of used tools and libraries during experimentation
+* '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
+* '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
+* '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for Artifact Evaluation
 === List of other GIT repositories ===
 
 If repositories are shared not at cTuning or via other service than GITHUB (such as BITBucket, or internal workgroup GIT), you need to explicitly specify repository URL (we support both http and git protocols):
@@ -20,8 +20,8 @@ If repositories are shared not at cTuning or via other service than GITHUB (such
 
 For example, we shared the following repositories used as a personal knowledge manager for researchers:
 
-* ''ck pull repo:ck-dissemination-modules --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori Fursin's modules to systematize and disseminate his research and development notes
-* ''ck pull repo:ck-dissemination --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori Fursin's R&D notes
+* ''ck pull repo:[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori Fursin's modules to systematize and disseminate his research and development notes
+* ''ck pull repo:[https://github.com/gfursin/ck-dissemination ck-dissemination] --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori Fursin's R&D notes
 
 === List of repositories shared as zip ===
 
