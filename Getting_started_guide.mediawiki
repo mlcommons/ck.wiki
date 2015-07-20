@@ -296,6 +296,13 @@ rather than wasting time on (re)developing own infrastructure.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-general-workflow.png]]
 
+Furthermore, it may help solve an old and well-known problem of a lack of representative 
+benchmarks and data sets available to researchers - now users can have an access to a 
+growing number of real applications, kernels and data sets from the community. Researchers
+can also use predictive analytics to find representative sets for their own scenarios 
+(for example, see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2] 
+and [https://hal.inria.fr/inria-00436034 P3]).
+
 For example, we implemented a program pipeline (i.e. function ''pipeline''
 in module ''program'') that we gradually extend when new 
 technology is being available or users report some unexpected behavior 
