@@ -2,7 +2,7 @@
 
 Here is the list of already shared CK repositories. If they are shared via GITHUB, 
 it is possible to install them using their name simply as:
- > ck pull repo:<repo_name>
+ > ck pull repo:[repo_name]
 
 === List of cTuning GITHUB repositories ===
 
@@ -16,7 +16,7 @@ it is possible to install them using their name simply as:
 === List of other GIT repositories ===
 
 If repositories are shared not at cTuning or via other service than GITHUB (such as BITBucket, or internal workgroup GIT), you need to explicitly specify repository URL (we support both http and git protocols):
- > ck pull repo:<repo_name> --url=<URL to GIT repository>
+ > ck pull repo:[repo_name] --url=[URL to GIT repository]
 
 For example, we shared the following repositories used as a personal knowledge manager for researchers:
 
@@ -26,7 +26,7 @@ For example, we shared the following repositories used as a personal knowledge m
 === List of repositories shared as zip ===
 
 It is possible to share CK repositories as zip archives (useful to share artifacts along with publications and add them as supplementary material for ACM Digital Library, for example). Such repositories can be installed via
-> ck add repo:<repo_name> --zip=< zip archive name or full URL > --quiet
+> ck add repo:[repo_name] --zip=[zip archive name or full URL] --quiet
 
 We shared multiple repositories with thousands of data sets for our shared benchmarks via Google Drive:
 * [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing]
