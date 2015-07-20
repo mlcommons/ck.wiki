@@ -375,10 +375,8 @@ The ''autotune'' function takes various parameters as input describing
 * keys in ''choices'' dictionary to explore
 * exploration strategy (exhaustive, random, machine-learning based (requires extra module - under development))
 * which characteristics to tune
-* how many times repeat the same experiments and which statistical analysis to apply
-(min, max, mean, expected values via histogram)
-* whether to apply Pareto frontier filter and which characteristics to use (execution time,
-energy, code size, errors, costs)
+* how many times repeat the same experiments and which statistical analysis to apply (min, max, mean, expected values via histogram)
+* whether to apply Pareto frontier filter and which characteristics to use (execution time, energy, code size, errors, costs)
 * where to record experimental results.
 
 To demonstrate basic autotuning, we decided to implement an old but yet unsolved
