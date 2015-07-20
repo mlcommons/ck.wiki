@@ -427,7 +427,11 @@ If pipeline was prepared successfully (i.e. no error messages),
 a pipeline input file ''_setup_program_pipeline_tmp.json'' will be created.
 
 It is now possible to execute this pipeline via
- > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json
+ > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json (--repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json)
+where it is possible to optionally specify number of repetition of an experiment
+(if more than 1, statistical analysis will be performed), and record pipeline
+output with updated ''characteristics'', ''features'' and ''state'' to 
+''_program_pipeline_output_tmp.json''.
 
 It is also possible to directly modify this file and change
 pipeline parameters using ''choices'' keys. Below is an example of choices
@@ -452,7 +456,7 @@ Also note that not all choices are pre-defined here. Additional
 choices can be described in ''flat format'' under ''choices_desc'' key.
 
 For example, program pipeline attempts to detect used compiler
-and its version (for example, GCC) and pre-load available 
+and its version (for example, GCC), and then pre-loads available 
 optimization flags in ''choices_desc'':
 
   "choices_desc": {
@@ -489,19 +493,18 @@ For example, it is possible to view/edit compiler description of GCC 4.9.x:
  > ck find compiler:gcc-47x
  > more [found path]/.cm/desc.json
 
-Alternatively, it is possible to copy this description to a new entry and edit it
-(to keep ck-autotuning repository repository unchanged):
+Alternatively, it is possible to copy this description to a new entry 
+and edit it (to keep ck-autotuning repository repository unchanged):
  > ck copy compiler:gcc-47x :gcc-47x-user
  > ck find compiler:gcc-47x-user
  > more [found path]/.cm/desc.json
 
+Note, that at this stage researchers can reuse this shared pipeline 
+in their own scripts and tools for autotuning and predictive analytics. 
+They should simply pre-load such pipeline, change choices, run pipeline
+and collect characteristics, features and state via JSON files.
 
-
-Note, that at this stage researchers can reuse this pipeline in their own scripts
-and tools for autotuning and predictive analytics as described at the end 
-of this section.
-
-=== Autotuning program and recording experiments ===
+=== Autotuning program and recording experiments via CK ===
 
 
 === Visualizing experimental results ===
@@ -529,5 +532,3 @@ Windows (CL)
 
 
 --energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
-
-=== Using program pipeline in third-party scripts ===
