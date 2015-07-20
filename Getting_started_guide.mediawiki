@@ -240,7 +240,8 @@ with the default optimization flag that should minimize
 execution time (usually -O3 for GCC).
 
 Note, that ''cbench-automotive-susan'' uses OpenME 
-plugin framework to instrument code, expose various
+plugin framework (''CID=package:lib-rtl-xopenme'')
+to instrument code, expose various
 run-time information (such as image size), and collect
 kernel/function execution time (to be able
 to analyze tune programs on fine-grain level) which
