@@ -550,6 +550,60 @@ and collect characteristics, features and state via JSON files.
 
 === Autotuning program and recording experiments via CK ===
 
+Above organization of experimental workflows (pipelines) allow us to separate
+autotuning from the choices and characteristics, i.e. we can perform universal 
+autotuning of any choices and monitor any characteristics that pipeline 
+(researchers) exposes. At the same time, users can gradually add various 
+universal exploration strategies as extra CK modules (plugins).
+
+Next, we will demonstrate traditional compiler flag autotuning.
+
+It is possible to autotune ''cbench-automotive-susan'' via
+ > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
+
+Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
+
+ {
+  "choices_order":[
+    [
+     "##compiler_flags#*"
+    ]
+  ],
+
+  "choices_selection": [
+     {"type":"random", "omit_probability":"0.90", "tags":"basic,optimization", "notags":""}
+  ],
+
+  "seed":12345,
+  "iterations":10,
+  "repetitions":3,
+
+  "pipeline_update":{
+     "repeat":200,
+     "select_best_base_flag_for_first_iteration":"yes"
+   },
+
+  "record":"yes",
+  "record_uoa":"demo-autotune-flags-susan-linux-i10",
+
+  "features_keys_to_process":["##choices#*"],
+
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+Here, 
+
+
+
+
+Strategies are implemented in CK module ''choices''
+
+
+
+We plan to convert our machine-learning based strategies from Collective Mind/MILEPOST to CK soon 
+- help will be appreciated!
 
 === Visualizing experimental results ===
 
