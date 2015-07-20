@@ -1,6 +1,6 @@
 ''[[|Home]]''
 
-Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications rather than usefulness, statistical meaningfulness, availability of code and data, and reproducibility of experimental results. 
+Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
 
 This means that researchers willing to spend much more time on carefully validating their results 
 has a disadvantage and may easily loose competition.
