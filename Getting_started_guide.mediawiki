@@ -556,9 +556,9 @@ autotuning of any choices and monitor any characteristics that pipeline
 (researchers) exposes. At the same time, users can gradually add various 
 universal exploration strategies as extra CK modules (plugins).
 
-Next, we will demonstrate traditional compiler flag autotuning.
+It is possible to start automatic tuning of global compiler flags 
+(GCC by default) for ''cbench-automotive-susan'' using CK via 
 
-It is possible to autotune ''cbench-automotive-susan'' via
  > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
 
 Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
@@ -596,8 +596,13 @@ Strategies are implemented in CK module ''choices''
 
 
 
-We plan to convert our machine-learning based strategies from Collective Mind/MILEPOST to CK soon 
-- help will be appreciated!
+Note, that one of the main ideas behind CK is to let community
+provide modules (plugins), tools, programs and data sets to extend 
+autotuning scenarios and eventually cover the whole software and hardware stack.
+
+For example, we plan to gradually convert our compiler autotuning plugins from
+Collective Mind/MILEPOST projects to enable fine-grain autotuning
+on function, kernel and loop level. Hence, help will be very appreciated!
 
 === Visualizing experimental results ===
 
