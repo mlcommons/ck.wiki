@@ -563,7 +563,7 @@ and collect characteristics, features and state via JSON files.
 
 === Aggregating results in remote CK repository ===
 
-=== Adding multiple compilers, tools, libraries and their versions; ; cross-compiling and autotuning for Android ===
+=== Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android ===
 
 
 host_os
