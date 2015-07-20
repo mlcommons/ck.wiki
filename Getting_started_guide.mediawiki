@@ -239,6 +239,19 @@ By default, susan will be compiled using available GCC
 with the default optimization flag that should minimize
 execution time (usually -O3 for GCC).
 
+Note, that ''cbench-automotive-susan'' uses OpenME 
+plugin framework to instrument code, expose various
+run-time information (such as image size), and collect
+kernel/function execution time (to be able
+to analyze tune programs on fine-grain level) which
+will be eventually recorded into pipeline JSON output.
+
+This library is included in ''ck-autotuning'' repo and 
+will be installed at first use in $HOME/CK-TOOLS directory 
+(user will be asked to install it). We will provide
+more details about how different versions of tools
+and libraries are supported in CK further.
+
 If compilation succeeded, you should see similar to 
 the following string at the end:
  > Compilation time: 5.200 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
@@ -396,7 +409,16 @@ they also get their own entry inside default CK repository under ''repo'' module
 Hence, it is possible to see all repositories registered in CK via
  > ck list repo
 
+In order to use autotuning in CK, one needs to "set up" program experimental
+pipeline as JSON input, i.e. resolve all dependencies and prepare the default set of
+all parameters. Autotuning module will be then just changing various parameters
+in this JSON input and rerun experiments.
 
+It is possible to set up such pipeline for ''cbench-automotive-susan'' and 
+''edges'' algorithm via
+ > ck pipeline program:cbench-automotive-susan --cmd_key=edges --prepare --save_to_file=_setup_program_pipeline_tmp.json
+
+xyz
 
 
 compiler descriptions
