@@ -1,19 +1,32 @@
 ''[[|Home]]''
 
-Here we or users can list various external CK repositories, that can be added to the CK using the following command:
- ck add repo:<repo_name> --share --quiet --url=[full URL to GIT(Hub) repository]
+Here is the list of already shared CK repositories. If they are shared via GITHUB, 
+it is possible to install them using their name simply as:
+ > ck pull repo:[repo_name]
 
-* https://github.com/ctuning/ck-web.git - CK web front-end
-* https://github.com/ctuning/ck-analytics.git - CK experimentation and predictive analytics (on-going)
+=== List of cTuning GITHUB repositories ===
 
-* https://github.com/ctuning/ck-auto-tuning.git - CK program auto-tuning and crowd-tuning (on-going)
-* https://github.com/ctuning/ctuning-programs.git - CK repository with shared benchmarks and codelets for universal benchmarking and auto-tuning.git
-* https://github.com/ctuning/ctuning-datasets-min.git - CK repository with shared data sets for universal benchmarking and auto-tuning
+* ''ck-web'' - CK web front-end (see example of our live CK-powered repo [http://cknowledge.org/repo here])
+* ''ck-analytics'' - CK experimentation, statistical analysis and predictive analytics
+* ''ck-autotuning'' - CK universal software and hardware autotuning/exploration
+* ''ck-env'' - support for multiple versions of used tools and libraries during experimentation
+* ''ctuning-programs'' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
+* ''ctuning-datasets-min'' - CK repository with shared data sets (for above programs)
 
-* https://github.com/gfursin/ck-dissemination-modules.git - Grigori Fursin's modules to systematize and disseminate his past R&D
-* https://github.com/gfursin/ck-dissemination.git - Grigori Fursin's modules to systematize and disseminate his past R&D
+=== List of other GIT repositories ===
 
-Here we list repositories shared as zip archive. They can be downloaded and added to ck using the following command:
- ck add repo:<repo_name> --zip=[zip archive name] --quiet
+If repositories are shared not at cTuning or via other service than GITHUB (such as BITBucket, or internal workgroup GIT), you need to explicitly specify repository URL (we support both http and git protocols):
+ > ck pull repo:[repo_name] --url=[URL to GIT repository]
 
-* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing] - CK Grigori Fursin's shared CK repositories in zip with programs and data sets on Google Drive
+For example, we shared the following repositories used as a personal knowledge manager for researchers:
+
+* ''ck pull repo:ck-dissemination-modules --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori Fursin's modules to systematize and disseminate his research and development notes
+* ''ck pull repo:ck-dissemination --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori Fursin's R&D notes
+
+=== List of repositories shared as zip ===
+
+It is possible to share CK repositories as zip archives (useful to share artifacts along with publications and add them as supplementary material for ACM Digital Library, for example). Such repositories can be installed via
+> ck add repo:<repo_name> --zip=[zip archive name or full URL] --quiet
+
+We shared multiple repositories with thousands of data sets for our shared benchmarks via Google Drive:
+* [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing]
