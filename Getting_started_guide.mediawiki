@@ -442,7 +442,40 @@ It is possible to check whether pipeline failed or not via:
 * output['last_iteration_output']['fail'] - 'yes', if pipeline failed
 * output['last_iteration_output']['fail_reason'] - string describing problem with pipeline execution (if pipeline failed).
 
+If pipeline did not fail, output['last_stat_analysis']['dict_flat'] contains a list of 
+all characteristics in flat format with appended #min, #max, #mean, #center #halfrange, #exp,
+and others. Below is example of the whole program execution time after statistical analysis:
 
+  "last_stat_analysis": {
+    "dict_flat": {
+      "##characteristics#run#execution_time#all": [
+        0.05864406779661017, 
+        0.0595593220338983, 
+        0.05627118644067796, 
+        0.053898305084745766
+      ], 
+      "##characteristics#run#execution_time#all_unique": [
+        0.05864406779661017, 
+        0.0595593220338983, 
+        0.05627118644067796, 
+        0.053898305084745766
+      ], 
+      "##characteristics#run#execution_time#center": 0.056728813559322036, 
+      "##characteristics#run#execution_time#exp": 0.056414312617702446, 
+      "##characteristics#run#execution_time#exp_allx": [
+        0.056414312617702446
+      ], 
+      "##characteristics#run#execution_time#exp_ally": [
+        12.954426003376366
+      ], 
+      "##characteristics#run#execution_time#exp_warning": "no", 
+      "##characteristics#run#execution_time#halfrange": 0.002830508474576266, 
+      "##characteristics#run#execution_time#max": 0.0595593220338983, 
+      "##characteristics#run#execution_time#mean": 0.05709322033898305, 
+      "##characteristics#run#execution_time#min": 0.053898305084745766, 
+      "##characteristics#run#execution_time#range": 0.005661016949152532, 
+      "##characteristics#run#execution_time#range_percent": 0.10503144654088031, 
+      "##characteristics#run#execution_time#repeats": 4, 
 
 In order to customize program pipeline execution, it is possible to directly modify JSON 
 input file and change pipeline parameters using ''choices'' keys.
