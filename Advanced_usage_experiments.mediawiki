@@ -17,6 +17,4 @@ into new CK format, and sharing them via GITHUB [[Advanced_usage_repos|CK reposi
 We also opened live public repositories to crowdsource autotuning/modeling of program behavior,
 and to share interactive graphs and reports [http://cknowledge.org/repo here] ([http://c-mind.org/repo outdated Collective Mind repo]).
 
-Please, check out a few of our recent vision papers for more details: [http://arxiv.org/abs/1506.06256 P1], [https://hal.inria.fr/hal-01054763 P2]. Also, check out ''Getting Started Guide'' to see shared and
-reproducible examples powered by CK.
-
+Please, check out a few of our recent vision papers for more details: [http://arxiv.org/abs/1506.06256 P1], [https://hal.inria.fr/hal-01054763 P2]. Also, check out ''Getting Started Guide'' to see shared and reproducible experimental scenarios powered by CK.
