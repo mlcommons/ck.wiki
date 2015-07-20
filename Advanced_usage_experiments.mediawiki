@@ -1,5 +1,20 @@
 ''[[|Home]]''
 
-One of the main ideas behind CK is to enable collaborative research in workgroups by reusing shared code and data as components with very simple and extensible API and some meta-description. Such components can be assembled together into pipelines (workflows) to quickly prototype various experimental scenarios. Stable scenarios can be also shared in a unified way. We hope that such approach can speed up innovation and support recent initiatives on [http://cTuning.org/event/ae-cgo2015 Artifact Evaluation] at conferences and journals.
+One of the main ideas behind CK is enable collaborative research, quickly prototype
+ideas and thus help boost innovation in computer engineering by reusing shared code 
+and data as components with very simple and extensible JSON API and meta-description. 
 
-We are gradually converting all our past R&D on program and architecture performance/energy benchmarking, auto-tuning, run-time adaptation and co-design into new CK format. Please, check out our [https://hal.inria.fr/hal-01054763 vision paper] for more details. Note, that one of the benchmarks used for experiments is referenced by CID and can be downloaded together with meta description from our [http://cknowledge.org/repo/web.php?wcid=45741e3fbcf4024b:116a9c375e7d7e14 public repository] or [https://github.com/gfursin/cm-ctuning-code-source GITHUB].
+Such components can be assembled together into workflows (pipelines) to quickly prototype 
+various experimental scenarios. Stable scenarios can be easily shared in a unified way
+to be validated and improved by the community. We use such approach to support 
+[http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation Initiatives] 
+for conferences and journals.
+
+To set up an example, we are gradually converting all our research artifacts on software and harwdare 
+performance/energy/size/cost benchmarking, autotuning, run-time adaptation and co-design 
+into new CK format, and sharing them via GITHUB [[Advanced_usage_repos|CK repositories]]. 
+
+We also opened live public repositories to crowdsource autotuning/modeling of program behavior,
+and to share interactive graphs and reports [http://cknowledge.org/repo here] ([http://c-mind.org/repo outdated Collective Mind repo]).
+
+Please, check out a few of our recent vision papers for more details: [http://arxiv.org/abs/1506.06256 P1], [https://hal.inria.fr/hal-01054763 P2].
