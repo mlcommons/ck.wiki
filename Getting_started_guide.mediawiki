@@ -359,7 +359,7 @@ API as shown in figure above.
 We also convert ''characteristics'', ''features'' and ''choices'' to vectors using 
 flat format to be able to immediately use predictive analytics.
 
-=== Preparing workflow for autotuning ===
+=== Preparing program workflow (pipeline) for autotuning ===
 
 Above organization of experiments in pipelines with exposed characteristics, choices, 
 features and a state helped us unify, simplify and accelerated our own research on 
