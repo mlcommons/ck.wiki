@@ -26,7 +26,7 @@ For example, we shared the following repositories used as a personal knowledge m
 === List of repositories shared as zip ===
 
 It is possible to share CK repositories as zip archives (useful to share artifacts along with publications and add them as supplementary material for ACM Digital Library, for example). Such repositories can be installed via
-> ck add repo:<repo_name> --zip=<zip archive name or full URL> --quiet
+> ck add repo:<repo_name> --zip=< zip archive name or full URL > --quiet
 
 We shared multiple repositories with thousands of data sets for our shared benchmarks via Google Drive:
 * [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing]
