@@ -8,7 +8,6 @@
 *** [[Getting_started_guide_example3|Example 3: design space exploration of an OpenCL slambench program from the PAMELA project]]
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
 *** [[Getting_started_guide_ae|Creating GITHUB CK repository and sharing artifacts]]
-** [[Concept|More details about the concept]]
 ** [[Installation|Full installation and configuration]]
 *** [[Customization|CK kernel customization]]
 ** [[Description|Description of shared entries including modules]]
