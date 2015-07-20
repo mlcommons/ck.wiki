@@ -433,9 +433,20 @@ where it is possible to optionally specify number of repetition of an experiment
 output with updated ''characteristics'', ''features'' and ''state'' to 
 ''_program_pipeline_output_tmp.json''.
 
-It is also possible to directly modify this file and change
-pipeline parameters using ''choices'' keys. Below is an example of choices
-of a prepared pipeline under Windows 7 with MinGW:
+The output JSON file has 3 main keys:
+* ''experiment_desc'' - to describe pipeline and default parameters (for reproducibility)
+* ''last_iteration_output'' - pipeline output from the last statistical repetition of an experiment
+* ''last_stat_analysis'' - statistical analysis applied to all characteristics
+
+It is possible to check whether pipeline failed or not via:
+* output['last_iteration_output']['fail'] - 'yes', if pipeline failed
+* output['last_iteration_output']['fail_reason'] - string describing problem with pipeline execution (if pipeline failed).
+
+
+
+In order to customize program pipeline execution, it is possible to directly modify JSON 
+input file and change pipeline parameters using ''choices'' keys.
+Below is an example of choices of a prepared pipeline under Windows with MinGW:
 
   "choices": {
     "cmd_key": "edges", 
