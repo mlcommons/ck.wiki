@@ -23,4 +23,8 @@ You can even customize it for your own needs by editing meta description of the 
 or
  > ck edit dissemination.publication:template-joke
  
+In the future, we also plan to provide some research paper templates 
+to be able to automatically generate graphs and tables from data
+continuously obtained during CK software/hardware crowd-tuning.
+
 Have fun!
