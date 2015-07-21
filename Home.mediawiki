@@ -11,20 +11,18 @@
 ** [[Installation|Full installation and configuration]]
 *** [[Customization|CK kernel customization]]
 ** [[Description|Description of shared entries including modules]]
-* CK basic usage
+* CK low-level SDK usage
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
 ** [[Basic_usage_modules|Adding and calling modules; unified API]]
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service (including remote repositories)]]
 ** [[Basic_usage_misc|Improving productivity (misc commands)]]
-* CK extensions
 ** [[Indexing|Indexing entries to speed up queries using third-party ElasticSearch]]
-** [[Extensions_sharing|Sharing repositories via GitHub]]
 ** [[Extensions_openme|Accessing CK from programs and tools via OpenME]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 ** [[Extensions_todo|Future plans]]
-* CK practical usage scenarios
+* CK high-level practical usage scenarios:
 ** [[Advanced_usage_repos|List of shared CK repositories]]
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
