@@ -646,7 +646,7 @@ Full JSON API for autotuning is available via:
 Note, that various search strategies in CK are implemented via ''choice'' module:
  > ck find module:choice
 
-One of the main ideas behind CK is to let community provide modules (plugins), tools, 
+One of the main idea behind CK is to let community provide modules (plugins), tools, 
 programs and data sets to extend autotuning scenarios and eventually cover the 
 whole software and hardware stack.
 
@@ -687,6 +687,9 @@ This allows us to analyze unexpected behavior and collaboratively improve experi
 to improve reproducibility, i.e. adding to program pipeline detection/setting of CPU/GPU frequency, 
 state of the network or cache, pinning of threads, etc as described conceptually in the following
 papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
+
+You may find various additional examples of replaying experiments in replay* scripts and json files in 
+ > ck find demo:autotuning-compiler-flags-susan-mingw
 
 === Visualizing experimental results ===
 
