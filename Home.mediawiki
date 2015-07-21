@@ -4,6 +4,7 @@
 ** [[Motivation|Motivation and related publications]]
 ** Getting Started Guide by example
 *** [[Getting_started_guide|Example 1: basic usage and compiler flag autotuning]]
+*** [[Getting_started_guide_tools|Adding new compilers, cross-compiling for other targets]]
 *** [[Getting_started_guide_example2|Example 2: autotuning and performance modeling of an OpenCL HOG program from the CARP project]]
 *** [[Getting_started_guide_example3|Example 3: design space exploration of an OpenCL slambench program from the PAMELA project]]
 *** [[Getting_started_guide_customize|Adding and sharing user artifacts (programs, data sets, tools, etc)]]
