@@ -736,13 +736,35 @@ saved particularly when more than 2 characteristics are monitored. Ideally
 we would like to keep only a minimal set of equidistant points on a frontier - 
 this can be a possible extension project for the future Google Summer of Code.
 
-=== Visualizing experimental results ===
+=== Retrieving and visualizing experimental results ===
 
-get table (can be then converted to Pandas objects or directly used with scikit-learn
-visualize table
+It is possible to retrieve data from experiment entries as table (Python list of lists)
+which can be, in turn, processed via various predictive analytics tools, convert to Pandas
+objects and so on. 
+
+It is possible to retrieve table with results via:
+ > ck get experiment: @get_points.json --out=json_file --out_file=output.json
+
+where get_points.json has the following format:
+ {
+  "data_uoa_list":["demo-autotune-flags-susan-linux-i10"],
+  "flat_keys_list":[
+    "##characteristics#compile#binary_size#min",
+    "##characteristics#run#execution_time_kernel_0#exp"
+  ]
+ }
+
+Key ''data_uoa_list'' specify list of experiment entries to process, while ''flat_keys_list'' specifies values of which flat keys (can be with wildcards) to add to vectors in a table (list).
+
+Output JSON will contain a retrieved ''table'' = [[value1, value2], [value1, value2], ...]
+
+
+
 visualize graphs
 various examples (2d scatter, bars, heat maps, 3d scatter, 
  with variation
+
+visualize table
 
 can be used for interactive graphs and reports (see example)
 
