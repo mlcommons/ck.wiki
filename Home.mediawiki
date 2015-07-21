@@ -9,7 +9,7 @@
 *** [[Getting_started_guide_customize|Adding user data sets, programs and other objects]]
 *** [[Getting_started_guide_ae|Creating GITHUB CK repository and sharing artifacts]]
 ** [[Installation|Full installation and customization]]
-** [[Description|Description of shared entries including modules]]
+** [[Description|Description of shared CK entries (code and data)]]
 * CK low-level SDK usage and specification
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
