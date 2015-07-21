@@ -1,15 +1,17 @@
 ''[[|Home]]''
 
-Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
+Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications and citations rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
 
 This means that researchers willing to spend much more time on carefully validating their results 
 has a disadvantage and may easily loose competition.
 
-We hope that CK with shared components and statistical analysis will help researchers quickly 
-but rigorously validate their research ideas across many platforms and with the help of the community, while being able to publish truly novel techniques and share results (see our vision [https://hal.inria.fr/hal-01006563 paper]).
+We hope that CK with shared components and statistical analysis techniques will help researchers 
+quickly but rigorously validate their research ideas across many platforms and possibly 
+with the help of the community, while being able to publish truly novel techniques 
+and immediately share results (see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
-For other researchers who need to publish incremental papers, we made a present: 
-* [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic title generator]
+However, if you still want to publish as many papers as possible, but do not know
+which topic to select, our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator] can help you.
 
 You can also run it from command line as following:
  > ck pull repo:ck-dissemination
@@ -22,7 +24,3 @@ or
  > ck edit dissemination.publication:template-joke
  
 Have fun!
-
-
-  
-
