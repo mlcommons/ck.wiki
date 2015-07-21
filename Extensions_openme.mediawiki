@@ -1,5 +1,8 @@
 ''[[|Home]]''
 
+TO BE IMPROVED!!!
+
+
 CK is written in Python for productivity reasons (it is very fast and simple to develop new functionality while using JSON and numerous enhancement math packages). However, we also need to be able to invoke CK from other languages. For this purpose, we are developing a separate OpenME light-weight event-based plugin framework available [https://github.com/ctuning/openme here]. It is still an on-going project and will require updating (current version works mainly with previous version of CK - Collective Mind).
 
 Note, that OpenME can be used as a standalone event-based plugin framework that we already successfully used in:
