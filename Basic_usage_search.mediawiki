@@ -2,8 +2,13 @@
 
 = Coarse-grain search =
 
-It is possible to perform fast, coarse-grain search by repository, module and entry alias and UID together with wildcards as following:
- ck list (repo_uoa):(module_uoa):(data_uoa)
+It is possible to perform search of CK entries by repository, module and entry alias and UID together with wildcards as following:
+ > ck list (repo_uoa):(module_uoa):(data_uoa)
+
+For example, it is possible to list all shared benchmarks via
+ > ck pull repo:ctuning-programs
+ > ck list program
+ > ck list program:*susan*
 
 The same function can be invoked from the modules as following:
  r=ck.access({'action':'list',
@@ -23,54 +28,58 @@ It is possible to search by user-friendly name (description) using the following
 * search_by_name
 
 It is possible to limit number of returned entries using the following option:
- limit_size
+ * limit_size
 
 = Fine-grain meta-description search =
-It is possible to search meta-description by string or key/value pairs as following:
+It is possible to search entries via meta-description match by string or key/value pairs as following:
 
-ck search (repo_uoa):(module_uoa):(data_uoa) tags=(tags separated by comma) search_string=(regular expression)
+ > ck search (repo_uoa):(module_uoa):(data_uoa) tags=(tags separated by comma) search_string=(regular expression)
 
 More complex search should be performed using dictionary in special format:
-ck search @input.json
+ > ck search @input.json
 
 There are many examples of such search in the CK_ROOT/tests directory (search*.bat and search*.json files).
 
-See [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a02b201dfc38fd7d43d3a5ca77afe721e API] for more details.
+See all CK search function API via:
+ > ck search --help
 
-Such search can be very slow since it involves loading meta-description for each entry and recursive search through each key/value pair.
+Such search can become rather slow since it involves loading meta-description for each entry and recursive search through each key/value pair for each local repository. 
 
 = Speeding up search using ElasticSearch indexing =
-To considerably speed up above search we decided to use third-party [http://elasticsearch.org ElasticSearch] tool. It requires Java and can be installed on a separate and specially dedicated server. It is possible to turn on usage of ElasticSearch in CK as following:
- ck on index
+To considerably speed up above search we use third-party, 
+Hadoop based [http://elasticsearch.org ElasticSearch] indexing tool. 
+It requires Java and can be installed on a separate and specially 
+dedicated server. It is possible to turn on transparent using of ElasticSearch 
+in CK as following:
+ > ck on index
 
 If there were periods of time, when indexing was not used, a user should reindex all entries as following:
- ck add_index 
+ > ck add_index 
 
 Whenever indexing is on, CK will forward all search requests to the ElasticSearch engine thus speeding up queries sometimes by several orders of magnitude!
 
 It is possible to turn off indexing as following:
- ck off index
+ > ck off index
 
 It is possible to test indexing server as following:
- ck test index
+ > ck test index
 
 It is possible to see the status of CK indexing as following:
- ck status index
+ > ck status index
 
 It is possible to clean the whole index (before reindexing for example), as following:
- ck clean index
+ > ck clean index
 
 Finally, it is possible to add or delete index of individual entries manually as following:
- ck add_index CID
+ > ck add_index CID
  ck delete_index CID
-
 
 = Example of search in a pilot live repo =
 You can see such search demo using web browser and our live pilot CK repository:
 * http://cknowledge.org/repo
 
 You can use it on your local machine by:
- ck add repo:ck-web --share --quiet
- ck start web
- firefox http://localhost:3344/web
+ > ck add repo:ck-web --share --quiet
+ > ck start web
+ > firefox http://localhost:3344/web
 
