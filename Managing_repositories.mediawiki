@@ -48,3 +48,9 @@ they can not be updated anymore. Then you can delete repository and pull a new v
 For example:
  > ck rm repo:ck-autotuning --with_files
  > ck pull repo:ck-autotuning
+
+
+
+
+
+Further notes about repositories are available on [[ckb_032630d041b4fd8a_befd7892b0d469e9|this wiki]] of the CK module ''repo''.
