@@ -659,20 +659,42 @@ with the help of the community.
 Note, that you may find various exploration examples in the following CK demo entry:
  > ck find demo:plugin-based-autotuning-engine-demo
 
-=== Understanding experiment format ===
+=== Understanding experimental format ===
 
+Experiments are recoded inside a given ''experiment'' entry as separate ''points''. 
+Each point is automatically assigned its own UID and is described by a set of files:
+* ckp-UID.<4 digit sequential number of a statistical repetition of a given experiment>.json - contains a given pipeline output as JSON
+* ckp-UID.features.json - describes features of a point that can be used to find the same experiment, aggregate experimental results and perform statistical analysis
+* ckp-UID.flat.json - output of a statistical analysis module in flat vector format mentioned above. This file is used in all further processing and visualization of results
 
-=== Visualizing experimental results ===
+It is possible to list all available points in a given experiment entry via
+ > ck list_points experiment:<experiment UOA> 
 
-
+For example, it is possible to list all points for above compiler flags autotuning via
+ > ck list_points expeirment:demo-autotune-flags-susan-linux-i10
 
 === Reproducing experiments ===
 
+Note that above format has enough information to replay a give point of a given experiment 
+(i.e. it contains JSON input that can be simply used as pipeline input).
 
+We provided a special function to reproduce experiment via:
+ > ck reproduce expeirment:demo-autotune-flags-susan-linux-i10 --point=<UID of a point> --subpoint=<4 digit number>
+
+Note, that at the end of experiment, all characteristics will be compared with the recorded
+one and any difference of more than 10% (customizable via --threshold_to_compare) will be reported.
+This allows us to analyze unexpected behavior and collaboratively improve experimental pipelines
+to improve reproducibility, i.e. adding to program pipeline detection/setting of CPU/GPU frequency, 
+state of the network or cache, pinning of threads, etc as described conceptually in the following
+papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
+
+=== Visualizing experimental results ===
 
 === Applying Pareto filter during multi-objective autotuning ===
 
 === Aggregating results in a remote CK repository ===
+
+
 
 === Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android ===
 
