@@ -1,17 +1,18 @@
 ''[[|Home]]''
 
-We gradually share various benchmarks, kernels, codelets, data sets,
-exploration plugins, compiler descriptions and related packages in CK format 
-to help researchers quickly prototype their ideas from the shared components
-and reuse statistical analysis plugins, rather than wasting enormous amount
+We continuously share various benchmarks, kernels, codelets, data sets, exploration plugins, 
+compiler descriptions and related packages in CK format to help researchers quickly prototype 
+their ideas from the shared components, compare with existing techniques,
+and reuse shared statistical analysis plugins, rather than wasting enormous amount
 of time on rebuilding their own experimental setups. 
 
 We hope that such approach will help eventually make software/hardware benchmarking,
 autotuning and co-design practical and reproducible. In fact, we hope that CK
 will help move from ad-hoc and non-representative benchmarks to continuously
 evolving set of shared and realistic applications, kernels and data sets. 
-At the same time, we will use predictive analytics to automatically find
-representative sets for a given user task as describe in our vision papers:
+
+At the same time, the community can take advantage of powerful predictive analytics 
+to automatically find representative sets for a given user task as describe in our vision papers:
 [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://hal.inria.fr/inria-00436034 P3], [https://hal.inria.fr/hal-00685276 P4], [http://dl.acm.org/citation.cfm?id=1880047 P5].
 
 This, in turn, helps us unify and improve our machine learning based exploration techniques 
