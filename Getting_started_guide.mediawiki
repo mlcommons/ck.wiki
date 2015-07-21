@@ -668,7 +668,7 @@ Note, that you may find various exploration examples in the following CK demo en
 
 === Applying Pareto filter during multi-objective autotuning ===
 
-=== Aggregating results in remote CK repository ===
+=== Aggregating results in a remote CK repository ===
 
 === Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android ===
 
