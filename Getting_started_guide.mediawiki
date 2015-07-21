@@ -591,18 +591,32 @@ hence "##compiler_flags#*" means that all compiler flags will be tuned
 without specific order (otherwise, we would need to add each key as
 separate sub-list).
 
-''choice_selection'' specifies exploration strategy for each sub-choice
+* ''choice_selection'' specifies exploration strategy for each sub-choice
 in ''choice_order''. In above example, we choose ''random'' search
 strategy with 10% probability for a given flag (which has tags ''basic,optimization'')
 to be selected. If flag is selected and is parametric, parameter will be
 also randomly selected from a specified range (see description of flags
 of available compilers: ''ck list compiler'').
 
-''pipeline_update'' allows to update some input pipeline parameters
+* ''pipeline_update'' allows to update some input pipeline parameters
 that were predefined during preparation step. Here we fix kernel
 repetition of susan benchmark to 200, and force selection of a best
 flag during first iteration to be able to detect speed ups during
 autotuning versus best available optimization.
+
+* ''seed'' specifies random seed using for autotuning to be able to reproduce exact experiments.
+
+* ''iterations'':10
+* ''repetitions":3
+* ''record'' :"yes"
+* ''record_uoa'' :"demo-autotune-flags-susan-linux-i10"
+* ''features_keys_to_process'' :["##choices#*"]
+* ''record_params'' :{  "search_point_by_features":"yes"}
+
+
+
+*  "record_repo":"remote-ck"
+
 
 Various search strategies in CK are implemented via ''choice'' module:
  > ck find module:choice
@@ -617,8 +631,7 @@ on function, kernel and loop level. We are also adding our adaptive, machine-lea
 based exploration strategies for performance modeling or others' techniques 
 with the help of the community. 
 
-Note, that in this demo entry, you may find various exploration
-examples:
+Note, that you may find various exploration examples in the following CK demo entry:
  > ck find demo:plugin-based-autotuning-engine-demo
 
 === Visualizing experimental results ===
