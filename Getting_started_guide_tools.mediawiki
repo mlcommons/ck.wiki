@@ -1,0 +1,16 @@
+''[[|Home]]''
+
+
+Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
+
+
+host_os
+target_os
+target_device_id=
+
+W
+Android
+Windows (CL)
+
+
+--energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
