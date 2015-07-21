@@ -27,6 +27,15 @@ in 2 files in the local repository (to speed up search):
 In case of disk damage or some other issues, it is possible to cache all repositories again via
  > ck recache repo
 
+It also possible to pull shared repositories from cTuning GITHUB:
+ > ck pull repo:ck-autotuning
+Above command will pull repo ''ck-autotuning'' from ''https://github.com/ctuning/ck-autotuning.git''
+
+Alternatively it is possible to pull repository from any other GIT service via
+ > ck pull repo:[name] --url=[full URL to the GIT repository]
+
+
+
 Now, it is possible to add new entries to any given repository. For example, it is possible
 to add entry ''xyz'' for a module ''test'' to ''my-repo'' simply via
  > ck add my-repo:test:xyz
