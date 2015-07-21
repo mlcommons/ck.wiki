@@ -12,7 +12,7 @@
 *** [[Customization|CK kernel customization]]
 ** [[Description|Description of shared entries including modules]]
 * CK basic usage
-** [[Managing_Local_repositories|Managing local repositories]]
+** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
 ** [[Basic_usage_modules|Adding and calling modules; unified API]]
 ** [[Basic_usage_search|Searching entries]]
