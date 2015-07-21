@@ -803,14 +803,23 @@ It is possible to save this graph (as well as CK table in JSON and CSV formats) 
   "save_table_to_csv_file":"2d_points_time_vs_size_with_pareto.csv"
  }
 
+You can find more examples in  
+ > ck find demo:autotuning-compiler-flags-susan-linux
 
+It is also possible visualize experiments as tables, sort fields, obtain CMD to replay points, etc. via CK web service as following:
+ > ck start web
+ > firefox http://localhost:3344/web?wcid=experiment:
 
-visualize table
+Furthermore, it is possible to embedded CK output as widgets to enable interactive graphs and reports:
+* http://cknowledge.org/repo/?wcid=graph:
+* http://cknowledge.org/repo/?wcid=report:
 
-can be used for interactive graphs and reports (see example)
-Will describe later ...
+We plan to describe this functionality in detail later.
 
 === Aggregating results in a remote CK repository ===
+
+
+See example table of shared experiments, reports, graphs, etc:
 
 
 
