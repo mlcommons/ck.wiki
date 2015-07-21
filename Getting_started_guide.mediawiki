@@ -559,7 +559,7 @@ universal exploration strategies as extra CK modules (plugins).
 It is possible to start automatic tuning of global compiler flags 
 (GCC by default) for ''cbench-automotive-susan'' using CK via 
 
- > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
+ > ck autotune pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
 
 Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
 
@@ -606,26 +606,34 @@ autotuning versus best available optimization.
 
 * ''seed'' specifies random seed using for autotuning to be able to reproduce exact experiments.
 
-* ''iterations'':10
-* ''repetitions":3
-* ''record'' :"yes"
-* ''record_uoa'' :"demo-autotune-flags-susan-linux-i10"
-* ''features_keys_to_process'' :["##choices#*"]
-* ''record_params'' :{  "search_point_by_features":"yes"}
+* ''iterations'' sets number of autotuning iterations.
+
+* ''repetitions'' sets number of statistical repetitions of a single autotuning experiment.
+
+* ''record'' - if set to 'yes', experiments will be recorded in a repository (''local'' by default). Experiments are recorded under ''experiment'' module available in ''ck-analytics'' repository.
+
+* ''record_uoa'' - if ''record=="yes"', this key can explicitly specify entry alias. If omitted, entries will be found via meta information useful for crowdtuning programs across numerous compilers and hardware - it will be described later in the ''crowdtuning experiments'' section. 
+
+* ''record_params'' - customizes recording procedure. For example, multiple experiments can be recorded in a given ''experiment'' entry (''individual exploration points''). To avoid duplicating points with the same choices (i.e. compiler flags in our case), it is possible to set  "search_point_by_features"="yes", to find similar points by some ''features'' (see next key), aggregate result and perform statistical analysis.
+
+* ''features_keys_to_process'' - specifies list of features (flat keys including wildcards) to let CK find the same sub-experiments and update these sub-experiments, rather than adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
+
 
 
 
 *  "record_repo":"remote-ck"
 
+Full JSON API for autotuning is available via:
+ > ck autotune pipeline --help
 
-Various search strategies in CK are implemented via ''choice'' module:
+Note, that various search strategies in CK are implemented via ''choice'' module:
  > ck find module:choice
 
 One of the main ideas behind CK is to let community provide modules (plugins), tools, 
 programs and data sets to extend autotuning scenarios and eventually cover the 
 whole software and hardware stack.
 
-For example, we are gradually convert our compiler autotuning plugins from
+For example, we are gradually converting our compiler autotuning plugins from
 Collective Mind/MILEPOST projects to enable fine-grain autotuning
 on function, kernel and loop level. We are also adding our adaptive, machine-learning 
 based exploration strategies for performance modeling or others' techniques 
