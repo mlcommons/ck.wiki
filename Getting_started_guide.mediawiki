@@ -750,14 +750,15 @@ can be used for interactive graphs and reports (see example)
 
 
 
+----
 
 ''We hope this Getting Started Guide gave you an idea about capabilities 
 of our open Collective Knowledge SDK. We hope that it will help 
 make research and experimentation truly collaborative and reproducible 
-in a similar way to OSS and Wikipedia initiatives. We use it
+in a similar way to OSS and Wikipedia initiatives. We use CK
 in our everyday research while gradually improving and simplifying it.
 We also hope that if you find this project interesting, you can
 provide feedback and possibly share modules, benchmarks, data sets
 and tools in CK format. For example, you are very welcome to use 
 CK repositories to share artifacts along with your publications 
-for our Artifact Evaluation Initiative for CGO, PPoPP and ADAPT.''
+for conferences with Artifact Evaluation.''
