@@ -758,15 +758,57 @@ Key ''data_uoa_list'' specify list of experiment entries to process, while ''fla
 
 Output JSON will contain a retrieved ''table'' = [[value1, value2], [value1, value2], ...]
 
+The full API with all parameters can be obtained via 
+ > ck get experiment --help
+
+Such tables and flat keys allow us easily visualize any experimental dimensions.
+We developed a module to plot graphs from tables via module ''graph'' or record
+them to files. We also provided various demos of plotting 2D scatter graphs, 2D bars, 
+histograms, 2D heat maps, 3D graphs and so on in ''demo:graph*' entries. 
+You can find them via 
+ > ck list demo:graph*
+
+For example, it is possible to plot 2D scatter graph of code size vs execution time
+with variation via MatPlotLib with GUI as following:
+ > ck plot graph: @plot_with_variation.json
+
+where self-explaining sample of ''plot_with_variation.json'' is following:
+
+ {
+  "experiment_module_uoa":"experiment",
+  "data_uoa_list":["demo-autotune-flags-susan-linux-i10"],
+  "flat_keys_list":[
+    "##characteristics#compile#binary_size#min",
+    "##characteristics#run#execution_time_kernel_0#center",
+    "##characteristics#run#execution_time_kernel_0#halfrange"
+  ],
+  "plot_type":"mpl_2d_scatter",
+  "display_x_error_bar":"no",
+  "display_y_error_bar":"yes",
+  "title":"Powered by Collective Knowledge",
+  "axis_x_desc":"Binary size",
+  "axis_y_desc":"Execution time",
+  "plot_grid":"yes",
+  "mpl_image_size_x":"12",
+  "mpl_image_size_y":"6",
+  "mpl_image_dpi":"100",
+  "point_style":{"1":{"elinewidth":"5", "color":"#dc3912"},
+                 "0":{"color":"#3366cc"}}
+ }
+
+It is possible to save this graph (as well as CK table in JSON and CSV formats) to file by adding the following keys to above JSON input file:
+ {
+  "out_to_file":"2d_points_time_vs_size.png",
+  "save_table_to_json_file":"2d_points_time_vs_size_with_pareto.json",
+  "save_table_to_csv_file":"2d_points_time_vs_size_with_pareto.csv"
+ }
 
 
-visualize graphs
-various examples (2d scatter, bars, heat maps, 3d scatter, 
- with variation
 
 visualize table
 
 can be used for interactive graphs and reports (see example)
+Will describe later ...
 
 === Aggregating results in a remote CK repository ===
 
