@@ -2,4 +2,6 @@
 
 Unified API and web services in CK make it possible to crowdsource experimentation using spare mobile phones, tablets, PCs, cloud services and so on aka [http://setiathome.ssl.berkeley.edu SETI@home]. 
 
-For example, we are now working on a new version of crowdsourcing tuning of compiler optimization heuristics using CK. Previous cM-based version for Android mobiles (Collective Mind Node) is available in [https://play.google.com/store/apps/details?id=com.collective_mind.node Google Play Store].
+As a proof-of-concept, we implemented compiler flag crowdtuning in previous Collective Mind Framework using a small client for Android mobile phones ([https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node available in Google Play Store]). 
+
+We plan to re-implement such a crowdtuning (for compiler flags, algorithm parameters, CPU/GPU frequency, etc) in Collective Knowledge around Fall 2015 - please follow our news!
