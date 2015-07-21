@@ -690,6 +690,14 @@ papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2
 
 === Visualizing experimental results ===
 
+get table (can be then converted to Pandas objects or directly used with scikit-learn
+visualize table
+visualize graphs
+various examples (2d scatter, bars, heat maps, 3d scatter, 
+ with variation
+
+can be used for interactive graphs and reports (see example)
+
 === Applying Pareto filter during multi-objective autotuning ===
 
 === Aggregating results in a remote CK repository ===
