@@ -564,21 +564,19 @@ It is possible to start automatic tuning of global compiler flags
 Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
 
  {
-  "choices_order":[
-    [
-     "##compiler_flags#*"
-    ]
+  "choices_order": [
+    ["##compiler_flags#*"]
   ],
   "choices_selection": [
      {"type":"random", "omit_probability":"0.90", "tags":"basic,optimization", "notags":""}
   ],
-  "seed":12345,
-  "iterations":10,
-  "repetitions":3,
   "pipeline_update":{
      "repeat":200,
      "select_best_base_flag_for_first_iteration":"yes"
    },
+  "seed":12345,
+  "iterations":10,
+  "repetitions":3,
   "record":"yes",
   "record_uoa":"demo-autotune-flags-susan-linux-i10",
   "features_keys_to_process":["##choices#*"],
@@ -587,22 +585,41 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
   }
  }
 
-Here, 
+Here, ''choice_order'' specifies a list of keys in pipeline dictionary 
+which will be automatically tuned. Note that wildcards are supported,
+hence "##compiler_flags#*" means that all compiler flags will be tuned
+without specific order (otherwise, we would need to add each key as
+separate sub-list).
 
+''choice_selection'' specifies exploration strategy for each sub-choice
+in ''choice_order''. In above example, we choose ''random'' search
+strategy with 10% probability for a given flag (which has tags ''basic,optimization'')
+to be selected. If flag is selected and is parametric, parameter will be
+also randomly selected from a specified range (see description of flags
+of available compilers: ''ck list compiler'').
 
+''pipeline_update'' allows to update some input pipeline parameters
+that were predefined during preparation step. Here we fix kernel
+repetition of susan benchmark to 200, and force selection of a best
+flag during first iteration to be able to detect speed ups during
+autotuning versus best available optimization.
 
+Various search strategies in CK are implemented via ''choice'' module:
+ > ck find module:choice
 
-Strategies are implemented in CK module ''choices''
+One of the main ideas behind CK is to let community provide modules (plugins), tools, 
+programs and data sets to extend autotuning scenarios and eventually cover the 
+whole software and hardware stack.
 
-
-
-Note, that one of the main ideas behind CK is to let community
-provide modules (plugins), tools, programs and data sets to extend 
-autotuning scenarios and eventually cover the whole software and hardware stack.
-
-For example, we plan to gradually convert our compiler autotuning plugins from
+For example, we are gradually convert our compiler autotuning plugins from
 Collective Mind/MILEPOST projects to enable fine-grain autotuning
-on function, kernel and loop level. Hence, help will be very appreciated!
+on function, kernel and loop level. We are also adding our adaptive, machine-learning 
+based exploration strategies for performance modeling or others' techniques 
+with the help of the community. 
+
+Note, that in this demo entry, you may find various exploration
+examples:
+ > ck find demo:plugin-based-autotuning-engine-demo
 
 === Visualizing experimental results ===
 
