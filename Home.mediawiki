@@ -28,7 +28,7 @@
 *** [[xAdvanced_usage_software|Supporting multiple version of tools and libs in CK]]
 *** [[xAdvanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
 *** [[xAdvanced_usage_analytics|Applying predictive analytics]]
-*** [[xAdvanced_usage_crowdsourcing|Crowdsourcing experiments]]
+*** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments]]
 *** [[xAdvanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
 *** [[xAdvanced_usage_interactive|Creating interactive graphs and reports]]
 ** [[Advanced_usage_auto_paper| Automatically generating research papers via CK]]
