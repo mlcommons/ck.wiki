@@ -618,10 +618,23 @@ autotuning versus best available optimization.
 
 * ''features_keys_to_process'' - specifies list of features (flat keys including wildcards) to let CK find the same sub-experiments and update these sub-experiments, rather than adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
 
+Note, that by default, experiments will be recorded in a ''local'' CK repository. You can find recorded experiment entries (with full CID) via
+ > ck list experiment --print_full
 
+However, users may want to create multiple repositories for different experiments just as they would create various directories with some ad-hoc files. It is possible to create a new repository simply as:
+ > ck add repo:my-repo --quiet
+This repository will be created in $HOME/CK/my-repo
 
+It is also possible to create a CK repository in any active user directory via:
+ > ck add repo:my-repo --here --quiet
 
-*  "record_repo":"remote-ck"
+Now, it is possible to explicitly record experiments to such repository via key
+*  "record_repo":"my-repo"
+
+It is also possible to list experiments only in this repository via:
+ > ck list my-repo:experiment:*
+
+You can find more details about managing repos [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
 Full JSON API for autotuning is available via:
  > ck autotune pipeline --help
