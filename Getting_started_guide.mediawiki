@@ -810,18 +810,37 @@ It is also possible visualize experiments as tables, sort fields, obtain CMD to 
  > ck start web
  > firefox http://localhost:3344/web?wcid=experiment:
 
-Furthermore, it is possible to embedded CK output as widgets to enable interactive graphs and reports:
-* http://cknowledge.org/repo/?wcid=graph:
-* http://cknowledge.org/repo/?wcid=report:
-
-We plan to describe this functionality in detail later.
-
 === Aggregating results in a remote CK repository ===
 
+Unified JSON API in CK allows to create remote CK repositories
+to easily aggregate experimental results from multiple users 
+(crowdsourcing experimentation). 
 
-See example table of shared experiments, reports, graphs, etc:
+CK by default includes ''remote-ck'' repository
+that redirects all requests to our pilot live repository
+at http://cknowledge.org/repo
 
+For example, it is possible to list all modules available in this
+remote repository simply as
+ > ck list remote-ck:module:*
 
+This repository contains most of our shared programs, data sets, experimental results 
+as well as interactive graphs and reports embedded to html as widgets:
+* http://cknowledge.org/repo/?wcid=graph:
+* http://cknowledge.org/repo/?wcid=report:
+* http://cknowledge.org/repo/?wcid=experiment:
+* http://cknowledge.ddns.net/repo/web.php?wcid=dataset:
+
+''We plan to describe this functionality in detail later.''
+
+Note, that you can start your own CK web service simply via 
+ > ck start web
+
+You can then add a ''remote'' repository on your client machine as following:
+ > ck add repo:my-remote-repo --remote --url=http://<host_name_of_your_server_above>:3344/ck? --quiet
+
+Now you can record data to the remote repo as if it's any local CK repository:
+ > ck add my-remote-repo:test:xyz 
 
 ----
 
