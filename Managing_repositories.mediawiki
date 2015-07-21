@@ -34,7 +34,7 @@ Above command will pull repo ''ck-autotuning'' from ''https://github.com/ctuning
 Alternatively it is possible to pull repository from any other GIT service via
  > ck pull repo:[name] --url=[full URL to the GIT repository]
 
-It is also possible to add zipped CK archive or download and install it from web (useful to pack and share artifacts as a supplementary material for conference/journal papers) via
+It is also possible to add zipped CK archive or download and install it from web including user websites, Google Drive, Microsoft OneDrive, Amazon cloud, etc. (useful to pack and share artifacts as a supplementary material for conference/journal papers) via
  > ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
  > ck add repo:ck-experiments --zip=[full URL with zip archive] --quiet 
 
