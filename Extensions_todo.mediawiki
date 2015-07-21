@@ -7,6 +7,16 @@ You are very welcome to suggest your own scenarios, provide links to your own CK
 ''Note: we are currently looking for universities interested to host our interdisciplinary lab with our advanced MS and PhD courses based on CK technology. If you are interested or want to know more, 
 do not hesitate to [[Contacts|get in touch]].''
 
-== Possible extension projects ==
+== Possible extension projects (for example for interns or GSOC) ==
 
 * Current implementation of a Pareto filter module (''math.frontier'') is not optimal, i.e. we keep all points on a frontier. It may result in many points being saved particularly when more than 2 characteristics are monitored. Ideally we would like to keep only a minimal set of equidistant points on a frontier - this can be a possible extension project for the future Google Summer of Code.
+
+* Adding universal graph visualization via web (similar to Collective Mind but with AJAX)
+
+* Improving experiment table visualization and customization via web
+
+* Improving adaptive exploration of multi-dimensional spaces (say for automatic performance modeling or optimization)
+
+* Adding automatic pass selection and reordering for LLVM
+
+* Adding plugin framework to LLVM, compatible with GCC and ICI, and exposing all optimization choices for tuning
