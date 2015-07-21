@@ -87,3 +87,19 @@ In such case, requests to CK command line will be forwarded via web.php. Our [ht
 * Automatically update all shared repositories: ''ck pull all''
 * Automatically update all shared repositories and CK (if installed from GIT): ''ck pull all --kernel''
 * Update only CK (if installed from GIT): go to ''CK_ROOT'' directory and execute ''git pull''
+
+== Customizing CK ==
+
+CK uses ''cfg'' dictionary with self-descriptive keys in [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py_source.html#l00019 $CM_ROOT/ck/kernel.py] to control practically all internal parameters. 
+
+These parameters can be overridden by meta description from the entry local:kernel:default. 
+
+It is possible to customize main CK parameters as following:
+ ck setup kernel
+or by directly editing meta-description of this entry via
+ ck find local:kernel:default
+ Now edit file with [returned path]/.cm/meta.json
+or by editing meta-description of this entry via internal editor:
+ ck edit local:kernel:default
+
+We hope to provide more comprehensive description in the future.
