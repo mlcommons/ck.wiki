@@ -429,8 +429,8 @@ a pipeline input file ''_setup_program_pipeline_tmp.json'' will be created.
 It is now possible to execute this pipeline via
  > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json (--repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json)
 where it is possible to optionally specify number of repetition of an experiment
-(if more than 1, statistical analysis will be performed), and record pipeline
-output with updated ''characteristics'', ''features'' and ''state'' to 
+(if more than 1, statistical analysis will be performed via ''math.variation'' module), 
+and record pipeline output with updated ''characteristics'', ''features'' and ''state'' to 
 ''_program_pipeline_output_tmp.json''.
 
 The output JSON file has 3 main keys:
@@ -444,7 +444,9 @@ It is possible to check whether pipeline failed or not via:
 
 If pipeline did not fail, output['last_stat_analysis']['dict_flat'] contains a list of 
 all characteristics in flat format with appended #min, #max, #mean, #center #halfrange, #exp,
-and others. Below is example of the whole program execution time after statistical analysis:
+and others (see JSON API via ''ck analyze math.variation --help''). 
+
+Below is example of the whole program execution time after statistical analysis:
 
   "last_stat_analysis": {
     "dict_flat": {
