@@ -45,3 +45,5 @@ For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''#
 
 === Future work ===
 * Add CK to Debian distribution
+* Add CK to Anaconda distribution
+* Provide development conventions, including description of API for DoxyGen/CK help (though should be like in any Python development)
