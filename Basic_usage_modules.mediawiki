@@ -1,20 +1,31 @@
 ''[[|Home]]''
 
-= Adding modules =
+Any user data, files and tools are grouped together via CK modules. For example, to clean up our own
+scripts, we added module ''script'' while we group our data sets via module ''dataset'', etc.
 
-Data and tools in CK are abstracted using CK modules. A user can create any number of CK modules using:
- ck add (repo_name):module:[module_alias]
+= Adding new modules =
+
+It is possible to quickly add a new module to a new or local repository simply via:
+ > ck add (repo_name):module:[module_alias]
 
 For example,
- ck add module:my_module
-will create a CK dummy Python module module.py in a default repo with an entry name my_module (technically speaking, it will be possible to create CK modules in any language but it's a future work).
+ > ck add module:my_module
+will create a CK dummy Python module (''module.py'') in a default local repository 
+with an entry name ''my_module'' (note that it is possible to add a support to invoke
+modules written in other languages such as C,C++,Java,PHP via unified CK interface -
+we will add it in the future if needed by users). CK will also assign a unique ID 
+for this module which should be used instead of alias when calling this module 
+from other modules (to preserve experimental setups and keep compatibility)...
 
-Now users can add new entries (or use all common actions such as 'load', 'update', 'mv', etc) under this module name such as:
- ck add my_module:abc
+Now it is possible to add new entries for this module (or use all common actions 
+such as 'load', 'update', 'mv', etc) such as:
+ > ck add my_module:abc
 
-This allows to systematize, classify and organize user data.
+It is possible to find this data and edit meta via:
+ > ck find my_module:abc
 
-Note, that this module will also be assigned a unique ID thus ensuring unique referencing for the data abstracted by this module.
+This allows users to gradually organize, cross-link and share 
+all their ad-hoc code and data.
 
 = Executing module with a given action =
 
@@ -23,9 +34,6 @@ Basic CK module has the following implementation:
  cfg={}  # Will be updated by CK (meta description of this module)
  work={} # Will be updated by CK (temporal data)
  ck=None # Will be updated by CK (initialized CK kernel) 
-
- # Local settings
-
  ##############################################################################
  # Initialize module 
  def init(i):
@@ -36,23 +44,27 @@ Basic CK module has the following implementation:
                                           >  0, if error
                (error)      - error text if return > 0
              }
-
      """
      return {'return':0}
 
-Whenever a user wants to convert some of the ad-hoc scripts into CK module (to be able to access other CK entries or share it), it is necessary to add a new action using the following command:
- ck add_action module:my_module
-A user will be asked a few questions about the name of the function (say, my_func), etc. At the end, a new dummy function will be added to above code:
+Whenever a user wants to convert some of ad-hoc scripts into CK module 
+(to be able to access other CK entries or share it), it is necessary 
+to add a new action using the following command:
+ > ck add_action module:my_module
 
- def my_func(i)
+A user will be asked a few questions about the name of the function 
+(say, my_func), etc. At the end, a new dummy function will be added to above code:
+
+ def my_func(i):
  return {'return':0}
 
 Now, it is possible to call the module with this action as following:
- ck my_func my_module
+ > ck my_func my_module
 
-= Simplified API =
-Whenever a module is executed with given action via CMD, all parameters are converted to a dictionary i as following:
- ck action [module_uoa, i.e. module UID Or Alias] (param_i=value_i -param_j --param_k @file.json -- unparsed_command_line)
+= Simple, universal and extensible API =
+Whenever a module is executed with given action via CMD, 
+all parameters are converted to a dictionary i as following:
+ > ck action [module_uoa, i.e. module UID Or Alias] (param_i=value_i -param_j --param_k @file.json -- unparsed_command_line)
 
  i={'action':action,
     'module_uoa':module_uoa,
@@ -61,16 +73,23 @@ Whenever a module is executed with given action via CMD, all parameters are conv
     'param_k':'yes',
     'unparsed_cmd':unparsed_command_line}
 
-JSON dictionary from the file 'file.json' is also added this this dictionary.
+JSON dictionary from the file 'file.json' is also merged with this dictionary.
 
-This dictionary is passed to the function 'action' in module.py inside a CK entry module:[module_uoa] such as function 'my_func' in the above example.
+This dictionary is passed to the function 'action' in module.py inside 
+a CK entry module:[module_uoa] such as function 'my_func' in the above example.
 
 Any function should always return a dictionary of format:
- {'return':[return code]
+ {
+  'return':[return code]
   'error': 'error text if return>0,
-  other key, value pairs specified by function}
+  other key, value pairs specified by function
+ }
 
-See more details about this function [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a54e7fb5c4d682332db2329c239f69e67 here].
+It is possible to view API of a given function (taken from associated ''module.py'') via
+ > ck my_func my_module --help
+
+We also keep DoxyGen description of some modules. It is possible to view it via
+> ck webapi kernel
 
 Inside a python function, it is possible to call any other module as following:
  r=ck.access({'action':'load',
@@ -78,7 +97,7 @@ Inside a python function, it is possible to call any other module as following:
               'data_uoa':'unicode'})
  if r['return']>0: return r
 
-'ck' is the CK kernel object, always available in all CK modules. The module also has 'cfg' dictionary which is a meta description of the module (for example, dependencies on other modules and data can be described there together with their UIDs). Dictionary 'work' also provides some run-time information about the module, such as 'self_module_uoa' and 'self_module_uid' - alias and UID of the module.
+'ck' is the CK kernel object which always available in all CK modules. The module also has 'cfg' dictionary which is a meta description of the module (for example, dependencies on other modules and data can be described there together with their UIDs). Dictionary 'work' also provides some run-time information about the module, such as 'self_module_uoa' and 'self_module_uid' - alias and UID of the module.
 
 See more details about CK API and common functions that can be used inside user modules for productivity [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html here].
 
@@ -86,7 +105,15 @@ Such a simple API allows users to easily connect various shared CK modules and d
 
 = Web service API =
 
-Unified API makes it possible to provide a very simple web service. When CK web service is used (''ck start web''), it can be accessed using ''http://localhost:3344/web?param1=value1&param2=value2''. Such request is simply converted into ''ck.access({'param1':'value1', 'param2':'value2'...})'' making it possible to create powerful web GUI from shared CK modules.
+Unified JSON API makes it possible to use CK as a standard web service. 
+When CK web service is used (''ck start web''), CK modules can be accessed using 
+''http://localhost:3344/web?param1=value1&param2=value2''. Such request is simply converted 
+into ''ck.access({'param1':'value1', 'param2':'value2'...})'' making it possible to create 
+powerful web GUI from shared CK modules. It is even possible to create live web sites
+with interactive graphs/reports similar to Drupal and mediawiki 
+but written in Python and with direct access to CK repositories (see our
+[http://cknowledge.org/repo CK live repository] and [http://fursin.net Grigori Fursin's website]
+powered by CK).
 
 = Available modules =
 Default CK distribution has only a few modules (all other modules are distributed via separate CK repositories):
@@ -97,4 +124,4 @@ Default CK distribution has only a few modules (all other modules are distribute
 * web - CK web service
 * test - CK test (under development - we hope to provide various coarse-grain and fine-grain self-tests)
 
-All other functionality is added via shared CK repositories (via GitHub or workgroup GIT servers, for example).
+All other functionality is added via shared CK repositories (via GitHub, Bitbucket, workgroup GIT servers, Google Drive, or any other file sharing service).
