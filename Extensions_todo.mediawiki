@@ -9,8 +9,4 @@ do not hesitate to [[Contacts|get in touch]].''
 
 == Possible extension projects ==
 
-* Current implementation of a Pareto filter module (''''math.frontier'') 
-is not optimal, i.e. we keep all points on a frontier. It may result in many 
-points being saved particularly when more than 2 characteristics are monitored. 
-Ideally we would like to keep only a minimal set of equidistant points on a frontier - 
-this can be a possible extension project for the future Google Summer of Code.
+* Current implementation of a Pareto filter module (''math.frontier'') is not optimal, i.e. we keep all points on a frontier. It may result in many points being saved particularly when more than 2 characteristics are monitored. Ideally we would like to keep only a minimal set of equidistant points on a frontier - this can be a possible extension project for the future Google Summer of Code.
