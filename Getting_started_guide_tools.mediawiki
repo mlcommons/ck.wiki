@@ -24,6 +24,18 @@ in CK format, as conceptually shown below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
+For this purpose, we created 4 supporting modules available in the ''ck-env'' repository
+(can be obtained via ''ck pull repo:ck-env''):
+* ''os'' - allows to customize and share various OS parameters and commands (to abstract OS commands from CK workflow and support Linux, Windows, Android, MacOS and anything else). It is possible to list available OS descriptions via ''ck list os''
+* ''env'' - keeps information about tools and libraries registered in CK. CK ''env'' entries contain OS-dependent script for a given version of a tool/library before calling it to set up environment and anything else needed for this version. It is possible to view all registered environments in CK via ''ck show env''
+* ''soft'' - allows to register a given tool/library in CK, and create associated ''env'' entry. We already provided CK registration scripts for most commonly used tools and libraries. You can check them via ''ck list soft''. 
+* ''package'' - allows to share tools and libraries as CK packages (archives or scripts to download a given version from the internet) with an easy and unified installation procedure. This procedure installs softwar ein %HOME/CK_TOOLS directory and register it as ''env'' entry. 
+
+Importantly, when a shared workflow (such as program autotuning) specifies dependency on some tool 
+via ''package'' or ''soft'' (such as our OpenME interface) and it is shared as package, it will be automatically installed. This allows automatic reinstallation of experimental environment
+on a given machine while reusing newly available libraries and tools in contrast with VM or Docker.
+
+
 
 Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
 
