@@ -2,11 +2,12 @@
 
 We expect that you already read previous sections of [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
 
-
+We started recently using CK to enable code and data sharing in the EU FP7 CARP
+project as well as rebuilding environment to reproduce experimental workflow.
 
 Here we will demonstrate how to reproduce performance/energy autotuning, modeling 
 and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
-library HOG used in EU FP7 CARP project via CK.
+library HOG used this project via CK.
 
 === Obtaining repository with shared artifacts ===
 
