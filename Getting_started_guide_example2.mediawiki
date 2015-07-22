@@ -87,9 +87,9 @@ first compilation of a program using it. However, just in case, here is the expl
 installation of this package:
  > ck install package:lib-rtl-xopenme
 
-== Installing hardware and OS dependent scripts ==
+=== Installing hardware and OS dependent scripts ===
 
-== Compiling and running HOG ==
+=== Compiling and running HOG ===
 
 
 
