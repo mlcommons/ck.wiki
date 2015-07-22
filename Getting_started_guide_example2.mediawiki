@@ -1,6 +1,8 @@
 ''[[|Home]]''
 
-We expect that you already read [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
+We expect that you already read previous sections of [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
+
+
 
 Here we will demonstrate how to reproduce performance/energy autotuning, modeling 
 and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
