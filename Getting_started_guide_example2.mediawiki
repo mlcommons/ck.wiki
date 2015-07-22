@@ -130,9 +130,29 @@ or even share them for your platform.
 Note, that if you use Android-based target, you should copy
 those scripts to /data/local/tmp .
 
-=== Compiling and running HOG ===
+Also note, that Odroid platform has scripts that can measure
+voltage, current, power and energy for GPU, memory system,
+A7 and A15 cores as well as processor temperature and fan speed.
 
+=== Compiling and running HOG via program pipeline ===
 
+If all above steps succeed, it is now possible to compile and run HOG
+via program pipeline. 
 
+First, let's try to run HOG while setting CPU and GPU frequency to max:
+> ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
+ 
+It should set CPU/GPU freq to max, select one of the available datasets, 
+run program 3 times, perform some basic statistical analysis of variation,
+and save workflow (pipeline) state into tmp-output-max.json 
+ 
+It is also possible to run the same experiment but CPU and GPU frequency set to minimal
+values, i.e.:
+ > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
+ 
+Note that on Odroid board it is possible to add energy to characteristics 
+simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
+multi-objective autotuning such as balancing performance, energy, speed, code size.
 
---energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
+== Autotuning HOG ==
+
