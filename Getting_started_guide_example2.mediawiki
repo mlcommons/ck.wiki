@@ -1,5 +1,7 @@
 ''[[|Home]]''
 
+== Introduction ==
+
 We expect that you already read previous sections of [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
 
 We started recently using CK to enable code and data sharing in the EU FP7 CARP
