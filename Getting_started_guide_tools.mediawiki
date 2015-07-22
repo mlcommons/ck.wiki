@@ -26,7 +26,7 @@ in CK format, as conceptually shown below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
-For this purpose, we created 4 supporting modules available in the ''ck-env'' repository
+For this purpose, we created several supporting modules available in the ''ck-env'' repository
 (can be obtained via ''ck pull repo:ck-env''):
 * ''os'' - allows to customize and share various OS parameters and commands (to abstract OS commands from CK workflow and support Linux, Windows, Android, MacOS and anything else). It is possible to list available OS descriptions via ''ck list os''
 * ''env'' - keeps information about tools and libraries registered in CK. CK ''env'' entries contain OS-dependent script for a given version of a tool/library before calling it to set up environment and anything else needed for this version. It is possible to view all registered environments in CK via ''ck show env''
@@ -36,6 +36,9 @@ For this purpose, we created 4 supporting modules available in the ''ck-env'' re
 Importantly, when a shared workflow (such as program autotuning) specifies dependency on some tool 
 via ''package'' or ''soft'' (such as our OpenME interface) and it is shared as package, it will be automatically installed. This allows automatic reinstallation of experimental environment
 on a given machine while reusing newly available libraries and tools in contrast with VM or Docker.
+
+We will continue gradually adding and sharing software descriptions and packages
+of commonly used tools, but also hope that the community will help us with that.
 
 == Example of LLVM installation ==
 
@@ -69,11 +72,31 @@ all installed versions of LLVM via:
 It also also possible to check all installed/registered compilers in CK via:
  > ck show env --tags=compiler
 
+== Detecting platform parameters ==
+
+We also created additional modules to collect, unify and share info about platform:
+* ''platform'' - detecting all parameters about platform
+* ''platform.accelerator'' - detecting GPUs, SOCs, FPGA, neural network accelerators, ...
+* ''platform.cpu'' - detecting CPU parameters
+* ''platform.os'' - detecting OS parameters
+
+They are useful when reproducing and explaining unexpected behavior such as heavy noise 
+in experimental results, lack of scalability or lack of expected speedup. 
+
+It is possible to detect all platform parameters via
+ > ck detect platform
+
+We expect to gradually extend these modules with the help of the community
+to unify collection of information in JSON format for all existing platforms.
+
 == Targeting different OS or device ==
 
-host_os
-target_os
-target_device_id=
+We unified 3 keys in CK input that we use in most of the modules:
+* ''host_os'' - specifies which OS configuration to use as a HOST when installing packages or autotuning programs (UID or alias of ''os'' module mentioned above)
+* ''target_os'' - specifies which OS configuration to use as a TARGET when installing packages or autotuning programs (UID or alias of ''os'' module mentioned above)
+* ''target_device_id'' - specifies ID of a target device if TARGET is a remote device (say Android mobile phone accessed via ADB, or FPGA board accessed via SSH) and multiple devices are available, specifies 
+
+
 
 == Example of Android NDK installation ==
 
