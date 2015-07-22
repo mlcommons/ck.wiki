@@ -77,3 +77,5 @@ target_device_id=
 
 == Example of Android NDK installation ==
 
+== Cross-compilation and autotuning for Android ==
+
