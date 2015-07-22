@@ -61,6 +61,29 @@ Sometimes, you may need to run OpenCL program as root. In such case, you can run
 above program as root via
  > ck run program:tool-print-opencl-devices --root
 
+Installing Intel TBB and OpenCV is possible via shared CK packages via:
+ > ck install lib-tbb43-20150424oss-src
+ > ck install lib-opencv-2.4.11-opencl-tbb-src-linux
+
+In both above cases, installation scripts will download sources 
+from the TBB and OpenCV websites and will rebuild them.
+
+Due to some complexities of OpenCV installation, we provided
+separate packages for Windows and Android, i.e. on Windows
+it is possible to install it via:
+ > ck install lib-opencv-2.4.11-opencl-tbb-src-win
+while for Android on Windows via:
+ > ck install lib-opencv-2.4.11-opencl-tbb-src-android target_os=android19-arm
+or for Android on Linux via:
+ > ck install lib-opencv-2.4.11-opencl-tbb-src-android-on-linux target_os=android19-arm
+
+Note, that in the future, it is possible to improve installation procedures to
+have only one installation script per package for each hosts and targets - it can
+be a possible GSOC project.
+
+
+
+
 
 
 --energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
