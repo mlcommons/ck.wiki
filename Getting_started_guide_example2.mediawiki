@@ -29,10 +29,10 @@ with GCC 4.9 and with some latest Intel compilers. You may check out our public 
 
 === Installing software dependencies ===
 We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
-* OpenCL
-* Intel TBB
-* OpenCV 
-* OpenME
+* OpenCL - vendor libary
+* Intel TBB - Intel's thread basic blocks
+* OpenCV - popular open-source image/video processing library
+* xOpenME - our run time library to expose various parameters to outside world via JSON files (or to tune internal application parameters) - it's a stripped and simplified version of our OpenME plugin framework
 
 We provide CK packages for all above dependencies except OpenCL. 
 We expect that OpenCL is already installed for your target machine 
@@ -62,8 +62,8 @@ above program as root via
  > ck run program:tool-print-opencl-devices --root
 
 Installing Intel TBB and OpenCV is possible via shared CK packages via:
- > ck install lib-tbb43-20150424oss-src
- > ck install lib-opencv-2.4.11-opencl-tbb-src-linux
+ > ck install package:lib-tbb43-20150424oss-src
+ > ck install package:lib-opencv-2.4.11-opencl-tbb-src-linux
 
 In both above cases, installation scripts will download sources 
 from the TBB and OpenCV websites and will rebuild them.
@@ -71,17 +71,25 @@ from the TBB and OpenCV websites and will rebuild them.
 Due to some complexities of OpenCV installation, we provided
 separate packages for Windows and Android, i.e. on Windows
 it is possible to install it via:
- > ck install lib-opencv-2.4.11-opencl-tbb-src-win
+ > ck install package:lib-opencv-2.4.11-opencl-tbb-src-win
 while for Android on Windows via:
- > ck install lib-opencv-2.4.11-opencl-tbb-src-android target_os=android19-arm
+ > ck install package:lib-opencv-2.4.11-opencl-tbb-src-android target_os=android19-arm
 or for Android on Linux via:
- > ck install lib-opencv-2.4.11-opencl-tbb-src-android-on-linux target_os=android19-arm
+ > ck install package:lib-opencv-2.4.11-opencl-tbb-src-android-on-linux target_os=android19-arm
 
 Note, that in the future, it is possible to improve installation procedures to
 have only one installation script per package for each hosts and targets - it can
 be a possible GSOC project.
 
+As for our OpenME RTL to expose various internal application parameters to outside
+world, it is not strictly necessary to install it here since it will be installed during
+first compilation of a program using it. However, just in case, here is the explicit 
+installation of this package:
+ > ck install package:lib-rtl-xopenme
 
+== Installing hardware and OS dependent scripts ==
+
+== Compiling and running HOG ==
 
 
 
