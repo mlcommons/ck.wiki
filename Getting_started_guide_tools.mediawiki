@@ -1,5 +1,7 @@
 ''[[|Home]]''
 
+== Concept ==
+
 One of the main problems users face when sharing experimental setups (workflows) 
 is that they are often hardwired on specific versions of tools, libraries
 that may not be available on another machine. 
@@ -35,7 +37,9 @@ Importantly, when a shared workflow (such as program autotuning) specifies depen
 via ''package'' or ''soft'' (such as our OpenME interface) and it is shared as package, it will be automatically installed. This allows automatic reinstallation of experimental environment
 on a given machine while reusing newly available libraries and tools in contrast with VM or Docker.
 
+== Example of LLVM installation ==
 
+== Example of Android NDK installation ==
 
 Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
 
