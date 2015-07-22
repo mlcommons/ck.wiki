@@ -34,3 +34,4 @@ We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program
 
 OpenME ...
 
+--energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
