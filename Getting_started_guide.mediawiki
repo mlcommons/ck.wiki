@@ -691,12 +691,19 @@ Note that above format has enough information to replay a give point of a given 
 We provided a special function to reproduce experiment via:
  > ck reproduce expeirment:demo-autotune-flags-susan-linux-i10 --point=<UID of a point> --subpoint=<4 digit number>
 
-Note, that at the end of experiment, all characteristics will be compared with the recorded
-one and any difference of more than 10% (customizable via --threshold_to_compare) will be reported.
+Now it is possible either just to check that output is the same (replaying experiment)
+or validating varying characteristics (reproducing experiment). In the latter case, 
+all characteristics will be compared with the recorded one and any difference of more 
+than 10% (customizable via --threshold_to_compare) will be reported.
 This allows us to analyze unexpected behavior and collaboratively improve experimental pipelines
 to improve reproducibility, i.e. adding to program pipeline detection/setting of CPU/GPU frequency, 
 state of the network or cache, pinning of threads, etc as described conceptually in the following
 papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
+
+Furthermore, using CK components and workflow with API allows users even to play with 
+parameters of shared artifacts such as say number of threads of an algorithm to check its
+scalability and thus going beyond just replicating results but really validating them
+and possibly sharing unexpected results with the authors.
 
 You may find various additional examples of replaying experiments in replay* scripts and json files in 
  > ck find demo:autotuning-compiler-flags-susan-mingw
