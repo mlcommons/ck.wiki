@@ -11,11 +11,9 @@ with a unified API that can be reused, validated and extended on any OS
 and in any environment. 
 
 This is particularly important for our research on software and hardware 
-performance/energy/resiliency analysis, optimization, adaptation and co-design, 
-when we would like to continuously validate and improve our techniques and tools 
-on newer software and hardware.
-
-
+performance/energy/resiliency/scalability analysis, optimization, adaptation 
+and co-design, when we would like to continuously validate and improve our 
+techniques and tools on newer software and hardware.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
