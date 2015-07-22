@@ -15,10 +15,14 @@ performance/energy/resiliency/scalability analysis, optimization, adaptation
 and co-design, when we would like to continuously validate and improve our 
 techniques and tools on newer software and hardware.
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
+The solution we found is to use CK modules as wrappers 
+around existing tools which use CK JSON API, can detect available versions, 
+set up environment for a given one (thus allowing multiple versions of the 
+same tool easily co-exist), prepare command line and input files, run a tool 
+or prepare call to a library, parse output files and prepare JSON output
+in CK format, as conceptually shown below:
 
-, however 
-our concept is , however in our CK concept is to be able to 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
 
 Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
