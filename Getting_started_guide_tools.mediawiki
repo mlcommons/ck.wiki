@@ -72,6 +72,13 @@ all installed versions of LLVM via:
 It also also possible to check all installed/registered compilers in CK via:
  > ck show env --tags=compiler
 
+Note, that users can reuse this environment in their own scripts simply via:
+ > ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+
+There are various related demos available in ''ck-env'' repository related to setting environments
+of different tools and detecting their versions in 
+ > ck find demo:set-compiler-env
+
 == Detecting platform parameters ==
 
 We also created additional modules to collect, unify and share info about platform:
@@ -96,9 +103,26 @@ We unified 3 keys in CK input that we use in most of the modules:
 * ''target_os'' - specifies which OS configuration to use as a TARGET when installing packages or autotuning programs (UID or alias of ''os'' module mentioned above)
 * ''target_device_id'' - specifies ID of a target device if TARGET is a remote device (say Android mobile phone accessed via ADB, or FPGA board accessed via SSH) and multiple devices are available, specifies 
 
+We ''env', ''soft'' and ''package'' modules are executed, they attempt to detect used OS and default device ID using ''platform'' module. However, it is possible to change it via
+ > ck install package:<package_name> --host_os=<os uoa> --target_os=<os uoa> --target_device_id=<id>
+
+== Example of registering Android NDK and LLVM for cross-compilation ==
+
+[https://developer.android.com/ndk/index.html Android NDK] is a very large package from Google 
+allowing to develop native applications for Android-based devices. We can use it to autotune
+shared benchmarks and collect information from multiple Android devices (crowdtuning to collect
+enough information and predict optimizations using machine learning). However, rather than sharing 
+it as a CK package, we allow users to install it themselves and then register it in CK via ''soft''
+module for Android 19 ARM target (for example):
+ > ck setup soft:compiler.gcc.android.ndk --target_os=android19-arm
+
+During execution of this module, a python submodule ''customize.py'' from ''soft:compiler.gcc.android.ndk'' will be executed and will ask various questions about registration CK module will ask various questions 
+about installation paths and extensions, and will then register ''env'' variable.
+
+In case of success, it is possible to check this environment via:
+ > ck show env --target_os=android19-arm
 
 
-== Example of Android NDK installation ==
 
 == Cross-compilation and autotuning for Android ==
 
