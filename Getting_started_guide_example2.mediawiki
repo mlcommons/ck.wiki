@@ -241,8 +241,12 @@ derived characteristics:
  * output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_cpu_time_div_by_gpu_with_mem_time#mean”] - CPU code time / GPU code with memory transfer time
 * output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_gpu_with_mem_is_much_better_cpu#min”] - true if (CPU time / GPU with memory transfer time) > 1.07, i.e. it’s better to run HOG on GPU than CPU.
 
-
-
 == Autotuning HOG via CK ==
 
-Note, that We automated all above steps via ''autotune'' function of a ''pipeline'' module.
+Unification of pipeline input and output via JSON allowed us to automate all above steps 
+via ''autotune'' function of a ''pipeline'' module.
+
+We shared various exploration/autotuning examples in ''reproduce-carp-project'' under ''demo'' module. 
+You can find them via:
+ > ck list demo:*-hog*
+
