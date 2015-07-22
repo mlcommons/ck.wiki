@@ -39,6 +39,19 @@ on a given machine while reusing newly available libraries and tools in contrast
 
 == Example of LLVM installation ==
 
+By default, we provide dummy ''env'' wrappers for GCC compilers for Linux and MingW 
+to be able to use any installed version with out autotuning pipelines from the box.
+At the same time, we shared several commonly used packages for Linux and Windows
+which you can list via (more to come)
+ > ck list package
+
+For example, you can see our OpenME plugin framework to open up compilers and large
+applications for autotuning. You can also see packages for GCC and LLVM which can be 
+downloaded and rebuilt from the development trunk:
+ > ck list package:demo-compiler*
+
+
+
 == Example of Android NDK installation ==
 
 
