@@ -41,8 +41,6 @@ on a given machine while reusing newly available libraries and tools in contrast
 
 == Example of Android NDK installation ==
 
-Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
-
 
 host_os
 target_os
