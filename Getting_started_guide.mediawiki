@@ -679,7 +679,8 @@ We found such organization of experiments via native file system and schema-free
 JSON file very convenient for quick prototyping of ideas and sharing of results
 either via CK or even via standard OS tools, rather than spending enormous time
 to deal with MySQL (or any other database queries), specification, changes in tables,  
-etc. However, when idea is validated, it is possible to provide specification
+etc. However, when idea is validated, it is possible to document API, provide data 
+specification (for example along with a publication) 
 or even connect MySQL or any other database as a fast backend to CK if needed.
  
 === Reproducing experiments ===
