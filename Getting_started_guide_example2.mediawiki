@@ -247,10 +247,10 @@ Unification of pipeline input and output via JSON allowed us to automate all abo
 via ''autotune'' function of a ''pipeline'' module.
 
 We shared the following exploration/autotuning examples that can be found via ''ck list demo:*-hog*'':
-* explore-hog-cpu-gpu-freq - exploring HOG CPU/GPU characteristics (execution time, energy, compilation time, etc) vs varying CPU/GPU frequency 
-* explore-hog-datasets - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
-* explore-hog-lws - autotuning OpenCL local worksize 
-* explore-hog-compilers - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
-* explore-hog-image-bs-freq - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency and BLOCK SIZE. This example is also used for adaptive scheduling via predictive modeling and active learning.
+* ''explore-hog-cpu-gpu-freq'' - exploring HOG CPU/GPU characteristics (execution time, energy, compilation time, etc) vs varying CPU/GPU frequency 
+* ''explore-hog-datasets'' - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
+* ''explore-hog-lws'' - autotuning OpenCL local worksize 
+* ''explore-hog-compilers'' - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
+* ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency and BLOCK SIZE. This example is also used for adaptive scheduling via predictive modeling and active learning.
 
 
