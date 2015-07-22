@@ -9,7 +9,7 @@ Here we will demonstrate how to reproduce performance/energy autotuning, modelin
 and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
 library HOG used this project via CK.
 
-=== Obtaining repository with shared artifacts ===
+== Obtaining repository with shared artifacts ==
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
  > ck pull repo:reproduce-carp-project
@@ -27,7 +27,7 @@ Note, that HOG requires C++ compiler with C++11 capabilities. We tested it succe
 with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
  > ck wiki program:realeyes-hog-opencl
 
-=== Installing software dependencies ===
+== Installing software dependencies ==
 We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
 * OpenCL - vendor libary
 * Intel TBB - Intel's thread basic blocks
@@ -87,7 +87,7 @@ first compilation of a program using it. However, just in case, here is the expl
 installation of this package:
  > ck install package:lib-rtl-xopenme
 
-=== Installing hardware and OS dependent scripts ===
+== Installing hardware and OS dependent scripts ==
 
 Some of the low-level hardware functionality such as setting CPU and GPU frequency,
 obtaining hardware counters or monitoring energy consumed by various parts
@@ -134,7 +134,7 @@ Also note, that Odroid platform has scripts that can measure
 voltage, current, power and energy for GPU, memory system,
 A7 and A15 cores as well as processor temperature and fan speed.
 
-=== Compiling and running HOG via program pipeline ===
+== Compiling and running HOG via program pipeline ==
 
 If all above steps succeed, it is now possible to compile and run HOG
 via program pipeline. 
