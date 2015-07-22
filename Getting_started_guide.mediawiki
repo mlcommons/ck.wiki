@@ -675,6 +675,13 @@ It is possible to list all available points in a given experiment entry via
 For example, it is possible to list all points for above compiler flags autotuning via
  > ck list_points expeirment:demo-autotune-flags-susan-linux-i10
 
+We found such organization of experiments via native file system and schema-free, extensible
+JSON file very convenient for quick prototyping of ideas and sharing of results
+either via CK or even via standard OS tools, rather than spending enormous time
+to deal with MySQL (or any other database queries), specification, changes in tables,  
+etc. However, when idea is validated, it is possible to provide specification
+or even connect MySQL or any other database as a fast backend to CK if needed.
+ 
 === Reproducing experiments ===
 
 Note that above format has enough information to replay a give point of a given experiment 
