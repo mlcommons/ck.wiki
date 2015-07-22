@@ -161,6 +161,95 @@ framework. Next we will show how is it possible to explore various design and
 optimization choices of program pipeline and monitor characteristics via JSON
 input and output files.
 
+Before starting exploration of any parameters of a given
+program on a given machine, you need to pre-set up a pipeline
+(resolve all deps for a given machine, find available choices 
+such as data sets, compilers, their flags, etc) and then
+save it into tmp-pipeline-input.json.
+
+To setup up pipeline for hog on Chromebook, you can do the following:
+ck pipeline program:realeyes-hog-opencl-tbb --prepare --speed --save_to_file=tmp-pipeline-input.json
+
+Normally, it will ask you similar questions as when you ran pipeline yesterday
+(you can choose defaults, i.e. just press Enter for questions),
+but instead of eventually compiling and running program, it will just
+record all info needed to compile and run program on a given machine into tmp-pipeline-input.json
+
+Now, you can do exploration. 
+For a test, just run the following:
+
+ck run pipeline:program @tmp-pipeline-input.json --save_to_file=$PWD/tmp-pipeline-output.json
+CK should compile and run program with defaults and save output as JSON to tmp-pipeline-output.json
+
+So, within your exploration application, you just load this pipeline and then
+change various parameters (I will tell below which ones), run pipeline (experiment workflow)
+and read results from tmp-output-max.json (see below which ones).
+
+In CK universal explorer, it’s easy to implement, since it’s extremely easy to deal
+with JSON as native python dictionaries (also easy in Java), but it may be a challenge 
+in other languages. 
+
+Let’s say, you read tmp-pipeline-input.json in input dictionary.
+
+Though, you can change anything in this input file, I am trying
+to unify the tuning process, so you expect to change/add your
+parameters in input[“choices”].
+
+For the experiments, we discussed, you can add there:
+* input[“choices”][“cpu_freq”] =  
+CPU freq as integer (can be loop, start: 300000, stop: 1900000, step:100000)
+* input[“choices”][“gpu_freq”] =
+GPU freq as integer (from list [100000000,177000000,266000000,350000000,420000000,480000000,543000000,600000000])
+* input[“choices”][“dataset_uoa”] =
+UID or alias of a data set (UOA) – you can find the list of all available CK data sets
+for HOG (detected by tags) in input[“choices”][“##dataset_uoa”][“choices”]
+
+Finally, if you want to do some tuning of GPU code 
+(I think CPU code is not affected) , you can change BLOCK_SIZE via 
+* input[“choices”][“compiler_vars”][“BLOCK_SIZE”] = 
+integer (can be loop, start:8, stop:128, step:8)
+
+By the way, HOG has 3 different algorithms implemented 
+(using different grids for image processing). 
+You can change them via:
+* input[“choices”][“compiler_vars”][“HOG1X1”]=”YES” or 
+* input[“choices”][“compiler_vars”][“HOG2X2”]=”YES” or 
+* input[“choices”][“compiler_vars”][“HOG4X4”]=”YES” or 
+ 
+Let’s say that after changing choices and running pipeline,
+you read tmp-pipeline-output.json into output dictionary.
+
+The first thing to check, is whether pipeline ran successfully or failed.
+Just check output[“last_iteration_output”][“fail”] – string (“yes”/”no”)
+If “yes”, pipeline failed, and the the note why will be in 
+output[“last_iteration_output”][“fail_reason”] (string)
+
+If pipeline succeed, you can check the following parameters needed
+for your R&D:
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_cpu#min”] -
+min CPU code execution time as float
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_cpu#max”] -
+max CPU code execution time as float
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_cpu#mean”] -
+mean CPU code execution time as float
+There are some other values from statistical analysis (expected values, etc), but
+it requires some packages such as scipy t be installed, so not sure if you really need it -
+you can just look at json and check yourself what you need.
+
+Then, you have:
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_gpu_only#mean”]
+mean GPU code execution time (without mem tranfser timer)
+
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_gpu_with_mem#mean”]
+mean GPU code execution time (without mem tranfser timer)
+
+Finally, you have a few derived characteristics:
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_cpu_time_div_by_gpu_with_mem_time#mean”]
+CPU code time / GPU code with memory transfer time
+and 
+* output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_gpu_with_mem_is_much_better_cpu#min”]
+- true if (CPU time / GPU with mem transfer time) > 1.07, i.e. it’s better to run HOG on GPU than CPU.
+
 
 
 == Autotuning HOG via CK ==
