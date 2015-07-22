@@ -122,7 +122,20 @@ about installation paths and extensions, and will then register ''env'' variable
 In case of success, it is possible to check this environment via:
  > ck show env --target_os=android19-arm
 
-
-
 == Cross-compilation and autotuning for Android ==
 
+Now, it is possible to compile and run shared benchmarks on Android devices 
+(should be connected via ADB) simply as
+ > ck compile program:cbench-automotive-susan --speed --target_os=android19-arm
+ > ck run program:cbench-automotive-susan --speed --target_os=android19-arm
+ > ck run pipeline:program data_uoa=cbench-automotive-susan --speed --target_os=android19-arm
+
+It is also possible to perform autotuning and all other scenarios described 
+in the previous sections on Android devices by simply adding "target_os":"android19-arm" 
+to the pipeline ''choices'' dictionary.
+
+Also, it is possible to detect Android parameters via:
+ > ck detect platform --target_os=android19-arm
+
+If multiple devices are detected, their UIDs will be listed. In such case you will need to add --target_device_id to get parameters of the specific Android device:
+ > ck detect platform --target_os=android19-arm --target_device_id=<shown ID>
