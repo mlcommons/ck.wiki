@@ -89,6 +89,47 @@ installation of this package:
 
 === Installing hardware and OS dependent scripts ===
 
+Some of the low-level hardware functionality such as setting CPU and GPU frequency,
+obtaining hardware counters or monitoring energy consumed by various parts
+of hardware may require OS tools and scripts. 
+
+We started collecting and unifying such scripts using entry ''script:platform.init''
+in ''ck-autotuning'' repository. You can check available sub-directories in
+this entry found via
+ > ck find script:platform.init
+
+Currently we provided support for the following platforms:
+* chromebook-ubuntu
+* generic-android
+* generic-linux
+* generic-odroid
+
+Before starting experiments, you need to copy (and possibly customize) scripts 
+from the directory with the most close platform to any directory in your PATH environment.
+Alternatively, you can create a new directory $HOME/bin, copy there all scripts
+and add it to your PATH directory:
+ > export PATH=$HOME/bin:$PATH
+
+Now, you can try several scripts (may require SUDO password):
+ > ck-print-cpu-freq
+ > ck-print-gpu-freq 
+
+Then, you can try to set you system to max frequency:
+ > ck-set-performance
+ > ck-print-cpu-freq
+ > ck-print-cpu-freq
+
+Next, you can try to set you system to powersaving mode:
+ > ck-set-powersave
+ > ck-print-cpu-freq
+ > ck-print-cpu-freq
+ 
+If something is not working, you may customize your local scripts
+or even share them for your platform.
+
+Note, that if you use Android-based target, you should copy
+those scripts to /data/local/tmp .
+
 === Compiling and running HOG ===
 
 
