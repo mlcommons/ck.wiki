@@ -154,5 +154,15 @@ Note that on Odroid board it is possible to add energy to characteristics
 simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
 
-== Autotuning HOG ==
+== Autotuning HOG via external scripts ==
 
+Some of our colleagues integrated CK program pipeline with their own autotuning
+framework. Next we will show how is it possible to explore various design and
+optimization choices of program pipeline and monitor characteristics via JSON
+input and output files.
+
+
+
+== Autotuning HOG via CK ==
+
+Note, that We automated all above steps via ''autotune'' function of a ''pipeline'' module.
