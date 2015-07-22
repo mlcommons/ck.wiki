@@ -50,6 +50,25 @@ applications for autotuning. You can also see packages for GCC and LLVM which ca
 downloaded and rebuilt from the development trunk:
  > ck list package:demo-compiler*
 
+It is possible to install simply via
+ > ck install package:demo-compiler-llvm-trunk-linux64
+
+During installation a ''process.sh'' will be executed from the 
+''package:demo-compiler-llvm-trunk-linux64'' CK entry. This script
+will download latest LLVM version via SVN from http://llvm.org/svn/llvm-project,
+install it and will register ''env''. 
+
+If installation succeeded, you will see LLVM ''env'' entry:
+ > ck show env
+
+Note, that each package or soft has associated tags making it possible
+useful to describe dependencies. For example, it is possible to see
+all installed versions of LLVM via:
+ > ck show env --tags=llvm
+
+It also also possible to check all installed compilers in CK via:
+ > ck show env --tags=compiler
+
 
 
 == Example of Android NDK installation ==
