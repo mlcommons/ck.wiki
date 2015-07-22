@@ -28,13 +28,32 @@ with GCC 4.9 and with some latest Intel compilers. You may check out our public 
  > ck wiki program:realeyes-hog-opencl
 
 === Installing software dependencies ===
-We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 3 third-party libraries: 
+We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
 * OpenCL
 * Intel TBB
 * OpenCV 
+* OpenME
 
+We provide CK packages for all above dependencies except OpenCL. 
+We expect that OpenCL is already installed for your target machine 
+and you only have to register its path in CK via ''soft'' module.
+For this purpose, find the most close CK software description for your
+OpenCL library via:
+ > ck list soft:lib.opencl.*
 
+You can register a generic Linux OpenCL library (libOpenCL.so) in CK via:
+ > ck setup soft:lib.opencl.linux
 
-OpenME ...
+If you use MALI GPUs you can install a related OpenCL version for Linux (for example
+for Chromebooks) via
+ > ck setup soft:lib.opencl.mali
+or for Android via
+ > ck setup soft:lib.opencl.mali --target_os=android19-arm
+
+You will be asked a few questions about the installation path for this library
+excluding /lib, i.e. /usr if it is installed in /usr/lib!
+
+Testing via program ...
+
 
 --energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
