@@ -66,21 +66,14 @@ useful to describe dependencies. For example, it is possible to see
 all installed versions of LLVM via:
  > ck show env --tags=llvm
 
-It also also possible to check all installed compilers in CK via:
+It also also possible to check all installed/registered compilers in CK via:
  > ck show env --tags=compiler
 
-
-
-== Example of Android NDK installation ==
-
+== Targeting different OS or device ==
 
 host_os
 target_os
 target_device_id=
 
-W
-Android
-Windows (CL)
+== Example of Android NDK installation ==
 
-
---energy (on Odroid, thus having a possibility to add it to multi-objective optimizations)
