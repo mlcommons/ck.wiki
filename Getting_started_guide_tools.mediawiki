@@ -1,7 +1,26 @@
 ''[[|Home]]''
 
+One of the main problems users face when sharing experimental setups (workflows) 
+is that they are often hardwired on specific versions of tools, libraries
+that may not be available on another machine. 
+
+Virtual Machines or Docker-like tools may technically solve this problem by 
+providing a snapshot of all user tools and libraries. However, it does not
+fully fit our CK concept, where we would like to share open components 
+with a unified API that can be reused, validated and extended on any OS 
+and in any environment. 
+
+This is particularly important for our research on software and hardware 
+performance/energy/resiliency analysis, optimization, adaptation and co-design, 
+when we would like to continuously validate and improve our techniques and tools 
+on newer software and hardware.
+
+
+
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
 
+, however 
+our concept is , however in our CK concept is to be able to 
 
 
 Adding multiple compilers, tools, libraries and their versions; cross-compiling and autotuning for Android
