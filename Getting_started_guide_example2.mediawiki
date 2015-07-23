@@ -165,6 +165,21 @@ As usual, we collect various info about successful or problematic compilation
 and execution at wiki via:
  > ck wiki program:realeyes-hog-opencl
 
+== Autotuning HOG via CK ==
+
+Next, we will demonstrate how to automatically explore
+various choices via ''autotune'' function of a ''pipeline'' module.
+
+We shared the following exploration/autotuning examples that can be found via ''ck list demo:*-hog*'':
+* ''explore-hog-cpu-gpu-freq'' - exploring HOG CPU/GPU characteristics (execution time, energy, compilation time, etc) vs varying CPU/GPU frequency 
+* ''explore-hog-datasets'' - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
+* ''explore-hog-lws'' - autotuning OpenCL local worksize 
+* ''explore-hog-compilers'' - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
+* ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency and BLOCK SIZE. This example is also used for adaptive scheduling via predictive modeling and active learning.
+
+
+
+
 == Autotuning HOG via external scripts ==
 
 Some of our colleagues integrated CK program pipeline with their own autotuning
@@ -240,17 +255,3 @@ extra characteristics. Again, for adaptive scheduling, we produce the following
 derived characteristics:
  * output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_cpu_time_div_by_gpu_with_mem_time#mean”] - CPU code time / GPU code with memory transfer time
 * output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#derived_gpu_with_mem_is_much_better_cpu#min”] - true if (CPU time / GPU with memory transfer time) > 1.07, i.e. it’s better to run HOG on GPU than CPU.
-
-== Autotuning HOG via CK ==
-
-Unification of pipeline input and output via JSON allowed us to automate all above steps 
-via ''autotune'' function of a ''pipeline'' module.
-
-We shared the following exploration/autotuning examples that can be found via ''ck list demo:*-hog*'':
-* ''explore-hog-cpu-gpu-freq'' - exploring HOG CPU/GPU characteristics (execution time, energy, compilation time, etc) vs varying CPU/GPU frequency 
-* ''explore-hog-datasets'' - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
-* ''explore-hog-lws'' - autotuning OpenCL local worksize 
-* ''explore-hog-compilers'' - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
-* ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency and BLOCK SIZE. This example is also used for adaptive scheduling via predictive modeling and active learning.
-
-
