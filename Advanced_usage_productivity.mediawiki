@@ -1,20 +1,27 @@
 ''[[|Home]]''
 
- installed as package
+In order to avoid wasting time on developing various functions to deal with JSON/text files,
+generate temp files, generate UID, find entries, CK exposes various common
+productivity functions via Python ''ck'' object. 
 
- python setup.py install
+Users can access this object directly from any CK module. Users can also
+access it from their own Python modules, if CK is installed
+as a standard Python package:
+ > sudo python setup.py install
+(sudo should be omitted when installing CK on Windows).
 
- import ck.kernel as ck
+In such case, it is possible to access low-level kernel functions
+listed below as following:
+ > import ck.kernel as ck
+ > r=ck.<function name>({<input dictionary>})
 
+It is possible to get information about function API including 
+input and output dictionaries via 
+ > ck get_api --func=<function name>
+For example, API of ''load_json_file'' function can be printed via
+ > ck get_api --func=load_json_file
 
-== Common functions for all entries ==
-
-load
-add
-find
-
-
-== Kernel functions ==
+== Low-level CK kernel functions ==
 
 * ''out''
 * ''inp''
@@ -59,5 +66,8 @@ find
 * ''get_current_date_time''
 * ''convert_iso_time''
 
+== Common functions for all entries ==
 
- > ck get_api --func=load_json_file
+load
+add
+find
