@@ -281,9 +281,19 @@ in ''flat_keys_list'' with any available (just look at the points in ''experimen
 that can be integrated with interactive papers as described in other sections
 of this guide.
 
-=== CPU/GPU frequency exploration ===
+=== Dataset exploration ===
+* ''explore-hog-datasets'' - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
 
+=== OpenCL local worksize exploration ===
 
+* ''explore-hog-lws'' - autotuning OpenCL local worksize 
+
+=== Exploration of various compilers ===
+
+* ''explore-hog-compilers'' - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
+
+== Exploring all choices and building predictive model for adaptive scheduling ==
+* ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency 
 
 
 
