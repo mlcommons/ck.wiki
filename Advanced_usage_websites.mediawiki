@@ -13,7 +13,7 @@ can be uploaded to standard web services.
 
 We use such approach to create two websites:
 * [http://fursin.net Grigori Fursin's personal website]. Note that [http://fursin.net/cv.html Grigori's CV] is created via CK and simply inter-connects all Grigori's code and data objects converted to CK.
-* [http://adapt-workshop.org ADAPT workshop website (will be updated in August)]
+* [http://adapt-workshop.org/index.html ADAPT workshop website] (will be fully updated in August)
 
 We shared ADAPT workshop website as standard CK repository via GITHUB.
 It is possible to obtain it simply as:
