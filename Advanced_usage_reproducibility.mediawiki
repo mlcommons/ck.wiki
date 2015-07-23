@@ -1,37 +1,29 @@
 ''[[|Home]]''
 
-TBD!!!
+When sharing code and data for our collaborative projects or during 
+[http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation for CGO/PPoPP], 
+we and our colleagues found it rather difficult to figure out
+which artifacts are shared, how they are connected in workflows
+whether it is possible to customize experiments and how to
+interpret the output.
 
-ASSORTED NOTES:
+CK is intended to address some of these issues. It is possible
+to organize various artifacts commonly used in computer engineering
+(programs, data sets, scripts, models, graphs) into common groups, 
+interconnect them in workflows, and share them as reusable
+components via zip/tar archives or GIT services.
 
-Since CK uses a unified API with dictionary as input and output, it is possible to replay any execution (experiment) as following:
- ck action [module_name] @input.json --out=json --out_file=output.json
+Please, check out our evolving [[Getting_started_guide_new_artifacts|"Getting Started Guide"] 
+describing how pack and share your artifacts and workflows via CK.
 
-Naturally, there are 2 possible problems: missing software/hardware dependencies and stochastic behavior. Our vision is that users will be gradually adding dependencies as meta-description to their modules/entries, and provide modules for better statistical analysis of empirical results. Users may also add and share missing features and better/simpler models to improve predictions. You may also look at our related vision papers for more details: ([http://arxiv.org/abs/1406.4020 2014a], [https://hal.inria.fr/hal-01054763 2014b], [https://hal.inria.fr/inria-00436029 2009]).
+We currently actively use CK in our collaborative projects. You can find
+examples of shared CK repositories here:
 
-We are gradually adding related functionality to CK (it was already partially available in the previous Collective Mind version and we gradually moving it to new CK format) and plan to release stable version in Spring 2015. 
+* EU CARP project (https://github.com/ctuning/reproduce-carp-project)
+** Obtain artifacts and scripts via CK: ''ck pull repo:reproduce-carp-project''
+* UK PAMELA project (https://github.com/ctuning/reproduce-pamela-project)
+** Obtain artifacts and scripts via CK: ''ck pull repo:reproduce-pamela-project''
 
-Note that it's an on-going initiative. Please, follow our news and announcements at:
-* [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
-* [http://cknowledge.org/reproducibility Our collection of links and events related to collaborative and reproducible R&D]
-* [https://groups.google.com/forum/#!forum/collective-mind mailing list]
-* Artifact evaluation for conferences and journals: [http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-ppopp2015 PPoPP'15]
-
-It is possible to add external repository shared via GIT to CK as following:
- ck add repo:[repo_name] --share --quiet
-This command will pull repository from https://github.com/ctuning/repo_name.git
-
-For example, it is possible to get CK web front-end from shared repository as following:
- ck add repo:ck-web --share --quiet
-
-A user can add repository from any other URL using the following command:
- ck add repo:[repo_name] --share --quiet --URL=[full URL to the GIT repository]
-
-In order to make some local repository shared, user can first prepare a dummy GIT repository (for example, on GITHUB) and then add it to the CK using above command, together with option ''--sync''. This option tells CK to add or remove all entries via GIT (experimental, was not properly tested). At any time, a user can push all changes back to repository using:
- ck push repo:[repo_name]
-
-A user can pull repository changes (when developing or experimenting in workgroups) using 
- ck pull repo:[repo_name]
-
-It is also possible to update all shared repositories simply as following:
- ck pull repo
+We are trying to continuously improve CK to simplify sharing of artifacts and reproducing
+of experiments. Hence, if you have a feedback or would like to help, please
+[[Contacts|get in touch]]!
