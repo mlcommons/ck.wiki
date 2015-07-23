@@ -51,11 +51,53 @@ main html template used for all pages, global keywords, share code and top menu 
  "share":" <!-- AddToAny BEGIN -->\n <div class=\"a2a_kit a2a_default_style\" style=\"margin:0 auto;font-size:12px;width:60px;\">\n  <a class=\"a2a_dd\" href=\"https://www.addtoany.com/share_save\">Share</a>\n </div>\n <script type=\"text/javascript\" src=\"//static.addtoany.com/menu/page.js\"></script>\n <!-- AddToAny END -->\n"
  }
 
+Images and other files can be found in the given entry in ''_resources'' directory.
 
+HTML template used by default for all pages can be found in this entry in ''_resources/_template.html''.
+Note, that it has various $#ck_...#$ variables that are substituted when CK visualizes pages:
+* ''$#ck_url_template_pull#$'' - will be substituted with the URL to pull files (for example, $#ck_url_template_pull#$_resources/ck-logo.png will be substituted with URL to show CK logo image)
+* ''$#ck_page_keywords#$''- will be substituted with keywords from ADAPT meta-information above
+* ''$#ck_var_share#$'' - will be substituted with the share code from ADAPT meta-information
+* ''$#ck_template_middle#$'' - will be substituted with the HTML of a given page (see below)
+* ''$#ck_menu#$'' - will be substituted with the menu HTML (per page)
+* ''$#ck_title#$'' - will be substituted with the title of a given page
+* ''$#ck_var_page_name#$'' - will be substituted with a page name (file)
+
+Each individual page is also kept inside ADAPT wfe entry and always has an associated .json file
+with extra parameters (title, menu, etc). For example, ADAPT CFP page is represented by two files:
+* ''cfp2016.html''
+* ''cfp2016.json''
+
+The last file simply describes an HTML template (to be able to change global one), page title and menu index:
+ {
+  "template_file":"_resources/_template.html",
+  "title":"ADAPT 2016 CFP",
+  "menu":["cfp"]
+ }
+
+It is possible to visualize this website interactively via CK web server via:
+ > ck start web
+ > firefox http://localhost:3344/?template=adapt-workshop&page=index
+where template specifies ADAPT wfe entry.
+
+We also provided a script in ''script:compile-website-adapt-workshop''
+to convert this website into static pages:
+ > ck find script:compile-website-adapt-workshop
+
+Go to this directory and run ''create_website.bat''. This script will
+simply execute ''ck process_all_pages wfe:adapt-workshop'' and will
+create a ''tmp-website'' directory with static pages that can be
+uploaded to your web server such as Apache2 or Microsoft IIS. 
+Do not forget to also copy ''_css'' and ''_resources'' directories 
+to your web server from the original ''wfe:adapt-workshop'' entries.
+
+That's all!
 
 ----
-You may create your own website using CK ADAPT entry as example, copying it to a new entry and customizing it:
+You may create your own website by using above information and CK ADAPT entry 
+as example, copying it to a new entry and customizing it for your needs:
  > ck cp wfe:adapt-workhop :my-website
+ > http://localhost:3344/?template=my-website&page=index
 
 We plan to improve this documentation and simplify process of embedded CK widgets 
 for interactive experiments, graphs and articles - please stay tuned or help adding 
