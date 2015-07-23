@@ -1,21 +1,40 @@
 ''[[|Home]]''
 
-In order to avoid wasting time on developing various functions to deal with JSON/text files,
-generate temp files, generate UID, find entries, CK exposes various common
-productivity functions via Python ''ck'' object. 
+In order for researchers to avoid wasting precious time developing 
+various auxiliary functions to deal with JSON/text files,
+generate temp files, generate UID, find entries, we expose various common
+productivity functions in CK kernel via Python ''ck'' object. 
 
-Users can access this object directly from any CK module. Users can also
-access it from their own Python modules, if CK is installed
-as a standard Python package:
+This object is always available in any CK module. However, if researchers
+would like to use it in their own Python modules, they should have
+CK installed as a standard Python package. If it's not yet done
+(for example, you obtained CK from GIT), it is possible to easily
+install CK as package by executing the following command from
+CK root directory:
  > sudo python setup.py install
 (sudo should be omitted when installing CK on Windows).
 
-In such case, it is possible to access low-level kernel functions
-listed below as following:
+In such case, it is possible to import CK kernel simply as following
  > import ck.kernel as ck
- > r=ck.<function name>({<input dictionary>})
 
-It is possible to get information about function API including 
+Then, any low-level function listed below can be accessed via
+ > <output>=ck.<function name>(<input>)
+
+Note, that in most of the cases, input and output as Python dictionaries
+(that can be serialized into JSON). Furthermore, in most of the case,
+the output has the following format (to be able to detect errors
+and gracefully quit from all sub-modules):
+
+ > r=ck.load_json_file({..})
+ > if r['return']>0: return r 
+    or
+ > if r['return']>0: ck.err(r)
+    or
+ > if r['return']>0: 
+      print r['error']
+      exit(r['return'])
+
+It is possible to print API for a given low-level function including 
 input and output dictionaries via 
  > ck get_api --func=<function name>
 For example, API of ''load_json_file'' function can be printed via
@@ -23,7 +42,7 @@ For example, API of ''load_json_file'' function can be printed via
 
 == Low-level CK kernel functions ==
 
-* ''out''
+* ''out'' - 
 * ''inp''
 * ''err''
 
