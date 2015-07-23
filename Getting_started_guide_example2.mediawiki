@@ -282,15 +282,133 @@ that can be integrated with interactive papers as described in other sections
 of this guide.
 
 === Dataset exploration ===
-* ''explore-hog-datasets'' - exploring HOG CPU/GPU behavior for different data sets (you can check shared data sets for HOG via ''ck list reproduce-carp-project:dataset:'')
+Example of exploration of HOG behavior versus multiple shared data sets is available
+in ''demo:explore-hog-datasets'' - it can be useful to find unexpected behavior and
+representative data sets for a given program to reduce tuning time and enable 
+adaptive applications (see [http://arxiv.org/abs/1407.4075 1], [http://arxiv.org/abs/1506.06256 2]).
 
-=== OpenCL local worksize exploration ===
+You can start exploration via ''explore_datasets.bat'' script that takes ''explore_datasets.json'' as customizable input:
 
-* ''explore-hog-lws'' - autotuning OpenCL local worksize 
+ {
+  "choices_order":[
+    ["##dataset_uoa"]
+  ],
+  "choices_selection": [
+    {"type":"loop", "default":"3fe364dc4d218734"}
+  ],
+  "pipeline_update":{
+     "cpu_freq":"max",
+     "gpu_freq":"max",
+     "compiler_vars": {
+       "HOG4X4":"",
+       "BLOCK_SIZE":64
+     }
+   },
+  "seed":12345,
+  "iterations":1000,
+  "repetitions":1,
+  "record":"yes",
+  "record_uoa":"explore-hog-4x4-datasets",
+  "features_keys_to_process":["##choices#*"],
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+Here, we set CPU and GPU to max frequency, select HOG4X4 algoritm, fix BLOCKING_SIZE
+to 64 and explore HOG behavior for all available data sets.
+
+Experimental results are aggregated in ''experiment:explore-hog-4x4-datasets'' and can
+be visualized via 2 shared scripts:
+* ''plot_heat_map.bat''
+* ''plot_with_variation.bat''
+
+=== OpenCL local worksize autotuning ===
+
+In this autotuning example, we will try to exhaustively find the 
+optimal OpenCL local worksize (LWS) parameters that minimize execution time
+(can also be energy or any other exposed characteristic supported by platform), 
+for a fixed algorithm and data set.
+
+First, we run and record HOG behavior for a default LWS using
+''autotune_program_pipeline_base_best.bat'' script. 
+
+Then, we can perform autotuning via ''autotune_program_pipeline_lws.bat'' which takes the following
+JSON input:
+
+ {
+  "choices_order":[
+    ["##compiler_vars#LWS_X"],
+    ["##compiler_vars#LWS_Y"],
+    ["##compiler_vars#LWS_Z"]
+  ],
+  "choices_selection": [
+    {"type":"loop", "choice":[2,4,8,16,24,32,48,64], "default":2},
+    {"type":"loop", "choice":[1,2,4,8], "default":1},
+    {"type":"loop", "choice":[2,4,8,16,32,48,64,96,128], "default":2}
+  ],
+ "pipeline_update":{
+  "cpu_freq":"max",
+  "gpu_freq":"max",
+  "compiler_vars": {
+    "HOG2X2":"",
+    "BLOCK_SIZE":64
+  }
+ },
+  "seed":12345,
+  "iterations":1000,
+  "repetitions":3,
+  "record":"yes",
+  "record_uoa":"autotune-demo-hog-lws-4x4-bs64-gcc-loop",
+  "features_keys_to_process":["##choices#*"],
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+It is then possible to visualize results using ''plot_with_variation.bat'' script
+or customize it via ''plot_with_variation.json''.
 
 === Exploration of various compilers ===
 
-* ''explore-hog-compilers'' - exploring HOG CPU/GPU behavior across all registered in CK compilers (LLVM, GCC, Intel, PGI, etc)
+Whenever user has a choice of several compilers or their versions registered in CK,
+it is possible to explore program behavior across all available compilers (useful
+to automatically detect compiler optimization heuristic regressions across all shared 
+benchmarks and data sets).
+
+We prepared a sample script in ''demo:explore-hog-compilers'' which can be executed
+via ''explore_compilers.bat'' with the following JSON input file ''explore_compilers.json'':
+
+ {
+  "choices_order":[
+    ["##compiler_env_uoa"]
+  ],
+  "choices_selection": [
+    {"type":"loop"}
+  ],
+  "pipeline_update":{
+     "cpu_freq":"max",
+     "gpu_freq":"max",
+     "compiler_vars": {
+       "HOG4X4":"",
+       "BLOCK_SIZE":64
+     }
+   },
+  "seed":12345,
+  "iterations":1000,
+  "repetitions":2,
+  "record":"yes",
+  "record_uoa":"explore-hog-compilers",
+  "features_keys_to_process":["##choices#*"],
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+Our autotuner will query CK to detect environments for compilers via:
+ > ck show env --tags=compiler,lang-cpp
+and then will iterate over all of them while compiling, running HOG
+and saving results in ''experiment:explore-hog-compilers''.
 
 == Exploring all choices and building predictive model for adaptive scheduling ==
 * ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency 
