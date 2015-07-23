@@ -136,3 +136,9 @@ from ''ctuning-programs'' repository via:
 
 Note, that if you did not pull ''ctuning-programs'' repository via ''ck pull repo:ctuning-programs'',
 above code will return an error that CK entry is not found.
+
+== Further information ==
+
+The idea behind CK is to reuse components for further developments.
+Hence, existing modules can provide you more practical examples about
+calling conventions and CK interfaces.
