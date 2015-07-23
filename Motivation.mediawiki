@@ -60,5 +60,6 @@ in the following recent publications:
 ''If you found CK useful, feel free to reference any of the above publications in your reports.''
 
 
+
 Note that we are gradually moving all artifacts from our [https://scholar.google.com/citations?user=IwcnpkwAAAAJ&hl=en past publications] to CK and share them as 
 reusable components.
