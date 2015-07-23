@@ -12,8 +12,8 @@ Here, we will demonstrate another CK usage - we convert interactive
 can be uploaded to standard web services. 
 
 We use such approach to create two websites:
-* [[http://fursin.net Grigori Fursin's personal website]]
-* [[http://adapt-workshop.org ADAPT workshop website (will be updated in August)]]
+* [http://fursin.net Grigori Fursin's personal website]
+* [http://adapt-workshop.org ADAPT workshop website (will be updated in August)]
 
 We shared ADAPT workshop website as standard CK repository via GITHUB.
 It is possible to obtain it simply as:
