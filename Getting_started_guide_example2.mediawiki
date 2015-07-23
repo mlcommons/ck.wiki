@@ -537,13 +537,17 @@ when exploring HOG on Samsung Chromebook 2:
 We plan to use these files to eventually reproduce [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC our past prototype] of predictive scheduling via active learning by continuously updating and integrating decision tree 
 with the HOG code - we are just limited with time and resources so any help is appreciated. 
 
+Finally, it is possible to validate prediction using ''model-sklearn-dtc-validate.bat'' script:
+ > ck validate model: @model-input.json  @model-sklearn-dtc.json > model-sklearn-dtc-validate.txt
 
-
-
-
-
-
-
+The output will show Model RMSE, prediction rate, and all mispredictions - 
+this information can be used to improve model, find missing features,
+increase depth, etc. Interestingly, we may use CK autotuner to optimize
+the model itself, i.e. its size and speed versus RMSE (future work). 
+We envision that such compact and shared models will be actively used
+to pack large experimental data and keep only unexpected behavior 
+(see our papers [https://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2] 
+for further details) thus solving our own "big data" problem.
 
 == Autotuning HOG via external scripts ==
 
