@@ -411,6 +411,10 @@ and then will iterate over all of them while compiling, running HOG
 and saving results in ''experiment:explore-hog-compilers''.
 
 == Exploring all choices and building predictive model for adaptive scheduling ==
+
+In this shared example, we attempt to reproduce [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC our work] on predictive scheduling
+for heterogeneous architectures via CK. 
+
 * ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency 
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
