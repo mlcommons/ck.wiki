@@ -13,7 +13,7 @@ to organize various artifacts commonly used in computer engineering
 interconnect them in workflows, and share them as reusable
 components via zip/tar archives or GIT services.
 
-Please, check out our evolving [[Getting_started_guide_new_artifacts|"Getting Started Guide"] 
+Please, check out our evolving [[Getting_started_guide_new_artifacts|"Getting Started Guide"]]
 describing how pack and share your artifacts and workflows via CK.
 
 We currently actively use CK in our collaborative projects. You can find
