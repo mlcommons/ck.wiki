@@ -103,10 +103,36 @@ lists or dictionaries, append them)
 * ''get_current_date_time'' - get current date and time in ISO format
 * ''convert_iso_time'' - convert ISO time to user-friendly format
 
-== Common functions for all entries ==
+== Common functions for all modules ==
 
+CK has a number of common functions across all modules, i.e. loading entry for a given module,
+adding new one, finding an entry, deleting, renaming, etc.
 
+It is possible to see common functions via
+ > ck help
 
-load
-add
-find
+It is possible to see an API of a given common function via
+ > ck <common function> --help
+
+It is possible to access common function from Python for a give module via:
+ > r=ck.access({'action':<function>,
+                ('repo_uoa':<repo UOA>',)
+                'module_uoa':<module UOA>,
+                ('data_uoa':<data UOA>)})
+ > if r['return']>0: return r
+ or via CID
+ > r=ck.access({'action':<function>,
+                'cid':(<repo UOA>:)<module UOA>:(<data UOA>)})
+ > if r['return']>0: return r
+
+For example, you can load meta configuration of a program ''cbench-automotive-susan''
+from ''ctuning-programs'' repository via:
+ > r=ck.access({'action':'load',
+                'module_uoa':'program',
+                'data_uoa':'cbench-automotive-susan'})
+ > if r['return']>0: return r
+ > path=r['path'] # path to entry
+ > meta=r['dict'] # meta information of an entry
+
+Note, that if you did not pull ''ctuning-programs'' repository via ''ck pull repo:ctuning-programs'',
+above code will return an error that CK entry is not found.
