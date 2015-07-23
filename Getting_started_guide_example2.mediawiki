@@ -415,7 +415,116 @@ and saving results in ''experiment:explore-hog-compilers''.
 In this shared example, we attempt to reproduce [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC our work] on predictive scheduling
 for heterogeneous architectures via CK. 
 
-* ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency 
+You may start continuous exploration via ''explore.bat'' that takes ''explore.json'' as input:
+
+ {
+  "choices_order":[
+    ["##dataset_uoa"],
+    ["##compiler_vars#BLOCK_SIZE"],
+    ["##cpu_freq"],
+    ["##gpu_freq"]
+  ],
+  "choices_selection": [
+    {"type":"random-with-next", "default":"image-jpeg-carp-eso1113a"},
+    {"type":"random-with-next", "choice":[1,4,8,16,32,48,64,80,96,112,128], "default":64},
+    {"type":"random-with-next", "start":300000, "stop":1900000, "step":100000, "default":1900000},
+    {"type":"random-with-next", "choice":[100000000,177000000,266000000,350000000,420000000,480000000,543000000,600000000], "default":600000000}
+  ],
+  "pipeline_update":{
+   "compiler_vars": {
+     "HOG4X4":""
+   },
+   "no_state_check":"yes"
+  },
+  "seed":12345,
+  "iterations":1000,
+  "repetitions":3,
+  "record":"yes",
+  "record_uoa":"explore-hog-4x4-all-random",
+  "features_keys_to_process":["##choices#*"],
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+During each exploration step, all choices will be randomly selected, code recompiled, executed, and 
+results aggregated in ''experiment:explore-hog-4x4-all-random''.
+
+At any time, it is possible to build a decision tree via CK that will correlate features
+(choices, run-time information such as data set features including height and width
+exposed via OpenME interface, etc.) with our derived characteristics ''##characteristics#run#derived_gpu_only_is_much_better_cpu#min''.
+
+We prefer decision trees to other models (such as deep neural networks), 
+because our point is not only to show that it is possible to predict
+something, but to understand the results and thus help software/hardware
+developers improve their technology. 
+
+In the future, we plan to automatically integrate such compact decision 
+trees with any given library such as HOG to enable adaptive library
+that is continuously updated whenever more knowledge from other
+users is collected (as described in [http://arxiv.org/abs/1506.06256 this paper]).
+
+We prepared several scripts to build such decision trees from 
+[http://scikit-learn.org ''scikit-learn''] with different maximum depth 
+(to be able to adapt precision versus complexity and cost of the decision tree):
+* ''model-sklearn-dtc-build.bat'' - depth 2
+* ''model-sklearn-dtc-build-ds3.bat'' - depth 3
+* ''model-sklearn-dtc-build-ds4.bat'' - depth 4
+
+These scripts call ''model'' script from ''ck-analytics'' repository via:
+ > ck build model: @model-input.json @model-sklearn-dtc.json
+
+where ''model-sklearn-dtc.json'' selects and parameterize decision tree as following:
+ {
+  "model_module_uoa":"model.sklearn",
+  "model_name":"dtc",
+  "model_file":"model-sklearn-dtc",
+  "model_params":{"max_depth":2}
+ }
+
+and ''model-input.json'' selects inputs (fetures) and output (characteristics)
+from ''experiment:explore-hog-4x4-all-random'' to be correlated as following:
+
+ {
+  "data_uoa":"explore-hog-4x4-all-random",
+  "features_flat_keys_ext":"#min",
+  "features_flat_keys_list":[
+    "##choices#compiler_vars#BLOCK_SIZE",
+    "##choices#cpu_freq",
+    "##choices#gpu_freq",
+    "##characteristics#run#run_time_state#lws_x", 
+    "##characteristics#run#run_time_state#lws_y", 
+    "##characteristics#run#run_time_state#lws_z", 
+    "##features#dataset#height",
+    "##features#dataset#width",
+    "##features#dataset#total_size"
+   ],
+   "features_flat_keys_desc": {
+    "##choices#compiler_vars#BLOCK_SIZE":{"name":"block size"},
+    "##choices#cpu_freq":{"name":"CPU frequency"},
+    "##choices#gpu_freq":{"name":"GPU frequency"},
+    "##characteristics#run#run_time_state#lws_x":{"name":"LWS X"}, 
+    "##characteristics#run#run_time_state#lws_y":{"name":"LWS Y"}, 
+    "##characteristics#run#run_time_state#lws_z":{"name":"LWS Z"}, 
+    "##features#dataset#height":{"name":"image height"},
+    "##features#dataset#width":{"name":"image width"},
+    "##features#dataset#total_size":{"name":"image size"}
+  },
+  "characteristics_flat_keys_list":[
+    "##characteristics#run#derived_gpu_only_is_much_better_cpu#min"
+  ],
+  "remove_points_with_none":"yes"
+ }
+
+Here, inputs (features) are defined as flat keys via ''features_flat_keys_list'',
+outputs (characteristics) are defined as flat keys via ''characteristics_flat_keys_list''.
+Note, that we can also provide user-friendly description of features
+via ''features_flat_keys_desc'' to be able to easily interpret created decision tree.
+
+After executing such script, a number of auxiliary files ''model-sklearn-dtc-*'' will be created:
+*
+
+
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
 
