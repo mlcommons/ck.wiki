@@ -2,16 +2,19 @@
 
 Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications and citations rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
 
-This means that researchers willing to spend much more time on carefully validating their results 
-has a disadvantage and may easily loose competition.
+This means that researchers willing to carefully validate their results and prepare their
+artifacts for sharing (code, data, models, results, interactive papers) will have to spend
+considerable extra time and has a disadvantage over those who just want to quickly publish
+as many incremental papers as possible.
 
-We hope that CK with shared components and statistical analysis techniques will help researchers 
-quickly but rigorously validate their research ideas across many platforms and possibly 
-with the help of the community, while being able to publish truly novel techniques 
-and immediately share results (see our vision [https://hal.inria.fr/hal-01006563 paper]).
+We hope that CK with shared components will help speed up prototyping of ideas while 
+taking advantage of CK modules for statistical analysis, predictive analytics and 
+experiment validation across many platforms with the help of the community, while 
+promoting publishing of truly novel techniques with shared artifacts 
+(see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
-However, if you still want to publish as many papers as possible, but do not know
-which topic to select, our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator] can help you.
+However, if you still need to publish numerous papers, we can help you select
+many possible and exciting topics via our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
  > ck pull repo:ck-dissemination
