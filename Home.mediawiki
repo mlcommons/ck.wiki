@@ -25,7 +25,7 @@
 ** [[Advanced_usage_repos|List of shared CK repositories]]
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
-*** [[xAdvanced_usage_software|Supporting multiple version of tools and libs in CK]]
+*** [[Advanced_usage_software|Supporting multiple version of tools and libs in CK]]
 *** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
 *** [[xAdvanced_usage_analytics|Using predictive analytics in CK]]
 *** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments]]
