@@ -26,4 +26,4 @@ examples of shared CK repositories here:
 
 We are trying to continuously improve CK to simplify sharing of artifacts and reproducing
 of experiments. Hence, if you have a feedback or would like to help, please
-[[Contacts|get in touch]]!
+[[Contacts|get in touch]] !
