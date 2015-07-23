@@ -413,6 +413,8 @@ and saving results in ''experiment:explore-hog-compilers''.
 == Exploring all choices and building predictive model for adaptive scheduling ==
 * ''explore-hog-image-bs-freq'' - exploring CPU/GPU behavior vs randomly varying data set, CPU/GPU frequency 
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
+
 
 
 
