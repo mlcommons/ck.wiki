@@ -9,9 +9,15 @@ project as well as rebuilding environment to reproduce experimental workflow.
 
 Here we will demonstrate how to reproduce performance/energy autotuning, modeling 
 and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
-library HOG used this project via CK. 
+HOG application used this project via CK. 
 
-This library takes a jpeg image as an input and then process it 
+Note, that rather than adding large and monolithic application, we add a striped version 
+of HOG as a small library function manually moved out of a real application to minimize 
+dependencies, simplify its compilation, sharing and tuning across available
+platforms, and gradually convert it into self-tuning adaptive library
+(see our [http://arxiv.org/abs/1506.06256 long-term vision paper]). 
+
+This library takes just one jpeg image as an input and then process it 
 first on CPU and then on GPU with OpenCL. Execution times for CPU, 
 GPU without memory transfer and GPU with memory transfer are reported
 at the end.
@@ -220,8 +226,59 @@ of frequencies. It is possible to customize this exploration via JSON file ''aut
 
 Here we tell our universal explorer to tune 2 dimensions in ''choices'', and we define ''random'' exploration with given ranges for each of these dimensions in ''choices_selection''.
 
-Experiments will be accumulated in the ''experiment:demo-hog-cpu-gpu-freq-random'' entry 
+Note, that we also provided a IPython Notebook script to run
+the same experiments in interactive mode:
+ > ipython notebook start_pipeline_hog.ipynb
+
+Experimental results are continuously accumulated 
+in the ''experiment:demo-hog-cpu-gpu-freq-random'' entry 
 in a local CK repository. 
+
+We also prepared 5 scripts to visualize results:
+* plot_3d_scatter.bat
+* plot_3d_trisurf.bat
+* plot_heat_map.bat
+* reproduce_density_graph_all.bat
+* reproduce_hist_graph_all.bat
+
+Each script invokes ''ck plot graph: @input.json
+
+Here is a sample input to plot heat map (similar to graphs from this [https://hal.inria.fr/hal-01054763 paper]):
+
+{
+  "experiment_module_uoa":"experiment",
+  "data_uoa_list":["demo-hog-cpu-gpu-freq-random"],
+  "flat_keys_list":[
+    "##choices#cpu_freq#min",
+    "##choices#gpu_freq#min",
+    "##characteristics#run#derived_cpu_time_div_by_gpu_with_mem_time#min"
+  ],
+  "plot_type":"mpl_2d_heatmap",
+  "display_x_error_bar":"no",
+  "display_y_error_bar":"no",
+  "title":"Powered by Collective Knowledge",
+  "axis_x_desc":"CPU frequency",
+  "axis_y_desc":"GPU frequency",
+  "axis_z_desc":"CPU / GPU with mem",
+  "plot_grid":"no",
+  "mpl_image_size_x":"12",
+  "mpl_image_size_y":"6",
+  "mpl_image_dpi":"100",
+  "point_style":{"0":{"elinewidth":"0", "marker":"s", "size":400, "colorbar_orietation":"horizontal", "colorbar_label":"test"}}
+ }
+
+Note, that you can substitute flat dimensions from the experimental results 
+in ''flat_keys_list'' with any available (just look at the points in ''experiment:demo-hog-cpu-gpu-freq-random''). 
+
+In the future, we would like to provide a web service to for universal selection
+of dimensions/characteristics for drawing.
+
+
+
+
+
+
+
 
 
 
