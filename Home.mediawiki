@@ -30,7 +30,7 @@
 *** [[xAdvanced_usage_analytics|Using predictive analytics in CK]]
 *** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments]]
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
-*** [[xAdvanced_usage_interactive|Creating interactive graphs and reports]]
+*** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
 ** [[Advanced_usage_auto_paper| Automatically generating research papers via CK]]
 ** [[Advanced_usage_websites| Creating websites powered by CK]]
 * [[Development|Development]]
