@@ -8,10 +8,12 @@ If you have any questions, comments, feedback or problems, do not hesitate
 to get in touch - our bandwidth is very limited but we still try to answer to
 everyone!
 
+* Questions about using CK for sharing code/data/results for Artifact Evaluation:[http://groups.google.com/group/collective-mind mailing list], [irc://irc.freenode.com:6667/ctuning cTuning IRC channel (ping us before)], [mailto:Grigori.Fursin@cTuning.org Grigori Fursin]
+
 * General discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-mind Google group]
 
 * Research and development discussions related to collaborative analysis, optimization and co-design of faster, smaller, more power efficient and reliable software and hardware (using CK): [http://groups.google.com/group/ctuning-discussions Google group]
 
-* Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (non-profit cTuning foundation)]
+* Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (CK author)]
 
 * We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate there how to use CK (for example for program/hardware autotuning and performance/energy modeling) or answer questions. 
