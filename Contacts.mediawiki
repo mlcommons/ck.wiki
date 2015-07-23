@@ -1,6 +1,15 @@
 ''[[|Home]]''
 
+Our [http://arxiv.org/abs/1506.06256 long-term dream] is to enable collaborative, rigorous 
+and reproducible research and experimentation in computer engineering similar to open-source
+software movement. 
+
+If you have any questions, comments, feedback or problems, do not hesitate
+to get in touch - our bandwidth is very limited but we still try to answer to
+everyone!
+
 * General discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-mind Google group]
+
 * Research and development discussions related to collaborative analysis, optimization and co-design of faster, smaller, more power efficient and reliable software and hardware (using CK): [http://groups.google.com/group/ctuning-discussions Google group]
 
 * Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (non-profit cTuning foundation)]
