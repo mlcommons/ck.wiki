@@ -552,6 +552,42 @@ to pack large experimental data and keep only unexpected behavior
 (see our papers [https://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2] 
 for further details) thus solving our own "big data" problem.
 
+== Exposing run-time parameters via xOpenME interface ==
+
+As you may note in the above example, we need to expose various run-time features
+(for example of data sets) to correlate with choices and characteristics.
+
+We developed a simple xOpenME library that can record such parameters
+to JSON file. Here is an example of xOpenME instrumentation in ''test_hog.cpp'':
+
+ #ifdef XOPENME
+ #include <xopenme.h>
+ #endif
+
+ int main(...) {
+  #ifdef XOPENME
+        xopenme_init(1,16); # defines how many clocks (1) and parameters (16) to allocate
+        xopenme_clock_start(0);
+  #endif
+  ...
+  time_hog(...);
+  #ifdef XOPENME
+        xopenme_clock_end(0);
+        xopenme_dump_state(); # dumping state to ''tmp-ck-timer.json'' that will be processed by CK pipeline
+        xopenme_finish();
+  #endif
+ ...
+
+ void time_hog(...) {
+ ...
+ #ifdef XOPENME
+	 xopenme_add_var_i(0, (char*) "  \"input_size_x\":%u", cpu_gray.rows);
+	 xopenme_add_var_i(1, (char*) "  \"input_size_y\":%u", cpu_gray.cols);
+ #endif
+
+Whenever HOG is executed, the run-time state is dumped to ''tmp-ck-timer.json''
+and later embedded into ''characteristics'' in program pipeline output.
+
 == Autotuning HOG via external scripts ==
 
 Some of our colleagues integrated CK program pipeline with their own autotuning
