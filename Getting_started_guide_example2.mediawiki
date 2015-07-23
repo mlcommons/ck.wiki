@@ -188,6 +188,9 @@ For simplicity, we prepared some scripts to help you perform repetitive tasks:
 Just execute ''_clean_program_pipeline.bat'' and then ''_setup_program_pipeline.bat''
 This will create a program pipeline JSON input file ''_setup_program_pipeline_tmp.json''
 
+Also, do not forget, that if you start CK web front-end via ''ck start web'', you can
+view experimental results via ''http://localhost:3344/?wcid=experiment:''
+
 === CPU/GPU frequency exploration ===
 
 In this scenario, we would like to analyze HOG behavior for different CPU and GPU
