@@ -74,6 +74,11 @@ It also also possible to check all installed/registered compilers in CK via:
 
 Note, that users can reuse this environment in their own scripts simply via:
  > ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+ or on Windows (setting environment of any C compiler):
+ > call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat
+ > if %errorlevel% neq 0 exit /b %errorlevel%
+
+
 
 There are various related demos available in ''ck-env'' repository related to setting environments
 of different tools and detecting their versions in 
