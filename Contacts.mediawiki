@@ -1,10 +1,10 @@
 ''[[|Home]]''
 
-Our [http://arxiv.org/abs/1506.06256 long-term dream] is to enable collaborative, rigorous 
-and reproducible research and experimentation in computer engineering similar to physics
-and open-source software movement. 
+Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
+is to enable truly collaborative, rigorous and reproducible research and experimentation 
+in computer engineering similar to physics and open-source software movement. 
 
-If you have any questions, comments, feedback or problems, do not hesitate
+Hence, if you have any questions, comments, feedback or problems, do not hesitate
 to get in touch - our bandwidth is very limited but we still try to answer to
 everyone!
 
