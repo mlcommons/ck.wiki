@@ -566,23 +566,23 @@ to JSON file. Here is an example of xOpenME instrumentation in ''test_hog.cpp'':
 
  int main(...) {
   #ifdef XOPENME
-        xopenme_init(1,16); # defines how many clocks (1) and parameters (16) to allocate
-        xopenme_clock_start(0);
+     xopenme_init(1,16); # defines how many clocks (1) and parameters (16) to allocate
+     xopenme_clock_start(0);
   #endif
   ...
   time_hog(...);
   #ifdef XOPENME
-        xopenme_clock_end(0);
-        xopenme_dump_state(); # dumping state to ''tmp-ck-timer.json'' that will be processed by CK pipeline
-        xopenme_finish();
+     xopenme_clock_end(0);
+     xopenme_dump_state(); # dumping state to ''tmp-ck-timer.json'' that will be processed by CK pipeline
+     xopenme_finish();
   #endif
  ...
 
  void time_hog(...) {
  ...
  #ifdef XOPENME
-  xpenme_add_var_i(0, (char*) "  \"input_size_x\":%u", cpu_gray.rows);
-  xopenme_add_var_i(1, (char*) "  \"input_size_y\":%u", cpu_gray.cols);
+   xpenme_add_var_i(0, (char*) "  \"input_size_x\":%u", cpu_gray.rows);
+   xopenme_add_var_i(1, (char*) "  \"input_size_y\":%u", cpu_gray.cols);
  #endif
 
 Whenever HOG is executed, the run-time state is dumped to ''tmp-ck-timer.json''
