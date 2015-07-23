@@ -50,3 +50,14 @@ main html template used for all pages, global keywords, share code and top menu 
  "global_keywords":"adapt workshop, self-tuning, adaptation, performance, energy, size, cost, reproducible experimentation, big data, predictive analytics",
  "share":" <!-- AddToAny BEGIN -->\n <div class=\"a2a_kit a2a_default_style\" style=\"margin:0 auto;font-size:12px;width:60px;\">\n  <a class=\"a2a_dd\" href=\"https://www.addtoany.com/share_save\">Share</a>\n </div>\n <script type=\"text/javascript\" src=\"//static.addtoany.com/menu/page.js\"></script>\n <!-- AddToAny END -->\n"
  }
+
+
+
+----
+You may create your own website using CK ADAPT entry as example, copying it to a new entry and customizing it:
+ > ck cp wfe:adapt-workhop :my-website
+
+We plan to improve this documentation and simplify process of embedded CK widgets 
+for interactive experiments, graphs and articles - please stay tuned or help adding 
+related functionality
+!
