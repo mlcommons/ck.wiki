@@ -9,11 +9,8 @@ automatically setting up environment for different versions,
 checking dependencies, providing a unified interface to call them, 
 and exchange information. 
 
-We provided this functionality as a separate CK repository,
-available at http://github.com/ctuning/ck-env/wiki
+We provided this functionality in ''ck-env'' repository 
+that can be obtained simply as:
+ > ck pull repo:ck-env
 
-It can be easily installed in CK using:
-* ck add repo:ck-env --shared --quiet
-
-It can also be updated at any time using:
-* ck pull repo:ek-env
+Further details and usage examples are available in [[Getting_started_guide_tools|Getting Started Guide]].
