@@ -1,4 +1,63 @@
 ''[[|Home]]''
 
+ installed as package
+
+ python setup.py install
+
+ import ck.kernel as ck
+
+
+== Common functions for all entries ==
+
+load
+add
+find
+
+
+== Kernel functions ==
+
+* ''out''
+* ''inp''
+* ''err''
+
+* ''gen_tmp_file''
+* ''gen_uid''
+* ''is_uid''
+* ''parse_cid''
+
+* ''load_json_file''
+* ''save_json_to_file''
+* ''dumps_json''
+* ''convert_json_str_to_dict''
+
+* ''load_text_file''
+* ''save_text_file''
+
+* ''flatten_dict''
+* ''restore_flattened_dict''
+* ''get_by_flat_key''
+* ''set_by_flat_key''
+
+* ''substitute_str_in_file''
+
+* ''merge_dicts''
+
+* ''get_os_ck''
+
+* ''select''
+* ''select_uoa''
+
+* ''convert_file_to_upload_string''
+* ''convert_upload_string_to_file''
+
+* ''find_repo_by_path''
+* ''find_path_to_repo''
+* ''find_path_to_data''
+
+* ''list_all_files''
+
+* ''get_current_date_time''
+* ''convert_iso_time''
+
 
  > ck get_api --func=load_json_file
