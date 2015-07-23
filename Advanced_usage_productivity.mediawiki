@@ -42,50 +42,70 @@ For example, API of ''load_json_file'' function can be printed via
 
 == Low-level CK kernel functions ==
 
-* ''out'' - 
-* ''inp''
-* ''err''
+In order to make CK modules compatible with Python 2.x and 3.x
+(some differences in processing unicode strings, IO and calling
+conventions), we print or input strings via ''ck.out()'' and 
+''ck.inp()'' functions.
 
-* ''gen_tmp_file''
-* ''gen_uid''
-* ''is_uid''
-* ''parse_cid''
+* ''out'' - print string to std
+* ''inp'' - input string from std
+* ''err'' - print error and quit
 
-* ''load_json_file''
-* ''save_json_to_file''
-* ''dumps_json''
-* ''convert_json_str_to_dict''
 
-* ''load_text_file''
-* ''save_text_file''
+* ''gen_tmp_file'' - generate temp files with suffixes and prefixes
+* ''gen_uid'' - generate CK UID
+* ''is_uid'' - check if string is CK UID
+* ''parse_cid'' - convert CID in string into (repo_uoa, module_uoa, data_uoa)
 
-* ''flatten_dict''
-* ''restore_flattened_dict''
-* ''get_by_flat_key''
-* ''set_by_flat_key''
 
-* ''substitute_str_in_file''
+* ''load_json_file'' - load JSON file to Python dictionary
+* ''save_json_to_file'' - save Python dictionary to JSON file
+* ''dumps_json'' - dumps Python dictionary as JSON string
+* ''convert_json_str_to_dict'' - convert JSON in string to Python dictionary
 
-* ''merge_dicts''
 
-* ''get_os_ck''
+* ''load_text_file'' - load text file (can be native, unicoded or binary)
+* ''save_text_file'' - save string to file
 
-* ''select''
-* ''select_uoa''
 
-* ''convert_file_to_upload_string''
-* ''convert_upload_string_to_file''
+* ''flatten_dict'' - convert dictionary to flat list (vector). See our autotuning/machine learning scenarios 
+* ''restore_flattened_dict'' - restore dictionary from flat list
+* ''get_by_flat_key'' - get value from a dictionary using flat key
+* ''set_by_flat_key'' - set value in dictionary using flat key
 
-* ''find_repo_by_path''
-* ''find_path_to_repo''
-* ''find_path_to_data''
 
-* ''list_all_files''
+* ''merge_dicts'' - recursively merge 2 dictionaries (instead of substituting 
+lists or dictionaries, append them)
 
-* ''get_current_date_time''
-* ''convert_iso_time''
+
+* ''substitute_str_in_file'' - substitute string in file (useful when processing source code templates)
+
+
+* ''get_os_ck'' - get information about host OS
+
+
+* ''select'' - print selector for a list and select one interactively 
+* ''select_uoa'' - print selector for CK entries and select one interactively
+
+
+* ''convert_file_to_upload_string'' - convert file to upload string (mime64). Useful for web services.
+* ''convert_upload_string_to_file'' - convert upload string to binary format (file). Useful for web services.
+
+
+* ''find_repo_by_path'' - detect repository UOA in a given path
+* ''find_path_to_repo'' - find path to a given repository by UOA
+* ''find_path_to_data'' - find path to CK entry (using repo_uoa, module_uoa, data_uoa)
+
+
+* ''list_all_files'' - list all files in a given directory (including sub-directories)
+
+
+* ''get_current_date_time'' - get current date and time in ISO format
+* ''convert_iso_time'' - convert ISO time to user-friendly format
 
 == Common functions for all entries ==
+
+
 
 load
 add
