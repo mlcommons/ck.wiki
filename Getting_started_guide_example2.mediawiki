@@ -521,12 +521,21 @@ outputs (characteristics) are defined as flat keys via ''characteristics_flat_ke
 Note, that we can also provide user-friendly description of features
 via ''features_flat_keys_desc'' to be able to easily interpret created decision tree.
 
-After executing such script, a number of auxiliary files ''model-sklearn-dtc-*'' will be created:
-*
+After executing such script, a number of auxiliary files ''model-sklearn-dtc*'' will be created:
+* ''model-sklearn-dtc.model.obj'' - Python object with the decision tree (can be shared and validated by other users)
+* ''model-sklearn-dtc.model.obj'' - decision tree in PDF
+* ''model-sklearn-dtc.model.dot'' - decision tree in dot format
+* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in JSON format
+* ''model-sklearn-dtc.model.ft.txt'' - description of all features
+* ''model-sklearn-dtc.model.inp.char.json'' - list of all characteristics in numerical format
+* ''model-sklearn-dtc.model.inp.ft.json'' - list of all features in numerical format
 
-
-
+Here is example of such decision tree with depth 4 after 100 iterations 
+when exploring HOG on Samsung Chromebook 2:
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
+
+We plan to use these files to eventually reproduce [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC our past prototype] of predictive scheduling via active learning by continuously updating and integrating decision tree 
+with the HOG code - we are just limited with time and resources so any help is appreciated. 
 
 
 
