@@ -196,14 +196,23 @@ we added 2 additional parameters when preparing program pipeline:
 
  {
   "compile_only_once":"yes"
-  "no_state_check":"yes"
+  "no_state_check":"yes",
+  "compiler_vars":{"HOG4X4":""}
  }
 
 Note, that we added detection of frequency changes in program pipeline during autotuning
 to be able to correctly attribute speed ups. However, in this exploration scenario, we
 use "no_state_check":"yes" to skip such check.
 
-We also prepared a script ''autotune_program_pipeline_freq.bat'' to perform random exploration
+We also added ''compiler_vars'' keys to the pipeline to specify which HOG algorithm to use
+during exploration. Currently this HOG implementation has 3 different image processing algorithms 
+that use different grids for image processing). 
+It is possible to select the following in above example:
+* {"HOG4X4":""} or
+* {"HOG2X2":""} or
+* {"HOG1X1":""}
+
+We added a script ''autotune_program_pipeline_freq.bat'' to perform random exploration
 of frequencies. It is possible to customize this exploration via JSON file ''autotune_program_pipeline_freq.json'':
 
  {
@@ -268,10 +277,11 @@ Here is a sample input to plot heat map (similar to graphs from this [https://ha
  }
 
 Note, that you can substitute flat dimensions from the experimental results 
-in ''flat_keys_list'' with any available (just look at the points in ''experiment:demo-hog-cpu-gpu-freq-random''). 
+in ''flat_keys_list'' with any available (just look at the points in ''experiment:demo-hog-cpu-gpu-freq-random''). It is also possible to do it via interactive graphs
+that can be integrated with interactive papers as described in other sections
+of this guide.
 
-In the future, we would like to provide a web service to for universal selection
-of dimensions/characteristics for drawing.
+=== CPU/GPU frequency exploration ===
 
 
 
