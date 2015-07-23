@@ -46,7 +46,7 @@ Finally, CK implementation as a simple and open knowledge management SDK makes i
 
 You may find out more about motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks (Collective Mind, cTuning)
-in the following publications:
+in the following recent publications:
 
 * "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science",<br>18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015, <br>''PDF/BIBTEX: [http://arxiv.org/abs/1506.06256]''
 
@@ -56,6 +56,6 @@ in the following publications:
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems",<br>Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''
 
-
 ''If you found CK useful, feel free to reference any of the above publications in your reports.''
 
+In case of interest, you can check other related author's articles [https://scholar.google.com/citations?user=IwcnpkwAAAAJ&hl=en here].
