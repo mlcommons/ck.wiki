@@ -154,8 +154,8 @@ via program pipeline.
 
 First, let's try to run HOG while setting CPU and GPU frequency to max:
 
-> ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
- 
+ > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
+
 It should set CPU/GPU freq to max, select one of the available datasets, 
 run program 3 times, perform some basic statistical analysis of variation,
 and save workflow (pipeline) state into tmp-output-max.json 
@@ -164,7 +164,7 @@ It is also possible to run the same experiment but CPU and GPU frequency set to 
 values, i.e.:
 
  > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
- 
+
 Note that on Odroid board it is possible to add energy to characteristics 
 simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
@@ -412,6 +412,7 @@ via ''explore_compilers.bat'' with the following JSON input file ''explore_compi
 
 Our autotuner will query CK to detect environments for compilers via:
  > ck show env --tags=compiler,lang-cpp
+
 and then will iterate over all of them while compiling, running HOG
 and saving results in ''experiment:explore-hog-compilers''.
 
