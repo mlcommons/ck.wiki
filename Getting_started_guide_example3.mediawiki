@@ -5,7 +5,7 @@ We expect that you have already read previous sections of the [[Getting_started_
 Here we will demonstrate how to reproduce performance/energy exploration of various algorithmic 
 and OpenCL parameters of a real image processing OpenCL-based application SLAMBENCH used in the [http://apt.cs.manchester.ac.uk/projects/PAMELA UK PAMELA project] via CK.
 
-=== Obtaining repository with shared artifacts ===
+== Obtaining repository with shared artifacts ==
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
  > ck pull repo:reproduce-pamela-project
@@ -34,7 +34,7 @@ You can download them as zip archives from our Google Drive
 into your temporal directory and then register in CK via:
  > ck add repo --zip=<CK zip archive name>
 
-=== Installing software dependencies ===
+== Installing software dependencies ==
 OpenCL version of slambench has the following dependencies:
 * OpenCL
 * TooN
@@ -49,7 +49,7 @@ You can install it on your machine via:
 Finally, you may need to install shared and OS dependent scripts for your platform
 as described [[Getting_started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
 
-=== Compiling and running slambench via universal program pipeline ===
+== Compiling and running slambench via universal program pipeline ==
 
 If all above steps succeed, it is now possible to compile and run slambench
 via our universal and evolving CK program pipeline. 
