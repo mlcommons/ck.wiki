@@ -9,9 +9,10 @@ behavior during crowd-tuning for several different data sets. We then
 found missing feature that could enable adaptive application/library for
 this statically compiled kernel.
 
-See [http://arxiv.org/abs/1506.06256 CPC'15 paper], [http://arxiv.org/abs/1407.4075 SMART'09]).
+See [http://arxiv.org/abs/1506.06256 CPC'15 paper], [http://arxiv.org/abs/1407.4075 SMART'09]
+for more details.
 
-On [http://ctuning.org/cm/wiki/index.php?title=CM:data:45741e3fbcf4024b:1db78910464c9d05 this wiki], 
+On [http://ctuning.org/cm/wiki/index.php?title=CM:data:45741e3fbcf4024b:1db78910464c9d05 this wiki]
 we collected various autotuning and crowdtuning results
 using previous of CK (Collective Mind) for this kernel 
 across different architectures and compilers.
