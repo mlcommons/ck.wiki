@@ -130,12 +130,12 @@ Now, you can try several scripts (may require SUDO password):
 Then, you can try to set you system to max frequency:
  > ck-set-performance
  > ck-print-cpu-freq
- > ck-print-cpu-freq
+ > ck-print-gpu-freq
 
 Next, you can try to set you system to powersaving mode:
- > x
-
- > y
+ > ck-set-powersave
+ > ck-print-cpu-freq
+ > ck-print-gpu-freq
  
 If something is not working, you may customize your local scripts
 or even share them for your platform.
