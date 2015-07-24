@@ -132,8 +132,6 @@ Then, you can try to set you system to max frequency:
  > ck-print-cpu-freq
  > ck-print-cpu-freq
 
- > x
-
 Next, you can try to set you system to powersaving mode:
  > x
 
