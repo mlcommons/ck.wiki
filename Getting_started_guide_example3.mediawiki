@@ -65,10 +65,47 @@ First, let's try to run CPU slambench while setting CPU and GPU frequency to max
  > ck run pipeline:program program_uoa=slambench-1.1-cpu --speed --cpu_freq=max --gpu_freq=max
 
 It should set CPU/GPU freq to max, ask you to select command line (various algorithmic
-parameters), select one data set, run program 3 times, 
+parameters), ask you to select one data set, run program 3 times, 
 perform some basic statistical analysis of variation,
 and output some run-time characteristics.
 
+Note, that you should not select ''cmd_dse'' as a command line 
+since it has dummies to autotune algorithmic paramaters 
+to balance precision vs fps and energy, as shown later.
+
+The typical std output of the execution will be as following:
+ {
+  "execution_time": 0.19,
+  "execution_time_kernel_0": 0.19,
+  "execution_time_kernel_X": "@@0.000000,0.000000,0.000000,0.000000",
+  "execution_time_kernel_Y": "@@0.000000,0.000000,0.000000,0.000000",
+  "execution_time_kernel_Z": "@@0.000000,0.000000,0.000000,0.000000",
+  "execution_time_kernel_acquisition": "@@0.009493,0.007024,0.010243,0.000659",
+  "execution_time_kernel_computation": "@@0.019478,0.016749,0.017970,0.032150",
+  "execution_time_kernel_frame": "@@0,1,2,3",
+  "execution_time_kernel_integrated": "@@1,1,1,1",
+  "execution_time_kernel_integration": "@@0.008990,0.007302,0.007298,0.007190",
+  "execution_time_kernel_preprocessing": "@@0.003609,0.003485,0.003482,0.003184",
+  "execution_time_kernel_raycasting": "@@0.000009,0.000003,0.000004,0.017025",
+  "execution_time_kernel_rendering": "@@0.020048,0.016081,0.022103,0.016127",
+  "execution_time_kernel_total": "@@0.049019,0.039854,0.050316,0.048936",
+  "execution_time_kernel_tracked": "@@0,0,0,0",
+  "execution_time_kernel_tracking": "@@0.006869,0.005958,0.007187,0.004751",
+  "fps": 21.262458471760795,
+  "frames": 4,
+  "run_time_state": {
+    "frames": 4,
+    "input_size_x": 640,
+    "input_size_y": 480,
+    "opencl_device": "Intel(R) HD Graphics 4400",
+    "opencl_device_units": 20,
+    "opencl_platform": "Intel(R) Corporation",
+    "openmp_max_threads": -1,
+    "run_time_fps": 35.16001,
+    "run_time_total": 0.113766
+  },
+  "total_execution_time_from_kernels": 0.18812500000000001
+ } 
 Now, let's run OpenCL version:
  > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max
 
