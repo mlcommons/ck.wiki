@@ -1,20 +1,21 @@
 ''[[|Home]]''
 
-We expect that you already read [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
+We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts, have CK installed on your machine.
 
-Here we will demonstrate how to reproduce performance/energy exploration of various algorithmic and OpenCL parameters of a real image processing OpenCL-based application SLAMBENCH used in the [http://apt.cs.manchester.ac.uk/projects/PAMELA UK PAMELA project] via CK.
+Here we will demonstrate how to reproduce performance/energy exploration of various algorithmic 
+and OpenCL parameters of a real image processing OpenCL-based application SLAMBENCH used in the [http://apt.cs.manchester.ac.uk/projects/PAMELA UK PAMELA project] via CK.
 
 === Obtaining repository with shared artifacts ===
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
  > ck pull repo:reproduce-pamela-project
 
-You can check that you now have HOG program via:
+You can check that this repository is correctly installed by finding slambench program program via:
  > ck list program:slambench*
  or
  > ck search program --tags=slambench
 
-Normally, you will see several entries with various implementations of SLAMBench
+Normally, you will see several entries with various implementations of SLAMBench (CPU, CPU with OpenMP, CUDA, OpenCL, OpenCL with fixes for Dragon Board).
 
 You may also check out our public notes about compilation and execution of these programs via
  > ck wiki program:slambench-1.1-cpu
