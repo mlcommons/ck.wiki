@@ -162,7 +162,6 @@ and save workflow (pipeline) state into tmp-output-max.json
  
 It is also possible to run the same experiment but CPU and GPU frequency set to minimal
 values, i.e.:
-
  > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
 
 Note that on Odroid board it is possible to add energy to characteristics 
