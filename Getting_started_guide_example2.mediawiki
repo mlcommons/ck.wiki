@@ -153,6 +153,7 @@ If all above steps succeed, it is now possible to compile and run HOG
 via program pipeline. 
 
 First, let's try to run HOG while setting CPU and GPU frequency to max:
+
 > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
  
 It should set CPU/GPU freq to max, select one of the available datasets, 
@@ -161,6 +162,7 @@ and save workflow (pipeline) state into tmp-output-max.json
  
 It is also possible to run the same experiment but CPU and GPU frequency set to minimal
 values, i.e.:
+
  > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
  
 Note that on Odroid board it is possible to add energy to characteristics 
