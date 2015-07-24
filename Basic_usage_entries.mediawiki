@@ -44,7 +44,7 @@ If you skip alias, CK will create an directory with a UID.
 
 Note, that if CK indexing is turned on, the meta description will be automatically indexed by ElasticSearch.
 
-= Adding new module =
+= Adding new module (container for new data) =
 
 You can easily create your own module and use it as container for your own 
 data via:
