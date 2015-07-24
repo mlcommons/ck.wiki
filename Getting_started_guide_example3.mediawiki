@@ -47,7 +47,7 @@ You can install it on your machine via:
  > ck install package:lib-toon-2.2
 
 Finally, you may need to install shared and OS dependent scripts for your platform
-as described [[started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
+as described [[Getting_started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
 
 === Compiling and running slambench ===
 
