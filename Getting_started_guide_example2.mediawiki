@@ -590,6 +590,21 @@ to JSON file. Here is an example of xOpenME instrumentation in ''test_hog.cpp'':
 Whenever HOG is executed, the run-time state is dumped to ''tmp-ck-timer.json''
 and later embedded into ''characteristics'' in program pipeline output.
 
+Here are all functions available in xOpenME to record
+integer, float, double and string parameters:
+* extern void xopenme_add_var_i(int var, char* desc, int svar);
+* extern void xopenme_add_var_f(int var, char* desc, float svar);
+* extern void xopenme_add_var_d(int var, char* desc, double svar);
+* extern void xopenme_add_var_s(int var, char* desc, void* svar);
+
+Note, that we also have a function to dump run-time array to a file:
+* extern void xopenme_dump_memory(char* name, void* array, long size);
+
+It allows to dump and validate run-time state at various check points
+or help extract kernels with their run-time state. Such kernels can be
+replayed later and used for program or compiler crowd-tuning 
+as we successfully used in [http://arxiv.org/abs/1506.06256 P1] and [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P2].
+
 == Autotuning HOG via external scripts ==
 
 Some of our colleagues integrated CK program pipeline with their own autotuning
