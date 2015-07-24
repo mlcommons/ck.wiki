@@ -640,8 +640,8 @@ It is also possible to tune GPU code via BLOCK_SIZE parameter (exposed via HOG m
 Also, it is possible to check various algorithmic implementations of HOG - our shared version has 3 different algorithms implemented (using different grids for image processing). You can change them via:
 * input[“choices”][“compiler_vars”][“HOG1X1”]=”YES” or 
 * input[“choices”][“compiler_vars”][“HOG2X2”]=”YES” or 
-* input[“choices”][“compiler_vars”][“HOG4X4”]=”YES” or 
- 
+* input[“choices”][“compiler_vars”][“HOG4X4”]=”YES” 
+
 Let’s say that after changing choices and running pipeline, 
 you read ''tmp-pipeline-output.json'' into ''output'' dictionary.
 
@@ -660,7 +660,6 @@ If pipeline succeed, you can check the following characteristics in ''output''
 
 There can be extra values from statistical analysis (such as calculating multiple expected values, etc) -
 however it requires extra scientific Python packages to be installed such as ''scipy''.
-
 
 Note, that at the end of HOG execution, we run extra python script to produce
 extra characteristics. Again, for adaptive scheduling, we produce the following
