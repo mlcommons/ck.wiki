@@ -56,7 +56,7 @@ via our universal and evolving CK program pipeline.
 
 First, let's try to run CPU slambench while setting CPU and GPU frequency to max:
 
- > ck run pipeline:program program_uoa=slambench-1.1-cpu --speed --cpu_freq=max --gpu_freq=max 
+ > ck run pipeline:program program_uoa=slambench-1.1-cpu --speed --cpu_freq=max --gpu_freq=max
  
 It should set CPU/GPU freq to max, ask you to select one data set, 
 run program 3 times, perform some basic statistical analysis of variation,
@@ -64,7 +64,7 @@ and output some run-time characteristics.
 
 Now, let's run OpenCL version:
 
- > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max 
+ > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max
 
 It is also possible to run the same experiment but stting CPU and GPU frequency to minimum, i.e.:
 
