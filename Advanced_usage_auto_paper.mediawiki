@@ -25,9 +25,14 @@ You can even customize it for your own needs by editing meta description of the 
  edit [found_path]/.cm/meta.json file
 or
  > ck edit dissemination.publication:template-joke
- 
+
 In the future, we also plan to provide some research paper templates 
 to be able to automatically generate graphs and tables from data
 continuously obtained during CK software/hardware crowd-tuning.
+
+We also plan to use predictive analytics to automatically detect
+representative papers out of numerous incremental ones similar
+to how we [http://arxiv.org/abs/1407.4075 
+find representative data sets and optimizations for programs] ;) ...
 
 Have fun!
