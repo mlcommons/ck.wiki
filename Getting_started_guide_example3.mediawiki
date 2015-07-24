@@ -36,8 +36,9 @@ into your temporal directory and then register in CK via:
 
 == Installing software dependencies ==
 OpenCL version of slambench has the following dependencies:
-* OpenCL
-* TooN
+* OpenCL - vendor OpenCL library
+* TooN - vector library
+* xOpenME - our run time library to expose various parameters to outside world via JSON files (or to tune internal application parameters) - it's a stripped and simplified version of our OpenME plugin framework
 * hardware and OS dependent scripts to change CPU/GPU frequency and monitor energy
 
 Please, check out [[Getting_started_guide_example2#Installing_software_dependencies|here]] how to register your vendor's OpenCL library in CK.
@@ -75,7 +76,7 @@ As usual, we collect various info about successful or problematic compilation
 and execution from the community at the CK wiki via:
  > ck wiki program:slambench-1.1-cpu
 
-== Collecting slambench behavior from users ==
+== Collecting slambench behavior from multiple users ==
 
 
 
