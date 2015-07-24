@@ -642,7 +642,7 @@ Also, it is possible to check various algorithmic implementations of HOG - our s
 * input[“choices”][“compiler_vars”][“HOG2X2”]=”YES” or 
 * input[“choices”][“compiler_vars”][“HOG4X4”]=”YES” or 
  
-Let’s say that after changing choices and running pipeline,
+Let’s say that after changing choices and running pipeline, 
 you read ''tmp-pipeline-output.json'' into ''output'' dictionary.
 
 The first thing to check, is whether pipeline executed successfully or failed.
@@ -659,7 +659,8 @@ If pipeline succeed, you can check the following characteristics in ''output''
 * output[“last_stat_analysis”][“dict_flat”][“##characteristics#run#dim_gpu_with_mem#mean”] - mean GPU code execution time (with memory transfer timer)
 
 There can be extra values from statistical analysis (such as calculating multiple expected values, etc) -
-however it requires extra scientific Python packages to be installed such as scipy.
+however it requires extra scientific Python packages to be installed such as ''scipy''.
+
 
 Note, that at the end of HOG execution, we run extra python script to produce
 extra characteristics. Again, for adaptive scheduling, we produce the following
