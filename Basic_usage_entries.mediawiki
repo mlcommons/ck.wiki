@@ -29,15 +29,39 @@ It is also possible to sort keys in this meta description:
 It is possible to add an entry to another repository available in the system. Let's say we already added ''my-repo'' repository. Then we can add entry to this repository as following:
  ck add my-repo:test:abc @meta.json
 
-Note, that if you navigated to your repository directory, you can add a given entry using
- ck add #test:abc
-Here ''#'' tells CK to detect current CK repo as well as module and entry.
-Hence if you navigate to my-repo-path/test, you can add abc entry as following
- ck add #abc
+Note, that if you navigated to your repository directory , 
+you can add an entry to this repository using
+* Windows: ''ck add #test:abc''
+* Linux: ''ck add ^test:abc''
+
+Here ''#'' (on Windows) or ''^'' (on Linux) tells CK to substitute it with the repo, module
+and entry from the current direcotry. Hence if you navigate to my-repo-path/test, you can add abc 
+entry simply as following
+* Windows: ck add #abc
+* Linux: ck add ^abc
 
 If you skip alias, CK will create an directory with a UID.
 
 Note, that if CK indexing is turned on, the meta description will be automatically indexed by ElasticSearch.
+
+= Adding new module =
+
+You can easily create your own module and use it as container for your own 
+data via:
+ ck add module:my_module
+
+It will create a dummy module in a ''local'' CK directory. 
+Then you can immediately start adding CK entries using this module:
+ ck add my_module:my_data
+
+You can also add a new dummy function to your module via
+ ck add_action my_module --func=my_func
+
+You can also use this function immediately via
+ ck my_func my_module:my_data
+
+You can later find this module and edit this function via:
+ ck find module:my_module
 
 = Listing entries =
 It is possible to list all entries in the system as following:
