@@ -74,3 +74,16 @@ multi-objective autotuning such as balancing performance, energy, speed, code si
 As usual, we collect various info about successful or problematic compilation 
 and execution from the community at the CK wiki via:
  > ck wiki program:slambench-1.1-cpu
+
+== Collecting slambench behavior from users ==
+
+
+
+== Autotuning slambench via CK ==
+
+We prepared several scripts to demonstrate slambench autotuning via CK:
+ > ck list reproduce-pamela-project:script:
+
+* ''autotuning-compiler-flags-linux'' - traditional compiler flag autotuning on Linux
+* ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
+* ''algorithm-exploration'' - exploring algorithm parameters to balance precision versus execution time and energy
