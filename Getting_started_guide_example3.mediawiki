@@ -47,6 +47,12 @@ As for toon, we prepared and shared a CK package including archive with version 
 You can install it on your machine via:
  > ck install package:lib-toon-2.2
 
+As for our OpenME RTL to expose various internal application parameters to outside
+world, it is not strictly necessary to install it here since it will be installed during
+first compilation of a program using it. However, just in case, here is the explicit 
+installation of this package:
+ > ck install package:lib-rtl-xopenme
+
 Finally, you may need to install shared and OS dependent scripts for your platform
 as described [[Getting_started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
 
