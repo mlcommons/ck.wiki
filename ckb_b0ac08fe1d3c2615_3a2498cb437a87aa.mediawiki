@@ -1,5 +1,5 @@
-# program:shared-codelet-filter
-## program.species:threshold-filter
+* CK kernel: ''program:shared-codelet-filter''
+* CK kernel class (code species): ''program.species:threshold-filter''
 
 This kernel was extracted from a threshold filter. We have been using
 similar code in our neural networks (to fire neuron). 
