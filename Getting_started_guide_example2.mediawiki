@@ -604,7 +604,7 @@ Note, that we also have a function to dump run-time array to a file:
 It allows to dump and validate run-time state at various check points
 or help extract kernels with their run-time state. Such kernels can be
 replayed with various datasets and used for program or compiler crowd-tuning 
-as we show in [http://arxiv.org/abs/1506.06256 Ref1], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC Ref2]
+(particularly using spare Android-based mobile devices) as we show in [http://arxiv.org/abs/1506.06256 Ref1], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC Ref2]
 and [https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node].
 
 == Autotuning HOG via external scripts ==
