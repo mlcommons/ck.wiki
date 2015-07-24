@@ -49,5 +49,28 @@ You can install it on your machine via:
 Finally, you may need to install shared and OS dependent scripts for your platform
 as described [[Getting_started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
 
-=== Compiling and running slambench ===
+=== Compiling and running slambench via universal program pipeline ===
 
+If all above steps succeed, it is now possible to compile and run slambench
+via our universal and evolving CK program pipeline. 
+
+First, let's try to run CPU slambench while setting CPU and GPU frequency to max:
+ > ck run pipeline:program program_uoa=slambench-1.1-cpu --speed --cpu_freq=max --gpu_freq=max 
+ 
+It should set CPU/GPU freq to max, ask you to select one data set, 
+run program 3 times, perform some basic statistical analysis of variation,
+and output some run-time characteristics.
+
+Now, let's run OpenCL version:
+ > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max 
+
+It is also possible to run the same experiment but stting CPU and GPU frequency to minimum, i.e.:
+ > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=min --gpu_freq=min
+ 
+Note that on Odroid board it is possible to add energy to characteristics 
+simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
+multi-objective autotuning such as balancing performance, energy, speed, code size.
+
+As usual, we collect various info about successful or problematic compilation 
+and execution from the community at the CK wiki via:
+ > ck wiki program:slambench-1.1-cpu
