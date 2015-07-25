@@ -398,11 +398,25 @@ This scripts can be customized via ''plot_with_variation.json'':
                  "0":{"color":"#3366cc"}}
 } 
 
-All these examples, results and universal CK exploration can be used 
-to create adaptive, self-tuning applications that gradually reduce 
+Unlike compiler flag tuning, such exploration can easily improve FPS by nearly an order of magnitude
+(on ARM and Intel GPUs, we can get ~8x speedup) but at the cost of very low precision
+or even failing algorithm. However, this exploration demonstrates well our CK top-down 
+analysis, tuning and co-design methodology for software and hardware similar to physics
+(see our [http://hal.inria.fr/hal-01054763 long-term vision paper]), 
+where we start from tuning coarse-grain behavior (algorithm level: fast and high ROI), 
+then move to middle-grain behavior  (compiler passes - slow and medium ROI), and 
+only at the end tune fine-grain behavior 
+(instruction level such as superoptimization as "the last mile"- very slow and possibly 
+with no improvements in real application, if, for example, out-of-order execution processor 
+mitigates such reordering).
+
+Furthermore, we use this approach and our universal CK exploration 
+in current collaborative projects to create adaptive, self-tuning applications that gradually reduce 
 precision while keeping stable FPS to save energy when battery of the mobile device
 is exhausted. We can also use CK to fix an energy budget and find the
 best FPS, or to implement any other user scenario that can be
 shared and reused for other applications thus enabling collaborative
 experimentation (see [http://hal.inria.fr/inria-00436029 P1], 
-[http://arxiv.org/abs/1506.06256 P2], [http://hal.inria.fr/hal-01054763 P3])!
+[http://arxiv.org/abs/1506.06256 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&cstart=20&pagesize=80&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C P3], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC P4])!
+
+We are open to collaborations to move this technology to existing tools and applications!
