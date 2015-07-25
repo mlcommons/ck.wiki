@@ -278,3 +278,37 @@ We prepared several scripts to demonstrate slambench autotuning via CK:
 * ''autotuning-compiler-flags-linux'' - traditional compiler flag autotuning on Linux
 * ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
 * ''algorithm-exploration'' - exploring algorithm parameters to balance precision versus execution time and energy
+
+Compiler autotuning is performed similarly to the first two examples in the Getting Started Guide.
+
+Basically, you need to clean and prepare program pipeline (to set default parameters and resolve
+dependencies) via
+ > ./_clean_program_pipeline.sh
+ > ./_setup_program_pipeline.sh
+
+On Odroid platform, you can add '"energy":"yes"' to ''_setup_program_pipeline.json'' 
+before setting up pipeline to monitor energy besides FPS.
+
+After that you can start compiler flag autotuning via
+ > ./autotune_program_pipeline_base_best.sh
+ > ./autotune_program_pipeline_i100.sh
+ > ./autotune_program_pipeline_i100_apply_pareto.sh
+
+The last script will apply Pareto filter to obtained results after 
+autotuning is finished. Alternatively, it is possible to run
+autotuning with Pareto filter and leave only points on the
+frontier for execution time (or energy, though
+currently relation between execution time and energy is
+linear so they are equivalent - it may change
+in the future when hardware reconfiguration or memory 
+hierarchy optimizations are used) and code size:
+ > ./autotune_program_pipeline_i100_run_as_pareto.sh
+
+This script substitutes ''autotune_program_pipeline_i100.sh'' and
+''autotune_program_pipeline_i100_apply_pareto.sh''.
+
+We also prepared an example of a live visualization of the results
+and interactive graphs for this autotuning in ''report:slambench-crowdtuning-via-ck''.
+Just run ''ck start web'' and you can check it via:
+ > firefox http://localhost:3344/?wcid=1e348bd6ab43ce8a:2b4a2375b24fc461
+
