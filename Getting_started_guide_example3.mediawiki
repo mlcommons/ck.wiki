@@ -196,6 +196,10 @@ where ''aggregate_executions_in_remote_plot2.json'' has the following format:
   "mpl_image_dpi":"100"
  }
 
+We also use this approach to unify and crowdsource benchmarking and tuning
+across all available platforms and software: [http://arxiv.org/abs/1506.06256 P1],
+[https://hal.inria.fr/hal-01054763 P2], [https://play.google.com/store/apps/details?id=com.collective_mind.node P3].
+
 == Dynamically visualizing run-time state of slambench ==
 
 
