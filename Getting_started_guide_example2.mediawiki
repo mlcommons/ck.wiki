@@ -168,6 +168,15 @@ Note that on Odroid board it is possible to add energy to characteristics
 simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
 
+Note, that it is also possible to record pipeline output directly to ''experiment'' entry 
+with some tags via
+ > ck run pipeline:program ... --record --record_uoa=my_experiment --tags=autotuning,slambench
+
+If you start CK web front-end via ''ck start web'', you can then view experimental results 
+via universal experiment viewer (with sortable tables and CK cross-linked info):
+ > ck start web
+ > firefox http://localhost:3344/?wcid=experiment:
+
 As usual, we collect various info about successful or problematic compilation 
 and execution at wiki via:
  > ck wiki program:realeyes-hog-opencl
@@ -189,8 +198,9 @@ For simplicity, we prepared some scripts to help you perform repetitive tasks:
 Just execute ''_clean_program_pipeline.bat'' and then ''_setup_program_pipeline.bat''
 This will create a program pipeline JSON input file ''_setup_program_pipeline_tmp.json''
 
-Also, do not forget, that if you start CK web front-end via ''ck start web'', you can
-view experimental results via ''http://localhost:3344/?wcid=experiment:''
+At any time, you can view experimental results via:
+ > ck start web
+ > firefox http://localhost:3344/?wcid=experiment:
 
 === CPU/GPU frequency exploration ===
 
