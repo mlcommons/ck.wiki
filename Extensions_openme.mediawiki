@@ -35,7 +35,8 @@ exchange information with CK web services. It is also available in
 
 We currently use JAVA version of OpenME interface for compiler/program 
 crowd-tuning/validation using Android-based commodity modile
-phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (See [http://hal.inria.fr/hal-01054763 this article] for more details).
+phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (see [http://arxiv.org/abs/1506.06256 P1] 
+and [http://hal.inria.fr/hal-01054763 P2] for more details).
 
 Note that this is an on-going and evolving project.
 We currently convert Collective Mind Node to the new CK format.
