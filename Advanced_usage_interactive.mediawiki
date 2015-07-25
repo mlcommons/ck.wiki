@@ -64,6 +64,41 @@ You can now start you local CK web server:
 And then visualize this graph via:
  > firefox http://localhost/ck/repo/web.php?wcid=graph:demo-autotuning-compiler-flags-susan-linux
 
+It is also possible to visualize above experiments as table:
+ > firefox localhost/ck/repo/web.php?wcid=experiment:demo-autotune-flags-susan-linux-best
+
+In the table view, it is also possible to customize raws using
+''experiment.view'' module. Entries has a very simple meta-format,
+describing which flat keys to show and what is their description:
+ > ck load experiment.view:autotuning-basic
+
+ {
+  "flat_keys": [
+    "##choices#host_os", 
+    "##choices#target_os", 
+    "##features#platform#cpu#name", 
+    "##features#platform#cpu#sub_name"
+    ...
+  ], 
+  "flat_keys_desc": [
+    {
+      "desc": "Host OS", 
+      "module_uoa": "0440cb72c2bc5cc6", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "Target OS", 
+      "module_uoa": "0440cb72c2bc5cc6", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "CPU name"
+    }, 
+    {
+      "desc": "CPU sub-name"
+    }, 
+    ...
+
 This shows that you can not only share artifacts and workflows via
 CK repositories but also interactive graphs and reports making
 it much more convenient for the community or reviewers to test/validate
