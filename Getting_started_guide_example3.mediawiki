@@ -106,6 +106,17 @@ The typical std output of the execution will be as following:
   },
   "total_execution_time_from_kernels": 0.18812500000000001
  } 
+
+Note, that these parameters including ''run_time_state'' are exposed via our [[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interfaceOpenME interface]].
+It allows to expose video width and height, accelerator name,
+number of compute units, number of OpenMP threads, number of executed
+frames, execution time and FPS (frames per second).
+
+We also expose information about execution time of all OpenCL kernels
+(when more than one frame is executed, we save such results
+in one string starting with @@ and separating time per frame
+with comma).
+
 Now, let's run OpenCL version:
  > ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max
 
@@ -119,6 +130,12 @@ multi-objective autotuning such as balancing performance, energy, speed, code si
 As usual, we collect various info about successful or problematic compilation 
 and execution from the community at the CK wiki via:
  > ck wiki program:slambench-1.1-cpu
+
+Slambench users are typically interested to maximize FPS 
+without loosing precision and minimize energy.
+Next we will show several scenarios to monitor and autotune FPS,
+execution time, code size and energy (critical for embedded
+systems).
 
 == Collecting slambench behavior from multiple users ==
 
