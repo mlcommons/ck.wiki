@@ -131,13 +131,14 @@ As usual, we collect various info about successful or problematic compilation
 and execution from the community at the CK wiki via:
  > ck wiki program:slambench-1.1-cpu
 
-Slambench users are typically interested to maximize FPS 
-without loosing precision and minimize energy.
-Next we will show several scenarios to monitor and autotune FPS,
-execution time, code size and energy (critical for embedded
-systems).
+== Collecting slambench behavior from multiple 
 
-== Collecting slambench behavior from multiple users ==
+Users of slambench or any other application are typically interested to find 
+such a device that can maximize FPS without loosing precision and minimize energy,
+or to tune their applications and hardware for a given device for various
+requirements and constraints.
+
+
 
 
 
