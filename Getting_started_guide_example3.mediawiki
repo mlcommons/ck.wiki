@@ -138,9 +138,32 @@ such a device that can maximize FPS without loosing precision and minimize energ
 or to tune their applications and hardware for a given device for various
 requirements and constraints.
 
+Therefore, we prepared and shared a scenario ''script:aggregate-executions''
+where users can compile and run slambench, and share information about hardware
+as well as FPS, execution time, energy (if supported) in our public cKnowledge.org
+repository.
 
+As in previous experiments, you need first to prepare pipeline:
+ > ck find script:_clean_program_pipeline.bat
+ > Go to above directory
+ > ./_clean_program_pipeline.bat
+ > ./_setup_program_pipeline.bat
 
+Now, you can run pipeline and record experiments in remote repository via 
+ > ./aggregate_executions_in_remote_freq_max.bat
 
+or if you want to select OpenCL device 1, use the following scripts:
+* Windows: ''./aggregate_executions_in_remote_freq_max_device1.bat''
+* Linux: ''./aggregate_executions_in_remote_freq_max_device1.
+
+You can check and customize associated .json for your own needs.
+
+Results of experiments are aggregated in ''remote-ck'' repository
+which points to our live demo CK repository ''cknowledge.org/repo''.
+
+You can check out current results as a table [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:fb8db7bfa6a1a11d&subview=autotuning-slambench-view here].
+
+You can also see the FPS histogram across all devices [here].
 
 == Autotuning slambench via CK ==
 
