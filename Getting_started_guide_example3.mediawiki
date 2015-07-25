@@ -131,7 +131,7 @@ As usual, we collect various info about successful or problematic compilation
 and execution from the community at the CK wiki via:
  > ck wiki program:slambench-1.1-cpu
 
-== Collecting slambench behavior from multiple 
+== Collecting slambench behavior on multiple platforms ==
 
 Users of slambench or any other application are typically interested to find 
 such a device that can maximize FPS without loosing precision and minimize energy,
