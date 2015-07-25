@@ -196,6 +196,8 @@ where ''aggregate_executions_in_remote_plot2.json'' has the following format:
   "mpl_image_dpi":"100"
  }
 
+== Dynamically visualizing run-time state of slambench ==
+
 
 == Autotuning slambench via CK ==
 
