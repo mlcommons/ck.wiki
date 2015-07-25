@@ -202,6 +202,27 @@ across all available platforms and software: [http://arxiv.org/abs/1506.06256 P1
 
 == Dynamically visualizing run-time state of slambench ==
 
+Besides recording various run-time parameters, we also use OpenME interface
+in Slambench to dump dynamic arrays and monitor/visualize correct execution
+of a program. For example, we dump original video frame as well as processed ones
+after executing kernels ''depthrender'', ''trackrender'' and ''volumerender'':
+
+ #ifdef XOPENME
+		if ((tock()-delay)>XOPENME_DUMPING_TIME)
+                {
+                   if (getenv("XOPENME_DUMP_MEMORY_INPUT_RGB") && (atoi(getenv("XOPENME_DUMP_MEMORY_INPUT_RGB"))==1))
+                      xopenme_dump_memory("tmp-raw-input-rgb.rgb", inputRGB, sInputRGB);
+                   if (getenv("XOPENME_DUMP_MEMORY_DEPTHRENDER") && (atoi(getenv("XOPENME_DUMP_MEMORY_DEPTHRENDER"))==1))
+                      xopenme_dump_memory("tmp-raw-depthrender.rgb", depthRender, sDepthRender);
+                   if (getenv("XOPENME_DUMP_MEMORY_TRACKRENDER") && (atoi(getenv("XOPENME_DUMP_MEMORY_TRACKRENDER"))==1))
+                      xopenme_dump_memory("tmp-raw-trackrender.rgb", trackRender, sTrackRender);
+                   if (getenv("XOPENME_DUMP_MEMORY_VOLUMERENDER") && (atoi(getenv("XOPENME_DUMP_MEMORY_VOLUMERENDER"))==1))
+                      xopenme_dump_memory("tmp-raw-volumerender.rgb", volumeRender, sVolumeRender);
+                   xopenme_dump_state();
+                }
+ #endif
+
+
 
 == Autotuning slambench via CK ==
 
