@@ -317,3 +317,19 @@ Note, that even on relatively recent GCC 4.9.x, we can get
 ~15% improvement in code size on both embedded and server
 platforms (ARM, Intel).
 
+We also provided a more interesting autotuning example
+of exploring various algorithmic parameters of slambench
+that influence precision that can considerably improve
+FPS and energy usage. 
+
+
+
+
+For example, these results and universal CK exploration can be used 
+to create adaptive, self-tuning applications that gradually reduce 
+precision while keeping stable FPS to save energy when battery of the mobile device
+is exhausted. We can also use CK to fix an energy budget and find the
+best FPS, or to implement any other user scenario that can be
+shared and reused for other applications thus enabling collaborative
+experimentation (see [http://hal.inria.fr/inria-00436029 P1], 
+[http://arxiv.org/abs/1506.06256 P2], [http://hal.inria.fr/hal-01054763 P3])!
