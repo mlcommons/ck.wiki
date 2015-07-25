@@ -221,7 +221,54 @@ after executing kernels ''depthrender'', ''trackrender'' and ''volumerender'':
  }
  #endif
 
+Original slambench application requires heavy Qt and various dependencies
+to visualize run-time state via GUI which works fast, but is not always easy 
+for simple and portable benchmarking. 
 
+Using OpenME and dumping state as raw files allows us to keep slambench
+very compact, portable and simple while reusing standard web browser to 
+visualize its execution. 
+
+You can test this functionality via several scripts prepared in ''program:slambench-1.1-opencl'':
+ > ck find program:slambench-1.1-opencl
+Go to above directory and then run ''_compile_speed.bat'' (Windows) or ''_compile_run.sh'' (Linux)
+
+Run the following script in the background (preferably in another CMD interpreter):
+ > python continuous_convert_of_images_local_tmp.py
+Above script will be detecting new raw images (arrays) and continuously convert them in .png or .jpeg ...
+
+Start web browser:
+ > firefox _visualize_via_browser.html
+
+This page will be refreshed each second to read images and JSON run-time info 
+from OpenME in the browser.
+
+Now you can start slambench in an infinite loop via ''_run_device0_loop.bat'' (Windows)
+or ''_run_device0_loop.sh'' (Linux) if you would like to use OpenCL device 0. If you
+would like to use OpenCL device 1, run slambench via ''_run_device1_loop.sh'' (Linux) 
+or ''_run_device1_loop.bat'' (Windows).
+
+Normally, you should be able to observe the changing run-time state 
+of the slambench. 
+
+Furthermore, you may use similar approach to embedded such demos into
+your interactive reports and graphs. To demonstrate this mode, 
+start CK web service via ''ck start web'', then run
+''python continuous_convert_of_images.py'' instead of ''continuous_convert_of_images_local_tmp.py''
+in the separate CMD interpreter, start slambench with infinite loop
+and open the following page:
+ > firefox http://localhost:3344/web.php?wcid=1e348bd6ab43ce8a:3d487daf942ff64b
+
+Don't forget to click on auto-refresh in the bottom of the above page
+and select refresh rate! 
+
+If you would like to create similar live report, you can check out 
+the following ''report'' entry and ''live.html'':
+ > ck find report:slambench-visualization
+
+Note, that running CK and web browser on the same machine 
+can influence slambench performance. Hence, we mainly use
+it for debugging and demos.
 
 == Autotuning slambench via CK ==
 
