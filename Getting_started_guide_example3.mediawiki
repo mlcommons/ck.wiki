@@ -322,10 +322,83 @@ of exploring various algorithmic parameters of slambench
 that influence precision that can considerably improve
 FPS and energy usage. 
 
+The script to do algorithmic exploration can be found in 
+ > ck find script:algorithm-exploration
 
+As usual, you can prepare a pipeline, however do not forget
+to choose ''cmd_dse'' as command line key since algorithmic
+parameters for slambench are currently specified via CMD.
 
+You can customize exploration via ''algorithm_exploration.json'':
 
-For example, these results and universal CK exploration can be used 
+ {
+  "choices_order":[
+    ["##choices#run_cmd_key_c"],
+    ["##choices#run_cmd_key_r"],
+    ["##choices#run_cmd_key_l"],
+    ["##choices#run_cmd_key_m"],
+    ["##choices#run_cmd_key_y1"],
+    ["##choices#run_cmd_key_y2"],
+    ["##choices#run_cmd_key_y3"],
+    ["##choices#run_cmd_key_v"]
+  ],
+  "choices_selection": [
+    {"type":"random-with-next", "choice":["1","2","4"], "default":"1"},
+    {"type":"random-with-next", "start":1, "stop":32, "step":1, "default":1},
+    {"type":"random-with-next", "start":1, "stop":64, "step":0.001, "default":1, "subtype":"float"},
+    {"type":"random-with-next", "start":0.1, "stop":0.5, "step":0.01, "default":1, "subtype":"float"},
+    {"type":"random-with-next", "start":1, "stop":16, "step":1, "default":10},
+    {"type":"random-with-next", "start":1, "stop":8, "step":1, "default":5},
+    {"type":"random-with-next", "start":1, "stop":8, "step":1, "default":4},
+    {"type":"random-with-next", "choice":[64,128,256,512], "default":128}
+  ],
+  "seed":12345,
+  "iterations":1000,
+  "repetitions":3,
+  "record":"yes",
+  "record_uoa":"algorithm-exploration-slambench",
+  "features_keys_to_process":["##choices#*"],
+  "record_params": {
+    "search_point_by_features":"yes"
+  }
+ }
+
+Note, that above choices ''run_cmd_key_...'' will substitute respective variables
+in the ''cmd_dse'' command line taken from slambench's CK meta-description:
+  "run_cmd_main": "$#BIN_FILE#$ -s 5.0 -p 0.34,0.5,0.24 -z 1 -c $#run_cmd_key_c#$ -r $#run_cmd_key_r#$ -l $#run_cmd_key_l#$ -m $#run_cmd_key_m#$ -k 481.2,480,320,240 -y $#run_cmd_key_y1#$,$#run_cmd_key_y2#$,$#run_cmd_key_y3#$ -v $#run_cmd_key_v#$ -i $#dataset_path#$$#dataset_filename#$ -o tmp-output.tmp"
+
+Experimental results during exploration will be recorded in ''experiment:algorithm-exploration-slambench''.
+You can visualize them as table via CK web front-end (under ''Experiment'' menu) or you
+can use ''plot_with_variation.bat'' script to plot all sorted FPS with variation in a 
+python's MatPlotLib GUI. 
+
+This scripts can be customized via ''plot_with_variation.json'':
+
+ {
+  "experiment_module_uoa":"experiment",
+  "data_uoa_list":["algorithm-exploration-slambench", "algorithm-exploration-slambench-default"],
+  "flat_keys_list":[
+    "##characteristics#run#fps#center",
+    "##characteristics#run#fps#halfrange"
+  ],
+  "add_x_loop":"yes",
+  "sort_index":0,
+  "ignore_point_if_empty_string":"yes",
+  "plot_type":"mpl_2d_scatter",
+  "display_x_error_bar":"no",
+  "display_y_error_bar":"yes",
+  "title":"Powered by Collective Knowledge",
+  "axis_x_desc":"Experiment No",
+  "axis_y_desc":"FPS (frames per second)",
+  "plot_grid":"yes",
+  "mpl_image_size_x":"12",
+  "mpl_image_size_y":"6",
+  "mpl_image_dpi":"100",
+  "point_style":{"1":{"elinewidth":"5", "color":"#dc3912"},
+                 "0":{"color":"#3366cc"}}
+} 
+
+All these examples, results and universal CK exploration can be used 
 to create adaptive, self-tuning applications that gradually reduce 
 precision while keeping stable FPS to save energy when battery of the mobile device
 is exhausted. We can also use CK to fix an energy budget and find the
