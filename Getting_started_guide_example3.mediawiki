@@ -312,3 +312,8 @@ and interactive graphs for this autotuning in ''report:slambench-crowdtuning-via
 Just run ''ck start web'' and you can check it via:
  > firefox http://localhost:3344/?wcid=1e348bd6ab43ce8a:2b4a2375b24fc461
 
+Note, that even on relatively recent GCC 4.9.x, we can get
+~30% improvement in execution time and at the same time
+~15% improvement in code size on both embedded and server
+platforms (ARM, Intel).
+
