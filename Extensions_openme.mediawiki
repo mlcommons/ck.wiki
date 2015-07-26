@@ -38,34 +38,79 @@ crowd-tuning/validation using Android-based commodity modile
 phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (see [http://arxiv.org/abs/1506.06256 P1] 
 and [http://hal.inria.fr/hal-01054763 P2] for more details).
 
+We also shared [https://github.com/gfursin/research-paper-title-generator-for-android all sources of an example] for Android studio which can [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator generate possible titles of research papers]
+on your Android device. It demonstrates how to use our Java-based OpenME interface 
+to connect to CK JSON-based web service to generate and return
+such title to your mobile device. 
+
 Typically, you need to do the following to use OpenME in your program:
 
- import org.json.simple.JSONArray;
- import org.json.simple.JSONObject;
- import org.openme_ck.*;
- import java.io.*;
- import java.util.ArrayList;
- import java.util.List;
+ import org.ctuning.openme.openme;
 
  ...
 
  publishProgress("\n\nSending request to cKnowledge.org ...\n");
 
- JSONObject ii=new JSONObject();
- ii.put("remote_server_url", "http://cknowledge.org/repo/json.php?");
- ii.put("action", "generate");
- ii.put("module_uoa", "dissemination.publication");
- ii.put("data_uoa", "template-joke");
- ii.put("out", "json");
+             publishProgress("\n\nSending request to cKnowledge.org ...\n");
 
- JSONObject r=openme_ck.remote_access(ii);
- if (((Long)r.get("return")>0) && ((Long)r.get("return")!=16))
- {
-   publishProgress("\nProblem accessing cknowledge.org: "+(String) r.get("error")+"\n");
-   return null;
- }
+            JSONObject ii = new JSONObject();
+            try {
+                ii.put("remote_server_url", curl);
+                ii.put("action", "generate");
+                ii.put("module_uoa", "dissemination.publication");
+                ii.put("data_uoa", "template-joke");
+                ii.put("out", "json");
+            } catch (JSONException e) {
+                publishProgress("\nError with JSONObject ...\n\n");
+                e.printStackTrace();
+                return null;
+            }
 
- publishProgress("\nGenerated research topic or paper title:\n\n"+(String) r.get("string")+"\n");
+            JSONObject r = null;
+
+            try {
+                r = openme.remote_access(ii);
+            } catch (JSONException e) {
+                publishProgress("\nError calling OpenME interface (" + e.getMessage() + ") ...\n\n");
+                return null;
+            }
+
+            Integer rr = 0;
+            if (!r.has("return")) {
+                publishProgress("\nError obtaining key 'return' from OpenME output ...\n\n");
+                return null;
+            }
+            try {
+                rr = (Integer) r.get("return");
+            } catch (JSONException e) {
+                publishProgress("\nError obtaining key 'return' from OpenME output (" + e.getMessage() + ") ...\n\n");
+                return null;
+            }
+
+            if ((rr > 0) && (rr != 16)) {
+                String err = "";
+                try {
+                    err = (String) r.get("error");
+                } catch (JSONException e) {
+                    publishProgress("\nError obtaining key 'error' from OpenME output (" + e.getMessage() + ") ...\n\n");
+                    e.printStackTrace();
+                    return null;
+                }
+
+                publishProgress("\nProblem accessing cknowledge.org: " + err + "\n");
+                return null;
+            }
+
+            String title = "";
+            try {
+                title = (String) r.get("string");
+            } catch (JSONException e) {
+                publishProgress("\nError obtaining key 'string' from OpenME output (" + e.getMessage() + ") ...\n\n");
+                e.printStackTrace();
+                return null;
+            }
+
+            publishProgress("\nGenerated research topic or paper title:\n\n" + title + "\n");
 
 Note that we continue extending OpenME / xOpenME interfaces.
 We plan to convert Collective Mind Node with OpenME to the new CK format.
