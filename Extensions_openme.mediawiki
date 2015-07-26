@@ -38,7 +38,7 @@ crowd-tuning/validation using Android-based commodity modile
 phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (see [http://arxiv.org/abs/1506.06256 P1] 
 and [http://hal.inria.fr/hal-01054763 P2] for more details).
 
-We also shared [https://github.com/gfursin/research-paper-title-generator-for-android all sources of an example] for Android studio which can [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator generate possible titles of research papers]
+We also shared [https://github.com/gfursin/research-paper-title-generator-for-android all sources of an example] (can be immediately imported to Android Studio) which can [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator generate possible titles of research papers]
 on your Android device. It demonstrates how to use our Java-based OpenME interface 
 to connect to CK JSON-based web service to generate and return
 such title to your mobile device. 
@@ -46,9 +46,7 @@ such title to your mobile device.
 Typically, you need to do the following to use OpenME in your program:
 
  import org.ctuning.openme.openme;
-
  ...
-
  publishProgress("\n\nSending request to cKnowledge.org ...\n");
 
  JSONObject ii = new JSONObject();
