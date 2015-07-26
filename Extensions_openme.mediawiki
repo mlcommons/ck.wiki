@@ -51,66 +51,59 @@ Typically, you need to do the following to use OpenME in your program:
 
  publishProgress("\n\nSending request to cKnowledge.org ...\n");
 
-             publishProgress("\n\nSending request to cKnowledge.org ...\n");
+ JSONObject ii = new JSONObject();
+ try {
+  ii.put("remote_server_url", curl);
+  ii.put("action", "generate");
+  ii.put("module_uoa", "dissemination.publication");
+  ii.put("data_uoa", "template-joke");
+  ii.put("out", "json");
+ } catch (JSONException e) {
+   publishProgress("\nError with JSONObject ...\n\n");
+   return null;
+ }
 
-            JSONObject ii = new JSONObject();
-            try {
-                ii.put("remote_server_url", curl);
-                ii.put("action", "generate");
-                ii.put("module_uoa", "dissemination.publication");
-                ii.put("data_uoa", "template-joke");
-                ii.put("out", "json");
-            } catch (JSONException e) {
-                publishProgress("\nError with JSONObject ...\n\n");
-                e.printStackTrace();
-                return null;
-            }
+ JSONObject r = null;
+ try {
+  r = openme.remote_access(ii);
+ } catch (JSONException e) {
+    publishProgress("\nError calling OpenME interface (" + e.getMessage() + ") ...\n\n");
+    return null;
+ }
 
-            JSONObject r = null;
+ Integer rr = 0;
+ if (!r.has("return")) {
+  publishProgress("\nError obtaining key 'return' from OpenME output ...\n\n");
+  return null;
+ }
+ try {
+  rr = (Integer) r.get("return");
+ } catch (JSONException e) {
+  publishProgress("\nError obtaining key 'return' from OpenME output (" + e.getMessage() + ") ...\n\n");
+  return null;
+ }
 
-            try {
-                r = openme.remote_access(ii);
-            } catch (JSONException e) {
-                publishProgress("\nError calling OpenME interface (" + e.getMessage() + ") ...\n\n");
-                return null;
-            }
+ if ((rr > 0) && (rr != 16)) {
+   String err = "";
+   try {
+     err = (String) r.get("error");
+   } catch (JSONException e) {
+     publishProgress("\nError obtaining key 'error' from OpenME output (" + e.getMessage() + ") ...\n\n");
+     return null;
+   }
+   publishProgress("\nProblem accessing cknowledge.org: " + err + "\n");
+   return null;
+ }
 
-            Integer rr = 0;
-            if (!r.has("return")) {
-                publishProgress("\nError obtaining key 'return' from OpenME output ...\n\n");
-                return null;
-            }
-            try {
-                rr = (Integer) r.get("return");
-            } catch (JSONException e) {
-                publishProgress("\nError obtaining key 'return' from OpenME output (" + e.getMessage() + ") ...\n\n");
-                return null;
-            }
+ String title = "";
+ try {
+  title = (String) r.get("string");
+ } catch (JSONException e) {
+   publishProgress("\nError obtaining key 'string' from OpenME output (" + e.getMessage() + ") ...\n\n");
+   return null;
+ }
 
-            if ((rr > 0) && (rr != 16)) {
-                String err = "";
-                try {
-                    err = (String) r.get("error");
-                } catch (JSONException e) {
-                    publishProgress("\nError obtaining key 'error' from OpenME output (" + e.getMessage() + ") ...\n\n");
-                    e.printStackTrace();
-                    return null;
-                }
-
-                publishProgress("\nProblem accessing cknowledge.org: " + err + "\n");
-                return null;
-            }
-
-            String title = "";
-            try {
-                title = (String) r.get("string");
-            } catch (JSONException e) {
-                publishProgress("\nError obtaining key 'string' from OpenME output (" + e.getMessage() + ") ...\n\n");
-                e.printStackTrace();
-                return null;
-            }
-
-            publishProgress("\nGenerated research topic or paper title:\n\n" + title + "\n");
+ publishProgress("\nGenerated research topic or paper title:\n\n" + title + "\n");
 
 Note that we continue extending OpenME / xOpenME interfaces.
 We plan to convert Collective Mind Node with OpenME to the new CK format.
