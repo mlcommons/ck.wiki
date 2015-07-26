@@ -14,7 +14,7 @@ promoting publishing of truly novel techniques with shared artifacts
 (see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
 However, if you still need to publish numerous papers, we can help you select
-many possible and exciting topics via our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator].
+many exciting topics via our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
  > ck pull repo:ck-dissemination
@@ -25,6 +25,12 @@ You can even customize it for your own needs by editing meta description of the 
  edit [found_path]/.cm/meta.json file
 or
  > ck edit dissemination.publication:template-joke
+
+We also created a related [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator Android-based application]
+that demonstrates how to use our Java-based OpenME interface 
+to connect to CK JSON-based web service to generate and return
+such title to your mobile device. All source for Android studio
+are available [https://github.com/gfursin/research-paper-title-generator-for-android here].
 
 In the future, we also plan to provide some research paper templates 
 to be able to automatically generate graphs and tables from data
