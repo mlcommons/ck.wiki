@@ -564,6 +564,59 @@ to pack large experimental data and keep only unexpected behavior
 (see our papers [https://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2] 
 for further details) thus solving our own "big data" problem.
 
+== Exposing run-time parameters via xOpenME interface ==
+
+As you may note in the above example, we need to expose various run-time features
+(for example of data sets) to correlate with choices and characteristics.
+
+We developed a simple xOpenME library that can record such parameters
+to JSON file. Here is an example of xOpenME instrumentation in ''test_hog.cpp'':
+
+ #ifdef XOPENME
+ #include <xopenme.h>
+ #endif
+
+ int main(...) {
+  #ifdef XOPENME
+     xopenme_init(1,16); # defines how many clocks (1) and parameters (16) to allocate
+     xopenme_clock_start(0);
+  #endif
+  ...
+  time_hog(...);
+  #ifdef XOPENME
+     xopenme_clock_end(0);
+     xopenme_dump_state(); # dumping state to ''tmp-ck-timer.json'' that will be processed by CK pipeline
+     xopenme_finish();
+  #endif
+ ...
+
+ void time_hog(...) {
+ ...
+ #ifdef XOPENME
+   xpenme_add_var_i(0, (char*) "  \"input_size_x\":%u", cpu_gray.rows);
+   xopenme_add_var_i(1, (char*) "  \"input_size_y\":%u", cpu_gray.cols);
+ #endif
+
+Whenever HOG is executed, the run-time state is dumped to ''tmp-ck-timer.json''
+and later embedded into ''characteristics'' in program pipeline output.
+
+Here are all functions available in xOpenME (you can find
+it via ''ck find package:lib-rtl-xopenme'') to record
+integer, float, double and string parameters:
+ extern void xopenme_add_var_i(int var, char* desc, int svar);
+ extern void xopenme_add_var_f(int var, char* desc, float svar);
+ extern void xopenme_add_var_d(int var, char* desc, double svar);
+ extern void xopenme_add_var_s(int var, char* desc, void* svar);
+
+Note, that we also have a function to dump run-time array to a file:
+ extern void xopenme_dump_memory(char* name, void* array, long size);
+
+It allows to dump and validate run-time state at various check points
+or help extract kernels with their run-time state. Such kernels can be
+replayed with various datasets and used for program or compiler crowd-tuning 
+(particularly using spare Android-based mobile devices) as we show in [http://arxiv.org/abs/1506.06256 Ref1], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC Ref2]
+and [https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node].
+
 == Converting HOG into adaptive library (on-going) ==
 As described in [http://arxiv.org/abs/1506.06256 this paper], we would like to gradually
 convert all time consuming libraries into adaptive ones connected to CK.
@@ -630,59 +683,6 @@ to be able to rebuild/improve decision trees when more knowledge collected
 for such adaptive libraries without recompiling original code - useful for binary distributions.
 We also plan to add decision tree/predictive model tuning in terms of size, feature extraction
 time, decision making time and prediction rate. It can be a possible internship project.
-
-== Exposing run-time parameters via xOpenME interface ==
-
-As you may note in the above example, we need to expose various run-time features
-(for example of data sets) to correlate with choices and characteristics.
-
-We developed a simple xOpenME library that can record such parameters
-to JSON file. Here is an example of xOpenME instrumentation in ''test_hog.cpp'':
-
- #ifdef XOPENME
- #include <xopenme.h>
- #endif
-
- int main(...) {
-  #ifdef XOPENME
-     xopenme_init(1,16); # defines how many clocks (1) and parameters (16) to allocate
-     xopenme_clock_start(0);
-  #endif
-  ...
-  time_hog(...);
-  #ifdef XOPENME
-     xopenme_clock_end(0);
-     xopenme_dump_state(); # dumping state to ''tmp-ck-timer.json'' that will be processed by CK pipeline
-     xopenme_finish();
-  #endif
- ...
-
- void time_hog(...) {
- ...
- #ifdef XOPENME
-   xpenme_add_var_i(0, (char*) "  \"input_size_x\":%u", cpu_gray.rows);
-   xopenme_add_var_i(1, (char*) "  \"input_size_y\":%u", cpu_gray.cols);
- #endif
-
-Whenever HOG is executed, the run-time state is dumped to ''tmp-ck-timer.json''
-and later embedded into ''characteristics'' in program pipeline output.
-
-Here are all functions available in xOpenME (you can find
-it via ''ck find package:lib-rtl-xopenme'') to record
-integer, float, double and string parameters:
- extern void xopenme_add_var_i(int var, char* desc, int svar);
- extern void xopenme_add_var_f(int var, char* desc, float svar);
- extern void xopenme_add_var_d(int var, char* desc, double svar);
- extern void xopenme_add_var_s(int var, char* desc, void* svar);
-
-Note, that we also have a function to dump run-time array to a file:
- extern void xopenme_dump_memory(char* name, void* array, long size);
-
-It allows to dump and validate run-time state at various check points
-or help extract kernels with their run-time state. Such kernels can be
-replayed with various datasets and used for program or compiler crowd-tuning 
-(particularly using spare Android-based mobile devices) as we show in [http://arxiv.org/abs/1506.06256 Ref1], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC Ref2]
-and [https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node].
 
 == Autotuning HOG via external scripts ==
 
