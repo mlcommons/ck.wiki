@@ -564,6 +564,76 @@ to pack large experimental data and keep only unexpected behavior
 (see our papers [https://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2] 
 for further details) thus solving our own "big data" problem.
 
+== Converting HOG into adaptive library (on-going) ==
+As described in [http://arxiv.org/abs/1506.06256 this paper], we would like to gradually
+convert all time consuming libraries into adaptive ones connected to CK.
+
+For this purpose, we added "hog.adapt.cpp" which has the following adaptation
+function:
+ int adapt_hog(bool* output, int* input, float* input_f)
+
+This function takes 2 feature vectors that are prepared just before running CPU or GPU HOG version:
+* input[] – integer vector with features used to prepare an output (i.e. making a decision which algorithm to run)
+  [0] - image width
+  [1] - image height
+  [2] - image width*height
+  [3] - hardware species (future work - all hardware should get representative CK label, obtained via CK_HARDWARE_SPECIES environment)
+
+* input_f[] – float vector with features
+  [0] - CPU frequency (passed via CK_CPU_FREQUENCY environment)
+  [1] - GPU frequency (passed via CK_GPU_FREQUENCY environment)
+
+Then, it should prepare output vector to decide which code to run:
+* output - boolean vector specifying which HOG algorithm to run:
+ [0] - CPU
+ [1] - OpenCL
+ [2] - PENCIL
+
+Features are prepared in “test_hog.cpp”
+
+                if ((getenv("CK_ADAPT_HOG")!=NULL) && (atoi(getenv("CK_ADAPT_HOG"))==1))
+                {
+                   const auto adapt_tree_start = std::chrono::high_resolution_clock::now();
+
+                   adapt_features[0]=cpu_gray.rows;
+                   adapt_features[1]=cpu_gray.cols;
+                   adapt_features[2]=cpu_gray.rows*cpu_gray.cols;
+
+                   adapt_features[3]=0;
+                   if (getenv("CK_CPU_HARDWARE_SPECIES")!=NULL) adapt_features[3]=atof(getenv("CK_CPU_HARDWARE_SPECIES"));
+
+                   adapt_features_f[0]=0;
+                   if (getenv("CK_CPU_FREQUENCY")!=NULL) adapt_features_f[0]=atof(getenv("CK_CPU_FREQUENCY"));
+
+                   adapt_features_f[1]=0;
+                   if (getenv("CK_GPU_FREQUENCY")!=NULL) adapt_features_f[1]=atof(getenv("CK_GPU_FREQUENCY"));
+
+                   adapt_hog(adapt_run, adapt_features, adapt_features_f);
+
+                   const auto adapt_tree_end = std::chrono::high_resolution_clock::now();
+                   elapsed_adapt_tree = adapt_tree_end - adapt_tree_start;
+                }
+
+As you may see, you need to set CK_ADAPT_HOG environment variable to 1
+before running program pipeline to use this adaptation emulation.
+
+We also added recording of 2 additional run-time state variables into JSON via OpenME:
+* “adapt_time” – time of CPU or GPU function (depending what was executed).
+
+By the way, note that we do not record time spent for preparing/compiling OpenCL code – we expect that it’s done once and time is amortized over iterations ...
+* “adapt_tree_time” – timing of decision making function with features selection.
+ 
+Currently, timing of decision making is quite small, so not sure if it’s reliable, but 
+it is possible either to provide a loop around this function or 
+profile this code using --gprof when executing pipeline.
+
+Our current work is to automatically convert our decision tree from the previous subsection
+into this ''adapt_hog'' function. We will also implement this function as a dynamic plugin
+to be able to rebuild/improve decision trees when more knowledge collected 
+for such adaptive libraries without recompiling original code - useful for binary distributions.
+We also plan to add decision tree/predictive model tuning in terms of size, feature extraction
+time, decision making time and prediction rate. It can be a possible internship project.
+
 == Exposing run-time parameters via xOpenME interface ==
 
 As you may note in the above example, we need to expose various run-time features
