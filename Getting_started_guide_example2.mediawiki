@@ -584,35 +584,32 @@ This function takes 2 feature vectors that are prepared just before running CPU 
   [1] - GPU frequency (passed via CK_GPU_FREQUENCY environment)
 
 Then, it should prepare output vector to decide which code to run:
-* output - boolean vector specifying which HOG algorithm to run:
+* output[] - boolean vector specifying which HOG algorithm to run:
  [0] - CPU
  [1] - OpenCL
  [2] - PENCIL
 
 Features are prepared in “test_hog.cpp”
 
-                if ((getenv("CK_ADAPT_HOG")!=NULL) && (atoi(getenv("CK_ADAPT_HOG"))==1))
-                {
-                   const auto adapt_tree_start = std::chrono::high_resolution_clock::now();
+ if ((getenv("CK_ADAPT_HOG")!=NULL) && (atoi(getenv("CK_ADAPT_HOG"))==1))
+ {
+    const auto adapt_tree_start = std::chrono::high_resolution_clock::now();
 
-                   adapt_features[0]=cpu_gray.rows;
-                   adapt_features[1]=cpu_gray.cols;
-                   adapt_features[2]=cpu_gray.rows*cpu_gray.cols;
+    adapt_features[0]=cpu_gray.rows;
+    adapt_features[1]=cpu_gray.cols;
+    adapt_features[2]=cpu_gray.rows*cpu_gray.cols;
+    adapt_features[3]=0;
+    if (getenv("CK_CPU_HARDWARE_SPECIES")!=NULL) adapt_features[3]=atof(getenv("CK_CPU_HARDWARE_SPECIES"));
+    adapt_features_f[0]=0;
+    if (getenv("CK_CPU_FREQUENCY")!=NULL) adapt_features_f[0]=atof(getenv("CK_CPU_FREQUENCY"));
+    adapt_features_f[1]=0;
+    if (getenv("CK_GPU_FREQUENCY")!=NULL) adapt_features_f[1]=atof(getenv("CK_GPU_FREQUENCY"));
 
-                   adapt_features[3]=0;
-                   if (getenv("CK_CPU_HARDWARE_SPECIES")!=NULL) adapt_features[3]=atof(getenv("CK_CPU_HARDWARE_SPECIES"));
+    adapt_hog(adapt_run, adapt_features, adapt_features_f);
 
-                   adapt_features_f[0]=0;
-                   if (getenv("CK_CPU_FREQUENCY")!=NULL) adapt_features_f[0]=atof(getenv("CK_CPU_FREQUENCY"));
-
-                   adapt_features_f[1]=0;
-                   if (getenv("CK_GPU_FREQUENCY")!=NULL) adapt_features_f[1]=atof(getenv("CK_GPU_FREQUENCY"));
-
-                   adapt_hog(adapt_run, adapt_features, adapt_features_f);
-
-                   const auto adapt_tree_end = std::chrono::high_resolution_clock::now();
-                   elapsed_adapt_tree = adapt_tree_end - adapt_tree_start;
-                }
+    const auto adapt_tree_end = std::chrono::high_resolution_clock::now();
+    elapsed_adapt_tree = adapt_tree_end - adapt_tree_start;
+ }
 
 As you may see, you need to set CK_ADAPT_HOG environment variable to 1
 before running program pipeline to use this adaptation emulation.
