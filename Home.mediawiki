@@ -1,4 +1,4 @@
-''If you have suggestions to improve documentation or provide more examples, please don't hesitate to get in touch!''
+''If you have suggestions to improve documentation or provide more examples, please don't hesitate to [[Contacts|get in touch]]!''
 
 * Introduction
 ** [[Motivation|Motivation and related publications]]
