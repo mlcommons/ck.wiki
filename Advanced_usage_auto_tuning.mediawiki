@@ -29,8 +29,9 @@ Some of our exploration/modeling plugins use [http://www.r-project.org R languag
 though we recently duplicated this functionality via python's 
 [http://scikit-learn.org scikit-learn package] to minimize dependencies.
 
-Further details of the current implementation of universal autotuning in CK
-are available in the following reproducible examples: 
+Further details of the current implementation of universal autotuning 
+(for execution time, energy, accuracy, code size, compilation time, etc) 
+in CK are available in the following reproducible examples: 
 [[Getting_started_guide|E1 (Getting Started Guide)]], 
 [[Getting_started_guide_example2|E2]] 
 and [[Getting_started_guide_example3|E3]].
