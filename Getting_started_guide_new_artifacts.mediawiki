@@ -108,7 +108,5 @@ and open-source software movements:
 We, therefore, really appreciate any help or feedback to improve CK. 
 
 
-''If you use CK to pack your code and data for Artifact Evaluation and 
-encounter problems or have suggestions, please do not hesitate 
-to [[Contacts|get in touch]] - we will do our best to help you!''
+''If you use CK to pack your code and data for Artifact Evaluation and encounter problems or have suggestions, please do not hesitate to [[Contacts|get in touch]] - we will do our best to help you!''
 
