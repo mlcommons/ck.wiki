@@ -101,8 +101,7 @@ is to enable truly collaborative, rigorous and reproducible research and experim
 in computer engineering via code/data systematization and sharing similar to physics 
 and open-source software movements:
 
-* Artifact evaluation for workshops, conferences and journals: [http://cTuning.org/event/ae-ppopp2015 PPoPP'15],
-[http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-cgo2016 CGO'16], [http://cTuning.org/event/ae-ppopp2016 PPoPP'16], [http://adapt-workshop.org ADAPT].
+* Artifact evaluation for workshops, conferences and journals: [http://cTuning.org/event/ae-ppopp2015 PPoPP'15], [http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-cgo2016 CGO'16], [http://cTuning.org/event/ae-ppopp2016 PPoPP'16], [http://adapt-workshop.org ADAPT].
 * [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
 * [http://cTuning.org/reproducibility-wiki Our wiki on reproducible research]
 
