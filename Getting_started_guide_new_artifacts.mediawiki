@@ -17,13 +17,24 @@ for conferences, workshops and journals such as [http://cTuning.org/event/ae-ppo
 [http://cTuning.org/event/ae-cgo2016 CGO], PLDI, 
 [http://adapt-workshop.org ADAPT] and any other.
 
-== Creating new CK repository ==
+== Preparing CK repository ==
 
-Unless contributing to an existing repository
+If you consider using existing CK repository to add or share your 
+artifacts, you can skip this section. Otherwise, if you plan to share 
+your artifacts with a few colleagues within a private workgroup or 
+with the whole community, you have two relatively simple options:
+* create local CK repository and manually share it as zip (or other archive)
+* create ''a shared CK repository'' which is synchronized via [http://www.github.com GITHUB],
+[http://www.bitbucket.org Bitbucket] or any similar service.
+Note, that it is possible to extend CK to support other sharing methods such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if we see enough interest from the community or we also very welcome your contributions to CK.
+
+=== Creating new CK repository shared via GITHUB ===
 
 
+First, create a dummy repository at GITHUB (or similar ser
 
-== Questions, feedback ==
+
+== Problems, questions, feedback ==
 
 Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
 is to enable truly collaborative, rigorous and reproducible research and experimentation 
