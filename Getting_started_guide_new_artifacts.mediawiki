@@ -69,12 +69,28 @@ Please, check it out these sections [[Managing_repositories|1]], [[ckb_032630d04
 
 === Sharing repository as reproducible zip archive ===
 
+You can also simply archive your CK repository to zip archive using the following command:
+ > ck zip repo:my_shared_repo
 
+This will create an archive my_shared_repo.zip in your current directory.
+You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
+Anyone can then easily import such archive to their CK installation directly from the web via:
+ > ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
 
+Alternatively, it is possible import CK archive from a local directory 
+(useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
+> ck add repo:<shared_repo> --zip=ck-local-archive.zip --quiet
+
+You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
 === Updating repository description ===
 
-=== Adding dependencies on other repositories ===
+
+
+
+
+
+== Adding dependencies on other repositories ==
 
 
 == Problems, questions, feedback ==
