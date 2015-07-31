@@ -7,7 +7,7 @@
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets]]
 *** [[Getting_started_guide_example2|Example 2: autotuning, performance modeling and run-time adaptation (predictive scheduling) of an OpenCL HOG program from the CARP project]]
 *** [[Getting_started_guide_example3|Example 3: design space exploration of an OpenCL slambench program from the PAMELA project]]
-*** [[Getting_started_guide_new_artifacts|Adding and sharing user artifacts (programs, data sets, tools, workflows, etc)]]
+*** [[Getting_started_guide_new_artifacts|Adding and sharing user artifacts (benchmarks, programs, data sets, tools, workflows, etc)]]
 ** [[Installation|Full installation and customization]]
 ** [[Description|Description of shared CK entries (code and data)]]
 * CK low-level SDK usage and specification
