@@ -79,7 +79,7 @@ Anyone can then easily import such archive to their CK installation directly fro
 
 Alternatively, it is possible import CK archive from a local directory 
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
-> ck add repo:<shared_repo> --zip=ck-local-archive.zip --quiet
+ > ck add repo:<shared_repo> --zip=ck-local-archive.zip --quiet
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
