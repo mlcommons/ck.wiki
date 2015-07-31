@@ -39,7 +39,7 @@ The following command will pull repo with experiments from gfursin GITHUB user (
  ck pull repo:cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3 --githubuser=gfursin
 
 It is also possible to clone or pull repo from any GIT repo accessible via HTTP:
- ck pull repo:[name] --url=[GIT url]
+ ck pull repo:<name> --url=<GIT url>
 
 or via GIT:
  ck pull repo:ck-env --url=git@github.com:ctuning/ck-env.git
@@ -54,7 +54,7 @@ It is also possible to update the whole CK using:
 
 == Importing repository to CK from current directory ==
 After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
- ck add repo:[some name] --here --quiet
+ ck add repo:<some name> --here --quiet
 
 == Archiving CK repo or individual entries to a zip file ==
 Besides GIT/GITHUB, you can share archives as zip files. You can archive a given repo using the following command:
@@ -62,7 +62,7 @@ Besides GIT/GITHUB, you can share archives as zip files. You can archive a given
 It will create an archive ck-experiments.zip in your current directory.
 
 If you would like to add individual entries use the following command:
- ck zip repo data=[repo wildcards:]module wild cards:[data wild cards]
+ ck zip repo data=(repo wildcards:)module wild cards:<data wild cards>
 
 For example, you can archive and share all CK modules as following:
  ck zip repo data=module:*
@@ -74,10 +74,10 @@ If you received a ziped archive from your colleagues or downloaded from web (it 
  ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
 
 Note, that you can also automatically download zip archive from the web and import it as CK repo as following:
- ck add repo:ck-experiments --zip=http://[url with zip archive] --quiet 
+ ck add repo:ck-experiments --zip=http://<url with zip archive> --quiet 
 
 == Importing zip archive to an existing CK repo ==
 You may import zip archive to an existing CK repo using 
- ck unzip repo:[CK repo UOA] --zip=[archive or ULR]
+ ck unzip repo:<CK repo UOA> --zip=<archive or URL>
 
 This is useful when sharing some individual entries (such as experiment results or models) between users.
