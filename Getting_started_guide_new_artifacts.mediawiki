@@ -34,6 +34,25 @@ First, create a dummy repository at [http://www.github.com GITHUB] (or similar s
 Let's say that ''new_repo_url'' is a clone URL (can be https:// or git://) of this repository.
 For example, URL for our ''ctuning-programs'' repository is https://github.com/ctuning/ctuning-programs.git .
 
+Next, create a local repository with any arbitrary alias (say ''my_shared_repo'') 
+that will be synced with the above GITHUB repository via:
+ > ck pull repo:my_shared_repo --url=<new_repo_url>
+
+Note, that if you want this repository to be automatically synced with GITHUB
+after each CK operation (add, rm, rename, update, ...), you should add
+''--sync'' to the above CMD, i.e.:
+ > ck pull repo:my_shared_repo --url=<new_repo_url> --sync
+
+Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
+
+When ready, you can commit and push all updates to GITHUB via
+ > ck push repo:my_shared_repo
+
+Now, you can use newly created repository to store your artifacts as any local CK repository.
+
+=== Updating repository description ===
+
+=== Adding dependencies on other repositories ===
 
 
 == Problems, questions, feedback ==
