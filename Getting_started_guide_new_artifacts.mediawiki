@@ -11,7 +11,6 @@ and other artifacts, extend existing experimental setups,
 and assemble new experimental workflows which can be
 shared as reproducible and reusable components via
 GITHUB (or any other GIT service) or simply as a zip archive.
-
 This is useful for collaborative projects or Artifact Evaluation 
 for conferences, workshops and journals such as [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
 [http://cTuning.org/event/ae-cgo2016 CGO], PLDI, 
