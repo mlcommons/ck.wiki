@@ -105,7 +105,8 @@ and open-source software movements:
 * [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
 * [http://cTuning.org/reproducibility-wiki Our wiki on reproducible research]
 
-We, therefore, really appreciate any help or feedback to improve CK. 
+We, therefore, really appreciate any help or feedback to improve CK!
+
 
 
 ''If you use CK to pack your code and data for Artifact Evaluation and encounter problems or have suggestions, please do not hesitate to [[Contacts|get in touch]] - we will do our best to help you!''
