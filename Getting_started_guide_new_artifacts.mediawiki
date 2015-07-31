@@ -27,17 +27,14 @@ Unless contributing to an existing repository
 Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
 is to enable truly collaborative, rigorous and reproducible research and experimentation 
 in computer engineering similar to physics and open-source software movement. 
-
 We, therefore, really appreciate any help or feedback to improve CK. 
-If you encounter problems or have suggestions, please do not hesitate 
-to [[Contacts|get in touch]]!
+If you use CK to pack your code and data for Artifact Evaluation and 
+encounter problems or have suggestions, please do not hesitate 
+to [[Contacts|get in touch]] - we will do our best to help you!
 
 
+----
 
-
-''[[|Home]]''
-
-TBD!!!
 
 ASSORTED NOTES:
 
