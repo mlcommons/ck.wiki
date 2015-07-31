@@ -2,6 +2,7 @@
 
 PENDING UPDATE - PLEASE, CHECK IT LATER!
 
+''We expect that you have read previous "Getting Started Guide" sections and familiar with CK concepts and basic usage.''
 
 == Introduction ==
 
