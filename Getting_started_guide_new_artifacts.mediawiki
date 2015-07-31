@@ -30,8 +30,10 @@ Note, that it is possible to extend CK to support other sharing methods such as 
 
 === Creating new CK repository shared via GITHUB ===
 
+First, create a dummy repository at [http://www.github.com GITHUB] (or similar service).
+Let's say that ''new_repo_url'' is a clone URL (can be https:// or git://) of this repository.
+For example, URL for our ''ctuning-programs'' repository is https://github.com/ctuning/ctuning-programs.git .
 
-First, create a dummy repository at GITHUB (or similar ser
 
 
 == Problems, questions, feedback ==
