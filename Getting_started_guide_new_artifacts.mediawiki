@@ -49,6 +49,15 @@ When ready, you can commit and push all updates to GITHUB via
  > ck push repo:my_shared_repo
 
 Now, you can use newly created repository to store your artifacts as any local CK repository.
+Furthermore, your colleagues can simply obtain this repository in a same way as above via:
+ > ck pull repo:my_shared_repo --url=<new_repo_url> (--sync)
+
+Note, that if created GITHUB repository is private, CK will be asking
+a username and password to access it (via local git client).
+
+=== Creating local repository ===
+
+=== Sharing repository as reproducible zip archive ===
 
 === Updating repository description ===
 
