@@ -69,6 +69,14 @@ For example, you can archive and share all CK modules as following:
 or
  ck zip repo data=module:
 
+== Archiving CK repo for BitTorrent ==
+You can zip a given repository with a name prepared for BitTorrent sharing via:
+ > ck zip repo:<repo UOA> --bittorrent
+
+This command will create a ''ckr-<repo UID>-YYYYMMDD.zip'' archive of a given repository
+ready to be shared via BitTorrent. See the list of current CK repositories shared via 
+BitTorrent [[Advanced_usage_repos|here]].
+
 == Importing zip archive as a new CK repo ==
 If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
  ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
