@@ -7,6 +7,22 @@ artifacts for sharing (code, data, models, results, interactive papers) will hav
 considerable extra time and has a disadvantage over those who just want to quickly publish
 as many incremental papers as possible.
 
+Furthermore, it often results in a bizarre research model where researchers are pushed
+to spend most of the time on writing their papers (to be published in a top conference 
+or journal) and then quickly fit some experiments no matter whether they are reproducible,
+practical and support presented idea or not. This, in turn, results in numerous incremental 
+papers that are very well written, published in top conferences and well cited, but
+based on possibly wrong assumptions and hence without any shared artifacts to 
+hide it. Some typical examples include machine learning based autotuning and run-time
+adaptation in computer engineering.
+
+Such issues motivated us to create Collective Knowledge Framework where researchers
+can implement their experiments from shared components and validate them across
+many shared computational resources (realistic software and hardware). Such artifacts
+and workflows are shared along with publications to let community validate 
+and extend techniques. Hence, we shift focus from numerous incremental articles
+to shared artifacts similar to open source software movements.
+
 We hope that CK with shared components will help speed up prototyping of ideas while 
 taking advantage of CK modules for statistical analysis, predictive analytics and 
 experiment validation across many platforms with the help of the community, while 
@@ -14,7 +30,7 @@ promoting publishing of truly novel techniques with shared artifacts
 (see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
 However, if you still need to publish numerous papers, we can help you select
-many exciting topics via our [http://cknowledge.org/repo/web.php?cid=dissemination.publication:template-joke&action=generate&html=yes automatic and customizable title generator].
+many exciting topics via our [http://cknowledge.ddns.net/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
  > ck pull repo:ck-dissemination
