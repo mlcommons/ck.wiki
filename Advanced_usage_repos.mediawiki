@@ -13,9 +13,10 @@ it is possible to install them using their name simply as:
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
 * '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for Artifact Evaluation
+
 === List of other GIT repositories ===
 
-If repositories are shared not at cTuning or via other service than GITHUB (such as BITBucket, or internal workgroup GIT), you need to explicitly specify repository URL (we support both http and git protocols):
+If repositories are not shared via github.com/ctuning, you need to explicitly specify repository GIT URL (we support both http and git protocols):
  > ck pull repo:[repo_name] --url=[URL to GIT repository]
 
 For example, we shared the following repositories used as a personal knowledge manager for researchers:
