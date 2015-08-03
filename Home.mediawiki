@@ -14,6 +14,7 @@
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
 ** [[Basic_usage_modules|Adding and calling modules via universal JSON API]]
+** [[Basic_usage_all_modules|Listing all main and shared modules with their actions]]
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service (including remote repositories)]]
 ** [[Basic_usage_misc|Using some productivity functions in CK kernel]]
