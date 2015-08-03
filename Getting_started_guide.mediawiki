@@ -826,6 +826,18 @@ It is also possible visualize experiments as tables, sort fields, obtain CMD to 
  > ck start web
  > firefox http://localhost:3344/web?wcid=experiment:
 
+Above web service can also be used to browse and search CK repositories:
+ > firefox http://localhost:3344
+
+or viewing individual entries (including meta information, description and all files), such as image-pgm-0001 used in various autotuning projects together with susan image processing benchmark:
+
+ > firefox http://localhost/ck/repo/web.php?wcid=8a7141c59cd335f5:b2130844c38e4a56
+ > firefox http://localhost/ck/repo/web.php?wcid=dataset:image-pgm-0001
+
+Note, that if a module has an action (function) ''html_viewer'', it will be used to view
+above entries thus allowing to customize views. For example, it is used to enable
+interactive graphs, reports and articles.
+
 === Aggregating results in a remote CK repository ===
 
 Unified JSON API in CK allows to create remote CK repositories
