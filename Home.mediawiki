@@ -2,7 +2,7 @@
 
 * Introduction
 ** [[Motivation|Motivation and related publications]]
-** Getting Started Guide by example
+** Getting Started Guide: by examples
 *** [[Getting_started_guide|Example 1: basic usage and compiler flag autotuning]]
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets]]
 *** [[Getting_started_guide_example2|Example 2: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
@@ -26,9 +26,9 @@
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
 *** [[Advanced_usage_productivity|Reusing CK kernel common productivity functions]]
-*** [[Advanced_usage_software|Supporting multiple version of tools and libs in CK]]
+*** [[Advanced_usage_software|Supporting multiple version of tools and libraries]]
 *** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
-*** [[xAdvanced_usage_analytics|Using predictive analytics in CK]]
+*** [[Advanced_usage_analytics|Using predictive analytics]]
 *** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments; validating results by the community]]
 *** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
