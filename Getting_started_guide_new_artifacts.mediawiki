@@ -88,16 +88,11 @@ Alternatively, it is possible import CK archive from a local directory
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
-=== Updating repository description ===
+=== Updating repository description and dependencies ===
 
-
-
-
-
-
-== Adding dependencies on other repositories ==
-
-
+It is possible to update a brief description of a given CK repository (user-friendly name)
+and dependencies on other repositories via 
+ > ck update repo:<repo UOA>
 
 == Problems, questions, feedback ==
 
