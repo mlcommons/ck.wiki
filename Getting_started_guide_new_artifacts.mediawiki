@@ -65,6 +65,15 @@ how to create local repositories. You can do it via
 This repository will be created in a user space directory $HOME/CK/my_repo
 (unless changed using environment variable CK_LOCAL_REPO). 
 
+Note, that if you would like to add a brief description and
+dependencies on other shared repositories, just remove ''--quiet''
+and you will be asked these questions:
+ > ck add repo:my_repo
+
+Alternatively, you can later update this repository and you will
+be asked additional questions:
+ > ck update repo:my_repo
+
 Please, check it out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details.
 
 === Sharing repository as reproducible zip archive ===
