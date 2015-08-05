@@ -83,13 +83,13 @@ Please, check it out these sections [[Managing_repositories|1]], [[ckb_032630d04
 You can also simply archive your CK repository to zip archive using the following command:
  > ck zip repo:my_shared_repo
 
-This will create an archive ckr-<my shared repo>.zip in your current directory.
+This will create an archive ckr-< my shared repo >.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
  > ck add repo:< shared_repo > --zip=<URL of the CK zip archive> --quiet
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
-naming convention, i.e. ckr-<repo UID>-YYYYMMDD.zip . You can create such
+naming convention, i.e. ckr-< repo UID >-YYYYMMDD.zip . You can create such
 archive via:
  > ck zip repo:my_shared_repo --bittorrent
 
