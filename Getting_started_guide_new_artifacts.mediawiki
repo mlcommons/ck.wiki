@@ -84,7 +84,7 @@ You can also simply archive your CK repository to zip archive using the followin
 This will create an archive ckr-<my_shared_repo>.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
- > ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
+> ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
 naming convention, i.e. ckr-<repo UID>-YYYYMMDD.zip . You can create such
@@ -103,7 +103,7 @@ You can find more details about managing repositories [[ckb_032630d041b4fd8a_bef
 It is possible to update a brief description of a given CK repository (user-friendly name)
 and dependencies on other repositories via 
 
-> ck update repo:x=<repo_uoa>
+> ck update repo:<repo_uoa>
 
 == Problems, questions, feedback ==
 
