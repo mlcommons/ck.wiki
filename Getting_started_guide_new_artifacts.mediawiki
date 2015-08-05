@@ -31,17 +31,17 @@ Note, that it is possible to extend CK to support other sharing methods such as 
 === Creating new CK repository shared via GITHUB ===
 
 First, create a dummy repository at [http://www.github.com GITHUB] (or similar service).
-Let's say that ''new_repo_url'' is a clone URL (can be https:// or git://) of this repository.
+Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
 For example, URL for our ''ctuning-programs'' repository is https://github.com/ctuning/ctuning-programs.git .
 
 Next, create a local repository with any arbitrary alias (say ''my_shared_repo'') 
 that will be synced with the above GITHUB repository via:
-> ck pull repo:my_shared_repo --url=<new_repo_url>
+> ck pull repo:my_shared_repo --url=<new repo URL>
 
 Note, that if you want this repository to be automatically synced with GITHUB
 after each CK operation (add, rm, rename, update, ...), you should add
 ''--sync'' to the above CMD, i.e.:
-> ck pull repo:my_shared_repo --url=<new_repo_url> --sync
+> ck pull repo:my_shared_repo --url=<new repo URL> --sync
 
 Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
 
@@ -51,7 +51,7 @@ When ready, you can commit and push all updates to GITHUB via
 Now, you can use newly created repository to store your artifacts as any local CK repository.
 Furthermore, your colleagues (or Artifact Evaluation Committee) 
 can simply obtain this repository in a same way as above via:
-> ck pull repo:my_shared_repo --url=<new_repo_url> (--sync)
+> ck pull repo:my_shared_repo --url=<new repo URL> (--sync)
 
 Note, that if created GITHUB repository is private, CK will be asking
 a username and password to access it (via local git client).
@@ -81,10 +81,10 @@ Please, check it out these sections [[Managing_repositories|1]], [[ckb_032630d04
 You can also simply archive your CK repository to zip archive using the following command:
  > ck zip repo:my_shared_repo
 
-This will create an archive ckr-<my_shared_repo>.zip in your current directory.
+This will create an archive ckr-< my_shared_repo >.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
-> ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
+> ck add repo:< shared_repo > --zip=<URL of the CK zip archive> --quiet
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
 naming convention, i.e. ckr-< repo UID >-YYYYMMDD.zip . You can create such
@@ -94,7 +94,7 @@ archive via:
 Alternatively, it is possible import CK archive from a local directory 
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
-> ck add repo:<shared_repo> --zip=ck-local-archive.zip --quiet
+> ck add repo:< shared_repo > --zip=ck-local-archive.zip --quiet
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
@@ -103,7 +103,7 @@ You can find more details about managing repositories [[ckb_032630d041b4fd8a_bef
 It is possible to update a brief description of a given CK repository (user-friendly name)
 and dependencies on other repositories via 
 
-> ck update repo:<my_repo_uoa>
+> ck update repo:< repo_uoa >
 
 == Problems, questions, feedback ==
 
