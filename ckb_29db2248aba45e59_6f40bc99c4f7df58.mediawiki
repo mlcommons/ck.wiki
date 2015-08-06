@@ -1,0 +1,3 @@
+Notes for paper "Collective Mind: towards practical and collaborative autotuning" (reproducibility, unexpected behavior, etc)
+
+We use examples of reproducible experiments from this paper in CK's [https://github.com/ctuning/ck/wiki "Getting Started Guide"].
