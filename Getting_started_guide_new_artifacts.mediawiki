@@ -107,6 +107,13 @@ and dependencies on other repositories via
 
  > ck update repo:< repo_uoa >
 
+== Artifacts from papers and projects shared via CK ==
+
+* Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science" [CK live report, CK main repo].
+* Paper "Collective Mind: towards practical and collaborative autotuning" [CK live report, CK main repo].
+* Project CARP [CK main repo]
+* Project PAMELA [CK main repo]
+
 == Problems, questions, feedback ==
 
 Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
