@@ -107,7 +107,7 @@ and dependencies on other repositories via
 
  > ck update repo:< repo_uoa >
 
-== Artifacts from papers and projects shared via CK ==
+== Examples of artifacts and live reports already shared via CK ==
 
 * Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
 * Paper "Collective Mind: towards practical and collaborative autotuning": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
