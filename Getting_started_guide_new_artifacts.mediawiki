@@ -109,10 +109,10 @@ and dependencies on other repositories via
 
 == Artifacts from papers and projects shared via CK ==
 
-* Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science" [CK live report, CK main repo].
-* Paper "Collective Mind: towards practical and collaborative autotuning" [CK live report, CK main repo].
-* Project CARP [CK main repo]
-* Project PAMELA [CK main repo]
+* Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
+* Paper "Collective Mind: towards practical and collaborative autotuning": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
+* Project CARP: [http://github.com/ctuning/reproduce-carp-project CK main repo]
+* Project PAMELA [http://github.com/ctuning/reproduce-pamela-project CK main repo]
 
 == Problems, questions, feedback ==
 
