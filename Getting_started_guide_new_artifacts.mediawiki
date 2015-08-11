@@ -2,7 +2,7 @@
 
 Currently being heavily updated - PLEASE, CHECK IT LATER!
 
-''We expect that you have read previous [[|"Getting Started Guide"]] sections and familiar with CK concepts and basic usage.''
+''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK concepts and basic usage.''
 
 == Introduction ==
 
