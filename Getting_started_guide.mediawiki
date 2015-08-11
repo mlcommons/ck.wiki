@@ -539,6 +539,15 @@ For example, it is possible to view/edit compiler description of GCC 4.9.x:
  > ck find compiler:gcc-47x
  > more [found path]/.cm/desc.json
 
+Note, that we added automatic extraction of compiler flags from GCC sources.
+If you go a tmp directory and extract any GCC source there, you can then
+run the following command to extract/count GCC boolean and parametric flags:
+ > ck extract_opts compiler
+
+You can see an example of automatically extracted optimization flags
+for GCC 5.2.0 here:
+ > firefox http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a7072446aaa0544
+
 Alternatively, it is possible to copy this description to a new entry 
 and edit it (to keep ck-autotuning repository repository unchanged):
  > ck copy compiler:gcc-47x :gcc-47x-user
