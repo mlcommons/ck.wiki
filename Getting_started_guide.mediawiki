@@ -545,8 +545,7 @@ run the following command to extract/count GCC boolean and parametric flags:
  > ck extract_opts compiler
 
 You can see an example of automatically extracted optimization flags
-for GCC 5.2.0 here:
- > firefox http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a7072446aaa0544
+for GCC 5.2.0 [http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a7072446aaa0544 here].
 
 Alternatively, it is possible to copy this description to a new entry 
 and edit it (to keep ck-autotuning repository repository unchanged):
