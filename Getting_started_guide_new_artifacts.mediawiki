@@ -20,7 +20,7 @@ for conferences, workshops and journals such as [http://cTuning.org/event/ae-ppo
 We actively use CK in our every-day experiments in various
 collaborative projects. Here are a few examples of open
 articles and projects with cross-linked artifacts shared via CK:
-* Paper "Collective Mind, part II", 2015: [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 [interactive article describing how to reproduce and crowdsource experimentation]], [http://github.com/ctuning/reproduce-ck-paper [all artifacts in CK format at GITHUB]], [https://github.com/ctuning/reproduce-ck-paper/archive/master.zip [CK zip]]
+* Paper "Collective Mind, part II", 2015: ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 interactive article describing how to reproduce and crowdsource experimentation]), ([http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GITHUB]), ([https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip])
 * Paper "Collective Mind", 2014: [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 interactive article describing how to reproduce and crowdsource experimentation], [http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GITHUB], [https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip]
 * CARP project: [http://github.com/ctuning/reproduce-carp-project artifacts (code and data) in CK format at GITHUB]
 * PAMELA project: [http://github.com/ctuning/reproduce-pamela-project artifacts (code and data) in CK format at GITHUB], [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:fb8db7bfa6a1a11d&reverse_table_sort=14 
