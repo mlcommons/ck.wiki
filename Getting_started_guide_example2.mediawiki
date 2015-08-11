@@ -471,8 +471,10 @@ exposed via OpenME interface, etc.) with our derived characteristics ''##charact
 
 We prefer decision trees to other models (such as deep neural networks), 
 because our point is not only to show that it is possible to predict
-something, but to understand the results and thus help software/hardware
-developers improve their technology. 
+something (pitfall in many papers on using machine learning in
+computer engineering), but to understand and improve correlations between
+features and results, fix unexpected behavior (by finding new features or changing
+models), and thus help software/hardware developers improve their technology. 
 
 In the future, we plan to automatically integrate such compact decision 
 trees with any given library such as HOG to enable adaptive library
