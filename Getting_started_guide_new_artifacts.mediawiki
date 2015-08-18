@@ -142,12 +142,16 @@ Examples from our interactive graphs, tables and articles
 
 == Examples of artifacts, collaborative scenarios, and live reports already shared via CK ==
 
+We have been sharing all our artifacts along with our publications since 2005, however we did not
+have a universal and convenient way to do so. Hence, we used mediawiki-based cTuning.org portal for
+sharing. Between 2012 and 2014, we started using [http://c-mind.org/repo Collective Mind for artifact sharing], and now we exclusively use Collective Knowledge to share our all artifacts:
+
 * Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
 * Paper "Collective Mind: towards practical and collaborative autotuning": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
 * Project CARP: [http://github.com/ctuning/reproduce-carp-project CK main repo]
 * Project PAMELA [http://github.com/ctuning/reproduce-pamela-project CK main repo]
 
-== Problems, questions, feedback ==
+== CK-based open research and publication model ==
 
 Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
 is to enable truly collaborative, rigorous and reproducible research and experimentation 
@@ -157,6 +161,8 @@ and open-source software movements:
 * Artifact evaluation for workshops, conferences and journals: [http://cTuning.org/event/ae-ppopp2015 PPoPP'15], [http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-cgo2016 CGO'16], [http://cTuning.org/event/ae-ppopp2016 PPoPP'16], [http://adapt-workshop.org ADAPT].
 * [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
 * [http://cTuning.org/reproducibility-wiki Our wiki on reproducible research]
+
+Interestingly, CK can radically change our broken publication model in computer engineering: rather than spending all the time trying to publish an idea (since it sometimes make take a few years to publish it in good conferences while ideas are easily stolen during this process) and later spending a little bit of time trying to fit some experiments to support such idea (very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers ), CK allows authors to quickly prototype their ideas from shared components, publish open access paper with a shared experimental setup, validate idea across many platforms and environments by volunteers (and possibly remotely collecting results from volunteers in an author's CK repository), publicly discuss and defend it with the community (for example via [http://reddit.com Reddit] or [http://slashdot.org Slashdot]), fix problems, and later publish validated and extended (possibly journal) paper. At the same time, all participants including engineers get a credit if they improve shared CK components or provide more benchmarks and data sets needed for author's experiments similar to open source initiatives and Wikipedia. Furthermore, if someone later includes author's experimental workflow to validate new idea, that author still gets an indirect credit (again similar to open source software development). Hence, shared and reusable artifacts becomes as important as papers rather than being second-class citizen!
 
 ''We really appreciate any help or feedback to improve CK! We are also happy to help you
 if you are trying to use CK to pack your code and data for Artifact Evaluation. If you encounter problems or have suggestions, please do not hesitate to [[Contacts|get in touch]]!''
