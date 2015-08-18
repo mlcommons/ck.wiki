@@ -33,6 +33,9 @@ Internally, modules and data should always be referenced by UID and not by alias
 
 Finally, CK implementation as a simple and open knowledge management SDK makes it easy to integrate it with other third-party technology such as iPython, web services, file managers, GUI frameworks, MediaWiki, Drupal, Visual Studio, Android Studio, Eclipse, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We expect that if our community will find CK useful, it will help us improve CK and and develop extensions for various practical research and experimentation scenarios.
 
+
+=== CK web widgets to embed artifacts to Digital Libraries ===
+
 ==== Further reading ====
 
 You can read more on our motivation behind Collective Knowledge and previous versions
