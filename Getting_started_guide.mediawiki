@@ -96,9 +96,9 @@ speed up searching for entries by the so-called UOA (UID Or Alias)
 where both UID and alias can be used interchangeably to refer to the same entry.
 
 Furthermore, this allows us to directly reference and quickly locate any CK entry 
-via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: CID=[module UOA]:[data UOA]. In a sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
+via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: CID=&lt; module_UOA&gt;:&lt;data_UOA&gt;. In a sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
 
-For example, you can locate ''cbench-automotive-susan'' by any of the four combinations of its [module UOA]:[data UOA]:
+For example, you can locate ''cbench-automotive-susan'' by any of the four possible combinations of its CID:
 
  > ck find program:cbench-automotive-susan
  > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
@@ -150,36 +150,38 @@ We have gradually converged on this repository structure after many years of R&D
 === Understanding the CK command line interface ===
 
 The CK command line front-end ''ck'' is invoked as follows:
- > ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
+ > ck [module_function] [module_UOA] (parameters) (@input.json)
 
-CK calls ''access'' function in ''[CK installation dir]/ck/kernel.py'', 
-converts all command line parameters into input dictionary, 
-merges multiple input JSON files if specified in command line, 
-finds ''module_function'' in module.py (from CK module entry 
-referenced by a given UID or alias), and executes this function 
-with prepared input dictionary.
+CK prepares a dictionary from ''parameters'' and passes the prepared dictionary to the ''module_function'' function from the ''module_UOA'' module.
 
-Command line parameters are converted to input dictionary as following:
- > ck list program uoa key1=value1 key2=value2 --key3 --key4=value4
-will results in the following internal input dictionary:
- > input={"action":"list", "module_uoa":"program", "key1":"value1", 
- >        "key2":"value2", "key3":"yes", "key4":"value4"}
+For example, 
 
-Note, that any function in CK always returns dictionary too with at least
-one key set:
- > return       # return code =  0, if successful
-                #             >  0, if error
- > (error)      - error text if return > 0
+ > ck list program uoa key1=value1 --key2=value2 --key3 
+will internally results in the following input dictionary:
 
-When using command line, CK will not show return dictionary by default. 
-In order to see it, you can add --out=json to the command line. For example,
+<pre>
+  input={
+    "action":"list",
+    "module_uoa":"program",
+    "key1":"value1",
+    "key2":"value2",
+    "key2":"yes"
+  }
+</pre>
+
+Further, any CK function also returns a dictionary with at least entry:
+ > return       # return code =  0, on success
+                #             >  0, on failure
+ > (error)      # error text if return > 0
+
+By default, CK does not show the output dictionary. To see it, add ''--out=json'' to the command line, for example:
  > ck find module:program --out=json
-or to save it to file
+or to save it to a file:
  > ck find module:program --out=json_file --out_file=tmp-output.json
 
 Such simple and extensible calling convention allows us to gradually 
 assemble various experimental workflows or extend functionality 
-from "lower level" modules in agile way as LEGO (TM).
+from "lower level" modules in agile way as LEGO&reg;.
 
 It is possible to obtain information about input and output dictionary
 for a given function and a module (if omitted, a common function from CK
