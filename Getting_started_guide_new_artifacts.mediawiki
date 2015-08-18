@@ -50,7 +50,7 @@ For example, URL for our ''ctuning-programs'' repository with shared benchmarks 
 Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
 
 <pre>
-$ ck pull repo:my_shared_repo --url=<new repo URL>
+$ ck pull repo:my_shared_repo --url={new repo URL}
 </pre>
 
 Note, that if you want this repository to be automatically synced with GITHUB
