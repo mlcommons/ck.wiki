@@ -77,19 +77,27 @@ For example, in ''ctuning-programs/program'', you can find sub-directories (so-c
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
-Note that all modules and entries have a unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''.
+Note that all modules and entries always have an assigned unique ID (while alias is optional): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' (alias) has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' (alias) has a UID ''b2130844c38e4a56''.
 
-Whenever an alias is used, a ''.cm'' sub-directory is created with two text files:
-* ''.cm/alias-a-${UID}'', containing the alias.
-* ''.cm/alias-u-${alias}'', containing the UID.
+Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory is created at the same level as alias directory with two text files:
+* ''.cm/alias-a-${alias}'', containing UID. 
+* ''.cm/alias-u-${UID}'', containing alias.
 
-For example, ''cbench-automotive-susan'' contains two text files:
+For example, if you find a''cbench-automotive-susan'' entry via
+<pre>
+$ ck find program:cbench-automotive-susan
+</pre>
+then move there and list higher sub-directory ../.cm, you should see
+two following text files:
 * ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
-We use UOA (i.e. UID Or Alias), whenever it is possible to use interchangeably either UID and alias.
+Though it may look slightly redundant, such structure allows us to considerably
+speed up search for entries in CK repositories by so-called UOA (Uid Or Alias)
+where both UID and alias can be interchangeably used to reference a given
+entry.
 
-This allows us to directly reference and quickly locate any CK entry 
+Furthermore, this allows us to directly reference and quickly locate any CK entry 
 via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: ''[module UOA]:[data UOA]''. In some sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
 
 For example, you can locate ''cbench-automotive-susan'' by any of the four combinations of its ''[module UOA]:[data UOA]'':
