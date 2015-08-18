@@ -6,8 +6,7 @@ Over the past 20 years, we have worked on many issues related to improving perfo
 
 In the end, we have decided to develop a lightweight knowledge management system that can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
 
-=== Architecture Overview ===
-
+=== Collective Knowledge solution ===
 
 The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 
 
