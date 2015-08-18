@@ -21,7 +21,7 @@ and journals such as [http://cTuning.org/event/ae-ppopp2016 PPoPP],
 [http://cTuning.org/event/ae-cgo2016 CGO], [http://adapt-workshop.org ADAPT] 
 and many others.
 
-We actively use CK in our every-day collaborative experimentation 
+We actively use and improve CK for our every-day collaborative experimentation 
 in private workgroups and public collaborative projects. 
 Here are a few examples of open articles and projects with cross-linked artifacts shared in CK format:
 * Paper "Collective Mind, part II", 2015: ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 interactive article describing how to reproduce and crowdsource experimentation]), ([http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GITHUB]), ([https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip])
@@ -36,19 +36,18 @@ If you consider using existing CK repository to add or share your
 artifacts, you can skip this section. Otherwise, if you plan to share 
 your artifacts with a few colleagues within a private workgroup or 
 with the whole community, you have two relatively simple options:
-* create local CK repository and manually share it as zip (or other archive)
+* create local private CK repository and manually share it at any time as standard zip (or other) archive
 * create ''a shared CK repository'' which is synchronized via [http://www.github.com GITHUB],
-[http://www.bitbucket.org Bitbucket] or any similar service.
-Note, that it is possible to extend CK to support other sharing methods such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if we see enough interest from the community or we also very welcome your contributions to CK.
+[http://www.bitbucket.org Bitbucket] or any similar GIT service.
+Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
 
 === Creating new CK repository shared via GITHUB ===
 
 First, create a dummy repository at [http://www.github.com GITHUB] (or similar service).
 Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
-For example, URL for our ''ctuning-programs'' repository is https://github.com/ctuning/ctuning-programs.git .
+For example, URL for our ''ctuning-programs'' repository with shared benchmarks at GITHUB is ''https://github.com/ctuning/ctuning-programs.git'' .
 
-Next, create a local repository with any arbitrary alias (say ''my_shared_repo'') 
-that will be synced with the above GITHUB repository via:
+Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
 
  > ck pull repo:my_shared_repo --url=<new repo URL>
 
@@ -63,8 +62,13 @@ Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git
 When ready, you can commit and push all updates to GITHUB via
  > ck push repo:my_shared_repo
 
-Now, you can use newly created repository to store your artifacts as any local CK repository.
-Furthermore, your colleagues (or Artifact Evaluation Committee) 
+In case of issues with automatic pushing of changes to GITHUB, you
+may find a path to this repository via
+ > ck where repo:my_shared_repo
+and then manually add, commit and push changes to GITHUB.
+
+Now, you can use newly created repository to store your artifacts 
+as any local CK repository. Furthermore, your colleagues (or Artifact Evaluation Committee) 
 can simply obtain this repository in a same way as above via:
  > ck pull repo:my_shared_repo --url=<new repo URL> (--sync)
 
@@ -119,6 +123,12 @@ It is possible to update a brief description of a given CK repository (user-frie
 and dependencies on other repositories via 
 
  > ck update repo:< repo_uoa >
+
+== Web widgets to include CK-powered interactive graphs and reports to Digital Libraries ==
+
+
+
+
 
 == Examples of artifacts, collaborative scenarios, and live reports already shared via CK ==
 
