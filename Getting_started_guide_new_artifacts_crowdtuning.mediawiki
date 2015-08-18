@@ -5,8 +5,10 @@ Currently being heavily updated - PLEASE, CHECK IT LATER!
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK high-level concepts and basic usage.''
 
 CK allows to reuse and extend existing components while using them
-as a template for new data. Here we will describe how to add and customize
-own data sets, benchmarks, compiler descriptions and libraries useful
+and their API as a template for new code and data (thus making research 
+look more like Wikipedia or open-source software development). 
+Here we will describe how to add and customize own data sets, 
+benchmarks, compiler descriptions and libraries useful
 for collaborative autotuning and crowd-benchmarking combined with
 predictive analytics.
 
@@ -14,6 +16,7 @@ predictive analytics.
 
 == Adding new compiler descriptions ==
 
+[[Getting_started_guide#Adding_and_modifying_description_of_compiler_flags_for_autotuning|here]]
 
 
 
