@@ -2,7 +2,7 @@
 
 Currently being heavily updated - PLEASE, CHECK IT LATER!
 
-''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK concepts and basic usage.''
+''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK high-level concepts and basic usage.''
 
 == Introduction ==
 
@@ -10,21 +10,26 @@ Here we describe how to use CK to add your own benchmarks,
 data sets, tools, experimental results, models, scripts,
 and other artifacts, extend existing experimental setups,
 and assemble new experimental workflows which can be
-shared as reproducible and reusable components via
-GITHUB (or any other GIT service) or simply as a zip archive.
-This is useful for collaborative projects or Artifact Evaluation 
-for conferences, workshops and journals such as [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
-[http://cTuning.org/event/ae-cgo2016 CGO], PLDI, 
-[http://adapt-workshop.org ADAPT] and any other.
+shared as reusable components with simple JSON API and meta-description
+via GITHUB (or any other GIT service) or as a standard zip archive.
 
-We actively use CK in our every-day experiments in various
-collaborative projects. Here are a few examples of open
-articles and projects with cross-linked artifacts shared via CK:
+CK is intended to enable and simplify collaborative research
+and experimentation similar to open-source software initiatives.
+Hence, it may also be useful to share experimental setups 
+along with publications for Artifact Evaluation for conferences, workshops 
+and journals such as [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
+[http://cTuning.org/event/ae-cgo2016 CGO], [http://adapt-workshop.org ADAPT] 
+and many others.
+
+We actively use CK in our every-day collaborative experimentation 
+in private workgroups and public collaborative projects. 
+Here are a few examples of open articles and projects with cross-linked artifacts shared in CK format:
 * Paper "Collective Mind, part II", 2015: ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 interactive article describing how to reproduce and crowdsource experimentation]), ([http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GITHUB]), ([https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip])
 * Paper "Collective Mind", 2014: [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 interactive article describing how to reproduce and crowdsource experimentation], [http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GITHUB], [https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip]
 * CARP project: [http://github.com/ctuning/reproduce-carp-project artifacts (code and data) in CK format at GITHUB]
 * PAMELA project: [http://github.com/ctuning/reproduce-pamela-project artifacts (code and data) in CK format at GITHUB], [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:fb8db7bfa6a1a11d&reverse_table_sort=14 
 Slambench crowd-benchmarking results (performance, energy, accuracy, size, etc)]
+
 == Preparing CK repository ==
 
 If you consider using existing CK repository to add or share your 
