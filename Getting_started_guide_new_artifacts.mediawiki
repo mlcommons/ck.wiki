@@ -164,6 +164,7 @@ and open-source software movements:
 
 Interestingly, CK can radically change our broken publication model in computer engineering: rather than spending all the time trying to publish an idea (since it sometimes make take a few years to publish it in good conferences while ideas are easily stolen during this process) and later spending a little bit of time trying to fit some experiments to support such idea (very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers ), CK allows authors to quickly prototype their ideas from shared components, publish open access paper with a shared experimental setup, validate idea across many platforms and environments by volunteers (and possibly remotely collecting results from volunteers in an author's CK repository), publicly discuss and defend it with the community (for example via [http://reddit.com Reddit] or [http://slashdot.org Slashdot]), fix problems, and later publish validated and extended (possibly journal) paper. 
 
+
 At the same time, all participants including engineers get a credit if they improve shared CK components or provide more benchmarks and data sets needed for author's experiments similar to open source initiatives and Wikipedia. Furthermore, if someone later includes author's experimental workflow to validate new idea, that author still gets an indirect credit (again similar to open source software development). Hence, shared and reusable artifacts becomes as important as papers rather than being second-class citizen!
 
 ----
