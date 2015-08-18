@@ -49,37 +49,55 @@ For example, URL for our ''ctuning-programs'' repository with shared benchmarks 
 
 Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
 
- > ck pull repo:my_shared_repo --url=<new repo URL>
+<pre>
+$ ck pull repo:my_shared_repo --url=<new repo URL>
+</pre>
 
 Note, that if you want this repository to be automatically synced with GITHUB
 after each CK operation (add, rm, rename, update, ...), you should add
 ''--sync'' to the above CMD, i.e.:
 
- > ck pull repo:my_shared_repo --url=<new repo URL> --sync
+<pre>
+$ ck pull repo:my_shared_repo --url=<new repo URL> --sync
+</pre>
 
 Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
 
 When ready, you can commit and push all updates to GITHUB via
- > ck push repo:my_shared_repo
+<pre>
+$ ck push repo:my_shared_repo
+</pre>
 
 In case of issues with automatic pushing of changes to GITHUB, you
 may find a path to this repository via
- > ck where repo:my_shared_repo
+<pre>
+$ ck where repo:my_shared_repo
+</pre>
 and then manually add, commit and push changes to GITHUB.
 
 Now, you can use newly created repository to store your artifacts 
 as any local CK repository. Furthermore, your colleagues (or Artifact Evaluation Committee) 
 can simply obtain this repository in a same way as above via:
- > ck pull repo:my_shared_repo --url=<new repo URL> (--sync)
+
+<pre>
+$ ck pull repo:my_shared_repo --url=<new repo URL> (--sync)
+</pre>
 
 Note, that if created GITHUB repository is private, CK will be asking
 a username and password to access it (via local git client).
 
 === Creating local repository ===
 
-We already mentioned in previous sections of this Getting Started Guide 
-how to create local repositories. You can do it via
- > ck add repo:my_repo --quiet
+Whenever you want to organize your artifacts, say for a new project
+or just to group some common code and data together such as images, 
+you can create a new local CK repository. We already mentioned 
+in previous sections of this Getting Started Guide how to create 
+such repositories in more detail. You can do it simply as following
+(just substitute my_repo with any user friendly alias)
+
+<pre>
+$ ck add repo:my_repo --quiet
+</pre>
 
 This repository will be created in a user space directory $HOME/CK/my_repo
 (unless changed using environment variable CK_LOCAL_REPO). 
