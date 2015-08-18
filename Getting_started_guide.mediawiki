@@ -65,7 +65,7 @@ You should normally see at least the following sub-directories there:
 
 Each directory has its own ''.ckr.json'' file with a UID of a given repository, alias, notes, URL (if shared) and dependencies on other repositories.
 
-In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. To some extent module becomes a container for its data. For example, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir.
+In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. To some extent module becomes a container for its data. For example, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir. This allows us to protect user experimental setups from constant software and hardware changes, i.e. now module has to deal with such changes while hiding them from a user.
 
 For example, in ''ctuning-programs/program'' you will see sub-directories with so-called CK entries, i.e. all shared benchmarks including ''cbench-automotive-susan'' that we have been heavily using in our past research. 
 
