@@ -539,13 +539,11 @@ optimization flags in ''choices_desc'':
 Above example means that it is possible to set choices['compiler_flags']['base_opt'] 
 to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast). 
 
-Compiler optimization flag description is taken unchanged from the meta description 
-of the following entries:
- > ck list compiler
+=== Adding/modifying description of compiler flags for autotuning ===
 
-For example, it is possible to view/edit compiler description of GCC 4.9.x:
- > ck find compiler:gcc-47x
- > more [found path]/.cm/desc.json
+Program pipeline attempts to detect compiler version and then find an associated
+CK entry under ''compiler'' module with full description of compiler flags:
+ > ck list compiler
 
 Note, that we added automatic extraction of compiler flags from GCC sources.
 If you go a tmp directory and extract any GCC source there, you can then
@@ -557,11 +555,42 @@ for GCC 5.2.0 in [http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a707
 or in [https://github.com/ctuning/ck-autotuning/tree/master/compiler/gcc-5.2.0-auto/.cm GitHub (desc.json)]. 
 Whenever mistakes are found, it is possible to collaboratively patch those files and gradually improve common experimental setups (similar to Wikipedia).
 
-Alternatively, it is possible to copy this description to a new entry 
-and edit it (to keep ck-autotuning repository repository unchanged):
- > ck copy compiler:gcc-47x :gcc-47x-user
- > ck find compiler:gcc-47x-user
+You may find full descriptions of automatically extracted compiler flags 
+as CK entries via
+ > ck list compiler:gcc-*-auto
+
+However, it happens that local GCC version may support less flags 
+(or oppositely may have extra hardware specific flags).
+
+In such case, it is possible to copy any existing entry to a new entry and 
+edit it:
+ > ck copy compiler:gcc-4.9.0-auto :gcc-4.9.0-user
+ > ck find compiler:gcc-4.9.0-user
  > more [found path]/.cm/desc.json
+
+You can simply edit above desc.json file to add or remove flags. 
+
+In order to reuse this description for your experiments, you need
+to re-setup experimental pipeline via:
+
+> rm _setup_program_pipeline_tmp.json
+> ck pipeline program:cbench-automotive-susan --cmd_key=edges --compiler_description_uoa=gcc-4.9.0-user --prepare --save_to_file=_setup_program_pipeline_tmp.json
+
+Note, that ''gcc-4.9.0'' entry was created in your local repository
+and not in ''ck-autotuning'' one to avoid polluting share repositories.
+However, if you would like to share your new compiler description with
+the community (for example, for some specific ARM or Intel architecture),
+you can explicitly copy original entry to the ck-autotuning repository 
+and mark it for GIT sharing via:
+ > ck copy compiler:gcc-4.9.0-auto ck-autotuning::gcc-4.9.0-user --share
+
+After finishing editing this entry, you can go to ck-autotuning repository,
+commit changes and push them to GITHUB via (if you have writing rights
+for this repository) via:
+ > ck where repo:ck-autotuning
+ > cd < above directory >
+ > git commit *
+ > git push
 
 Note, that at this stage researchers can reuse this shared pipeline 
 in their own scripts and tools for autotuning and predictive analytics. 
