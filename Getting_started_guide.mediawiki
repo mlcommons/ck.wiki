@@ -564,7 +564,7 @@ However, it happens that local GCC version may support less flags
 
 In such case, it is possible to copy any existing entry to a new entry and 
 edit it:
- > ck copy compiler:gcc-4.9.0-auto :gcc-4.9.0-user
+ > ck cp compiler:gcc-4.9.0-auto :gcc-4.9.0-user
  > ck find compiler:gcc-4.9.0-user
  > more [found path]/.cm/desc.json
 
