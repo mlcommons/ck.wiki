@@ -2,7 +2,7 @@
 
 Currently being heavily updated - PLEASE, CHECK IT LATER!
 
-''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK high-level concepts and basic usage.''
+''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
 CK allows to reuse and extend existing components while using them
 and their API as a template for new code and data (thus making research 
