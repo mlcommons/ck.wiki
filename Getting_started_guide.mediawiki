@@ -15,15 +15,15 @@ If ck is not found, you can easily download and install it yourself.
 First, make sure that you have python with version > 2.6 installed (3.x is natively supported) via:
  > python --version
 
-If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as Anaconda if you plan to actively use statistical analysis and predictive analytics for experimental results.
+If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you plan to actively use statistical analysis and predictive analytics for experimental results.
 
-After validating python, you can either download and unpack CK zip archive from https://github.com/ctuning/ck/archive/master.zip or clone development repository from GITHUB via
+After validating python version, you can either download and unpack latest CK zip archive from https://github.com/ctuning/ck/archive/master.zip or clone latest development version from GITHUB via
  > git clone https://github.com/ctuning/ck.git ck-master
 
-Then simply add ck-master/bin (full path) to your PATH environment variable (check your Linux/MacOS/Windows procedure). If everything is correct, you can repeat above step and check ck version via
+Then simply add ck-master/bin (full path) to your PATH environment variable (check your Linux/MacOS/Windows procedure). If everything is correct, you can now print CK version from CMD via:
  > ck version
 
-''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help, please get in touch - it will be very appreciated!''
+''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help us, please get in touch - it will be very appreciated!''
 
 === Obtaining shared experimental setup (workflow) and plugins for program autotuning ===
 
