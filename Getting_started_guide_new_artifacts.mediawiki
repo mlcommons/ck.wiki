@@ -124,9 +124,19 @@ and dependencies on other repositories via
 
  > ck update repo:< repo_uoa >
 
+
+
+
+== Crowdsourcing experiments and validation of techniques ==
+
+Example of HOG execution time variation, CPU frequency, a few compiler flags, slamebench crowd-benchmarking
+
+
+
+
 == Web widgets to include CK-powered interactive graphs and reports to Digital Libraries ==
 
-
+Examples from our interactive graphs, tables and articles 
 
 
 
