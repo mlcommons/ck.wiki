@@ -128,51 +128,50 @@ and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001''
 you will see the ''data.pgm'' image that we often used as input to the ''cbench-automotive-susan'' program
 in our autotuning research.
 
-Interestingly, we consider and preserve CK modules inside repositories too 
-just like any other CK entry, i.e. using module ''module'' (UID=''032630d041b4fd8a'').
-For example, ''program'' module is shared in ''ck-autotuning'' repository
-and can be found via
- > ck find module:program
+Interestingly, we consider and preserve CK modules inside repositories too, 
+just like any other CK entry, i.e. by using the ''module'' module (UID=''032630d041b4fd8a'').
+For example, the ''program'' module in the ''ck-autotuning'' repository can be found using:
 
-This directory contains module.py with a unified API to access program entries
-or to implement some specific functions (such as compile or run program).
+<pre>
+$ ck find module:program
+</pre>
 
-Eventually, we simply convert local project directories with ad-hoc files 
-(that are usually scattered all over disks and often lost) into a 
-commonly structured repositories with interconnected code and data,
-each with own UID and meta-description. 
+This directory contains ''module.py'' with a unified API to access program entries
+and to implement some common functions (such as ''compile'' or ''run'').
 
-CK is mere a small python library of around 200Kb with a unified API 
-and some commonly used functions to help users manage such data 
+The aim is to eventually convert local project directories with ad-hoc files 
+(which are usually scattered all the place and easily get lost) into 
+commonly structured, interlinked repositories, each with their own UID and meta-description. 
+
+To reiterate, CK is just a small (~200 KB of Python code) library with a unified API 
+and some commonly used functions to help users manage their data 
 and execute modules.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
-More importantly, we use native file system, human and schema free 
-readable JSON  to be able to view or modify files and descriptions easily 
-and directly without being locked on third-party and possibly proprietary tools.
+More importantly, we use human-readable and schema-free 
+JSON stored natively in a file system to be able to operate directly on files and descriptions without being locked into third party and possibly proprietary tools.
 
 Furthermore, we can easily share the whole repository including data 
-and code using existing and popular sharing technology such as GIT, and
-public/private servers such as GITHUB or Bitbucket.
+and code using existing and popular sharing technology such as Git, and
+public/private servers such as GitHub or Bitbucket.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-repos.png]]
 
 In contrast with Virtual Machine or Docker monolithic images, 
-we provide a lighter and portable containers (works on both
-Linux and Windows) that can be reused and extended via common API.
-In fact, we envision that CK can complement VM or Docker technology
+we provide lightweight portable containers which can be reused and extended via common API on Windows or Linux systems.
+In fact, we envision that CK can complement VM or Docker technology,
 particularly for sharing reusable components along with publications.
 
-Interestingly, we gradually came to this repository structure over many years 
-and did not radically change it in the past 5 years, even though the framework 
-to access them has been rewritten twice from scratch (previous backwards
-compatible version was Collective Mind). 
+We have gradually converged on this repository structure after many years of R&D. Interestingly, this repository structure has not undergone any major changes in the last 5 years, even though over the same period we have developed from scratch two frameworks to make use of it (Collective Knowledge and its backward-compatible precursor Collective Mind).
 
-=== Understanding CK command line front-end ===
+=== Understanding the CK command line interface ===
 
-CK command line front-end ''ck'' always has the following format:
- > ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
+The CK command line front-end ''ck'' is invoked as follows:
+
+<pre>
+> ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
+</pre>
 
 CK calls ''access'' function in ''[CK installation dir]/ck/kernel.py'', 
 converts all command line parameters into input dictionary, 
