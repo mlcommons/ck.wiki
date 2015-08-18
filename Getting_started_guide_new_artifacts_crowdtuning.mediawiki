@@ -8,9 +8,9 @@ CK allows to reuse and extend existing components while using them
 and their API as a template for new code and data (thus making research 
 look more like Wikipedia or open-source software development). 
 Here we will describe how to add and customize own data sets, 
-benchmarks, compiler descriptions and libraries useful
-for collaborative autotuning and crowd-benchmarking combined with
-predictive analytics.
+benchmarks, compiler descriptions and libraries, while taking
+advantage of shared scenarios for collaborative autotuning 
+and crowd-benchmarking combined with predictive analytics.
 
 == Adding new data sets ==
 
