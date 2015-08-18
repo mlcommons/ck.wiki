@@ -9,32 +9,19 @@ sections or or by contacting the authors ([[Contacts|email, IRC or public mailin
 === Installing Collective Knowledge Framework ===
 
 You can check if CK is already installed on your machine via the command line interface (CMD):
-
-<pre> 
-$ ck version
-</pre>
-
+ > ck version
 If CK is not found, you can easily download and install it yourself. 
 
 First, make sure that you have Python with version &gt; 2.6 installed (3.x is natively supported):
-
-<pre>
-$ python --version
-</pre>
+ > python --version
 
 If you do not have Python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you wish to apply statistical analysis and predictive analytics to experimental results.
 
 After validating the Python version, you can either download and unpack [https://github.com/ctuning/ck/archive/master.zip the latest CK zip archive] or clone the latest development version from GitHub:
-
-<pre>
-$ git clone https://github.com/ctuning/ck.git ck-master
-</pre>
+ > git clone https://github.com/ctuning/ck.git ck-master
 
 Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment variable (check your Linux/MacOS/Windows procedure). You should now be able to print the CK version:
-
-<pre>
-$ ck version
-</pre>
+ > ck version
 
 ''We plan to add CK to standard Linux/Windows/MacOS distributions. Please [[Contacts|get in touch]] if you can help - it will be greatly appreciated!''
 
@@ -44,9 +31,7 @@ We share our code and data as reusable components with JSON API and meta-descrip
 
 For example, we have converted most public programs used in our [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. To install this repository, use:
 
-<pre>
-$ ck pull repo:ctuning-programs
-</pre>
+ > ck pull repo:ctuning-programs
 
 Note that CK will also automatically and recursively install all the dependent CK repositories:
 * ''ctuning-datasets-min'' (minimal data sets required for the above programs)
@@ -56,24 +41,17 @@ Note that CK will also automatically and recursively install all the dependent C
 
 You may also wish to install the CK repository for viewing entries, experiments and graphs 
 in a user-friendly format via any web browser (useful to discuss results in workgroups, etc):
-
-<pre>
-$ ck pull repo:ck-web
-</pre>
+ > ck pull repo:ck-web
 
 To view examples in the CK web front-end please visit:
 * Live repository for crowd-benchmarking: http://cknowledge.org/repo
 * Live interactive article: http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
 To update all these repositories at once, use:
-<pre>
-$ ck pull all
-</pre>
+ > ck pull all
 
 or to update together with the CK kernel:
-<pre>
-$ ck pull all --kernel
-</pre>
+ > ck pull all --kernel
 
 === Understanding the CK repository structure ===
 
@@ -101,8 +79,8 @@ sub-directory (Collective Meta) which describes the entry and connects it with o
 
 Note that all modules and entries have a unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''.
 
-Whenever an alias is used, a ''.cm' sub-directory is created with two text files:
-* ''.cm/alias-a-${UID}'', containing the alias. 
+Whenever an alias is used, a ''.cm'' sub-directory is created with two text files:
+* ''.cm/alias-a-${UID}'', containing the alias.
 * ''.cm/alias-u-${alias}'', containing the UID.
 
 For example, ''cbench-automotive-susan'' contains two text files:
@@ -114,14 +92,12 @@ We use UOA (i.e. UID Or Alias), whenever it is possible to use interchangeably e
 This allows us to directly reference and quickly locate any CK entry 
 via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: ''[module UOA]:[data UOA]''. In some sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
 
-For example, you can locate ''cbench-automotive-susan'' by any combination of its ''[module UOA]:[data UOA]'':
+For example, you can locate ''cbench-automotive-susan'' by any of the four combinations of its ''[module UOA]:[data UOA]'':
 
-<pre>
-$ ck find b0ac08fe1d3c2615:ffbf51c23a91343c
-$ ck find program:cbench-automotive-susan
-$ ck find b0ac08fe1d3c2615:cbench-automotive-susan
-$ ck find program:ffbf51c23a91343c
-</pre>
+ > ck find program:cbench-automotive-susan
+ > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
+ > ck find b0ac08fe1d3c2615:cbench-automotive-susan
+ > ck find program:ffbf51c23a91343c
 
 In this directory, you will see multiple source files of a program
 and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001'' 
@@ -131,10 +107,7 @@ in our autotuning research.
 Interestingly, we consider and preserve CK modules inside repositories too, 
 just like any other CK entry, i.e. by using the ''module'' module (UID=''032630d041b4fd8a'').
 For example, the ''program'' module in the ''ck-autotuning'' repository can be found using:
-
-<pre>
-$ ck find module:program
-</pre>
+ > ck find module:program
 
 This directory contains ''module.py'' with a unified API to access program entries
 and to implement some common functions (such as ''compile'' or ''run'').
@@ -168,10 +141,7 @@ We have gradually converged on this repository structure after many years of R&D
 === Understanding the CK command line interface ===
 
 The CK command line front-end ''ck'' is invoked as follows:
-
-<pre>
-> ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
-</pre>
+ > ck [module_function] [module UID or alias (UOA)] (parameters) (@input.json)
 
 CK calls ''access'' function in ''[CK installation dir]/ck/kernel.py'', 
 converts all command line parameters into input dictionary, 
