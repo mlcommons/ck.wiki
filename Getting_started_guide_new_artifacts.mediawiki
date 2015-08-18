@@ -50,7 +50,7 @@ For example, URL for our ''ctuning-programs'' repository with shared benchmarks 
 Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
 
 <pre>
-$ ck pull repo:my_shared_repo --url={new repo URL}
+$ ck pull repo:my_shared_repo --url=<new repo URL>
 </pre>
 
 Note, that if you want this repository to be automatically synced with GITHUB
@@ -93,7 +93,7 @@ or just to group some common code and data together such as images,
 you can create a new local CK repository. We already mentioned 
 in previous sections of this Getting Started Guide how to create 
 such repositories in more detail. You can do it simply as following
-(just substitute my_repo with any user friendly alias)
+(just substitute ''my_repo'' with any user friendly alias)
 
 <pre>
 $ ck add repo:my_repo --quiet
@@ -111,7 +111,21 @@ Alternatively, you can later update this repository and you will
 be asked additional questions:
  > ck update repo:my_repo
 
-Please, check it out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details.
+Please, check out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details on managing repositories in CK.
+
+== Adding new artifacts (code and data) ==
+
+
+
+
+
+
+
+
+
+
+
+== Sharing CK repositories ==
 
 === Sharing repository as reproducible zip archive ===
 
