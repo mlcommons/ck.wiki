@@ -113,9 +113,38 @@ be asked additional questions:
 
 Please, check out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details on managing repositories in CK.
 
-== Adding new artifacts (code and data) ==
+== Adding new artifacts in the CK format ==
+
+We expect that users have read [[Getting_started_guide|this section]] 
+describing CK repository structure and basic functions. 
+
+Basically, any data in the CK has an associated module serving as a light-weight Python 
+container with a simple JSON API to access this data. CK modules are themselves stored 
+inside a given repository thus allowing users share new artifacts with their API as 
+reusable components. 
+
+=== Adding data using existing CK modules ===
+
+It is possible to see existing modules via
+<pre>
+$ ck list module
+</pre>
+
+Note, that more CK modules will appear when installing various
+shared CK repositories such as ''ck-env'' to support multiple
+versions of tools and libraries, ''ck-analytics'' for collaborative
+experimentation and predictive analytics, ''ck-autotuning'' for 
+universal multi-objective exploration of multi-dimensional design
+and optimization spaces (choices). 
+
+You can find the list of shared CK repositories [[Advanced_usage_repos|here]]
+(and you may add your own one there too). You can also find a list of all 
+available shared CK modules and their functions [[Basic_usage_all_modules|here]] 
+or as an automatically generated and update table [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here].
+=== Adding  ===
 
 
+== Abstracting new tools ==
 
 
 
