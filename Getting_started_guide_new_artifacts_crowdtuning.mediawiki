@@ -14,9 +14,6 @@ predictive analytics.
 
 == Adding new data sets ==
 
-== Adding new compiler descriptions ==
-
-[[Getting_started_guide#Adding_and_modifying_description_of_compiler_flags_for_autotuning|here]]
 
 
 
@@ -24,3 +21,7 @@ predictive analytics.
 
 == Adding new libraries ==
 
+== Adding new compiler descriptions ==
+
+We briefly described how to add and modify own compiler descriptions
+in CK in [[Getting_started_guide#Adding_and_modifying_description_of_compiler_flags_for_autotuning|this Getting Started example on autotuning]].
