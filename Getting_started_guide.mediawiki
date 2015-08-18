@@ -3,27 +3,40 @@
 == Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
 
 The purpose of this tutorial is to give you a high-level overview of the CK capabilities.
-If you find CK useful, you can find more details about CK internals in the next 
-sections or even get in touch with authors via [[Contacts|email, IRC or public mailing list]].
+If you find CK useful, you can find more details about CK internals in the following 
+sections or or by contacting the authors ([[Contacts|email, IRC or public mailing list]]).
 
 === Installing Collective Knowledge Framework ===
-You may check if CK is already installed on your machine via command line (CMD)
- > ck version
 
-If ck is not found, you can easily download and install it yourself. 
+You can check if CK is already installed on your machine via the command line interface (CMD):
 
-First, make sure that you have python with version > 2.6 installed (3.x is natively supported) via:
- > python --version
+<pre> 
+$ ck version
+</pre>
 
-If you do not have python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you plan to actively use statistical analysis and predictive analytics for experimental results.
+If CK is not found, you can easily download and install it yourself. 
 
-After validating python version, you can either download and unpack latest CK zip archive from https://github.com/ctuning/ck/archive/master.zip or clone latest development version from GITHUB via
- > git clone https://github.com/ctuning/ck.git ck-master
+First, make sure that you have Python with version &gt; 2.6 installed (3.x is natively supported):
 
-Then simply add ck-master/bin (full path) to your PATH environment variable (check your Linux/MacOS/Windows procedure). If everything is correct, you can now print CK version from CMD via:
- > ck version
+<pre>
+$ python --version
+</pre>
 
-''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help us, please get in touch - it will be very appreciated!''
+If you do not have Python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you wish to apply statistical analysis and predictive analytics to experimental results.
+
+After validating the Python version, you can either download and unpack [https://github.com/ctuning/ck/archive/master.zip the latest CK zip archive] or clone the latest development version from GitHub:
+
+<pre>
+$ git clone https://github.com/ctuning/ck.git ck-master
+</pre>
+
+Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment variable (check your Linux/MacOS/Windows procedure). You should now be able to print the CK version:
+
+<pre>
+$ ck version
+</pre>
+
+''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help us, please [[Contacts|get in touch]] - it will be greatly appreciated!''
 
 === Obtaining shared experimental setup (workflow) and plugins for program autotuning ===
 
