@@ -36,86 +36,97 @@ Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment va
 $ ck version
 </pre>
 
-''Note, we plan to add CK to standard Linux/Windows/python distributions. If you would like to help us, please [[Contacts|get in touch]] - it will be greatly appreciated!''
+''We plan to add CK to standard Linux/Windows/MacOS distributions. Please [[Contacts|get in touch]] if you can help - it will be greatly appreciated!''
 
-=== Obtaining shared experimental setup (workflow) and plugins for program autotuning ===
+=== Obtaining the workflow and autotuning plugins ===
 
-We use CK to share our code and data as reusable components with JSON API and meta-description packed in so-called CK repositories via GITHUB (or any other public/private GIT repository). For example, we converted most of public benchmarks used in our [http://arxiv.org/abs/1506.06256 papers] on autotuning into CK ''ctuning-programs'' repository available at https://github.com/ctuning/ctuning-programs . It is possible to install it in CK simply via
- > ck pull repo:ctuning-programs
+We share our code and data as reusable components with JSON API and meta-description packed in so-called CK repositories. CK repositories can be shared via GitHub or any other Git repositories.
 
-Note, that CK will also automatically and recursively install or update all dependent CK repositories including:
-* ''ctuning-datasets-min'' (data sets required for above programs)
+For example, we have converted most public programs used in our [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. To install this repository, use:
+
+<pre>
+$ ck pull repo:ctuning-programs
+</pre>
+
+Note that CK will also automatically and recursively install all the dependent CK repositories:
+* ''ctuning-datasets-min'' (minimal data sets required for the above programs)
 * ''ck-autotuning'' (CK modules to perform autotuning)
-* ''ck-env'' (CK modules to work with multiple version of tools such as compilers, profilers, etc)
+* ''ck-env'' (CK modules to manage multiple versions of tools, libraries, etc.)
 * ''ck-analytics'' (CK modules to perform statistical analysis of experiments, visualization and machine learning)
 
-You may also need CK repository with the web front-end to view entries, experiments and graphs 
-in a user-friendly format in any web browser (useful to discuss results in workgroups, etc):
- > ck pull repo:ck-web
+You may also wish to install the CK repository for viewing entries, experiments and graphs 
+in a user-friendly format via any web browser (useful to discuss results in workgroups, etc):
 
-You may see example of CK web front-end usages here:
+<pre>
+$ ck pull repo:ck-web
+</pre>
+
+To view examples in the CK web front-end please visit:
 * Live repository for crowd-benchmarking: http://cknowledge.org/repo
-* Live, interactive article: http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
+* Live interactive article: http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
-You can update all these repositories at once using via
- > ck pull all
-or together with CK kernel
- > ck pull all --kernel
+To update all these repositories at once, use:
+<pre>
+$ ck pull all
+</pre>
 
-=== Understanding CK repository structure ===
-Before running shared autotuning experimental workflows, we would like to briefly introduce CK repository structure. 
+or to update together with the CK kernel:
+<pre>
+$ ck pull all --kernel
+</pre>
 
-You may find above CK repositories in the following local directories:
-* $HOME/CK (on Linux)
-* %USERPROFILE%\CK (on Windows)
+=== Understanding the CK repository structure ===
 
-You should normally see at least the following sub-directories there:
+Before running the shared autotuning experimental workflow, we briefly introduce the structure of a CK repository.
+
+You can find the installed CK repositories in the following local directories:
+* <tt>$HOME/CK</tt> (on Linux)
+* <tt>%USERPROFILE%\CK</tt> (on Windows)
+
+You should now see at least the following sub-directories there:
 * ck-analytics
 * ck-autotuning
 * ck-env
 * ctuning-datasets-min
 * ctuning-programs
 
-Each directory has its own ''.ckr.json'' file with a UID of a given repository, alias, notes, URL (if shared) and dependencies on other repositories.
+Each directory has its own ''.ckr.json'' file with a unique identifier (UID) of the given repository, its alias, notes, URL (if shared) and dependencies on other repositories.
 
-In CK, each similar group of user files/directories has own CK python module that is used as an API to describe and access own artifacts. To some extent module becomes a container for its data. For example, programs has associated CK module ''program'', data sets - ''dataset'', etc. Therefore, each CK repository has a substructure ck_repo_dir/module_dir/data_dir. This allows us to protect user experimental setups from constant software and hardware changes, i.e. now module has to deal with such changes and possibly setting a proper environment for multiple versions of a given tool or hardware while hiding them from a user.
+In CK, each repository is associated with an API module that is used to describe and access its artifacts. This module, to some extent, becomes a container for the artifacts. For example, all programs are associated with a module called ''program'', all data sets - with a module called ''dataset'', etc. Therefore, each repository has the structure ''repo_dir/module_dir/data_dir''. This structure protects user experimental setups from changes in software and hardware: the module deals with such changes by setting the environment for multiple versions of a given tool or hardware.
 
-For example, in ''ctuning-programs/program'' you will see sub-directories with so-called CK entries, i.e. all shared benchmarks including ''cbench-automotive-susan'' that we have been heavily using in our past research. 
-
-At the same time, in ''ctuning-datasets-min/dataset'' you will see sub-directories with shared data sets for above programs including ''image-pgm-0001'' that can be used as an input for ''cbench-automotive-susan''. 
+For example, in ''ctuning-programs/program'', you can find sub-directories (so-called CK entries) with shared benchmarks that we used in our past research, including ''cbench-automotive-susan''; in ''ctuning-datasets-min/dataset'', you can find sub-directories with shared data sets for the above programs, including ''image-pgm-0001/data.pgm'' which can be used as the input for ''cbench-automotive-susan''.
 
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
-Note, that individual module and entry always have a unique ID (besides an auxiliary alias): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''. 
+Note that all modules and entries have a unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' has a UID ''b2130844c38e4a56''.
 
-Whenever alias is used, a ''.cm' sub-directory is created with 2 text files:
-* ''.cm/alias-a-/UID/'', containing alias 
-* ''.cm/alias-u-/alias/'', containing UID
+Whenever an alias is used, a ''.cm' sub-directory is created with two text files:
+* ''.cm/alias-a-${UID}'', containing the alias. 
+* ''.cm/alias-u-${alias}'', containing the UID.
 
-For example, directory with ''cbench-automotive-susan'' has two files:
+For example, ''cbench-automotive-susan'' contains two text files:
 * ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
-This is needed to be able to directly reference and very quickly find any CK entry 
-referenced by CID (Collective ID) = [module UID]:[data UID]. To some extent 
-CID is similar to DOI (Digital Object Identifier) though decentralized.
+We use UOA (i.e. UID Or Alias), whenever it is possible to use interchangeably either UID and alias.
 
-Note that whenever it is possible to use both UID and alias, we use UOA (i.e. UID Or Alias) ...
+This allows us to directly reference and quickly locate any CK entry 
+via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: ''[module UOA]:[data UOA]''. In some sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
 
-For example, we can reference above program using 
-''b0ac08fe1d3c2615:ffbf51c23a91343c'' or 
-equally ''program:cbench-automotive-susan''.
-You can test it via:
+For example, you can locate ''cbench-automotive-susan'' by any combination of its ''[module UOA]:[data UOA]'':
 
- > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
-
- > ck find program:cbench-automotive-susan
+<pre>
+$ ck find b0ac08fe1d3c2615:ffbf51c23a91343c
+$ ck find program:cbench-automotive-susan
+$ ck find b0ac08fe1d3c2615:cbench-automotive-susan
+$ ck find program:ffbf51c23a91343c
+</pre>
 
 In this directory, you will see multiple source files of a program
 and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001'' 
-you will see data.pgm image that we often used as input to the susan program
-during our autotuning research.
+you will see the ''data.pgm'' image that we often used as input to the ''cbench-automotive-susan'' program
+in our autotuning research.
 
 Interestingly, we consider and preserve CK modules inside repositories too 
 just like any other CK entry, i.e. using module ''module'' (UID=''032630d041b4fd8a'').
