@@ -41,7 +41,7 @@ with the whole community, you have two relatively simple options:
 [http://www.bitbucket.org Bitbucket] or any similar GIT service.
 Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
 
-=== Creating new CK repository shared via GITHUB ===
+=== Creating shared CK repository ===
 
 First, create a dummy repository at [http://www.github.com GITHUB] (or similar service).
 Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
