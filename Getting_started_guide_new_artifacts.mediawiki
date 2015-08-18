@@ -6,12 +6,12 @@ Currently being heavily updated - PLEASE, CHECK IT LATER!
 
 == Introduction ==
 
-Here we describe how to use CK to add your own benchmarks, 
+Here we describe how to use CK to share your own benchmarks, 
 data sets, tools, experimental results, models, scripts,
 and other artifacts, extend existing experimental setups,
-and assemble new experimental workflows which can be
-shared as reusable components with simple JSON API and meta-description
-via GITHUB (or any other GIT service) or as a standard zip archive.
+and assemble new experimental workflows as reusable CK components 
+with simple JSON API and meta-description via GITHUB
+(or any other GIT service), BitTorrent, or as a standard zip archive.
 
 CK is intended to enable and simplify collaborative research
 and experimentation similar to open-source software initiatives.
