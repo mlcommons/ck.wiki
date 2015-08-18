@@ -2,30 +2,12 @@
 
 === Motivation ===
 
-During past 20 years of our various research and development in computer engineering, 
-we had to spend more and more time on ad-hoc management of vast amounts of continuously 
-growing knowledge including numerous and ever changing tools, scripts, benchmarks, datasets, 
-platforms, predictive models, experimental results and publications, rather than on innovation. 
+Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community.
 
-At the same time, working with continuously changing, competitive and often incompatible 
-hardware and software (Windows, Linux, Android, Mac, cloud), we were struggling finding 
-convenient ways to preserve, share, analyze, reuse and reproduce knowledge from the community. 
+In the end, we have decided to develop a lightweight knowledge management system that can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
 
-For example, we could not use popular Vitual Machine or Docker images since it is more
-important for computer engineering to be able to rebuild projects and validate techniques
-on latest hardware and software and analyze variation of experimental results, scalability issues,
-etc, rather than having a likely outdated software snapshot.
+=== Architecture Overview ===
 
-Besides, we would like to be able to share with our colleagues reusable components at finer-grain
-level than Docker, that can be collaboratively extended (as 
-
-Furthermore, we wanted to have a possibility to keep, change and systematize our knowledge 
-locally or in workgroups rather than being forced to use numerous online services or 
-fixed-schema SQL-like databases. 
-
-At the end, we decided to develop our own light-weight and portable knowledge manager 
-that could evolve together with the changing hardware and software while taking advantage of recent techniques and tools including GIT(HUB), schema-free repositories, Hadoop-based ElasticSearch, 
-web services, and agile R&D methodology.
 
 The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 
 
@@ -51,7 +33,9 @@ Internally, modules and data should always be referenced by UID and not by alias
 
 Finally, CK implementation as a simple and open knowledge management SDK makes it easy to integrate it with other third-party technology such as iPython, web services, file managers, GUI frameworks, MediaWiki, Drupal, Visual Studio, Android Studio, Eclipse, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We expect that if our community will find CK useful, it will help us improve CK and and develop extensions for various practical research and experimentation scenarios.
 
-You may find out more about motivation behind Collective Knowledge and previous versions
+==== Further reading ====
+
+You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks (Collective Mind, cTuning)
 in the following recent publications:
 
@@ -63,8 +47,7 @@ in the following recent publications:
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems",<br>Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''<br>''Various shared artifacts: [http://cTuning.org first cTuning technology - predecessor of Collective Mind and Collective Knowledge)]''
 
-''If you found CK useful, feel free to reference any of the above publications in your reports.''
+''If you find CK useful, feel free to reference any of the above publications in your reports.''
 <br>
 <br>
-Note that we are gradually moving all artifacts from our [https://scholar.google.com/citations?user=IwcnpkwAAAAJ&hl=en past publications] to CK and share them as 
-reusable components.
+We are working on sharing artifacts from our [https://scholar.google.com/citations?user=IwcnpkwAAAAJ past publications] as CK components.
