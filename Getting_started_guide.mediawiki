@@ -683,7 +683,7 @@ Note, that you may find various exploration examples in the following CK demo en
 
 Experiments are recoded inside a given ''experiment'' entry as separate ''points''. 
 Each point is automatically assigned its own UID and is described by a set of files:
-* ckp-UID.<4 digit sequential number of a statistical repetition of a given experiment>.json - contains a given pipeline output as JSON
+* ckp-UID.&lt;4 digit sequential number of a statistical repetition of a given experiment&gt;.json - contains a given pipeline output as JSON
 * ckp-UID.features.json - describes features of a point that can be used to find the same experiment, aggregate experimental results and perform statistical analysis
 * ckp-UID.flat.json - output of a statistical analysis module in flat vector format mentioned above. This file is used in all further processing and visualization of results
 
@@ -691,7 +691,7 @@ It is possible to list all available points in a given experiment entry via
  > ck list_points experiment:<experiment UOA> 
 
 For example, it is possible to list all points for above compiler flags autotuning via
- > ck list_points expeirment:demo-autotune-flags-susan-linux-i10
+ > ck list_points experiment:demo-autotune-flags-susan-linux-i10
 
 We found such organization of experiments via native file system and schema-free, extensible
 JSON file very convenient for quick prototyping of ideas and sharing of results
@@ -708,7 +708,7 @@ Note that above format has enough information to replay a give point of a given 
 (i.e. it contains JSON input that can be simply used as pipeline input).
 
 We provided a special function to reproduce experiment via:
- > ck reproduce expeirment:demo-autotune-flags-susan-linux-i10 --point=<UID of a point> --subpoint=<4 digit number>
+ > ck reproduce experiment:demo-autotune-flags-susan-linux-i10 --point=<point_UID> --subpoint=<4 digit number>
 
 Now it is possible either just to check that output is the same (replaying experiment)
 or validating varying characteristics (reproducing experiment). In the latter case, 
