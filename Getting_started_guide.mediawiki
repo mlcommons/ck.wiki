@@ -2,10 +2,9 @@
 
 == Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
 
-The purpose of this tutorial is to give you a high-level overview of CK capabilities.
-If you will find CK useful and you find more details about CK internals in the next 
-sections of this documentation or even get in touch with authors via
-[[Contacts|email, IRC or public mailing list]].
+The purpose of this tutorial is to give you a high-level overview of the CK capabilities.
+If you find CK useful, you can find more details about CK internals in the next 
+sections or even get in touch with authors via [[Contacts|email, IRC or public mailing list]].
 
 === Installing Collective Knowledge Framework ===
 You may check if CK is already installed on your machine via command line (CMD)
