@@ -539,7 +539,7 @@ optimization flags in ''choices_desc'':
 Above example means that it is possible to set choices['compiler_flags']['base_opt'] 
 to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast). 
 
-=== Adding/modifying description of compiler flags for autotuning ===
+=== Adding and modifying description of compiler flags for autotuning ===
 
 Program pipeline attempts to detect compiler version and then find an associated
 CK entry under ''compiler'' module with full description of compiler flags:
