@@ -55,16 +55,13 @@ You may find out more about motivation behind Collective Knowledge and previous 
 of our collaborative experimentation and knowledge management frameworks (Collective Mind, cTuning)
 in the following recent publications:
 
-* "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science",<br>18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015, <br>''PDF/BIBTEX: [http://arxiv.org/abs/1506.06256]''<br>
-''[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article]''
+* "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science",<br>18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015, <br>''PDF/BIBTEX: [http://arxiv.org/abs/1506.06256]''<br>''[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article]''
 
-* "Collective Mind: Towards practical and collaborative auto-tuning",<br>Journal of Scientific Programming 22 (4), 2014<br>''PDF/BIBTEX: [http://hal.inria.fr/hal-01054763]''<br>
-''[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article]''
+* "Collective Mind: Towards practical and collaborative auto-tuning",<br>Journal of Scientific Programming 22 (4), 2014<br>''PDF/BIBTEX: [http://hal.inria.fr/hal-01054763]''<br>''[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article]''
 
 * "Community-driven reviewing and validation of publications",<br>TRUST'14 at PLDI'14, Edinburgh, UK, 2014<br>''PDF/BIBTEX: [http://arxiv.org/abs/1406.4020]''
 
-* "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems",<br>Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''<br>
-[http://cTuning.org various shared artifacts (Mediawiki predecessor of Collective Mind and Collective Knowledge)]
+* "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems",<br>Proceedings of the GCC Summit, Montreal, Canada, 2009<BR>''PDF/BIBTEX: [https://hal.inria.fr/inria-00436029]''<br>[http://cTuning.org various shared artifacts (Mediawiki predecessor of Collective Mind and Collective Knowledge)]
 
 ''If you found CK useful, feel free to reference any of the above publications in your reports.''
 <br>
