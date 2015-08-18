@@ -72,45 +72,46 @@ Each directory has its own ''.ckr.json'' file with a unique identifier (UID) of 
 
 In CK, each repository is associated with an API module that is used to describe and access its artifacts. This module, to some extent, becomes a container for the artifacts. For example, all programs are associated with a module called ''program'', all data sets - with a module called ''dataset'', etc. Therefore, each repository has the structure ''repo_dir/module_dir/data_dir''. This structure protects user experimental setups from changes in software and hardware: the module deals with such changes by setting the environment for multiple versions of a given tool or hardware.
 
-For example, in ''ctuning-programs/program'', you can find sub-directories (so-called CK entries) with shared benchmarks that we used in our past research, including ''cbench-automotive-susan''; in ''ctuning-datasets-min/dataset'', you can find sub-directories with shared data sets for the above programs, including ''image-pgm-0001/data.pgm'' which can be used as the input for ''cbench-automotive-susan''.
+For example, in ''ctuning-programs/program'', you can find sub-directories (so-called CK entries) with shared benchmarks that we used in our past research, including ''cbench-automotive-susan''; in ''ctuning-datasets-min/dataset'', you can find sub-directories with shared data sets for the above programs, including ''image-pgm-0001/data.pgm'' which can be used as input for ''cbench-automotive-susan''.
 
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
-Note that all modules and entries always have an assigned unique ID (while alias is optional): 16 lower case hexadecimal characters. For example, ''cbench-automotive-susan'' (alias) has a UID ''ffbf51c23a91343c'' and ''image-pgm-0001'' (alias) has a UID ''b2130844c38e4a56''.
+Note that all modules and entries always have an assigned unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, the module with UID ''ffbf51c23a91343c'' has alias ''cbench-automotive-susan'', while the module with UID ''b2130844c38e4a56'' has alias ''image-pgm-0001''.
 
-Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory is created at the same level as alias directory with two text files:
-* ''.cm/alias-a-${alias}'', containing UID. 
+Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory is created at the same level the entries' directory with two text files per entry:
+* ''.cm/alias-a-${alias}'', containing UID.
 * ''.cm/alias-u-${UID}'', containing alias.
 
-For example, if you find a''cbench-automotive-susan'' entry via
-<pre>
-$ ck find program:cbench-automotive-susan
-</pre>
-then move there and list higher sub-directory ../.cm, you should see
-two following text files:
+For example, if you find the ''cbench-automotive-susan'' entry:
+
+ > ck find program:cbench-automotive-susan
+
+and change to its parent directory containing all the program entries, then in the ''.cm'' sub-directory you will find two text files:
 * ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
 * ''.cm/alias-u-ffbf51c23a91343c'' containing ''cbench-automotive-susan''
 
-Though it may look slightly redundant, such structure allows us to considerably
-speed up search for entries in CK repositories by so-called UOA (Uid Or Alias)
-where both UID and alias can be interchangeably used to reference a given
-entry.
+While this may seem somewhat redundant, it allows us to considerably
+speed up searching for entries by the so-called UOA (UID Or Alias)
+where both UID and alias can be used interchangeably to refer to the same entry.
 
 Furthermore, this allows us to directly reference and quickly locate any CK entry 
-via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: ''[module UOA]:[data UOA]''. In some sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
+via its Collective ID (CID), a colon-separated combination of its module UOA and its entry UOA: CID=[module UOA]:[data UOA]. In a sense, CID is similar to [http://www.doi.org/ DOI] (Digital Object Identifier), though decentralized.
 
-For example, you can locate ''cbench-automotive-susan'' by any of the four combinations of its ''[module UOA]:[data UOA]'':
+For example, you can locate ''cbench-automotive-susan'' by any of the four combinations of its [module UOA]:[data UOA]:
 
  > ck find program:cbench-automotive-susan
  > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
  > ck find b0ac08fe1d3c2615:cbench-automotive-susan
  > ck find program:ffbf51c23a91343c
 
-In this directory, you will see multiple source files of a program
-and possibly build scripts, etc, while in ''ck find dataset:image-pgm-0001'' 
-you will see the ''data.pgm'' image that we often used as input to the ''cbench-automotive-susan'' program
-in our autotuning research.
+In this directory, you will see the program's source files, possibly build scripts, etc.
+
+Similarly, you can locate ''dataset:image-pgm-0001'':
+
+ > ck find dataset:image-pgm-0001
+
+where you will find the ''data.pgm'' image that we often used as input to the ''cbench-automotive-susan'' program in our autotuning research.
 
 Interestingly, we consider and preserve CK modules inside repositories too, 
 just like any other CK entry, i.e. by using the ''module'' module (UID=''032630d041b4fd8a'').
