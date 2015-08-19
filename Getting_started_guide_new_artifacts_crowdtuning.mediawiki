@@ -544,6 +544,12 @@ including energy (on Odroid) and frames per second.
 Here $#src_path_local#$ is automatically substituted with the
 path to CK program entry.
 
+If all the steps were correct, you should be able to compile and run your new application:
+<pre>
+ $ ck compile program:my-app
+ $ ck run program:my-app
+</pre>
+
 == Adding new tools and libraries ==
 
 
