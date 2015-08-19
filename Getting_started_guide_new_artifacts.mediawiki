@@ -156,6 +156,19 @@ with UIDs to abstract, interconnect and shared their data in a common, simple an
 
 
 
+
+
+
+Don't forget to add a dependency on any external (shared) repository 
+if you use its modules. You can do it interactively via:
+<pre>
+$ ck update repo:my_repo
+</pre>
+
+In such case, if you share such repository and someone else pulls
+it (for example during Artifact Evaluation), all extra repositories
+will be also automatically installed.
+
 === Adding new modules to abstract new data ===
 
 
