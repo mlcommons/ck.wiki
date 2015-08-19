@@ -107,8 +107,9 @@ dependencies on other shared repositories, just remove ''--quiet''
 and you will be asked these questions:
  > ck add repo:my_repo
 
-Alternatively, you can later update this repository and you will
-be asked additional questions:
+Alternatively, you can later update this repository interactively
+and you will be asked additional questions including
+user-friendly name and dependencies on other repositories:
  > ck update repo:my_repo
 
 Please, check out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details on managing repositories in CK.
@@ -192,12 +193,6 @@ Alternatively, it is possible import CK archive from a local directory
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
-=== Updating repository description and dependencies ===
-
-It is possible to update a brief description of a given CK repository (user-friendly name)
-and dependencies on other repositories via 
-
- > ck update repo:< repo_uoa >
 
 
 
