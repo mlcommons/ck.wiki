@@ -224,9 +224,24 @@ $ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
+
+
+
+
+
+
+
+
+
+
 == Crowdsourcing experiments and validation of techniques ==
 
 Example of HOG execution time variation, CPU frequency, a few compiler flags, slamebench crowd-benchmarking
+
+=== Example of adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
+
+Please, check out these [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+to add your own data sets, benchmarks, scripts, etc.
 
 
 
