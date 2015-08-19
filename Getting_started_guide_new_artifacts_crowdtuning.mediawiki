@@ -324,7 +324,7 @@ corners, edges, etc)
       ], 
 
       "run_time": {            # Next is the execution command line format
-                               # $#BIN_FILE#$ will be auotmatically substituted with the compiled binary
+                               # $#BIN_FILE#$ will be automatically substituted with the compiled binary
                                # $#dataset_path#$$#dataset_filename#$ will be substituted with
                                # the first file from the CK data set entry (see above example
                                # of adding new data sets to CK).
@@ -338,7 +338,7 @@ corners, edges, etc)
 
         "run_output_files": [               # Lists files that are produced during
                                             # benchmark execution. Useful when program
-                                            # is executed on remoted device (such as
+                                            # is executed on remote device (such as
                                             # Android mobile) to pull necessary
                                             # files to host after execution
           "tmp-output.tmp", 
@@ -348,7 +348,7 @@ corners, edges, etc)
 
         "run_correctness_output_files": [   # List files that should be used to check
                                             # that program executed correctly.
-                                            # For example, useful to check benchmark correcness
+                                            # For example, useful to check benchmark correctness
                                             # during automatic compiler/hardware bug detection
           "tmp-output.tmp", 
           "tmp-output2.tmp"
@@ -397,9 +397,9 @@ See available CK entries for program species via:
  $ ck list program.species
 </pre>
 
-To some extent it is similar to Berkeley Dwards except that we 
+To some extent it is similar to Berkeley Dwarfs except that we 
 allow the community to share numerous benchmarks, continuously classify 
-them and find reprentative benchmarks and species using predictive
+them and find representative benchmarks and species using predictive
 analytics. Check out the following paper for more details:
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 
 
@@ -443,23 +443,106 @@ from errors and mistakes.
 </pre>
 
 
+=== Customizing OpenCL HOG C++ benchmark ===
 
+A more complex example includes customization of an OpenCL benchmark.
+You may get and customize one from our CARP project
+(HOG image processing application using machine learning):
+<pre>
+ $ ck pull repo:reproduce-carp-project
+ $ ck find program:realeyes-hog-opencl-tbb
+</pre>
 
+This C++ benchmark has more dependencies on libraries
+that should be registered via CK environment entries
+including OpenCL, OpenCV and Intel TBB:
+<pre>
+  "compile_deps": {
+    "compiler": {
+      "local": "yes", 
+      "sort": 10, 
+      "tags": "compiler,lang-cpp"
+    }, 
+    "lib.xopenme": {
+      "local": "yes", 
+      "sort": 40, 
+      "tags": "lib,xopenme"
+    }, 
+    "lib_opencl": {
+      "local": "yes", 
+      "sort": 30, 
+      "tags": "lib,opencl"
+    }, 
+    "lib_opencv": {
+      "extra_libs": [
+        "opencv_imgproc", 
+        "opencv_ocl", 
+        "opencv_highgui"
+      ], 
+      "local": "yes", 
+      "sort": 20, 
+      "tags": "lib,opencv"
+    }, 
+    "lib_tbb": {
+      "local": "yes", 
+      "sort": 50, 
+      "tags": "lib,tbb"
+    }
+  } 
+</pre>
 
+You can find details about how to register environment for above
+libraries (and thus elegantly supporting multiple version of the
+same library or tool installed on user platform) and tools in the
+following [[Getting_started_guide_example2|Getting Started Guide for this benchmark]].
 
+It has extra build variables:
+<pre>
+  "build_compiler_vars": {
+    "HOG_OPENCL_CL": "\\\"../hog.opencl.cl\\\"", 
+    "NO_PENCIL": "", 
+    "RUN_ONLY_ONE_EXPERIMENT": "", 
+    "SELECT_CL_DEVICE_TYPE": "CL_DEVICE_TYPE_GPU", 
+    "WITH_TBB": "", 
+    "XOPENME": "1", 
+    "XOPENME_DUMP_IMAGES": ""
+  } 
+</pre>
 
+Various keys to provide extra compilation and linking flags:
+<pre>
+  "compiler_add_include_as_env_from_deps": [
+    "CK_ENV_LIB_STDCPP_INCLUDE", 
+    "CK_ENV_LIB_STDCPP_INCLUDE_EXTRA"
+  ], 
 
+  "compiler_flags_as_env": "$<<CK_COMPILER_FLAG_CPP11>>$", 
 
-=== Customizing OpenCL benchmark ===
+  "include_dirs": [
+    "include"
+  ], 
 
-OpenCL ...
+  "linker_add_lib_as_env": [
+    "CK_CXX_EXTRA", 
+    "CK_ENV_LIB_STDCPP_STATIC"
+  ], 
+</pre>
 
+Note, that execution description has a post-processing
+script in python '' ''
+that converts raw JSON from OpenME
+and calculates new characteristics and features 
+including energy (on Odroid) and frames per second.
 
-"post_process_cmd": "python $#src_path_local#$convert_timers_to_ck_format.py", 
+<pre>
+  "run_cmds": {
+    "default": {
+      "run_time": {
+        "post_process_cmd": "python $#src_path_local#$convert_timers_to_ck_format.py", 
+</pre>
 
-
-
-
+Here $#src_path_local#$ is automatically substituted with the
+path to CK program entry.
 
 == Adding new tools and libraries ==
 
