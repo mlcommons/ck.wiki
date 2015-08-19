@@ -185,17 +185,23 @@ will be also automatically installed.
 
 
 
-== Sharing CK repositories ==
+== Manually sharing CK repositories ==
 
-=== Sharing repository as reproducible zip archive ===
+If you repository is local and not already shared via GITHUB, 
+you can easily share it with your colleagues as a 
+zip (or any other archive) archive.
 
-You can also simply archive your CK repository to zip archive using the following command:
- > ck zip repo:my_shared_repo
+You can archive your CK repository to zip archive using the following command:
+<pre>
+$ ck zip repo:my_shared_repo
+</pre>
 
 This will create an archive ckr-&lt;my_shared_repo&gt;.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
- > ck add repo:&lt;shared_repo&gt; --zip=<URL of the CK zip archive> --quiet
+<pre>
+$ ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
+</pre>
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
 naming convention, i.e. ckr-&lt;repo UID&gt;-YYYYMMDD.zip . You can create such
