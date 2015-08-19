@@ -105,13 +105,17 @@ This repository will be created in a user space directory $HOME/CK/my_repo
 Note, that if you would like to add a brief description and
 dependencies on other shared repositories, just remove ''--quiet''
 and you will be asked these questions:
- > ck add repo:my_repo
+<pre>
+$ ck add repo:my_repo
+</pre>
 
 Alternatively, you can later update this repository interactively
 and you will be asked additional questions including
 user-friendly name and dependencies on other repositories:
- > ck update repo:my_repo
 
+<pre>
+$ ck update repo:my_repo
+</pre>
 Please, check out these sections [[Managing_repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details on managing repositories in CK.
 
 == Adding new artifacts in the CK format ==
@@ -206,18 +210,18 @@ $ ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
 Note, that if you want to share such archives via BitTorrent, we use a specific
 naming convention, i.e. ckr-&lt;repo UID&gt;-YYYYMMDD.zip . You can create such
 archive via:
- > ck zip repo:my_shared_repo --bittorrent
+<pre>
+$ ck zip repo:my_shared_repo --bittorrent
+</pre>
 
 Alternatively, it is possible import CK archive from a local directory 
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
- > ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
+<pre>
+$ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
+</pre>
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
-
-
-
-
 
 == Crowdsourcing experiments and validation of techniques ==
 
