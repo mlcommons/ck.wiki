@@ -175,6 +175,8 @@ to your HTML-based interactive reports, Digital Libraries or just view them in C
 
 == Adding new benchmarks ==
 
+
+
 == Adding new compiler descriptions ==
 
 We briefly described how to add and modify own compiler descriptions

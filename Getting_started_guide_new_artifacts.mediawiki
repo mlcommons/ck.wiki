@@ -173,6 +173,10 @@ In such case, if you share such repository and someone else pulls
 it (for example during Artifact Evaluation), all extra repositories
 will be also automatically installed.
 
+You may check [[Getting_started_guide_new_artifacts_crowdtuning|these examples]] 
+of adding data set and benchmarks in CK format to take advantage of shared 
+autotuning and crowd-tuning workflows.
+
 === Adding new modules to abstract new data ===
 
 
@@ -256,12 +260,20 @@ Examples from our interactive graphs, tables and articles
 
 We have been sharing all our artifacts along with our publications since 2005, however we did not
 have a universal and convenient way to do so. Hence, we used mediawiki-based cTuning.org portal for
-sharing. Between 2012 and 2014, we started using [http://c-mind.org/repo Collective Mind for artifact sharing], and now we exclusively use Collective Knowledge to share our all artifacts:
+sharing. Between 2012 and 2014, we developed and swiched to [http://c-mind.org/repo Collective Mind for artifact sharing], 
+and now we exclusively use our Collective Knowledge Technology to share all our artifacts:
 
 * Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
 * Paper "Collective Mind: towards practical and collaborative autotuning": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
 * Project CARP: [http://github.com/ctuning/reproduce-carp-project CK main repo]
 * Project PAMELA [http://github.com/ctuning/reproduce-pamela-project CK main repo]
+
+In fact, it also simplified our life to keep track of all our past artifacts
+and even automatically generate CV from interconnected CK entries:
+* http://fursin.net/cv.html
+
+Hence, we hope CK will also help you organize your own research and artifacts
+in an open and common format.
 
 == CK-based open research and publication model ==
 
