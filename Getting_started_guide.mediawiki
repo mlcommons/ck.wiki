@@ -957,7 +957,7 @@ where get_points.json has the following format:
 
 Key ''data_uoa_list'' specify list of experiment entries to process, while ''flat_keys_list'' specifies values of which flat keys (can be with wildcards) to add to vectors in a table (list).
 
-Output JSON will contain a retrieved ''table'' = [[value1, value2], [value1, value2], ...]
+Output JSON will contain a retrieved ''table'' = <pre>[ [value1, value2], [value1, value2], ...]</pre>
 
 The full API with all parameters can be obtained via 
 <pre>
