@@ -169,6 +169,10 @@ any extra features needed for their research, and later share them
 with the community, as conceptually described in:
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
+Also, when shared, you can easily add such data sets (for example, images) 
+to your HTML-based interactive reports, Digital Libraries or just view them in CK web browser:
+* http://cknowledge.org/repo/web.php?wcid=dataset:image-jpeg-0001
+
 == Adding new benchmarks ==
 
 == Adding new compiler descriptions ==
