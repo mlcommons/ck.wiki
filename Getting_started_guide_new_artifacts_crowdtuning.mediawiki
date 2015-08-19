@@ -45,7 +45,9 @@ As example, let's consider that you would like to add image
 ''my_image.jpg'' as a CK data set. You can create a new CK entry 
 for this file (substitute ''my_image_alias'' with your own
 alias) via:
-> ck add dataset:my_image_alias @@dict
+<pre>
+ $ ck add dataset:my_image_alias @@dict
+</pre>
 
 CK will ask you to enter meta description of this entry in JSON 
 format. You should enter the following
@@ -98,16 +100,74 @@ to reuse tags in your new CK data set entry via
  $ ck load dataset:image-jpeg-0001
 </pre>
 
+Note, that by default your CK data set entry is created
+in a local CK repository. You can add it to any existing
+one including your owns via
+<pre>
+ $ ck list repo
+ $ ck add some_exisiting_repo:dataset:my_image_alias @@dict
+</pre>
 
+== Extracting data set features ==
 
+For our research on statically enabling adaptive applications
+we need various data set features to be correlated with
+the most profitable optimizations and hardware configurations:
+* https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&cstart=20&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C
+* https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC
+* http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58
+* http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
+Therefore, we added preliminary support to automatically extract
+common features of known data set types (currently images):
 
+You can extract features of your data set via:
+<pre>
+ $ ck extract dataset.features:my_image_alias
+ $ ck find dataset.features:my_image_alias
+</pre>
 
-Extracting features
+This command will create a new entry with the same alias but
+under ''dataset.features'' container including ''features'' key
+in meta description. For example, check out features
+of a shared ''image-jpeg-0001'' data set:
 
+<pre>
+ $ ck load dataset.features:image-jpeg-0001 --min
 
+  ...
+  "features": {
+    "compression": "",
+    "format": "JPEG",
+    "height": 208,
+    "mode": "RGB",
+    "raw_info": {
+      "dpi": [
+        72,
+        72
+      ],
+      "jfif": 257,
+      "jfif_density": [
+        72,
+        72
+      ],
+      "jfif_unit": 1,
+      "jfif_version": [
+        1,
+        1
+      ]
+    },
+    "total_size": 8689,
+    "width": 162,
+    "xdpi": 72,
+    "ydpi": 72
+  }
+</pre>
 
-
+Again, our idea is that user can edit this meta and add in free format 
+any extra features needed for their research, and later share them
+with the community, as conceptually described in:
+* http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
 == Adding new benchmarks ==
 
