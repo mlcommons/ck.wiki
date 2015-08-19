@@ -175,6 +175,59 @@ to your HTML-based interactive reports, Digital Libraries or just view them in C
 
 == Adding new benchmarks ==
 
+Benchmark JSON descrpition in CK grew considerably in the past few years 
+to accommodate all our research needs on developing self-optimizing
+and self-adaptive sofware and hardware (including self-tuning compilers
+and crowd-benchmarking). Hence, rather than adding new benchmark 
+as CK entry from scratch, we strongly suggest you to find the most similar
+programs and use it as template.
+
+You can check available benchmarks via
+<pre>
+ $ ck pull repo:ctuning-programs
+ $ ck list program
+</pre>
+
+Let's consider that the most close benchmark to yours
+is simple C-based ''cbench-automotive-susan'' image processing
+application. You can then simply create a copy of this entry
+in your local repository via
+<pre>
+ $ ck cp program:cbench-automotive-susan :my-app
+</pre>
+
+Alternatively, you can create a copy of this entry
+in a given repository via
+<pre>
+ $ ck list repo
+ $ ck cp program:cbench-automotive-susan some-repo::my-app 
+</pre>
+
+You can now check your template was created successfully by
+compiling it via CK as following
+<pre>
+ $ ck compile program:my-app
+</pre>
+
+If compilation successed, you should similar text to following:
+<pre>
+Compilation time: 5.860 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
+</pre>
+
+From this moment, you can change
+
+
+
+
+
+
+
+
+
+=== Customizing OpenCL benchmark ===
+
+
+
 
 
 == Adding new compiler descriptions ==
