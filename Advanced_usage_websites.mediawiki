@@ -17,15 +17,20 @@ We use such approach to create two websites:
 
 We shared ADAPT workshop website as standard CK repository via GITHUB.
 It is possible to obtain it simply as:
- > ck pull repo:ck-web-adapt-workshop
+<pre>
+$ ck pull repo:ck-web-adapt-workshop
+</pre>
 
 All ADAPT files (html templates, html pages, css styles, images, etc) can be found
 in ''wfe:adapt-workshop'' entry:
- > ck find wfe:adapt-workshop
+<pre>
+$ ck find wfe:adapt-workshop
+</pre>
 
 The meta description of this entry (''.cm/meta.json'') describes 
 main html template used for all pages, global keywords, share code and top menu description:
 
+<pre>
  {
  "template_file": "_resources/_template.html",
  "menu_desc":[
@@ -50,6 +55,7 @@ main html template used for all pages, global keywords, share code and top menu 
  "global_keywords":"adapt workshop, self-tuning, adaptation, performance, energy, size, cost, reproducible experimentation, big data, predictive analytics",
  "share":" <!-- AddToAny BEGIN -->\n <div class=\"a2a_kit a2a_default_style\" style=\"margin:0 auto;font-size:12px;width:60px;\">\n  <a class=\"a2a_dd\" href=\"https://www.addtoany.com/share_save\">Share</a>\n </div>\n <script type=\"text/javascript\" src=\"//static.addtoany.com/menu/page.js\"></script>\n <!-- AddToAny END -->\n"
  }
+</pre>
 
 Images and other files can be found in the given entry in ''_resources'' directory.
 
@@ -76,13 +82,18 @@ The last file simply describes an HTML template (to be able to change global one
  }
 
 It is possible to visualize this website interactively via CK web server via:
- > ck start web
- > firefox http://localhost:3344/?template=adapt-workshop&page=index
+<pre>
+$ ck start web
+$ firefox http://localhost:3344/?template=adapt-workshop&page=index
+</pre>
+
 where template specifies ADAPT wfe entry.
 
 We also provided a script in ''script:compile-website-adapt-workshop''
 to convert this website into static pages:
- > ck find script:compile-website-adapt-workshop
+<pre>
+$ ck find script:compile-website-adapt-workshop
+</pre>
 
 Go to this directory and run ''create_website.bat''. This script will
 simply execute ''ck process_all_pages wfe:adapt-workshop'' and will
@@ -96,10 +107,11 @@ That's all!
 ----
 You may create your own website by using above information and CK ADAPT entry 
 as example, copying it to a new entry and customizing it for your needs:
- > ck cp wfe:adapt-workhop :my-website
- > http://localhost:3344/?template=my-website&page=index
+<pre>
+$ ck cp wfe:adapt-workhop :my-website
+$ http://localhost:3344/?template=my-website&page=index
+</pre>
 
 We plan to improve this documentation and simplify process of embedded CK widgets 
 for interactive experiments, graphs and articles - please stay tuned or help adding 
-related functionality
-!
+related functionality!

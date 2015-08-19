@@ -20,58 +20,90 @@ See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html C
 
 == Creating empty local repo ==
 Creating empty "ck-experiments" repo for some experiments:
- ck add repo:ck-experiments --quiet
+<pre>
+$ ck add repo:ck-experiments --quiet
+</pre>
 
 == Unregistering repo from CK ==
 Removing link to "ck-experiments" repo from CK (for example, when it is outdated and needs to be replaced or deleted)
- ck rm repo:ck-experiments
+<pre>
+$ ck rm repo:ck-experiments
+</pre>
 
 Note, that repository will not be deleted itself. You may add --with_files to delete files as well
- ck rm repo:ck-experiments --with_files
+<pre>
+$ ck rm repo:ck-experiments --with_files
+</pre>
 
 == Pulling repo from GIT or GITHUB ==
 Pulling shared repos from GITHUB can be done as following:
- ck pull repo:ck-datasets-min
+<pre>
+$ ck pull repo:ck-datasets-min
+</pre>
+
 This command will clone and register in CK or pull a repo from https://github.com/ctuning/ck-datasets-min.git
 
 The following command will pull repo with experiments from gfursin GITHUB user (https://github.com/gfursin/cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3.git)
 
- ck pull repo:cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3 --githubuser=gfursin
+<pre>
+$ ck pull repo:cm-experiments-201408xx-fgg-motivation-compiler-flag-tuning-mess-3 --githubuser=gfursin
+</pre>
 
 It is also possible to clone or pull repo from any GIT repo accessible via HTTP:
- ck pull repo:<name> --url=<GIT url>
+<pre>
+$ ck pull repo:<name> --url=<GIT url>
+</pre>
 
 or via GIT:
- ck pull repo:ck-env --url=git@github.com:ctuning/ck-env.git
+<pre>
+$ ck pull repo:ck-env --url=git@github.com:ctuning/ck-env.git
+</pre>
 
 If repo already cloned and registered in CK, it will be updated.
 
 It is possible to update all repos at the same time using:
- ck pull repo
+<pre>
+$ ck pull repo
+</pre>
 
 It is also possible to update the whole CK using:
- ck pull all
+<pre>
+$ ck pull all
+</pre>
 
 == Importing repository to CK from current directory ==
 After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
- ck add repo:<some name> --here --quiet
+<pre>
+$ ck add repo:<some name> --here --quiet
+</pre>
 
 == Archiving CK repo or individual entries to a zip file ==
 Besides GIT/GITHUB, you can share archives as zip files. You can archive a given repo using the following command:
- ck zip repo:ck-experiments
+<pre>
+$ ck zip repo:ck-experiments
+</pre>
+
 It will create an archive ck-experiments.zip in your current directory.
 
 If you would like to add individual entries use the following command:
- ck zip repo data=(repo wildcards:)module wild cards:<data wild cards>
+<pre>
+$ ck zip repo data=(repo wildcards:)module wild cards:<data wild cards>
+</pre>
 
 For example, you can archive and share all CK modules as following:
- ck zip repo data=module:*
+<pre>
+$ ck zip repo data=module:*
+</pre>
 or
- ck zip repo data=module:
+<pre>
+$ ck zip repo data=module:
+</pre>
 
 == Archiving CK repo for BitTorrent ==
 You can zip a given repository with a name prepared for BitTorrent sharing via:
- > ck zip repo:<repo UOA> --bittorrent
+<pre>
+$ ck zip repo:<repo UOA> --bittorrent
+</pre>
 
 This command will create a ''ckr-<repo UID>-YYYYMMDD.zip'' archive of a given repository
 ready to be shared via BitTorrent. See the list of current CK repositories shared via 
@@ -79,13 +111,19 @@ BitTorrent [[Advanced_usage_repos|here]].
 
 == Importing zip archive as a new CK repo ==
 If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
- ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
+<pre>
+$ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
+</pre>
 
 Note, that you can also automatically download zip archive from the web and import it as CK repo as following:
- ck add repo:ck-experiments --zip=http://<url with zip archive> --quiet 
+<pre>
+$ ck add repo:ck-experiments --zip=http://<url with zip archive> --quiet 
+<pre>
 
 == Importing zip archive to an existing CK repo ==
 You may import zip archive to an existing CK repo using 
- ck unzip repo:<CK repo UOA> --zip=<archive or URL>
+<pre>
+$ ck unzip repo:<CK repo UOA> --zip=<archive or URL>
+</pre>
 
 This is useful when sharing some individual entries (such as experiment results or models) between users.

@@ -6,10 +6,14 @@ scripts, we added module ''script'' while we group our data sets via module ''da
 = Adding new modules =
 
 It is possible to quickly add a new module to a new or local repository simply via:
- > ck add (repo_name):module:[module_alias]
+<pre>
+ $ ck add (repo_name):module:[module_alias]
+</pre>
 
 For example,
- > ck add module:my_module
+<pre>
+ $ ck add module:my_module
+</pre>
 will create a CK dummy Python module (''module.py'') in a default local repository 
 with an entry name ''my_module'' (note that it is possible to add a support to invoke
 modules written in other languages such as C,C++,Java,PHP via unified CK interface -
@@ -19,10 +23,14 @@ from other modules (to preserve experimental setups and keep compatibility)...
 
 Now it is possible to add new entries for this module (or use all common actions 
 such as 'load', 'update', 'mv', etc) such as:
- > ck add my_module:abc
+<pre>
+ $ ck add my_module:abc
+</pre>
 
 It is possible to find this data and edit meta via:
- > ck find my_module:abc
+<pre>
+ $ ck find my_module:abc
+</pre>
 
 This allows users to gradually organize, cross-link and share 
 all their ad-hoc code and data.
@@ -31,6 +39,7 @@ all their ad-hoc code and data.
 
 Basic CK module has the following implementation:
 
+<pre>
  cfg={}  # Will be updated by CK (meta description of this module)
  work={} # Will be updated by CK (temporal data)
  ck=None # Will be updated by CK (initialized CK kernel) 
@@ -46,25 +55,33 @@ Basic CK module has the following implementation:
              }
      """
      return {'return':0}
+</pre>
 
 Whenever a user wants to convert some of ad-hoc scripts into CK module 
 (to be able to access other CK entries or share it), it is necessary 
 to add a new action using the following command:
- > ck add_action module:my_module
+<pre>
+ $ ck add_action module:my_module
+</pre>
 
 A user will be asked a few questions about the name of the function 
 (say, my_func), etc. At the end, a new dummy function will be added to above code:
 
+<pre>
  def my_func(i):
  return {'return':0}
+</pre>
 
 Now, it is possible to call the module with this action as following:
- > ck my_func my_module
+<pre>
+ $ ck my_func my_module
+</pre>
 
 = Simple, universal and extensible API =
 Whenever a module is executed with given action via CMD, 
 all parameters are converted to a dictionary i as following:
- > ck action [module_uoa, i.e. module UID Or Alias] (param_i=value_i -param_j --param_k @file.json -- unparsed_command_line)
+<pre>
+ $ ck action [module_uoa, i.e. module UID Or Alias] (param_i=value_i -param_j --param_k @file.json -- unparsed_command_line)
 
  i={'action':action,
     'module_uoa':module_uoa,
@@ -72,6 +89,7 @@ all parameters are converted to a dictionary i as following:
     'param_j':'yes',
     'param_k':'yes',
     'unparsed_cmd':unparsed_command_line}
+</pre>
 
 JSON dictionary from the file 'file.json' is also merged with this dictionary.
 
@@ -86,16 +104,22 @@ Any function should always return a dictionary of format:
  }
 
 It is possible to view API of a given function (taken from associated ''module.py'') via
- > ck my_func my_module --help
+<pre>
+ $ ck my_func my_module --help
+</pre>
 
 We also keep DoxyGen description of some modules. It is possible to view it via
-> ck webapi kernel
+<pre>
+ $ ck webapi kernel
+</pre>
 
 Inside a python function, it is possible to call any other module as following:
+<pre>
  r=ck.access({'action':'load',
               'module_uoa':'test',
               'data_uoa':'unicode'})
  if r['return']>0: return r
+</pre>
 
 'ck' is the CK kernel object which always available in all CK modules. The module also has 'cfg' dictionary which is a meta description of the module (for example, dependencies on other modules and data can be described there together with their UIDs). Dictionary 'work' also provides some run-time information about the module, such as 'self_module_uoa' and 'self_module_uid' - alias and UID of the module.
 

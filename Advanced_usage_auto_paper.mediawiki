@@ -33,14 +33,20 @@ However, if you still need to publish numerous papers, we can help you select
 many exciting topics via our [http://cknowledge.ddns.net/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
- > ck pull repo:ck-dissemination
- > ck generate dissemination.publication:template-joke
+<pre>
+$ ck pull repo:ck-dissemination
+$ ck generate dissemination.publication:template-joke
+</pre>
 
 You can even customize it for your own needs by editing meta description of the ''dissemination.publication:template-joke'' entry:
- > ck find dissemination.publication:template-joke
+<pre>
+$ ck find dissemination.publication:template-joke
+</pre>
  edit [found_path]/.cm/meta.json file
 or
- > ck edit dissemination.publication:template-joke
+<pre>
+$ ck edit dissemination.publication:template-joke
+</pre>
 
 We also created a related [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator Android-based application]
 that demonstrates how to use our Java-based OpenME interface 

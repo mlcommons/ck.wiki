@@ -13,13 +13,17 @@ For this purpose, we are developing a separate OpenME light-weight
 event-based plugin framework and xOpenME which is a striped version
 without plugins. They are available as packages in the CK ''ck-autotuning'' 
 repository:
- > ck pull repo:ck-autotuning
- > ck find package:lib-openme
- > ck find package:lib-rtl-xopenme
+<pre>
+ $ ck pull repo:ck-autotuning
+ $ ck find package:lib-openme
+ $ ck find package:lib-rtl-xopenme
+</pre>
 
 It is possible to easily install them via CK (for any target including Android):
- > ck install package:lib-rtl-xopenme
- > ck install package:lib-rtl-xopenme
+<pre>
+ $ ck install package:lib-rtl-xopenme
+ $ ck install package:lib-rtl-xopenme
+</pre>
 
 Brief description and examples are available in [[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interface|Getting Started Guide]].
 
@@ -31,7 +35,9 @@ that we already successfully used in:
 We also provided a small JAVA version of OpenME interface to be able
 exchange information with CK web services. It is also available in
 ''ck-autotuning'' repository:
- > ck find package:lib-openme-java
+<pre>
+ $ ck find package:lib-openme-java
+</pre>
 
 We currently use JAVA version of OpenME interface for compiler/program 
 crowd-tuning/validation using Android-based commodity modile
@@ -45,6 +51,7 @@ such title to your mobile device.
 
 Typically, you need to do the following to use OpenME in your program:
 
+<pre>
  import org.ctuning.openme.openme;
  ...
  publishProgress("\n\nSending request to cKnowledge.org ...\n");
@@ -102,6 +109,7 @@ Typically, you need to do the following to use OpenME in your program:
  }
 
  publishProgress("\nGenerated research topic or paper title:\n\n" + title + "\n");
+</pre>
 
 Note that we continue extending OpenME / xOpenME interfaces.
 We plan to convert Collective Mind Node with OpenME to the new CK format.

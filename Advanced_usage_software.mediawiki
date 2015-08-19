@@ -11,6 +11,8 @@ and exchange information.
 
 We provided this functionality in ''ck-env'' repository 
 that can be obtained simply as:
- > ck pull repo:ck-env
+<pre>
+$ ck pull repo:ck-env
+</pre>
 
 Further details and usage examples are available in [[Getting_started_guide_tools|Getting Started Guide]].

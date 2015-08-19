@@ -46,15 +46,21 @@ By default, we provide dummy ''env'' wrappers for GCC compilers for Linux and Mi
 to be able to use any installed version with out autotuning pipelines from the box.
 At the same time, we shared several commonly used packages for Linux and Windows
 which you can list via (more to come)
- > ck list package
+<pre>
+ $ ck list package
+</pre>
 
 For example, you can see our OpenME plugin framework to open up compilers and large
 applications for autotuning. You can also see packages for GCC and LLVM which can be 
 downloaded and rebuilt from the development trunk:
- > ck list package:demo-compiler*
+<pre>
+ $ ck list package:demo-compiler*
+</pre>
 
 It is possible to install simply via
- > ck install package:demo-compiler-llvm-trunk-linux64
+<pre>
+ $ ck install package:demo-compiler-llvm-trunk-linux64
+</pre>
 
 During installation a ''process.sh'' will be executed from the 
 ''package:demo-compiler-llvm-trunk-linux64'' CK entry. This script
@@ -62,27 +68,37 @@ will download latest LLVM version via SVN from http://llvm.org/svn/llvm-project,
 install it and will register ''env''. 
 
 If installation succeeded, you will see LLVM ''env'' entry:
- > ck show env
+<pre>
+ $ ck show env
+</pre>
 
 Note, that each package or soft has associated tags making it possible
 useful to describe dependencies. For example, it is possible to see
 all installed versions of LLVM via:
- > ck show env --tags=llvm
+<pre>
+ $ ck show env --tags=llvm
+</pre>
 
 It also also possible to check all installed/registered compilers in CK via:
- > ck show env --tags=compiler
+<pre>
+ $ ck show env --tags=compiler
+</pre>
 
 Note, that users can reuse this environment in their own scripts simply via:
- > ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
- or on Windows (setting environment of any C compiler):
- > call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat
- > if %errorlevel% neq 0 exit /b %errorlevel%
-
-
+<pre>
+ $ ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+</pre>
+or on Windows (setting environment of any C compiler):
+<pre>
+ $ call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat
+ $ if %errorlevel% neq 0 exit /b %errorlevel%
+</pre>
 
 There are various related demos available in ''ck-env'' repository related to setting environments
 of different tools and detecting their versions in 
- > ck find demo:set-compiler-env
+<pre>
+ $ ck find demo:set-compiler-env
+</pre>
 
 == Detecting platform parameters ==
 
@@ -96,7 +112,9 @@ They are useful when reproducing and explaining unexpected behavior such as heav
 in experimental results, lack of scalability or lack of expected speedup. 
 
 It is possible to detect all platform parameters via
- > ck detect platform
+<pre>
+ $ ck detect platform
+</pre>
 
 We expect to gradually extend these modules with the help of the community
 to unify collection of information in JSON format for all existing platforms.
@@ -109,7 +127,9 @@ We unified 3 keys in CK input that we use in most of the modules:
 * ''target_device_id'' - specifies ID of a target device if TARGET is a remote device (say Android mobile phone accessed via ADB, or FPGA board accessed via SSH) and multiple devices are available, specifies 
 
 We ''env', ''soft'' and ''package'' modules are executed, they attempt to detect used OS and default device ID using ''platform'' module. However, it is possible to change it via
- > ck install package:<package_name> --host_os=<os uoa> --target_os=<os uoa> --target_device_id=<id>
+<pre>
+ $ ck install package:<package_name> --host_os=<os uoa> --target_os=<os uoa> --target_device_id=<id>
+</pre>
 
 == Example of registering Android NDK and LLVM for cross-compilation ==
 
@@ -119,7 +139,9 @@ shared benchmarks and collect information from multiple Android devices (crowdtu
 enough information and predict optimizations using machine learning). However, rather than sharing 
 it as a CK package, we allow users to install it themselves and then register it in CK via ''soft''
 module for Android 19 ARM target (for example):
- > ck setup soft:compiler.gcc.android.ndk --target_os=android19-arm
+<pre>
+ $ ck setup soft:compiler.gcc.android.ndk --target_os=android19-arm
+</pre>
 
 Note that you will be asked a user-friendly text version number of the software
 and then integer number (for "1.01" we use 101 and for 2.03.05 we use 20305). 
@@ -131,22 +153,30 @@ During execution of this module, a python submodule ''customize.py'' from ''soft
 about installation paths and extensions, and will then register ''env'' variable.
 
 In case of success, it is possible to check this environment via:
- > ck show env --target_os=android19-arm
+<pre>
+ $ ck show env --target_os=android19-arm
+</pre>
 
 == Cross-compilation and autotuning for Android ==
 
 Now, it is possible to compile and run shared benchmarks on Android devices 
 (should be connected via ADB) simply as
- > ck compile program:cbench-automotive-susan --speed --target_os=android19-arm
- > ck run program:cbench-automotive-susan --speed --target_os=android19-arm
- > ck run pipeline:program data_uoa=cbench-automotive-susan --speed --target_os=android19-arm
+<pre>
+ $ ck compile program:cbench-automotive-susan --speed --target_os=android19-arm
+ $ ck run program:cbench-automotive-susan --speed --target_os=android19-arm
+ $ ck run pipeline:program data_uoa=cbench-automotive-susan --speed --target_os=android19-arm
+</pre>
 
 It is also possible to perform autotuning and all other scenarios described 
 in the previous sections on Android devices by simply adding "target_os":"android19-arm" 
 to the pipeline ''choices'' dictionary.
 
 Also, it is possible to detect Android parameters via:
- > ck detect platform --target_os=android19-arm
+<pre>
+ $ ck detect platform --target_os=android19-arm
+</pre>
 
 If multiple devices are detected, their UIDs will be listed. In such case you will need to add --target_device_id to get parameters of the specific Android device:
- > ck detect platform --target_os=android19-arm --target_device_id=<shown ID>
+<pre>
+ $ ck detect platform --target_os=android19-arm --target_device_id=<shown ID>
+</pre>

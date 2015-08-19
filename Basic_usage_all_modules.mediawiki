@@ -4,12 +4,16 @@ Here we list main shared modules, repository alias and extra actions
 (do not forget that each module has common actions such as ''add, rm, rename, update, list, search, ...'').
 
 This list is automatically generated via:
- > ck show module --out=mediawiki
+<pre>
+ $ ck show module --out=mediawiki
+</pre>
 
 You can also see it in a more user-friendly way [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here].
 
 You can obtain JSON API for a given module and action (function) via:
- > ck <action> <module UOA> --help
+<pre>
+ $ ck <action> <module UOA> --help
+</pre>
 
 == Main shared modules and their actions ==
 

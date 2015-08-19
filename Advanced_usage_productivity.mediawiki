@@ -11,34 +11,54 @@ CK installed as a standard Python package. If it's not yet done
 (for example, you obtained CK from GIT), it is possible to easily
 install CK as package by executing the following command from
 CK root directory:
- > sudo python setup.py install
+<pre>
+$ sudo python setup.py install
+</pre>
+
 (sudo should be omitted when installing CK on Windows).
 
 In such case, it is possible to import CK kernel simply as following
- > import ck.kernel as ck
+<pre>
+ import ck.kernel as ck
+</pre>
 
 Then, any low-level function listed below can be accessed via
- > <output>=ck.<function name>(<input>)
+<pre>
+ <output>=ck.<function name>(<input>)
+</pre>
 
 Note, that in most of the cases, input and output as Python dictionaries
 (that can be serialized into JSON). Furthermore, in most of the case,
 the output has the following format (to be able to detect errors
 and gracefully quit from all sub-modules):
 
- > r=ck.load_json_file({..})
- > if r['return']>0: return r 
+<pre>
+ r=ck.load_json_file({..})
+ if r['return']>0: 
+    return r 
+
     or
- > if r['return']>0: ck.err(r)
+
+ if r['return']>0: 
+    ck.err(r)
+
     or
- > if r['return']>0: 
-      print r['error']
-      exit(r['return'])
+
+ if r['return']>0: 
+    print r['error']
+    exit(r['return'])
+</pre>
 
 It is possible to print API for a given low-level function including 
 input and output dictionaries via 
- > ck get_api --func=<function name>
+<pre>
+$ ck get_api --func=<function name>
+</pre>
+
 For example, API of ''load_json_file'' function can be printed via
- > ck get_api --func=load_json_file
+<pre>
+$ ck get_api --func=load_json_file
+</pre>
 
 == Low-level CK kernel functions ==
 
@@ -109,30 +129,42 @@ CK has a number of common functions across all modules, i.e. loading entry for a
 adding new one, finding an entry, deleting, renaming, etc.
 
 It is possible to see common functions via
- > ck help
+<pre>
+$ ck help
+</pre>
 
 It is possible to see an API of a given common function via
- > ck <common function> --help
+<pre>
+$ ck <common function> --help
+</pre>
 
 It is possible to access common function from Python for a give module via:
- > r=ck.access({'action':<function>,
-                ('repo_uoa':<repo UOA>',)
-                'module_uoa':<module UOA>,
-                ('data_uoa':<data UOA>)})
- > if r['return']>0: return r
+<pre>
+ r=ck.access({'action':<function>,
+              ('repo_uoa':<repo UOA>',)
+              'module_uoa':<module UOA>,
+              ('data_uoa':<data UOA>)})
+ if r['return']>0: return r
+</pre>
+
  or via CID
- > r=ck.access({'action':<function>,
-                'cid':(<repo UOA>:)<module UOA>:(<data UOA>)})
- > if r['return']>0: return r
+
+<pre>
+$ r=ck.access({'action':<function>,
+               'cid':(<repo UOA>:)<module UOA>:(<data UOA>)})
+$ if r['return']>0: return r
+</pre>
 
 For example, you can load meta configuration of a program ''cbench-automotive-susan''
 from ''ctuning-programs'' repository via:
- > r=ck.access({'action':'load',
-                'module_uoa':'program',
-                'data_uoa':'cbench-automotive-susan'})
- > if r['return']>0: return r
- > path=r['path'] # path to entry
- > meta=r['dict'] # meta information of an entry
+<pre>
+ r=ck.access({'action':'load',
+               'module_uoa':'program',
+               'data_uoa':'cbench-automotive-susan'})
+ if r['return']>0: return r
+ path=r['path'] # path to entry
+ meta=r['dict'] # meta information of an entry
+</pre>
 
 Note, that if you did not pull ''ctuning-programs'' repository via ''ck pull repo:ctuning-programs'',
 above code will return an error that CK entry is not found.

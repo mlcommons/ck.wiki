@@ -3,21 +3,29 @@
 By default, new data entries are added to the default CK repository located in the user space directory ''$HOME/CK/local'' (unless changed using environment variable ''CK_LOCAL_REPO''). 
 
 It is possible to create another repository (for example, for a new collaborative project or a paper) and register it in CK via
- > ck add repo:my-repo --quiet
+<pre>
+ $ ck add repo:my-repo --quiet
+</pre>
 where ''my-repo'' is the user-friendly alias of this repository (note, that CK will also assign a UID). Option ''--quiet'' simply skips various additional questions.
 
 It is possible to check where this repository is physically located using the following command:
- > ck where repo:my-repo
+<pre>
+ $ ck where repo:my-repo
+</pre>
 
 Note, that it is possible to create a CK repository in any directory on a disk.
 Simply make it active and then execute the following command:
- > ck add repo:my-repo --quiet --here
+<pre>
+ $ ck add repo:my-repo --quiet --here
+</pre>
 
 Whenever a new CK repository is added, its description and path are always registered
 in CK default local repository to be able to automatically find entries referenced by CID.
 
 You can see all available repositories using:
+<pre>
  ck list repo
+</pre>
 
 Also note that whenever repository is added or deleted, its path and info are also cached 
 in 2 files in the local repository (to speed up search):
@@ -25,26 +33,38 @@ in 2 files in the local repository (to speed up search):
 * .ck.cache_repo_uoa.json
 
 In case of disk damage or some other issues, it is possible to cache all repositories again via
- > ck recache repo
+<pre>
+ $ ck recache repo
+</pre>
 
 It also possible to pull shared repositories from cTuning GITHUB:
- > ck pull repo:ck-autotuning
+<pre>
+ $ ck pull repo:ck-autotuning
+</pre>
 Above command will pull repo ''ck-autotuning'' from ''https://github.com/ctuning/ck-autotuning.git''
 
 Alternatively it is possible to pull repository from any other GIT service via
- > ck pull repo:[name] --url=[full URL to the GIT repository]
+<pre>
+ $ ck pull repo:[name] --url=[full URL to the GIT repository]
+</pre>
 
 It is also possible to add zipped CK archive or download and install it from web including user websites, Google Drive, Microsoft OneDrive, Amazon cloud, etc. (useful to pack and share artifacts as a supplementary material for conference/journal papers) via
- > ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
- > ck add repo:ck-experiments --zip=[full URL with zip archive] --quiet 
+<pre>
+ $ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
+ $ ck add repo:ck-experiments --zip=[full URL with zip archive] --quiet 
+</pre>
 
 Now, it is possible to add new entries to any available repository. For example, it is possible
 to add entry ''xyz'' for a module ''test'' to ''my-repo'' simply via
- > ck add my-repo:test:xyz
+<pre>
+ $ ck add my-repo:test:xyz
+</pre>
 
 It is also possible to delete a reference to CK repository (repository files are not deleted -
 only CK repo descrpition in local repository is deleted) via
- > ck rm repo:my-repo
+<pre>
+ $ ck rm repo:my-repo
+</pre>
 
 It can be useful when you have many repositories with many entries and search becomes slow 
 (and you do not use ElasticSearch to speed up queries). Then you can archive repositories
@@ -57,11 +77,10 @@ at the same time (''be very careful''):
 This is useful when you pull shared GIT repositories and then somehow pollute them so that
 they can not be updated anymore. Then you can delete repository and pull a new version. 
 For example:
- > ck rm repo:ck-autotuning --with_files
- > ck pull repo:ck-autotuning
-
-
-
+<pre>
+ $ ck rm repo:ck-autotuning --with_files
+ $ ck pull repo:ck-autotuning
+</pre>
 
 
 Further notes about repositories are available on [[ckb_032630d041b4fd8a_befd7892b0d469e9|this wiki]] of the CK module ''repo''.

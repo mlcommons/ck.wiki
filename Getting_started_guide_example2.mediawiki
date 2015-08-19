@@ -25,12 +25,18 @@ at the end.
 == Obtaining repository with shared artifacts ==
 
 You can obtain shared components from GITHUB (source code, data set, packages) via
- > ck pull repo:reproduce-carp-project
+<pre>
+ $ ck pull repo:reproduce-carp-project
+</pre>
 
 You can check that you now have HOG program via:
- > ck list program:*hog*
- or
- > ck search program --tags=hog
+<pre>
+ $ ck list program:*hog*
+</pre>
+or
+<pre>
+ $ ck search program --tags=hog
+</pre>
 
 Normally, you should see:
 * realeyes-hog-opencl ''- CPU version does not use parallelization''
@@ -38,7 +44,9 @@ Normally, you should see:
 
 Note, that HOG requires C++ compiler with C++11 capabilities. We tested it successfully
 with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
- > ck wiki program:realeyes-hog-opencl
+<pre>
+ $ ck wiki program:realeyes-hog-opencl
+</pre>
 
 == Installing software dependencies ==
 We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
@@ -52,31 +60,45 @@ We expect that OpenCL is already installed for your target machine
 and you only have to register its path in CK via ''soft'' module.
 For this purpose, find the most close CK software description for your
 OpenCL library via:
- > ck list soft:lib.opencl.*
+<pre>
+ $ ck list soft:lib.opencl.*
+</pre>
 
 You can register a generic Linux OpenCL library (libOpenCL.so) in CK via:
- > ck setup soft:lib.opencl.linux
+<pre>
+ $ ck setup soft:lib.opencl.linux
+</pre>
 
 If you use MALI GPUs you can install a related OpenCL version for Linux (for example
 for Chromebooks) via
- > ck setup soft:lib.opencl.mali
+<pre>
+ $ ck setup soft:lib.opencl.mali
+</pre>
 or for Android via
- > ck setup soft:lib.opencl.mali --target_os=android19-arm
+<pre>
+ $ ck setup soft:lib.opencl.mali --target_os=android19-arm
+</pre>
 
 You will be asked a few questions about the installation path for this library
 excluding /lib, i.e. /usr if it is installed in /usr/lib!
 
 If OpenCL library is installed correctly, it is possible to compile and run a simple
 OpenCL program which prints number of available devices:
- > ck compile program:tool-print-opencl-devices
- > ck run program:tool-print-opencl-devices
+<pre>
+ $ ck compile program:tool-print-opencl-devices
+ $ ck run program:tool-print-opencl-devices
+</pre>
 Sometimes, you may need to run OpenCL program as root. In such case, you can run 
 above program as root via
- > ck run program:tool-print-opencl-devices --root
+<pre>
+ $ ck run program:tool-print-opencl-devices --root
+</pre>
 
 Installing Intel TBB and OpenCV is possible via shared CK packages via:
- > ck install package:lib-tbb43-20150424oss-src
- > ck install package:lib-opencv-2.4.11-opencl-tbb-src-linux
+<pre>
+ $ ck install package:lib-tbb43-20150424oss-src
+ $ ck install package:lib-opencv-2.4.11-opencl-tbb-src-linux
+</pre>
 
 In both above cases, installation scripts will download sources 
 from the TBB and OpenCV websites and will rebuild them.
@@ -84,11 +106,17 @@ from the TBB and OpenCV websites and will rebuild them.
 Due to some complexities of OpenCV installation, we provided
 separate packages for Windows and Android, i.e. on Windows
 it is possible to install it via:
- > ck install package:lib-opencv-2.4.11-opencl-tbb-src-win
+<pre>
+ $ ck install package:lib-opencv-2.4.11-opencl-tbb-src-win
+</pre>
 while for Android on Windows via:
- > ck install package:lib-opencv-2.4.11-opencl-tbb-src-android target_os=android19-arm
+<pre>
+ $ ck install package:lib-opencv-2.4.11-opencl-tbb-src-android target_os=android19-arm
+</pre>
 or for Android on Linux via:
- > ck install package:lib-opencv-2.4.11-opencl-tbb-src-android-on-linux target_os=android19-arm
+<pre>
+ $ ck install package:lib-opencv-2.4.11-opencl-tbb-src-android-on-linux target_os=android19-arm
+</pre>
 
 Note, that in the future, it is possible to improve installation procedures to
 have only one installation script per package for each hosts and targets - it can
@@ -98,7 +126,9 @@ As for our OpenME RTL to expose various internal application parameters to outsi
 world, it is not strictly necessary to install it here since it will be installed during
 first compilation of a program using it. However, just in case, here is the explicit 
 installation of this package:
- > ck install package:lib-rtl-xopenme
+<pre>
+ $ ck install package:lib-rtl-xopenme
+</pre>
 
 == Installing hardware and OS dependent scripts ==
 
@@ -109,7 +139,9 @@ of hardware may require OS tools and scripts.
 We started collecting and unifying such scripts using entry ''script:platform.init''
 in ''ck-autotuning'' repository. You can check available sub-directories in
 this entry found via
- > ck find script:platform.init
+<pre>
+ $ ck find script:platform.init
+</pre>
 
 Currently we provided support for the following platforms:
 * chromebook-ubuntu
@@ -121,21 +153,29 @@ Before starting experiments, you need to copy (and possibly customize) scripts
 from the directory with the most close platform to any directory in your PATH environment.
 Alternatively, you can create a new directory $HOME/bin, copy there all scripts
 and add it to your PATH directory:
- > export PATH=$HOME/bin:$PATH
+<pre>
+ $ export PATH=$HOME/bin:$PATH
+</pre>
 
 Now, you can try several scripts (may require SUDO password):
- > ck-print-cpu-freq
- > ck-print-gpu-freq 
+<pre>
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq 
+</pre>
 
 Then, you can try to set you system to max frequency:
- > ck-set-performance
- > ck-print-cpu-freq
- > ck-print-gpu-freq
+<pre>
+ $ ck-set-performance
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq
+</pre>
 
 Next, you can try to set you system to powersaving mode:
- > ck-set-powersave
- > ck-print-cpu-freq
- > ck-print-gpu-freq
+<pre>
+ $ ck-set-powersave
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq
+</pre>
 
 If something is not working, you may customize your local scripts
 or even share them for your platform.
@@ -154,7 +194,9 @@ via program pipeline.
 
 First, let's try to run HOG while setting CPU and GPU frequency to max:
 
- > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
+<pre>
+ $ ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
+</pre>
 
 It should set CPU/GPU freq to max, select one of the available datasets, 
 run program 3 times, perform some basic statistical analysis of variation,
@@ -162,7 +204,9 @@ and save workflow (pipeline) state into tmp-output-max.json
 
 It is also possible to run the same experiment but CPU and GPU frequency set to minimal
 values, i.e.:
- > ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
+<pre>
+ $ ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=min --gpu_freq=min dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-min.json
+</pre>
 
 Note that on Odroid board it is possible to add energy to characteristics 
 simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
@@ -170,16 +214,22 @@ multi-objective autotuning such as balancing performance, energy, speed, code si
 
 Note, that it is also possible to record pipeline output directly to ''experiment'' entry 
 with some tags via
- > ck run pipeline:program ... --record --record_uoa=my_experiment --tags=autotuning,slambench
+<pre>
+ $ ck run pipeline:program ... --record --record_uoa=my_experiment --tags=autotuning,slambench
+</pre>
 
 If you start CK web front-end via ''ck start web'', you can then view experimental results 
 via universal experiment viewer (with sortable tables and CK cross-linked info):
- > ck start web
- > firefox http://localhost:3344/?wcid=experiment:
+<pre>
+ $ ck start web
+ $ firefox http://localhost:3344/?wcid=experiment:
+</pre>
 
 As usual, we collect various info about successful or problematic compilation 
 and execution at wiki via:
- > ck wiki program:realeyes-hog-opencl
+<pre>
+ $ ck wiki program:realeyes-hog-opencl
+</pre>
 
 == Autotuning HOG via CK ==
 
@@ -199,8 +249,10 @@ Just execute ''_clean_program_pipeline.bat'' and then ''_setup_program_pipeline.
 This will create a program pipeline JSON input file ''_setup_program_pipeline_tmp.json''
 
 At any time, you can view experimental results via:
- > ck start web
- > firefox http://localhost:3344/?wcid=experiment:
+<pre>
+ $ ck start web
+ $ firefox http://localhost:3344/?wcid=experiment:
+</pre>
 
 === CPU/GPU frequency exploration ===
 
@@ -208,11 +260,13 @@ In this scenario, we would like to analyze HOG behavior for different CPU and GP
 frequencies. Since, we do not need to recompile code for each exploration step,
 we added 2 additional parameters when preparing program pipeline:
 
+<pre>
  {
   "compile_only_once":"yes"
   "no_state_check":"yes",
   "compiler_vars":{"HOG4X4":""}
  }
+</pre>
 
 Note, that we added detection of frequency changes in program pipeline during autotuning
 to be able to correctly attribute speed ups. However, in this exploration scenario, we
@@ -251,7 +305,9 @@ Here we tell our universal explorer to tune 2 dimensions in ''choices'', and we 
 
 Note, that we also provided a IPython Notebook script to run
 the same experiments in interactive mode:
- > ipython notebook start_pipeline_hog.ipynb
+<pre>
+ $ ipython notebook start_pipeline_hog.ipynb
+</pre>
 
 Experimental results are continuously accumulated 
 in the ''experiment:demo-hog-cpu-gpu-freq-random'' entry 
@@ -393,6 +449,7 @@ benchmarks and data sets).
 We prepared a sample script in ''demo:explore-hog-compilers'' which can be executed
 via ''explore_compilers.bat'' with the following JSON input file ''explore_compilers.json'':
 
+<pre>
  {
   "choices_order":[
     ["##compiler_env_uoa"]
@@ -418,9 +475,12 @@ via ''explore_compilers.bat'' with the following JSON input file ''explore_compi
     "search_point_by_features":"yes"
   }
  }
+</pre>
 
 Our autotuner will query CK to detect environments for compilers via:
- > ck show env --tags=compiler,lang-cpp
+<pre>
+ $ ck show env --tags=compiler,lang-cpp
+</pre>
 
 and then will iterate over all of them while compiling, running HOG
 and saving results in ''experiment:explore-hog-compilers''.
@@ -489,19 +549,24 @@ We prepared several scripts to build such decision trees from
 * ''model-sklearn-dtc-build-ds4.bat'' - depth 4
 
 These scripts call ''model'' script from ''ck-analytics'' repository via:
- > ck build model: @model-input.json @model-sklearn-dtc.json
+<pre>
+ $ ck build model: @model-input.json @model-sklearn-dtc.json
+</pre>
 
 where ''model-sklearn-dtc.json'' selects and parameterize decision tree as following:
+<pre>
  {
   "model_module_uoa":"model.sklearn",
   "model_name":"dtc",
   "model_file":"model-sklearn-dtc",
   "model_params":{"max_depth":2}
  }
+</pre>
 
 and ''model-input.json'' selects inputs (fetures) and output (characteristics)
 from ''experiment:explore-hog-4x4-all-random'' to be correlated as following:
 
+<pre>
  {
   "data_uoa":"explore-hog-4x4-all-random",
   "features_flat_keys_ext":"#min",
@@ -532,6 +597,7 @@ from ''experiment:explore-hog-4x4-all-random'' to be correlated as following:
   ],
   "remove_points_with_none":"yes"
  }
+</pre>
 
 Here, inputs (features) are defined as flat keys via ''features_flat_keys_list'',
 outputs (characteristics) are defined as flat keys via ''characteristics_flat_keys_list''.
@@ -555,7 +621,9 @@ We plan to use these files to eventually reproduce [https://scholar.google.com/c
 with the HOG code - we are just limited with time and resources so any help is appreciated. 
 
 Finally, it is possible to validate prediction using ''model-sklearn-dtc-validate.bat'' script:
- > ck validate model: @model-input.json  @model-sklearn-dtc.json > model-sklearn-dtc-validate.txt
+<pre>
+ $ ck validate model: @model-input.json  @model-sklearn-dtc.json > model-sklearn-dtc-validate.txt
+</pre>
 
 The output will show Model RMSE, prediction rate, and all mispredictions - 
 this information can be used to improve model, find missing features,
@@ -700,7 +768,9 @@ such as data sets, compilers, their flags, etc) and then
 save it into ''tmp-pipeline-input.json''.
 
 You can do the following:
- > ck pipeline program:realeyes-hog-opencl-tbb --prepare --speed --save_to_file=tmp-pipeline-input.json
+<pre>
+ $ ck pipeline program:realeyes-hog-opencl-tbb --prepare --speed --save_to_file=tmp-pipeline-input.json
+</pre>
 
 Normally, it will ask you some questions about data sets, command line, etc
 but you can simply choose the defaults, i.e. just press Enter for questions.

@@ -2,7 +2,9 @@
 
 Here is the list of already shared CK repositories. If they are shared via GITHUB, 
 it is possible to install them using their name simply as:
- > ck pull repo:[repo_name]
+<pre>
+$ ck pull repo:[repo_name]
+</pre>
 
 === List of cTuning GITHUB repositories ===
 
@@ -17,7 +19,7 @@ it is possible to install them using their name simply as:
 === List of other GIT repositories ===
 
 If repositories are not shared via github.com/ctuning, you need to explicitly specify repository GIT URL (we support both http and git protocols):
- > ck pull repo:[repo_name] --url=[URL to GIT repository]
+$ ck pull repo:[repo_name] --url=[URL to GIT repository]
 
 For example, we shared the following repositories used as a personal knowledge manager for researchers:
 

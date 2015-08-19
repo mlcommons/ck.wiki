@@ -18,15 +18,19 @@ benchmark. The live examples can be seen here:
 * http://cknowledge.org/repo/web.php?wcid=reports:
 
 Above examples are available in ''ck-autotuning'' repository which can be obtained via
- > ck pull repo:ck-autotuning
+<pre>
+$ ck pull repo:ck-autotuning
+</pre>
 
 It is possible to perform compiler flag autotuning of ''cbench-automotive-susan'' benchmark
 via scripts from ''demo:cbench-automotive-susan'' entry:
- > ck find demo:cbench-automotive-susan
- > switch to above path
- > ./_clean_program_pipeline.sh
- > ./_setup_program_pipeline.sh
- > ./autotune_program_pipeline_i100.sh
+<pre>
+$ ck find demo:cbench-automotive-susan
+$ switch to above path
+$ ./_clean_program_pipeline.sh
+$ ./_setup_program_pipeline.sh
+$ ./autotune_program_pipeline_i100.sh
+</pre>
 
 During this autotuning, experimental results are recorded in 
 ''experiment:demo-autotune-flags-susan-linux-i100'' entry.
@@ -35,10 +39,14 @@ Then, it is possible to record a graph in PNG format
 (can be other formats including jpeg and PDF) 
 into ''graph:demo-autotuning-compiler-flags-susan-linux'' entry 
 using prepared script:
- > ./plot_as_points_with_pareto_save_to_file.sh
+
+<pre>
+$ ./plot_as_points_with_pareto_save_to_file.sh
+</pre>
 
 This script is customized via ''plot_as_points_with_pareto_save_to_file.json'':
 
+<pre>
  ...
   "out_repo_uoa":"ck-autotuning",
   "out_data_uoa":"demo-autotuning-compiler-flags-susan-linux",
@@ -46,6 +54,7 @@ This script is customized via ''plot_as_points_with_pareto_save_to_file.json'':
   "save_table_to_json_file":"2d_points_time_vs_size_with_pareto.json",
   "save_table_to_csv_file":"2d_points_time_vs_size_with_pareto.csv"
  }
+</pre>
 
 It specifies where to record PNG file (repo and entry UOA) as well as 
 experimental table and CSV file (useful to rebuild graphs interactively)
@@ -56,27 +65,38 @@ The non-user friendly part is to prepare meta-information of
 the graph entry ''graph:demo-autotuning-compiler-flags-susan-linux'' 
 to tell CK how to produce interactive HTML - we skip this part
 and let you check it yourself via:
- > ck load graph:demo-autotuning-compiler-flags-susan-linux
+<pre>
+$ ck load graph:demo-autotuning-compiler-flags-susan-linux
+</pre>
 
 You can now start you local CK web server:
- > ck start web
+<pre>
+$ ck start web
+</pre>
 
 And then visualize this graph via:
- > firefox http://localhost/ck/repo/web.php?wcid=graph:demo-autotuning-compiler-flags-susan-linux
+<pre>
+$ firefox http://localhost/ck/repo/web.php?wcid=graph:demo-autotuning-compiler-flags-susan-linux
+</pre>
 
 It is also possible to visualize above experiments as table:
- > firefox localhost/ck/repo/web.php?wcid=experiment:demo-autotune-flags-susan-linux-best
+<pre>
+$ firefox localhost/ck/repo/web.php?wcid=experiment:demo-autotune-flags-susan-linux-best
+</pre>
 
 Note, that both modules ''graph'' and ''experiment'' has an action ''html_viewer'' which is
 used to customize such views, otherwise a universal CK entry viewer will be used such as
 for datasets:
- > firefox http://localhost/ck/repo/web.php?wcid=8a7141c59cd335f5:b2130844c38e4a56
- > firefox http://localhost/ck/repo/web.php?wcid=dataset:image-pgm-0001
+<pre>
+$ firefox http://localhost/ck/repo/web.php?wcid=8a7141c59cd335f5:b2130844c38e4a56
+$ firefox http://localhost/ck/repo/web.php?wcid=dataset:image-pgm-0001
+</pre>
 
 In the table view, it is also possible to customize raws using
 ''experiment.view'' module. Entries has a very simple meta-format,
 describing which flat keys to show and what is their description:
- > ck load experiment.view:autotuning-basic
+<pre>
+$ ck load experiment.view:autotuning-basic
 
  {
   "flat_keys": [
@@ -104,6 +124,7 @@ describing which flat keys to show and what is their description:
       "desc": "CPU sub-name"
     }, 
     ...
+</pre>
 
 This shows that you can not only share artifacts and workflows via
 CK repositories but also interactive graphs and reports making

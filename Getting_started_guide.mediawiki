@@ -9,19 +9,27 @@ sections or or by contacting the authors ([[Contacts|email, IRC or public mailin
 === Installing Collective Knowledge Framework ===
 
 You can check if CK is already installed on your machine via the command line interface (CMD):
- > ck version
+<pre>
+ $ ck version
+</pre>
 If CK is not found, you can easily download and install it yourself. 
 
 First, make sure that you have Python with version &gt; 2.6 installed (3.x is natively supported):
- > python --version
+<pre>
+ $ python --version
+</pre>
 
 If you do not have Python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you wish to apply statistical analysis and predictive analytics to experimental results.
 
 After validating the Python version, you can either download and unpack [https://github.com/ctuning/ck/archive/master.zip the latest CK zip archive] or clone the latest development version from GitHub:
- > git clone https://github.com/ctuning/ck.git ck-master
+<pre>
+ $ git clone https://github.com/ctuning/ck.git ck-master
+</pre>
 
 Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment variable (check your Linux/MacOS/Windows procedure). You should now be able to print the CK version:
- > ck version
+<pre>
+ $ ck version
+</pre>
 
 ''We plan to add CK to standard Linux/Windows/MacOS distributions. Please [[Contacts|get in touch]] if you can help - it will be greatly appreciated!''
 
@@ -31,7 +39,9 @@ We share our code and data as reusable components with JSON API and meta-descrip
 
 For example, we have converted most public programs used in our [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. To install this repository, use:
 
- > ck pull repo:ctuning-programs
+<pre>
+ $ ck pull repo:ctuning-programs
+</pre>
 
 Note that CK will also automatically and recursively install all the dependent CK repositories:
 * ''ctuning-datasets-min'' (minimal data sets required for the above programs)
@@ -41,17 +51,23 @@ Note that CK will also automatically and recursively install all the dependent C
 
 You may also wish to install the CK repository for viewing entries, experiments and graphs 
 in a user-friendly format via any web browser (useful to discuss results in workgroups, etc):
- > ck pull repo:ck-web
+<pre>
+ $ ck pull repo:ck-web
+</pre>
 
 To view examples in the CK web front-end please visit:
 * Live repository for crowd-benchmarking: http://cknowledge.org/repo
 * Live interactive article: http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 
 To update all these repositories at once, use:
- > ck pull all
+<pre>
+ $ ck pull all
+</pre>
 
 or to update together with the CK kernel:
- > ck pull all --kernel
+<pre>
+ $ ck pull all --kernel
+</pre>
 
 === Understanding the CK repository structure ===
 
@@ -85,7 +101,9 @@ Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory i
 
 For example, if you find the ''cbench-automotive-susan'' entry:
 
- > ck find program:cbench-automotive-susan
+<pre>
+ $ ck find program:cbench-automotive-susan
+</pre>
 
 and change to its parent directory containing all the program entries, then in the ''.cm'' sub-directory you will find two text files:
 * ''.cm/alias-a-cbench-automotive-susan'' containing ''ffbf51c23a91343c''
@@ -100,23 +118,29 @@ via its Collective ID (CID), a colon-separated combination of its module UOA and
 
 For example, you can locate ''cbench-automotive-susan'' by any of the four possible combinations of its CID:
 
- > ck find program:cbench-automotive-susan
- > ck find b0ac08fe1d3c2615:ffbf51c23a91343c
- > ck find b0ac08fe1d3c2615:cbench-automotive-susan
- > ck find program:ffbf51c23a91343c
+<pre>
+ $ ck find program:cbench-automotive-susan
+ $ ck find b0ac08fe1d3c2615:ffbf51c23a91343c
+ $ ck find b0ac08fe1d3c2615:cbench-automotive-susan
+ $ ck find program:ffbf51c23a91343c
+</pre>
 
 In this directory, you will see the program's source files, possibly build scripts, etc.
 
 Similarly, you can locate ''dataset:image-pgm-0001'':
 
- > ck find dataset:image-pgm-0001
+<pre>
+ $ ck find dataset:image-pgm-0001
+</pre>
 
 where you will find the ''data.pgm'' image that we often used as input to the ''cbench-automotive-susan'' program in our autotuning research.
 
 Interestingly, we consider and preserve CK modules inside repositories too, 
 just like any other CK entry, i.e. by using the ''module'' module (UID=''032630d041b4fd8a'').
 For example, the ''program'' module in the ''ck-autotuning'' repository can be found using:
- > ck find module:program
+<pre>
+ $ ck find module:program
+</pre>
 
 This directory contains ''module.py'' with a unified API to access program entries
 and to implement some common functions (such as ''compile'' or ''run'').
@@ -150,13 +174,17 @@ We have gradually converged on this repository structure after many years of R&D
 === Understanding the CK command line interface ===
 
 The CK command line front-end ''ck'' is invoked as follows:
- > ck [module_function] [module_UOA] (parameters) (@input.json)
+<pre>
+ $ ck [module_function] [module_UOA] (parameters) (@input.json)
+</pre>
 
 CK prepares a dictionary from ''parameters'' and passes the prepared dictionary to the ''module_function'' function from the ''module_UOA'' module.
 
 For example, 
 
- > ck list program uoa key1=value1 --key2=value2 --key3 
+<pre>
+ $ ck list program uoa key1=value1 --key2=value2 --key3 
+</pre>
 will internally results in the following input dictionary:
 
 <pre>
@@ -170,14 +198,20 @@ will internally results in the following input dictionary:
 </pre>
 
 Further, any CK function also returns a dictionary with at least entry:
- > return       # return code =  0, on success
+<pre>
+ return       # return code =  0, on success
                 #             >  0, on failure
- > (error)      # error text if return > 0
+ (error)      # error text if return > 0
+</pre>
 
 By default, CK does not show the output dictionary. To see it, add ''--out=json'' to the command line, for example:
- > ck find module:program --out=json
+<pre>
+ $ ck find module:program --out=json
+</pre>
 or to save it to a file:
- > ck find module:program --out=json_file --out_file=tmp-output.json
+<pre>
+ $ ck find module:program --out=json_file --out_file=tmp-output.json
+</pre>
 
 Such simple and extensible calling convention allows us to gradually 
 assemble various experimental workflows or extend functionality 
@@ -186,38 +220,56 @@ from "lower level" modules in agile way as LEGO&reg;.
 It is possible to obtain information about input and output dictionary
 for a given function and a module (if omitted, a common function from CK
 kernel is used) via:
- > ck list --help
+<pre>
+ $ ck list --help
+</pre>
 
 It is also possible to share usage examples or improve API using GITHUB wiki via:
- > ck webhelp [module_uoa]
+<pre>
+ $ ck webhelp [module_uoa]
+</pre>
 
 For example, check out usage examples for the kernel via
- > ck webhelp kernel
+<pre>
+ $ ck webhelp kernel
+</pre>
 
 Importantly, CK kernel implements some auxiliary (productivity) functions
 or common across all modules. It is possible to list them all via:
- > ck
+<pre>
+ $ ck
+</pre>
 or 
- > ck help
+<pre>
+ $ ck help
+</pre>
 
 For example, it is possible to generate CK UID via:
- > ck uid
+<pre>
+ $ ck uid
+</pre>
 
 It is also possible to add, remove, rename, find, copy, load entries. For example,
- > ck add test:xyz
- > ck add test
- > ck ren test:xyz test:xyz1
- > ck cp test:xyz1 test:xyz2
- > ck find test:xyz2
- > ck rm test:xyz1
+<pre>
+ $ ck add test:xyz
+ $ ck add test
+ $ ck ren test:xyz test:xyz1
+ $ ck cp test:xyz1 test:xyz2
+ $ ck find test:xyz2
+ $ ck rm test:xyz1
+</pre>
 
 All above entries will be created in the ''local'' CK repository 
 (which is created by default in ''$HOME/CK/local'').
 
 It is also possible to print meta description of a susan benchmark via:
- > ck load program:cbench-automotive-susan
+<pre>
+ $ ck load program:cbench-automotive-susan
+</pre>
 We can also find all CK dataset entries by tags (recorded in meta description):
- > ck search dataset --tags=image,ppm
+<pre>
+ $ ck search dataset --tags=image,ppm
+</pre>
 
 This should be enough to give a high-level idea behind CK. 
 More details are available in the CK specification in this wiki.
@@ -235,13 +287,19 @@ to compile and run any program following instructions provided
 in JSON meta-description.
 
 You can check susan's meta-description via
- > ck load program:cbench-automotive-susan
+<pre>
+ $ ck load program:cbench-automotive-susan
+</pre>
 or
- > ck find program:cbench-automotive-susan
+<pre>
+ $ ck find program:cbench-automotive-susan
+</pre>
 and then check [entry path]/.cm/meta.json
 
 You can now compile susan benchmark simply via
- > ck compile program:cbench-automotive-susan --speed
+<pre>
+ $ ck compile program:cbench-automotive-susan --speed
+</pre>
 
 By default, susan will be compiled using available GCC
 with the default optimization flag that should minimize
@@ -263,20 +321,30 @@ and libraries are supported in CK further.
 
 If compilation succeeded, you should see similar to 
 the following string at the end:
- > Compilation time: 5.200 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
+<pre>
+ Compilation time: 5.200 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f448bb14
+</pre>
 
 It is also possible to add compilation flags via
- > ck compile program:cbench-automotive-susan --flags="-O3 -fno-if-conversion"
+<pre>
+ $ ck compile program:cbench-automotive-susan --flags="-O3 -fno-if-conversion"
+</pre>
 
 Note, that when using command line interpreter you switch your current directory
 to the one of the cbench-automotive-susan (''ck find program:cbench-automotive-susan''),
 you can omit module and data alias, and compile program simply as:
- > ck compile --speed
+<pre>
+ $ ck compile --speed
+</pre>
 
 Now, it is possible to run compiled program via
- > ck run program:cbench-automotive-susan
+<pre>
+ $ ck run program:cbench-automotive-susan
+</pre>
 or simply as following if your current directory is within CK entry cbench-automotive-susan:
- > ck run
+<pre>
+ $ ck run
+</pre>
 
 Note, that module ''program'' will read meta-description of ''cbench-automotive-susan''
 and attempt to assemble command line using meta["run_cmds"] dictionary. If more than
@@ -289,7 +357,9 @@ via tags, also specified in meta["run_cmds"]. If more than one data set if found
 user will be also asked to select a given data set. 
 
 It is possible to define command line and data set via command line (for automation) as following:
- > ck run program:cbench-automotive-susan --cmd_key=edges --dataset_uoa=image-pgm-0001
+<pre>
+ $ ck run program:cbench-automotive-susan --cmd_key=edges --dataset_uoa=image-pgm-0001
+</pre>
 
 Such approach allows users to add, change, customize, extend and share 
 any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters 
@@ -297,9 +367,13 @@ any other program, data set, compiler (GCC, LLVM, ICC), flags and parameters
 description, as shown in the next sections.
 
 We also provided a way to easily share notes about any entry in CK using
- > ck wiki [module UOA]:[data UOA]
+<pre>
+ $ ck wiki [module UOA]:[data UOA]
+</pre>
 For example, you can check notes about ''cbench-automotive-susan'' via
- > ck wiki program:cbench-automotive-susan
+<pre>
+ $ ck wiki program:cbench-automotive-susan
+</pre>
 
 Also note, that some programs, such as ''cbench-automotive-susan'', 
 support execution time calibration, i.e. automatically increasing 
@@ -334,7 +408,9 @@ behavior that has to be fixed (see [http://arxiv.org/abs/1506.06256 P1], [http:/
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-program-pipeline.png]]
 
 This pipeline can be executed via:
- > ck pipeline program:cbench-automotive-susan --speed
+<pre>
+ $ ck pipeline program:cbench-automotive-susan --speed
+</pre>
 
 It resolves all dependencies, asks which command line and data set to use, compiles 
 program with the best available flag using GCC (or other compilers registered
@@ -392,7 +468,9 @@ For this purpose, we developed a new CK module ''pipeline'' which currently has 
 
 The first function allows to run any other module with a ''pipeline'' function, 
 i.e. you can compile and run program ''cbench-automotive-susan'' via:
- > ck run pipeline:program data_uoa=cbench-automotive-susan --speed 
+<pre>
+ $ ck run pipeline:program data_uoa=cbench-automotive-susan --speed 
+</pre>
 
 The ''autotune'' function takes various parameters as input describing
 * keys in ''choices'' dictionary to explore
@@ -409,15 +487,21 @@ the entry ''demo:autotuning-compiler-flags-susan-linux'' in ''ck-autotuning'' re
 including OpenCL-based versus multiple data sets [https://hal.inria.fr/inria-00436034 Paper]).
 
 You can find this entry simply as:
- > ck find ck-autotuning:demo:autotuning-compiler-flags-susan-linux
+<pre>
+ $ ck find ck-autotuning:demo:autotuning-compiler-flags-susan-linux
+</pre>
 or just
- > ck find demo:autotuning-compiler-flags-susan-linux
+<pre>
+ $ ck find demo:autotuning-compiler-flags-susan-linux
+</pre>
 
 Note, that in order to find any entry in CK, it is also possible to explicitly specify
 repository alias as above. Furthermore, whenever new repositories are added to the CK,
 they also get their own entry inside default CK repository under ''repo'' module.
 Hence, it is possible to see all repositories registered in CK via
- > ck list repo
+<pre>
+ $ ck list repo
+</pre>
 
 In order to use autotuning in CK, one needs to "set up" program experimental
 pipeline as JSON input, i.e. resolve all dependencies and prepare the default set of
@@ -426,7 +510,9 @@ in this JSON input and rerun experiments.
 
 It is possible to set up such pipeline for ''cbench-automotive-susan'' and 
 ''edges'' algorithm via
- > ck pipeline program:cbench-automotive-susan --cmd_key=edges --prepare --save_to_file=_setup_program_pipeline_tmp.json
+<pre>
+ $ ck pipeline program:cbench-automotive-susan --cmd_key=edges --prepare --save_to_file=_setup_program_pipeline_tmp.json
+</pre>
 
 You will be asked one question about which data set to use -
 any can be selected.
@@ -435,7 +521,9 @@ If pipeline was prepared successfully (i.e. no error messages),
 a pipeline input file ''_setup_program_pipeline_tmp.json'' will be created.
 
 It is now possible to execute this pipeline via
- > ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json (--repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json)
+<pre>
+ $ ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json (--repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json)
+</pre>
 where it is possible to optionally specify number of repetition of an experiment
 (if more than 1, statistical analysis will be performed via ''math.variation'' module), 
 and record pipeline output with updated ''characteristics'', ''features'' and ''state'' to 
@@ -456,6 +544,7 @@ and others (see JSON API via ''ck analyze math.variation --help'').
 
 Below is example of the whole program execution time after statistical analysis:
 
+<pre>
   "last_stat_analysis": {
     "dict_flat": {
       "##characteristics#run#execution_time#all": [
@@ -486,11 +575,13 @@ Below is example of the whole program execution time after statistical analysis:
       "##characteristics#run#execution_time#range": 0.005661016949152532, 
       "##characteristics#run#execution_time#range_percent": 0.10503144654088031, 
       "##characteristics#run#execution_time#repeats": 4, 
+</pre>
 
 In order to customize program pipeline execution, it is possible to directly modify JSON 
 input file and change pipeline parameters using ''choices'' keys.
 Below is an example of choices of a prepared pipeline under Windows with MinGW:
 
+<pre>
   "choices": {
     "cmd_key": "edges", 
     "compile_type": "dynamic", 
@@ -501,7 +592,8 @@ Below is an example of choices of a prepared pipeline under Windows with MinGW:
     "module_uoa": "b0ac08fe1d3c2615", 
     "target_os": "mingw-64", 
     "target_os_bits": "64"
-  }, 
+  } 
+</pre>
 
 For example, users can change different data set via ''dataset_uoa''.
 Other choices will be explained further in this getting started guide.
@@ -513,6 +605,7 @@ For example, program pipeline attempts to detect used compiler
 and its version (for example, GCC), and then pre-loads available 
 optimization flags in ''choices_desc'':
 
+<pre>
   "choices_desc": {
     "##compiler_flags#base_opt": {
       "choice": [
@@ -535,6 +628,7 @@ optimization flags in ''choices_desc'':
     }, 
 
     ...
+</pre>
 
 Above example means that it is possible to set choices['compiler_flags']['base_opt'] 
 to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast). 
@@ -543,12 +637,16 @@ to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast).
 
 Program pipeline attempts to detect compiler version and then find an associated
 CK entry under ''compiler'' module with full description of compiler flags:
- > ck list compiler
+<pre>
+ $ ck list compiler
+</pre>
 
 Note, that we added automatic extraction of compiler flags from GCC sources.
 If you go a tmp directory and extract any GCC source there, you can then
 run the following command to extract/count GCC boolean and parametric flags:
- > ck extract_opts compiler
+<pre>
+ $ ck extract_opts compiler
+</pre>
 
 You can see an example of automatically extracted optimization flags
 for GCC 5.2.0 in [http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a7072446aaa0544 CK live repo]
@@ -557,24 +655,30 @@ Whenever mistakes are found, it is possible to collaboratively patch those files
 
 You may find full descriptions of automatically extracted compiler flags 
 as CK entries via
- > ck list compiler:gcc-*-auto
+<pre>
+ $ ck list compiler:gcc-*-auto
+</pre>
 
 However, it happens that local GCC version may support less flags 
 (or oppositely may have extra hardware specific flags).
 
 In such case, it is possible to copy any existing entry to a new entry and 
 edit it:
- > ck cp compiler:gcc-4.9.0-auto :gcc-4.9.0-user
- > ck find compiler:gcc-4.9.0-user
- > more [found path]/.cm/desc.json
+<pre>
+ $ ck cp compiler:gcc-4.9.0-auto :gcc-4.9.0-user
+ $ ck find compiler:gcc-4.9.0-user
+ $ more [found path]/.cm/desc.json
+</pre>
 
 You can simply edit above desc.json file to add or remove flags. 
 
 In order to reuse this description for your experiments, you need
 to re-setup experimental pipeline via:
 
-> rm _setup_program_pipeline_tmp.json
-> ck pipeline program:cbench-automotive-susan --cmd_key=edges --compiler_description_uoa=gcc-4.9.0-user --prepare --save_to_file=_setup_program_pipeline_tmp.json
+<pre>
+ $ rm _setup_program_pipeline_tmp.json
+ $ ck pipeline program:cbench-automotive-susan --cmd_key=edges --compiler_description_uoa=gcc-4.9.0-user --prepare --save_to_file=_setup_program_pipeline_tmp.json
+</pre>
 
 Note, that ''gcc-4.9.0'' entry was created in your local repository
 and not in ''ck-autotuning'' one to avoid polluting share repositories.
@@ -582,15 +686,17 @@ However, if you would like to share your new compiler description with
 the community (for example, for some specific ARM or Intel architecture),
 you can explicitly copy original entry to the ck-autotuning repository 
 and mark it for GIT sharing via:
- > ck copy compiler:gcc-4.9.0-auto ck-autotuning::gcc-4.9.0-user --share
+<pre>
+ $ ck copy compiler:gcc-4.9.0-auto ck-autotuning::gcc-4.9.0-user --share
+</pre>
 
 After finishing editing this entry, you can go to ck-autotuning repository,
 commit changes and push them to GITHUB via (if you have writing rights
 for this repository) via:
- > ck where repo:ck-autotuning
- > cd < above directory >
- > git commit *
- > git push
+ $ ck where repo:ck-autotuning
+ $ cd < above directory >
+ $ git commit *
+ $ git push
 
 Note, that at this stage researchers can reuse this shared pipeline 
 in their own scripts and tools for autotuning and predictive analytics. 
@@ -608,10 +714,13 @@ universal exploration strategies as extra CK modules (plugins).
 It is possible to start automatic tuning of global compiler flags 
 (GCC by default) for ''cbench-automotive-susan'' using CK via 
 
- > ck autotune pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
+<pre>
+ $ ck autotune pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
+</pre>
 
 Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
 
+<pre>
  {
   "choices_order": [
     ["##compiler_flags#*"]
@@ -634,6 +743,7 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
   },
   "features_keys_to_process":["##choices#*"]
  }
+</pre>
 
 Here, ''choice_order'' specifies a list of keys in pipeline dictionary 
 which will be automatically tuned. Note that wildcards are supported,
@@ -665,35 +775,49 @@ autotuning versus best available optimization.
 * ''record_uoa'' - if ''record=="yes"', this key can explicitly specify entry alias. If omitted, entries will be found via meta information useful for crowdtuning programs across numerous compilers and hardware - it will be described later in the ''crowdtuning experiments'' section. For example, it is possible to add sub-dictionary ''meta'' explicitly describing host and target OS, architecture, program, compiler, etc.
 
 * ''tags'' - these comma-separated tags will be added to the entry to be able to find experiments by these tags, i.e.
- > ck find experiment --tags="gcc 5.1"
+<pre>
+ $ ck find experiment --tags="gcc 5.1"
+</pre>
 
 * ''record_params'' - customizes recording procedure. For example, multiple experiments can be recorded in a given ''experiment'' entry (''individual exploration points''). To avoid duplicating points with the same choices (i.e. compiler flags in our case), it is possible to set  "search_point_by_features"="yes", to find similar points by some ''features'' (see next key), aggregate result and perform statistical analysis.
 
 * ''features_keys_to_process'' - specifies list of features (flat keys including wildcards) to let CK find the same sub-experiments and update these sub-experiments, rather than adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
 
 Note, that by default, experiments will be recorded in a ''local'' CK repository. You can find recorded experiment entries (with full CID) via
- > ck list experiment --print_full
+<pre>
+ $ ck list experiment --print_full
+</pre>
 
 However, users may want to create multiple repositories for different experiments just as they would create various directories with some ad-hoc files. It is possible to create a new repository simply as:
- > ck add repo:my-repo --quiet
+<pre>
+ $ ck add repo:my-repo --quiet
+</pre>
 This repository will be created in $HOME/CK/my-repo
 
 It is also possible to create a CK repository in any active user directory via:
- > ck add repo:my-repo --here --quiet
+<pre>
+ $ ck add repo:my-repo --here --quiet
+</pre>
 
 Now, it is possible to explicitly record experiments to such repository via key
 *  "record_repo":"my-repo"
 
 It is possible to list experiments only in this repository via:
- > ck list my-repo:experiment:* 
+<pre>
+ $ ck list my-repo:experiment:* 
+</pre>
 
 You can find more details about managing repos [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
 Full JSON API for autotuning is available via:
- > ck autotune pipeline --help
+<pre>
+ $ ck autotune pipeline --help
+</pre>
 
 Note, that various search strategies in CK are implemented via ''choice'' module:
- > ck find module:choice
+<pre>
+ $ ck find module:choice
+</pre>
 
 One of the main idea behind CK is to let community provide modules (plugins), tools, 
 programs and data sets to extend autotuning scenarios and eventually cover the 
@@ -706,7 +830,9 @@ based exploration strategies for performance modeling or others' techniques
 with the help of the community. 
 
 Note, that you may find various exploration examples in the following CK demo entry:
- > ck find demo:plugin-based-autotuning-engine-demo
+<pre>
+ $ ck find demo:plugin-based-autotuning-engine-demo
+</pre>
 
 === Understanding experimental format ===
 
@@ -717,10 +843,14 @@ Each point is automatically assigned its own UID and is described by a set of fi
 * ckp-UID.flat.json - output of a statistical analysis module in flat vector format mentioned above. This file is used in all further processing and visualization of results
 
 It is possible to list all available points in a given experiment entry via
- > ck list_points experiment:<experiment UOA> 
+<pre>
+ $ ck list_points experiment:<experiment UOA> 
+</pre>
 
 For example, it is possible to list all points for above compiler flags autotuning via
- > ck list_points experiment:demo-autotune-flags-susan-linux-i10
+<pre>
+ $ ck list_points experiment:demo-autotune-flags-susan-linux-i10
+</pre>
 
 We found such organization of experiments via native file system and schema-free, extensible
 JSON file very convenient for quick prototyping of ideas and sharing of results
@@ -737,7 +867,9 @@ Note that above format has enough information to replay a give point of a given 
 (i.e. it contains JSON input that can be simply used as pipeline input).
 
 We provided a special function to reproduce experiment via:
- > ck reproduce experiment:demo-autotune-flags-susan-linux-i10 --point=<point_UID> --subpoint=<4 digit number>
+<pre>
+ $ ck reproduce experiment:demo-autotune-flags-susan-linux-i10 --point=<point_UID> --subpoint=<4 digit number>
+</pre>
 
 Now it is possible either just to check that output is the same (replaying experiment)
 or validating varying characteristics (reproducing experiment). In the latter case, 
@@ -754,7 +886,9 @@ scalability and thus going beyond just replicating results but really validating
 and possibly sharing unexpected results with the authors.
 
 You may find various additional examples of replaying experiments in replay* scripts and json files in 
- > ck find demo:autotuning-compiler-flags-susan-mingw
+<pre>
+ $ ck find demo:autotuning-compiler-flags-susan-mingw
+</pre>
 
 === Applying Pareto filter during multi-objective autotuning ===
 
@@ -806,9 +940,12 @@ which can be, in turn, processed via various predictive analytics tools, convert
 objects and so on. 
 
 It is possible to retrieve table with results via:
- > ck get experiment: @get_points.json --out=json_file --out_file=output.json
+<pre>
+ $ ck get experiment: @get_points.json --out=json_file --out_file=output.json
+</pre>
 
 where get_points.json has the following format:
+<pre>
  {
   "data_uoa_list":["demo-autotune-flags-susan-linux-i10"],
   "flat_keys_list":[
@@ -816,27 +953,35 @@ where get_points.json has the following format:
     "##characteristics#run#execution_time_kernel_0#exp"
   ]
  }
+</pre>
 
 Key ''data_uoa_list'' specify list of experiment entries to process, while ''flat_keys_list'' specifies values of which flat keys (can be with wildcards) to add to vectors in a table (list).
 
 Output JSON will contain a retrieved ''table'' = [[value1, value2], [value1, value2], ...]
 
 The full API with all parameters can be obtained via 
- > ck get experiment --help
+<pre>
+ $ ck get experiment --help
+</pre>
 
 Such tables and flat keys allow us easily visualize any experimental dimensions.
 We developed a module to plot graphs from tables via module ''graph'' or record
 them to files. We also provided various demos of plotting 2D scatter graphs, 2D bars, 
 histograms, 2D heat maps, 3D graphs and so on in ''demo:graph*' entries. 
 You can find them via 
- > ck list demo:graph*
+<pre>
+ $ ck list demo:graph*
+</pre>
 
 For example, it is possible to plot 2D scatter graph of code size vs execution time
 with variation via MatPlotLib with GUI as following:
- > ck plot graph: @plot_with_variation.json
+<pre>
+ $ ck plot graph: @plot_with_variation.json
+</pre>
 
 where self-explaining sample of ''plot_with_variation.json'' is following:
 
+<pre>
  {
   "experiment_module_uoa":"experiment",
   "data_uoa_list":["demo-autotune-flags-susan-linux-i10"],
@@ -858,28 +1003,39 @@ where self-explaining sample of ''plot_with_variation.json'' is following:
   "point_style":{"1":{"elinewidth":"5", "color":"#dc3912"},
                  "0":{"color":"#3366cc"}}
  }
+</pre>
 
 It is possible to save this graph (as well as CK table in JSON and CSV formats) to file by adding the following keys to above JSON input file:
+<pre>
  {
   "out_to_file":"2d_points_time_vs_size.png",
   "save_table_to_json_file":"2d_points_time_vs_size_with_pareto.json",
   "save_table_to_csv_file":"2d_points_time_vs_size_with_pareto.csv"
  }
+</pre>
 
 You can find more examples in  
- > ck find demo:autotuning-compiler-flags-susan-linux
+<pre>
+ $ ck find demo:autotuning-compiler-flags-susan-linux
+</pre>
 
 It is also possible visualize experiments as tables, sort fields, obtain CMD to replay points, etc. via CK web service as following:
- > ck start web
- > firefox http://localhost:3344/web?wcid=experiment:
+<pre>
+ $ ck start web
+ $ firefox http://localhost:3344/web?wcid=experiment:
+</pre>
 
 Above web service can also be used to browse and search CK repositories:
- > firefox http://localhost:3344
+<pre>
+ $ firefox http://localhost:3344
+</pre>
 
 or viewing individual entries (including meta information, description and all files), such as image-pgm-0001 used in various autotuning projects together with susan image processing benchmark:
 
- > firefox http://localhost/ck/repo/web.php?wcid=8a7141c59cd335f5:b2130844c38e4a56
- > firefox http://localhost/ck/repo/web.php?wcid=dataset:image-pgm-0001
+<pre>
+ $ firefox http://localhost/ck/repo/web.php?wcid=8a7141c59cd335f5:b2130844c38e4a56
+ $ firefox http://localhost/ck/repo/web.php?wcid=dataset:image-pgm-0001
+</pre>
 
 Note, that if a module has an action (function) ''html_viewer'', it will be used to view
 above entries thus allowing to customize views. For example, it is used to enable
@@ -897,7 +1053,9 @@ at http://cknowledge.org/repo
 
 For example, it is possible to list all modules available in this
 remote repository simply as
- > ck list remote-ck:module:*
+<pre>
+ $ ck list remote-ck:module:*
+</pre>
 
 This repository contains most of our shared programs, data sets, experimental results 
 as well as interactive graphs and reports embedded to html as widgets:
@@ -910,13 +1068,19 @@ Preliminary notes on how to create interactive graphs and reports
 via CK are available [[Advanced_usage_interactive|here]].
 
 Note, that you can start your own CK web service simply via 
- > ck start web
+<pre>
+ $ ck start web
+</pre>
 
 You can then add a ''remote'' repository on your client machine as following:
- > ck add repo:my-remote-repo --remote --url=http://<host_name_of_your_server_above>:3344/ck? --quiet
+<pre>
+ $ ck add repo:my-remote-repo --remote --url=http://<host_name_of_your_server_above>:3344/ck? --quiet
+</pre>
 
 Now you can record data to the remote repo as if it's any local CK repository:
- > ck add my-remote-repo:test:xyz 
+<pre>
+ $ ck add my-remote-repo:test:xyz 
+</pre>
 
 ----
 
