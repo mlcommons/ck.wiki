@@ -110,7 +110,9 @@ It is possible to view API of a given function (taken from associated ''module.p
  $ ck my_func my_module --help
 </pre>
 
-We also keep DoxyGen description of some modules. It is possible to view it via
+We also keep DoxyGen description of some modules (though we gradually
+deprecate this usage for above --help so it may be outdated). 
+It is possible to view old info it via
 <pre>
  $ ck webapi kernel
 </pre>
@@ -123,11 +125,20 @@ Inside a python function, it is possible to call any other module as following:
  if r['return']>0: return r
 </pre>
 
-'ck' is the CK kernel object which always available in all CK modules. The module also has 'cfg' dictionary which is a meta description of the module (for example, dependencies on other modules and data can be described there together with their UIDs). Dictionary 'work' also provides some run-time information about the module, such as 'self_module_uoa' and 'self_module_uid' - alias and UID of the module.
+'ck' is the CK kernel object which always available in all CK
+modules. The module also has 'cfg' dictionary which is a meta
+description of the module (for example, dependencies on other
+modules and data can be described there together with their
+UIDs). Dictionary 'work' also provides some run-time information
+about the module, such as 'self_module_uoa' and 'self_module_uid'
+- alias and UID of the module.
 
-See more details about CK API and common functions that can be used inside user modules for productivity [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html here].
+See more details about CK API and common kernel functions that can be used inside user modules 
+for productivity [[Advanced_usage_reproducibility|here]].
 
-Such a simple API allows users to easily connect various shared CK modules and data together to implement various research and experimentation scenarios as LEGO(R).
+Such a simple API allows users to easily connect various shared
+CK modules and data together to implement various research and
+experimentation scenarios (workflows or pipelines) as LEGO(R).
 
 = Overloading basic CK functions =
 
