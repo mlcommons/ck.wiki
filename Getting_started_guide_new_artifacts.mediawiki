@@ -256,6 +256,14 @@ Examples from our interactive graphs, tables and articles
 
 
 
+
+
+
+== Further details ==
+Please, check out ''CK low-level SDK usage and specification'' for more details
+on various CK conventions and internals. If something is unclear, please
+provide feedback or even help improve/update this documentation!
+
 == Examples of artifacts, collaborative scenarios, and live reports already shared via CK ==
 
 We have been sharing all our artifacts along with our publications since 2005, however we did not

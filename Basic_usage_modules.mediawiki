@@ -5,7 +5,9 @@ scripts, we added module ''script'' while we group our data sets via module ''da
 
 = Adding new modules =
 
-It is possible to quickly add a new module to a new or local repository simply via:
+It is possible to quickly add a new module (either as a container for a new
+type of data or to abstract some tools or unify some scripts) 
+to a new or local repository simply via:
 <pre>
  $ ck add (repo_name):module:[module_alias]
 </pre>
@@ -126,6 +128,56 @@ Inside a python function, it is possible to call any other module as following:
 See more details about CK API and common functions that can be used inside user modules for productivity [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html here].
 
 Such a simple API allows users to easily connect various shared CK modules and data together to implement various research and experimentation scenarios as LEGO(R).
+
+= Referencing other entries and modules =
+
+Note, that in CK concept modules and data continue evolving
+over time (extended by the community similar to Wikipedia).
+Naturally, it may happen that modules or data formats will
+become backward incompatible. 
+
+In such case, we assign a new UID (and possibly alias with a version) 
+to a backward incompatible module. Therefore, when cross-referencing
+other CK entries from modules, we should always use UIDs.
+
+We currently describe references to other modules via a given
+module meta description (loaded to ''cfg'' dictionary).
+For example, you can that module ''dataset.features'' 
+(from shared repository ''ck-autotuning'') has a natural 
+dependency on another module ''dataset'' described in its meta:
+<pre>
+ $ ck load module:dataset.features --min
+</pre>
+
+You can see the following key:
+<pre>
+ {
+  "dict": {
+    "module_deps": {
+      "dataset": "8a7141c59cd335f5"
+ ...
+</pre>
+
+You can find UIDs of modules using flag print_uid via
+<pre>
+ $ ck list module --print_uid
+</pre>
+or
+<pre>
+ $ ck info module:dataset
+</pre>
+
+
+Inside ''dataset.features'', entries for module ''dataset'' 
+are now searched via ''cfg'' dict as following:
+<pre>
+ rx=ck.access({'action':'search',
+               'module_uoa':cfg['module_deps']['dataset']})
+ if rx['return']>0: return rx
+</pre>
+
+In the same way, users can describe dependencies on CK data
+via ''data_deps'' in module or other data meta description.
 
 = Web service API =
 
