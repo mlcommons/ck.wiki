@@ -39,5 +39,5 @@
 ** [[Advanced_usage_websites| Creating websites powered by CK]]
 ** [[Advanced_usage_auto_paper| Automatically generating research papers via CK]]
 * [[Development|Development]]
-* [[Acknowledgments|Acknowledgements]]
+* [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]

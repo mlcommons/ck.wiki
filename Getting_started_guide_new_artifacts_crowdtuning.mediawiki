@@ -4,15 +4,107 @@ Currently being heavily updated - PLEASE, CHECK IT LATER!
 
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
-CK allows to reuse and extend existing components while using them
-and their API as a template for new code and data (thus making research 
-look more like Wikipedia or open-source software development). 
-Here we will describe how to add and customize own data sets, 
+CK allows to reuse and extend existing components and their API
+as a template for new code and data (thus making research look
+more like Wikipedia or open-source software development). Here
+we will describe how to add and customize own data sets,
 benchmarks, compiler descriptions and libraries, while taking
-advantage of shared scenarios for collaborative autotuning 
-and crowd-benchmarking combined with predictive analytics.
+advantage of shared scenarios for collaborative autotuning and
+crowd-benchmarking combined with predictive analytics.
+
+You should have shared ''ck-autotuning'' repository installed
+to reuse its modules:
+<pre>
+ $ ck pull repo:ck-autotuning
+</pre>
 
 == Adding new data sets ==
+
+We already shared thousands of data sets in CK format for shared benchmarks.
+For example, you may find a minimal set at GITHUB:
+<pre>
+ $ ck pull repo:ctuning-datasets-min
+</pre>
+or a full set from our past research or current collaborative projects at our Google Drive
+(images, video, audio, texts, crypted files, videos, etc):
+* https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing 
+
+You can see current available data sets with their repositories in CK via:
+<pre>
+ $ ck list dataset --all
+</pre>
+
+Naturally, you may want to add locally or even share your own data sets.
+
+You may use new CK entry as a holder (container) either for one data set 
+or even for groups of files and directories. For simplicity, let's consider
+one file per CK entry (as currently supported for CK-based autotuning
+and crowd-benchmarking).
+
+As example, let's consider that you would like to add image
+''my_image.jpg'' as a CK data set. You can create a new CK entry 
+for this file (substitute ''my_image_alias'' with your own
+alias) via:
+> ck add dataset:my_image_alias @@dict
+
+CK will ask you to enter meta description of this entry in JSON 
+format. You should enter the following
+
+<pre>
+ {
+  "dataset_files": [
+    "my_image.jpg"
+  ],
+  "tags": [
+    "dataset",
+    "image",
+    "jpeg",
+    "jpg"
+  ]
+</pre>
+
+Note, that if you use repository shared via GIT(HUB), you can add
+flag ''--share'' to add CK entry to GIT.
+
+Then you can find newly created entry and copy your file there via
+<pre>
+ $ ck find dataset:my_image_alias
+ $ cp my_image.jpg <above_path>
+</pre>
+
+Again, if you use repository shared via GIT, you should later
+go to this directory and manually add this file to GIT via
+<pre>
+ $ git add my_image.jpg
+ $ git commit
+</pre>
+
+Note, that already shared benchmarks use data set tags to
+find all available data sets during compilation, execution,
+auto-tuning and crowd-benchmarking. Hence, you should first
+try to find most close data sets to yours via
+<pre>
+ $ ck list dataset
+</pre>
+
+Alternatively, our idea is that users will be exchanging info
+about available data sets and their tags with the community
+via our related mailing lists, LinkedIn groups, Wikipedia
+and other media.
+
+Then, you can print meta description of the most close dataset 
+to reuse tags in your new CK data set entry via
+<pre>
+ $ ck load dataset:image-jpeg-0001
+</pre>
+
+
+
+
+
+
+Extracting features
+
 
 
 

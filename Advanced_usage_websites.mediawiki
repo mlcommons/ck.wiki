@@ -108,7 +108,7 @@ That's all!
 You may create your own website by using above information and CK ADAPT entry 
 as example, copying it to a new entry and customizing it for your needs:
 <pre>
-$ ck cp wfe:adapt-workhop :my-website
+$ ck cp wfe:adapt-workshop :my-website
 $ http://localhost:3344/?template=my-website&page=index
 </pre>
 

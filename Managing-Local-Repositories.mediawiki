@@ -6,7 +6,7 @@
 A user can obtain a path to a repository as following:
  ck where repo:[repo_name]
 
-A user can obtain a path to a cK entry describing a given repository using the following command:
+A user can obtain a path to a CK entry describing a given repository using the following command:
  ck find repo:[repo_name]
 
 === Re-caching all paths to all repositories ===

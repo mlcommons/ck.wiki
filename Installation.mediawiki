@@ -76,10 +76,12 @@ By default, tools from CK packages are installed in ''$HOME/CK-TOOLS''. It is po
 == Setting up web access to CK via standard web server ==
 It is possible to access CK repository via standard web server such as apache2 or Microsoft IIS and without starting CK web server. Just copy ''web.php'' from ${CK_ROOT}/module/web/php/server-side to you web server sub-directory, add ''index.html'' file and change redirect your sub-directory with web.php, and add ''local_env.php'' where provide at least path to CK via CK_ROOT (required if local environment is not passed to php):
 
- >putenv("CK_ROOT=...");
- >#putenv("CK_LOCAL_REPO=...");
- >#putenv("CK_REPOS=D:\\Work1\\CK\\ck-repos-custom-test");
- >#putenv("CK_LOCAL_KERNEL_UOA=ck-web-adapt-workshop");
+<pre>
+ putenv("CK_ROOT=...");
+ #putenv("CK_LOCAL_REPO=...");
+ #putenv("CK_REPOS=D:\\Work1\\CK\\ck-repos-custom-test");
+ #putenv("CK_LOCAL_KERNEL_UOA=ck-web-adapt-workshop");
+</pre>
 
 In such case, requests to CK command line will be forwarded via web.php. Our [http://cknowledge.org/repo public live CK repository] uses such installation.
 
@@ -95,11 +97,17 @@ CK uses ''cfg'' dictionary with self-descriptive keys in [http://cknowledge.org/
 These parameters can be overridden by meta description from the entry local:kernel:default. 
 
 It is possible to customize main CK parameters as following:
- ck setup kernel
+<pre>
+ $ ck setup kernel
+</pre>
 or by directly editing meta-description of this entry via
- ck find local:kernel:default
+<pre>
+ $ ck find local:kernel:default
+</pre>
  Now edit file with [returned path]/.cm/meta.json
 or by editing meta-description of this entry via internal editor:
- ck edit local:kernel:default
+<pre>
+ $ ck edit local:kernel:default
+</pre>
 
 We hope to provide more comprehensive description in the future.

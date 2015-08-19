@@ -10,7 +10,7 @@ to be validated and improved by the community. We use such approach to support
 [http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation Initiatives] 
 for conferences and journals.
 
-To set up an example, we are gradually converting all our research artifacts on software and harwdare 
+To set up an example, we are gradually converting all our research artifacts on software and hardware 
 performance/energy/size/cost benchmarking, autotuning, run-time adaptation and co-design 
 into new CK format, and sharing them via GITHUB [[Advanced_usage_repos|CK repositories]]. 
 

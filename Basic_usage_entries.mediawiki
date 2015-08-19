@@ -18,7 +18,7 @@ Such organization allows CK to considerably speed up search for entries while us
 Directory test/abc will contain another sub-directory '.cm' with files
 * info.json - description of the entry (including authorship, copyright, date/time of creation, etc)
 * meta.json - meta description of the entry (empty by default)
-* (updates.json) - date/time and authorshop whenever entry is updated
+* (updates.json) - date/time and authorship whenever entry is updated
 
 It is possible to add meta description from some json file (say meta.json) as following:
  ck add test:abc @meta.json
@@ -35,7 +35,7 @@ you can add an entry to this repository using
 * Linux: ''ck add ^test:abc''
 
 Here ''#'' (on Windows) or ''^'' (on Linux) tells CK to substitute it with the repo, module
-and entry from the current direcotry. Hence if you navigate to my-repo-path/test, you can add abc 
+and entry from the current directory. Hence if you navigate to my-repo-path/test, you can add abc 
 entry simply as following
 * Windows: ck add #abc
 * Linux: ck add ^abc

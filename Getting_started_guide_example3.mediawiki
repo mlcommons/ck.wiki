@@ -86,7 +86,7 @@ perform some basic statistical analysis of variation,
 and output some run-time characteristics.
 
 Note, that you should not select ''cmd_dse'' as a command line 
-since it has dummies to autotune algorithmic paramaters 
+since it has dummies to autotune algorithmic parameters 
 to balance precision vs fps and energy, as shown later.
 
 The typical std output of the execution will be as following:
@@ -138,13 +138,13 @@ Now, let's run OpenCL version:
  $ ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=max --gpu_freq=max
 </pre>
 
-It is also possible to run the same experiment but stting CPU and GPU frequency to minimum, i.e.:
+It is also possible to run the same experiment but setting CPU and GPU frequency to minimum, i.e.:
 <pre>
  $ ck run pipeline:program program_uoa=slambench-1.1-opencl --speed --cpu_freq=min --gpu_freq=min
 </pre>
 
 Note that on Odroid board it is possible to add energy to characteristics 
-simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
+simply via extra flag ''--energy'' as one of sub cases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
 
 As usual, we collect various info about successful or problematic compilation 
@@ -418,7 +418,7 @@ You can customize exploration via ''algorithm_exploration.json'':
 </pre>
 
 Note, that above choices ''run_cmd_key_...'' will substitute respective variables
-in the ''cmd_dse'' command line taken from slambench's CK meta-description:
+in the ''cmd_dse'' command line taken from SLAMBench CK meta-description:
 <pre>
   "run_cmd_main": "$#BIN_FILE#$ -s 5.0 -p 0.34,0.5,0.24 -z 1 -c $#run_cmd_key_c#$ -r $#run_cmd_key_r#$ -l $#run_cmd_key_l#$ -m $#run_cmd_key_m#$ -k 481.2,480,320,240 -y $#run_cmd_key_y1#$,$#run_cmd_key_y2#$,$#run_cmd_key_y3#$ -v $#run_cmd_key_v#$ -i $#dataset_path#$$#dataset_filename#$ -o tmp-output.tmp"
 </pre>

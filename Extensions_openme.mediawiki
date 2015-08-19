@@ -40,7 +40,7 @@ exchange information with CK web services. It is also available in
 </pre>
 
 We currently use JAVA version of OpenME interface for compiler/program 
-crowd-tuning/validation using Android-based commodity modile
+crowd-tuning/validation using Android-based commodity mobile
 phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (see [http://arxiv.org/abs/1506.06256 P1] 
 and [http://hal.inria.fr/hal-01054763 P2] for more details).
 

@@ -893,7 +893,7 @@ You may find various additional examples of replaying experiments in replay* scr
 === Applying Pareto filter during multi-objective autotuning ===
 
 Whenever multi-objective optimization is needed, we developed a Pareto frontier module
-''math.frontier'' that can be envoked at the end of pipeline execution and leave
+''math.frontier'' that can be invoked at the end of pipeline execution and leave
 only points on a multi-dimensional frontier. 
 
 It is possible to customize autotuning pipeline to apply Pareto filter 

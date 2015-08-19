@@ -42,12 +42,12 @@ Available options (add --option=XYZ to command line or to dictionary if calling 
                                     skip_add_to_ld_path
                                     add_include_path
 
-                                    skip_path - skiping installation path (for local versions)
+                                    skip_path - skipping installation path (for local versions)
 
                                     version      - add this version
                                     skip_version - if 'yes', do not add version
 
-              (skip_path)         - skiping installation path (for local versions)
+              (skip_path)         - skipping installation path (for local versions)
 
               (env)               - update default env with this dict
 

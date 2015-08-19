@@ -19,7 +19,7 @@ You can obtain JSON API for a given module and action (function) via:
 
 * '''all''' (default) - common operations for the whole CK
 ** ''pull'' - update CK and all repos
-* '''announcements.funding''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - announcments about funding
+* '''announcements.funding''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - announcements about funding
 * '''announcements.job''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - announcements about jobs
 * '''choice''' ([https://github.com/ctuning/ck-autotuning ck-autotuning]) - exploring choices in multi-dimensional spaces (customizing autotuning)
 ** ''make'' - make next choice in multi-dimensional space
@@ -49,7 +49,7 @@ You can obtain JSON API for a given module and action (function) via:
 * '''dissemination.publication.artifact''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - dissemination: artifacts along with publications
 * '''dissemination.repo''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - dissemination: public repositories of knowledge/artifacts
 * '''dissemination.soft''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - dissemination: software
-* '''dissemination.workshop''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - dissemination: workhsop titles
+* '''dissemination.workshop''' ([https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]) - dissemination: workshop titles
 * '''env''' ([https://github.com/ctuning/ck-env ck-env]) - software environments (to abstract multiple tools and their versions)
 ** ''refresh'' - refresh environment setup (re-setup related software version)
 ** ''resolve'' - resolve all dependencies for a given software
@@ -70,7 +70,7 @@ You can obtain JSON API for a given module and action (function) via:
 ** ''reproduce'' - reproduce/replay/rerun a given experiment
 ** ''rerun'' - rerun experiment == the same as reproduce
 ** ''sort_table'' - sort table, substitute index with a sequence (html)
-** ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
+** ''stat_analysis'' - process multiple experimental results and perform statistical analysis (including expected values)
 ** ''substitute_x_with_loop'' - substitute x axis in table with a sequence
 * '''experiment.view''' ([https://github.com/ctuning/ck-analytics ck-analytics]) - customizable views for experiments
 * '''fgg.misc''' ([https://github.com/ctuning/ck-env ck-env]) - auxiliary functions shared by Grigori Fursin
@@ -81,9 +81,9 @@ You can obtain JSON API for a given module and action (function) via:
 ** ''html_viewer'' - view graph in html
 ** ''plot'' - plot graph
 ** ''replay'' - replay saved graph (to always keep default graphs for interactive papers)
-* '''graph.dot''' ([https://github.com/ctuning/ck-analytics ck-analytics]) - .dot graphs (graphviz - useful ot customize decision trees from predictive analytics)
+* '''graph.dot''' ([https://github.com/ctuning/ck-analytics ck-analytics]) - .dot graphs (graphviz - useful to customize decision trees from predictive analytics)
 ** ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
-* '''index''' (default) - indexing of CK entries via hadoop-based ElasticSearch to speed up search
+* '''index''' (default) - indexing of CK entries via Hadoop-based ElasticSearch to speed up search
 ** ''clean'' - flush whole index
 ** ''off'' - turn transparent indexing off
 ** ''on'' - turn transparent indexing on
@@ -126,7 +126,7 @@ You can obtain JSON API for a given module and action (function) via:
 ** ''setup'' - setup a given pipeline (workflow) for execution/autotuning
 * '''pipeline.cmd''' ([https://github.com/ctuning/ck-autotuning ck-autotuning]) - demonstrating command line pipeline (for CMD-based autotuning)
 ** ''pipeline'' - run universal command line pipeline (demo)
-* '''platform''' ([https://github.com/ctuning/ck-env ck-env]) - detecting and describin platforms
+* '''platform''' ([https://github.com/ctuning/ck-env ck-env]) - detecting and describing platforms
 ** ''deinit'' - de-initialize device (put shared computational devices to powersave mode after experiments)
 ** ''detect'' - detect various properties (features) of a given platform
 ** ''exchange'' - exchange various information with a public server (for crowd-benchmarking/crow-tuning)
@@ -134,7 +134,7 @@ You can obtain JSON API for a given module and action (function) via:
 ** ''init_device'' - init remote device (useful when preparing shared computational device)
 * '''platform.accelerator''' ([https://github.com/ctuning/ck-env ck-env]) - describing and detecting platform's accelerators
 ** ''detect'' - detect various properties (features) of a given accelerator (GPU, FPGA, neural network accelerator, etc)
-** ''set_freq'' - set frequency of a given acelerator (if supported)
+** ''set_freq'' - set frequency of a given accelerator (if supported)
 * '''platform.cpu''' ([https://github.com/ctuning/ck-env ck-env]) - describing and detecting platform's CPUs
 ** ''detect'' - detect various properties (features) of a given CPU
 ** ''set_freq'' - set frequency of a given CPU (if supported)

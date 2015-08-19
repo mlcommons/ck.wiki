@@ -50,7 +50,7 @@ with GCC 4.9 and with some latest Intel compilers. You may check out our public 
 
 == Installing software dependencies ==
 We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
-* OpenCL - vendor libary
+* OpenCL - vendor library
 * Intel TBB - Intel's thread basic blocks
 * OpenCV - popular open-source image/video processing library
 * xOpenME - our run time library to expose various parameters to outside world via JSON files (or to tune internal application parameters) - it's a stripped and simplified version of our OpenME plugin framework
@@ -209,7 +209,7 @@ values, i.e.:
 </pre>
 
 Note that on Odroid board it is possible to add energy to characteristics 
-simply via extra flag ''--energy'' as one of subcases of CK-powered universal and
+simply via extra flag ''--energy'' as one of sub cases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
 
 Note, that it is also possible to record pipeline output directly to ''experiment'' entry 
@@ -385,7 +385,7 @@ You can start exploration via ''explore_datasets.bat'' script that takes ''explo
   }
  }
 
-Here, we set CPU and GPU to max frequency, select HOG4X4 algoritm, fix BLOCKING_SIZE
+Here, we set CPU and GPU to max frequency, select HOG4X4 algorithm, fix BLOCKING_SIZE
 to 64 and explore HOG behavior for all available data sets.
 
 Experimental results are aggregated in ''experiment:explore-hog-4x4-datasets'' and can
@@ -712,7 +712,7 @@ Then, it should prepare output vector to decide which code to run:
  [1] - OpenCL
  [2] - PENCIL
 
-Features are prepared in “test_hog.cpp”
+Features are prepared in "test_hog.cpp"
 
  if ((getenv("CK_ADAPT_HOG")!=NULL) && (atoi(getenv("CK_ADAPT_HOG"))==1))
  {
@@ -785,7 +785,7 @@ CK should compile, run HOG and save output (including characteristics) to ''tmp-
 
 So, if you have your own exploration tool, you just need to pre-load this pipeline 
 and then change various parameters (see further), run pipeline (experiment workflow),
-read results from tmp-output-max.json (see futher), and then select next exploration
+read results from tmp-output-max.json (see further), and then select next exploration
 point (random, genetic, probabilistic, machine learning based, etc).
 
 Let us have a closer look at ''tmp-pipeline-input.json'' - this is a pipeline

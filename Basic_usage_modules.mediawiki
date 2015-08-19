@@ -144,7 +144,7 @@ Default CK distribution has only a few modules (all other modules are distribute
 * kernel - some high level functions
 * module - abstraction of the CK modules 
 * repo - high-level functionality to deal with repositories (adding, sharing, etc)
-* index - CK indexing via ElastiSearch
+* index - CK indexing via ElasticSearch
 * web - CK web service
 * test - CK test (under development - we hope to provide various coarse-grain and fine-grain self-tests)
 

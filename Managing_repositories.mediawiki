@@ -61,7 +61,7 @@ to add entry ''xyz'' for a module ''test'' to ''my-repo'' simply via
 </pre>
 
 It is also possible to delete a reference to CK repository (repository files are not deleted -
-only CK repo descrpition in local repository is deleted) via
+only CK repo description in local repository is deleted) via
 <pre>
  $ ck rm repo:my-repo
 </pre>

@@ -110,7 +110,7 @@ ready to be shared via BitTorrent. See the list of current CK repositories share
 BitTorrent [[Advanced_usage_repos|here]].
 
 == Importing zip archive as a new CK repo ==
-If you received a ziped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
+If you received a zipped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
 <pre>
 $ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
 </pre>
