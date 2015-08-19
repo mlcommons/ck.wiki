@@ -192,8 +192,9 @@ will be also automatically installed.
 == Manually sharing CK repositories ==
 
 If you repository is local and not already shared via GITHUB, 
-you can easily share it with your colleagues as a 
-zip (or any other archive) archive.
+you can easily share it with your colleagues, submit for
+Artifact Evaluation or add it to Digital Libraries as a 
+standard zip (or any other) archive.
 
 You can archive your CK repository to zip archive using the following command:
 <pre>
