@@ -1082,6 +1082,11 @@ Now you can record data to the remote repo as if it's any local CK repository:
  $ ck add my-remote-repo:test:xyz 
 </pre>
 
+=== Adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
+
+Please, check out these [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+to add your own data sets, benchmarks, scripts, etc.
+
 ----
 
 ''We hope this Getting Started Guide gave you an idea about capabilities 
