@@ -3,8 +3,21 @@
 Here is the list of already shared CK repositories. If they are shared via GITHUB, 
 it is possible to install them using their name simply as:
 <pre>
-$ ck pull repo:[repo_name]
+ $ ck pull repo:[repo_name]
 </pre>
+
+Note, that very often you may find various demos
+under ''demo'' or ''script'' modules. Just list
+available demos or scripts from the pulled repository
+via 
+<pre>
+ $ ck list repo_name:demo:
+ $ ck list repo_name:script:
+</pre>
+
+For example, you can find some common graph functions
+or autotuning examples in shared ''ck-autotuning'' and
+''ck-analytics'' repositories.
 
 === List of cTuning GITHUB repositories ===
 
@@ -19,8 +32,10 @@ $ ck pull repo:[repo_name]
 === List of other GIT repositories ===
 
 If repositories are not shared via github.com/ctuning, you need to explicitly specify repository GIT URL (we support both http and git protocols):
-$ ck pull repo:[repo_name] --url=[URL to GIT repository]
-
+<pre>
+ $ ck pull repo:[repo_name] --url=[URL to GIT repository]
+</pre>
+ 
 For example, we shared the following repositories used as a personal knowledge manager for researchers:
 
 * ''ck pull repo:[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori Fursin's modules to systematize and disseminate his research and development notes
@@ -29,7 +44,9 @@ For example, we shared the following repositories used as a personal knowledge m
 === List of repositories shared as zip ===
 
 It is possible to share CK repositories as zip archives (useful to share artifacts along with publications and add them as supplementary material for ACM Digital Library, for example). Such repositories can be installed via
-> ck add repo:[repo_name] --zip=[zip archive name or full URL] --quiet
+<pre>
+ $ ck add repo:[repo_name] --zip=[zip archive name or full URL] --quiet
+</pre>
 
 We shared multiple repositories with thousands of data sets for our shared benchmarks via Google Drive:
 * [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing]
