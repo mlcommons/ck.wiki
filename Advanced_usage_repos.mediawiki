@@ -8,16 +8,15 @@ it is possible to install them using their name simply as:
 
 Note, that very often you may find various demos
 under ''demo'' or ''script'' modules. Just list
-available demos or scripts from the pulled repository
-via 
+them in the pulled repository via 
 <pre>
  $ ck list repo_name:demo:
  $ ck list repo_name:script:
 </pre>
 
-For example, you can find some common graph functions
-or autotuning examples in shared ''ck-autotuning'' and
-''ck-analytics'' repositories.
+For example, you can find many graph plotting demos,
+machine learning examples or autotuning scripts
+in shared ''ck-autotuning'' and ''ck-analytics'' repositories.
 
 === List of cTuning GITHUB repositories ===
 

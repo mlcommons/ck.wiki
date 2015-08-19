@@ -106,6 +106,12 @@ one including your owns via
  $ ck add some_existing_repo:dataset:my_image_alias @@dict
 </pre>
 
+Interestingly, [http://fursin.net Grigori] converted most of his 
+own photos and videos for past 15 years to this format 
+in his local repositories to be able to use them for his research 
+and experimentation on machine learning based autotuning and  
+run-time adaptation.
+
 == Extracting data set features ==
 
 For our research on statically enabling adaptive applications
