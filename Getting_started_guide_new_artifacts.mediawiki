@@ -156,21 +156,39 @@ Our idea is that rather that always using own ad-hoc scripts, descriptions and d
 researchers and engineers will start using and collaboratively improving shared containers 
 with UIDs to abstract, interconnect and shared their data in a common, simple and extensible format.
 
+For example, you can add a new data set using ''dataset' module (container) from
+the shared ''ck-autotuning'' repository to your newly created local repository simply 
+via
 
+<pre>
+ $ ck add my_repo:dataset:some-user-friendly-alias @@dict
+</pre>
 
+At the same time, CK will ask you to enter some JSON description
+for this entry which can be of interest for your research or
+can be following some common conventions, described in the help
+of this module.
 
+You can see detailed examples to add and share your own data sets 
+and benchmarks (for research in computer engineering) in CK format 
+[[Getting_started_guide_new_artifacts_crowdtuning|here]].
 
+Note, that your entry will be assigned a permanent UID which you should use, 
+when referencing such entries (while you can use ''some-user-friendly-alias''
+for your own convenience). You can find a UID of your newly created data set via:
+<pre>
+ $ ck info dataset:some-user-friendly-alias
+</pre>
 
-
-
-Don't forget to add a dependency on any external (shared) repository 
-if you use its modules. You can do it interactively via:
+Furthermore, when using modules from other shared repositories, do not 
+forget to add their dependency to your local repository.
+You can do it by interactively updating your local repository via
 <pre>
 $ ck update repo:my_repo
 </pre>
 
-In such case, if you share such repository and someone else pulls
-it (for example during Artifact Evaluation), all extra repositories
+In this case, if you share such repository and someone else pulls it 
+(for example during Artifact Evaluation), all dependent repositories
 will be also automatically installed.
 
 You may check [[Getting_started_guide_new_artifacts_crowdtuning|these examples]] 
@@ -264,11 +282,15 @@ Please, check out ''CK low-level SDK usage and specification'' for more details
 on various CK conventions and internals. If something is unclear, please
 provide feedback or even help improve/update this documentation!
 
+Also note that there are many more modules already exists for CK 
+than we could describe above. Therefore, we expect that the community
+will be gradually adding more info about existing modules here!
+
 == Examples of artifacts, collaborative scenarios, and live reports already shared via CK ==
 
 We have been sharing all our artifacts along with our publications since 2005, however we did not
 have a universal and convenient way to do so. Hence, we used mediawiki-based cTuning.org portal for
-sharing. Between 2012 and 2014, we developed and swiched to [http://c-mind.org/repo Collective Mind for artifact sharing], 
+sharing. Between 2012 and 2014, we developed and switched to [http://c-mind.org/repo Collective Mind for artifact sharing], 
 and now we exclusively use our Collective Knowledge Technology to share all our artifacts:
 
 * Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
