@@ -394,7 +394,7 @@ Alternatively, it is possible import CK archive from a local directory
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
-== Extra functionality ===
+== Extra functionality ==
 
 === Example of adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
 
