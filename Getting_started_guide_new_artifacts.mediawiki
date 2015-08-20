@@ -339,8 +339,10 @@ or check default gcc version:
 
 and so on. 
 
-You can find further details on CK API and module extensions 
-[[Basic_usage_modules|here]].
+You can find further details on CK API, various productivity functions
+(such as loading or storing json, smart merging of dictionaries, 
+unicode input and output supporting both Python 2.x and 3.x, etc) 
+and module extensions [[Basic_usage_modules|here]].
 
 === Adding new scripts (workflows and demos from shared components) ===
 
@@ -368,11 +370,11 @@ You can archive your CK repository to zip archive using the following command:
  $ ck zip repo:my_shared_repo
 </pre>
 
-This will create an archive ckr-&lt;my_shared_repo&gt;.zip in your current directory.
+This will create an archive ckr-<my_shared_repo>.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
 <pre>
- $ ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
+ $ ck add repo:my_shared_repo --zip=<URL of the CK zip archive> --quiet
 </pre>
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
@@ -386,7 +388,7 @@ Alternatively, it is possible import CK archive from a local directory
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
 <pre>
- $ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
+ $ ck add repo:<shared_repo>; --zip=ck-local-archive.zip --quiet
 </pre>
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
