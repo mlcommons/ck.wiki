@@ -192,25 +192,134 @@ In this case, if you share such repository and someone else pulls it
 will be also automatically installed.
 
 You may check [[Getting_started_guide_new_artifacts_crowdtuning|these examples]] 
-of adding data set and benchmarks in CK format to take advantage of shared 
-autotuning and crowd-tuning workflows.
+to add your own data set and benchmarks in existing CK format that can take 
+advantage of shared autotuning and crowd-tuning scenarios.
 
 === Adding new modules to abstract new data ===
 
+If you did not find existing module in shared repositories, 
+you can easily add your own module to group and keep your 
+data while taking advantage of a unified CK JSON API, possibility
+to search and cross-reference such data locally or even easily
+sharing it with the community (since it will have its own UID) 
+to be gradually validated, reused and extended:
 
-=== Adding new scripts ===
+<pre>
+ $ ck add my_repo:module:my_module
+</pre>
+
+You may substitute ''my_module'' with your own user friendly alias.
+If such alias already exists, CK will warn you. In case of success,
+CK will create a module containers in ''my_repo'' repository
+(with assigned UID) which you can use immediately!
+
+Now you can add and list a new data entry using this module simply via
+
+<pre>
+ $ ck add my_repo:my_module:my_new_data
+ $ ck list my_module --all
+ $ ck find my_module:my_new_data
+</pre>
+
+You should now see this entry in ''my_module'' repository including
+the local physical path where it was created.
+
+You can now simply add your files/directories to this path,
+and you can describe this collection of files interactively 
+using this entry's JSON meta description via
+
+<pre>
+ $ ck update my_module:my_new_data @@dict
+</pre>
+                                                              
+You can later check this meta description via
+
+<pre>
+ $ ck load my_module:my_new_data --min
+</pre>
+
+=== Adding new action to modules ===
+
+Above module can be used not only to abstract some groups of data 
+(with common CK functions such as add, update, rename, copy, move, rm, 
+load, search), but also to implement some user actions preferably 
+related to this data or to abstract some tools.
+
+Adding a new action to a module is also very simple:
+<pre>
+ $ ck add_action module:my_module --func=my_action
+</pre>
+
+CK will ask you a few questions and voila, this action
+has a dummy function and ready to be customized. 
+You can now test it via:
+<pre>
+ $ ck my_action my_module
+</pre>
+
+You can also extend it by editing python function ''my_action'' in
+file ''module.py'' in the related module entry found via
+<pre>
+ $ ck find module:my_module
+</pre>
+
+For example, you can add the following python code inside
+this function to load meta description of the entry ''my_data'':
+
+<pre>
+    r=ck.access({'action':'load',
+                 'module_uoa':work['self_module_uid'],
+                 'data_uoa':'my_data'})
+    if r['return']>0: return r
+
+    meta=r['dict']
+
+</pre>
+
+Here ''ck'' is a CK kernel with various productivity functions, 
+while ''access'' if the only (!) unified access function to 
+all CK functionality with JSON as input and output. 
+
+You can find JSON API for CK ''load'' function via
+<pre>
+ $ ck get_api --func=load
+</pre>
+
+Note, that CK converts command line 
+<pre>
+ $ ck my_action my_module --param1=value1 --param2 param3=value3 ...
+</pre>
+
+to the following JSON input before calling ''ck.access'' function:
+<pre>
+ {
+   "action":"my_action",
+   "module_uoa":"my_module",
+   "param1":"value1",
+   "param2":"yes",
+   "param3":"value3"
+   ...
+
+ }
+</pre>
+
+Such organization considerably simplified development time and artifact 
+sharing for our colleagues while reusing all common CK functionality
+and even allowing access to CK from other languages such as 
+C/C++/Fortran/PHP/Java via OpenME
+interface (included as CK package in ''ck-autotuning'' repo).
+
+Also, note that in general you should not use aliases inside
+modules (i.e. ''my_data'') but rather their UID to avoid
+alias clashes and incompatibility issues when sharing 
+your artifacts (code and data).
+
+You can find further details on CK API and module extensions 
+[[Basic_usage_modules|here]].
+
+=== Adding new scripts (workflows and demos from shared components) ===
 
 Productivity
-
-
-=== Abstracting new tools ===
-
-
-soft/env
-
-
-
-
 
 
 == Manually sharing CK repositories ==
@@ -248,6 +357,10 @@ $ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
+=== Abstracting new tools ===
+
+
+soft/env
 
 
 
