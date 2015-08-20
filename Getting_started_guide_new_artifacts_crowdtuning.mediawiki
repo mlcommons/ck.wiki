@@ -106,6 +106,13 @@ one including your owns via
  $ ck add some_existing_repo:dataset:my_image_alias @@dict
 </pre>
 
+Also note that if you want to add many data sets (particularly
+in a batch mode), you may skip alias and just add CK
+entry with a generated UID via:
+<pre>
+ $ ck add dataset:
+</pre>
+
 Interestingly, [http://fursin.net Grigori] converted most of his 
 own photos and videos for past 15 years to this format 
 in his local repositories to be able to use them for his research 
@@ -554,7 +561,10 @@ If all the steps were correct, you should be able to compile and run your new ap
  $ ck run program:my-app
 </pre>
 
-== Adding new tools and libraries ==
+== Adding new libraries ==
+
+
+
 
 
 
