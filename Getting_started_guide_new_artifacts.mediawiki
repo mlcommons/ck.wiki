@@ -376,7 +376,7 @@ Anyone can then easily import such archive to their CK installation directly fro
 </pre>
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
-naming convention, i.e. ckr-&lt;repo UID&gt;-YYYYMMDD.zip . You can create such
+naming convention, i.e. ckr-<repo UID>-YYYYMMDD.zip . You can create such
 archive via:
 <pre>
  $ ck zip repo:my_shared_repo --bittorrent
