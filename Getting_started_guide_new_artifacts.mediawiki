@@ -303,23 +303,57 @@ to the following JSON input before calling ''ck.access'' function:
  }
 </pre>
 
-Such organization considerably simplified development time and artifact 
-sharing for our colleagues while reusing all common CK functionality
-and even allowing access to CK from other languages such as 
-C/C++/Fortran/PHP/Java via OpenME
-interface (included as CK package in ''ck-autotuning'' repo).
-
 Also, note that in general you should not use aliases inside
 modules (i.e. ''my_data'') but rather their UID to avoid
 alias clashes and incompatibility issues when sharing 
 your artifacts (code and data).
+
+As the same time, you can use above action to abstract
+some of your tools and scripts using CK API. Just convert
+input dictionary to command line and call you tool
+as following
+<pre>
+   import os
+   
+   tool_name=i['tool_name']
+   tool_cmd=i['tool_cmd']
+
+   r=os.system(tool_name+' '+tool_cmd)
+</pre>
+
+For example, you can use it to list files in the root Linux directory via:
+<pre>
+ $ ck my_action my_module --tool_name=ls --tool_cmd=/
+</pre>
+
+or on Windows:
+<pre>
+ $ ck my_action my_module --tool_name=dir --tool_cmd=c:
+</pre>
+
+or check default gcc version:
+
+<pre>
+ $ ck my_action my_module --tool_name=gcc --tool_cmd=--version
+</pre>
+
+and so on. 
 
 You can find further details on CK API and module extensions 
 [[Basic_usage_modules|here]].
 
 === Adding new scripts (workflows and demos from shared components) ===
 
-Productivity
+Note, that above simple organization of code and data in CK
+is powerful enough to gradually implement and unify very complex workflows 
+such as universal multi-dimensional and multi-objective compiler 
+autotuning across any OS (see ''ck-autotuning'' repo).
+
+
+
+
+
+
 
 
 == Manually sharing CK repositories ==
@@ -331,40 +365,31 @@ standard zip (or any other) archive.
 
 You can archive your CK repository to zip archive using the following command:
 <pre>
-$ ck zip repo:my_shared_repo
+ $ ck zip repo:my_shared_repo
 </pre>
 
 This will create an archive ckr-&lt;my_shared_repo&gt;.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
 <pre>
-$ ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
+ $ ck add repo:<shared_repo> --zip=<URL of the CK zip archive> --quiet
 </pre>
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
 naming convention, i.e. ckr-&lt;repo UID&gt;-YYYYMMDD.zip . You can create such
 archive via:
 <pre>
-$ ck zip repo:my_shared_repo --bittorrent
+ $ ck zip repo:my_shared_repo --bittorrent
 </pre>
 
 Alternatively, it is possible import CK archive from a local directory 
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
 <pre>
-$ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
+ $ ck add repo:&lt;shared_repo&gt; --zip=ck-local-archive.zip --quiet
 </pre>
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
-
-=== Abstracting new tools ===
-
-
-soft/env
-
-
-
-
 
 
 
@@ -393,9 +418,15 @@ Examples from our interactive graphs, tables and articles
 
 
 == Further details ==
-Please, check out ''CK low-level SDK usage and specification'' for more details
-on various CK conventions and internals. If something is unclear, please
-provide feedback or even help improve/update this documentation!
+Above organization considerably simplified development time and artifact 
+sharing for our colleagues while reusing all common CK functionality
+and even allowing access to CK from other languages such as 
+C/C++/Fortran/PHP/Java via OpenME
+interface (included as CK package in ''ck-autotuning'' repo).
+
+Please, check out ''CK low-level SDK usage and specification'' sections 
+for more details on various CK conventions and internals. If something is unclear, please
+[[Contacts|provide feedback]] or even help improve/update this documentation!
 
 Also note that there are many more modules already exists for CK 
 than we could describe above. Therefore, we expect that the community
@@ -438,5 +469,7 @@ At the same time, all participants including engineers get a credit if they impr
 
 ----
 ''We really appreciate any help or feedback to improve CK! We are also happy to help you
-if you are trying to use CK to pack your code and data for Artifact Evaluation. If you encounter problems or have suggestions, please do not hesitate to [[Contacts|get in touch]]!''
+if you are trying to use CK to pack your code and data for
+Artifact Evaluation. If you encounter problems or have
+suggestions, please do not hesitate to [[Contacts|get in touch]]!''
 
