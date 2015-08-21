@@ -369,7 +369,7 @@ You can find further details on CK API, various productivity functions
 unicode input and output supporting both Python 2.x and 3.x, etc) 
 and module extensions [[Basic_usage_modules|here]].
 
-=== Prototyping (and possibly sharing) research techniques from shared components ===
+=== Prototyping research techniques from shared components ===
 
 Above simple organization of code and data in CK with unified API
 appeared to be powerful enough to gradually assemble and share 
