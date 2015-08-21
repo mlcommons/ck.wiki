@@ -149,7 +149,8 @@ You can find and run this script interactively as following:
 </pre>
 
 If unexpected behavior is detected, user is asked to share results with us
-via cknowledge.org/repo. You can see latest results [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:reproduce-ck-paper-filter-optimization here].
+via cknowledge.org/repo. You can see latest shared results 
+from such crowdsourced experiments [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:reproduce-ck-paper-filter-optimization here].
 
 Note, that it is possible to compile and run this script for Android or MinGW
 (rather than automatically detected host OS such as Linux, MacOS X or Windows)
