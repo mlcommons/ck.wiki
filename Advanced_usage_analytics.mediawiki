@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 == Dependencies ==
 * No dependencies for minimal version with experimentation
