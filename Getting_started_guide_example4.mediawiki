@@ -88,6 +88,8 @@ You can see current live results [http://cknowledge.org/repo/web.php?wcid=bc0409
 
 Note, that you can reuse above script as a template to create your own 
 CK-based experiments with possibility of validation by the community.
+However, rather than measuring frequency rations, you may analyze
+scalability or your algorithms, contentions or any other effect.
 You may just need to change ''remote-ck'' to your own remote repository
 in the script ''reproduce_analyze.json'' to, say, ''my-remote-repo''
 and then interactively add it to CK via:
