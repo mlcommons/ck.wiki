@@ -54,4 +54,4 @@ We shared multiple repositories with thousands of data sets for our shared bench
 
 We share some large CK repositories in zip via BitTorrent to optimize sharing (upload and download) of such repositories across multiple users. We use the following file name convention for such repositories: ''ckr-<repo UID>-YYYYMMDD.zip''. 
 
-* '''ckr-32332f6412da1be1-20150803.zip''' (~287Mb) - Data sets (MiDatasets and cDatasets) from our past R&D to crowdsource autotuning and benchmarking (crowd-tuning and crowd-benchmarking).
+* '''ckr-32332f6412da1be1-20150803.zip''' (~287Mb) - Data sets (MiDatasets and cDatasets) from our past R&D to crowdsource autotuning and benchmarking (crowd-tuning and crowd-benchmarking). Get torrent [https://github.com/ctuning/ck-guide-images/blob/master/ckr-32332f6412da1be1-20150804.zip.torrent here].

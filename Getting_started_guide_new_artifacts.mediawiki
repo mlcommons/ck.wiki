@@ -413,7 +413,7 @@ all CK functionality as was shown above as following
  if r['return']>0: ck.err(r)
 </pre>
 
-Please, check out several such shared examples from our recent papers
+Please, check out several such shared examples from our recent papers that you may use as templates
 [[Getting_started_guide_example4|here]].
 
 *
