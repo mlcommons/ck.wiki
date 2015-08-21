@@ -53,12 +53,58 @@ You can test it by loading shared test ''unicode'' entry via
 Normally, you should be able to see a dictionary with some unicoded text.
 In such case, you can proceed with next steps.
 
-== Analyzing program execution time variation versus CPU frequency ==
+== Research scenario: analyzing program execution time variation versus CPU frequency ==
 
+Very often authors in computer systems' research report only one 
+performance (energy, cost, etc) number while forgetting (sometimes on purpose)
+about highly stochastic behavior of computer systems due to adaptive
+frequency changes, contentions, cold/hot cache, etc.
 
+CK gradually enables reproducibility by allowing users observe
+and validate reported numbers or share unexpected behavior to 
+detect run-time "states" in the system and fix common "program pipeline"
+(see our [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CPC'15] 
+paper for more details).
 
+In ''script:reproduce-filter-variation'' we demonstrate such example.
+We set CPU frequency to max value (on Windows, we ask users to set such
+value manually via power mode), run the same benchmark under the same conditions 
+10 times, analyze execution time variation via shared module ''math.variation''
+and return expected values (possibly multiple suggesting that there are some unexpected 
+run-time states). Then, we run the same code 10 more times but with lowest
+CPU frequency. Finally, we compare ratios of execution times and frequencies
+which should be around 1. Whenever results are unexpected, you will be asked to share
+results with us at cknowledge.org/repo. 
 
-== Analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ==
+You can participate in crowdsourcing CK-based experimentation via
+interactive script
+<pre>
+ $ ck find reproduce-ck-paper:script:reproduce-filter-variation
+ $ cd <above path>
+ $ python reproduce.py
+</pre>
+
+You can see current live results [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:reproduce-ck-paper-filter-variation here].
+
+Note, that you can reuse above script as a template to create your own 
+CK-based experiments with possibility of validation by the community.
+You may just need to change ''remote-ck'' to your own remote repository
+in the script ''reproduce_analyze.json'' to, say, ''my-remote-repo''
+and then interactively add it to CK via:
+<pre>
+ $ ck add repo:my-remote-repo --remote
+ $ ck start web
+</pre>
+
+Also note, that if you add such remote repository entry to your own
+CK experimental repository which you plan to distribute to your colleagues,
+you may need to remind users to recache their local repositories to be able
+to properly register your remote repository in the CK via
+<pre>
+ $ ck recache repo
+</pre>
+
+== Research scenario: analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ==
 
 
 
