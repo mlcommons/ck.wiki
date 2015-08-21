@@ -357,11 +357,8 @@ for some module:
 Note, that we expect the community to share info about new modules
 and actions or ask questions via various public forums including
 our mailing lists:
-* http://groups.google.com/group/collective-mind - for general
-  topic about CK, APIs, knowledge sharing and reproducibility
-* http://groups.google.com/group/ctuning-discussions - related
-  to collaborative SW/HW performance (energy, reliability, accuracy) 
-  analysis, optimization and adaptation.
+* http://groups.google.com/group/collective-mind - for general topic about CK, APIs, knowledge sharing and reproducibility
+* http://groups.google.com/group/ctuning-discussions - related to collaborative SW/HW performance (energy, reliability, accuracy) analysis, optimization and adaptation.
   
 You can find further details on CK API, various productivity functions
 (such as loading or storing json, smart merging of dictionaries, 
@@ -399,15 +396,16 @@ You can archive your CK repository to zip archive using the following command:
  $ ck zip repo:my_shared_repo
 </pre>
 
-This will create an archive ckr-<my_shared_repo>.zip in your current directory.
+This will create an archive ckr-&lt;my_shared_repo&gt;.zip in your current directory.
 You can then easily share it via your web pages, Digital Libraries, Google/Microsoft Drive, etc.
 Anyone can then easily import such archive to their CK installation directly from the web via:
+
 <pre>
- $ ck add repo:my_shared_repo --zip=<URL of the CK zip archive> --quiet
+ $ ck add repo:my_shared_repo --zip=&lt;URL of the CK zip archive&gt; --quiet
 </pre>
 
 Note, that if you want to share such archives via BitTorrent, we use a specific
-naming convention, i.e. ckr-<repo UID>-YYYYMMDD.zip . You can create such
+naming convention, i.e. ''ckr-&lt;repo UID&gt;-YYYYMMDD.zip'' . You can create such
 archive via:
 <pre>
  $ ck zip repo:my_shared_repo --bittorrent
@@ -417,7 +415,7 @@ Alternatively, it is possible import CK archive from a local directory
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
 <pre>
- $ ck add repo:<shared_repo>; --zip=ck-local-archive.zip --quiet
+ $ ck add repo:my_shared_ubs_repo --zip=ck-local-archive.zip --quiet
 </pre>
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
