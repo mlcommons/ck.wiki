@@ -2,5 +2,68 @@
 
 = Example 4: crowdsourcing experiments and validation of research ideas via CK =
 
-We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts, have CK installed on your machine.
+We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], 
+familiar with the main CK concepts, have CK installed on your machine.
 
+Universal CK artifact format and very simple JSON based API allows users 
+to access all functionality as a simple web service. This in turn, opens up
+exciting opportunities for open, collaborative and reproducible R&D 
+where researchers can share their experimental setups, validate their techniques
+by the community, and receive back to their open CK repositories unexpected behavior.
+Such behavior can be analyzed to improve research techniques
+(for example, analyzing scalability of parallel applications, 
+building predictive models of SW/HW behavior possibly using
+active learning, checking run-time adaptation scenarios, etc).
+
+We successfully used such approach to validate our past MILEPOST project 
+(2006-2009), Collective Mind project to crowd-benchmark/crowd-tune applications
+using Android mobiles, and latest projects on collaborative and machine-learning 
+based autotuning and run-time adaptation.
+
+Here we present two shared research findings from the latest 2 papers 
+which can be validated by the community (you may want to read these
+papers first for more details about our techniques):
+* http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
+* http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58
+
+== Obtaining CK repository with shared experimental setup ==
+
+You can obtain all artifacts and experimental setups in CK format as following:
+<pre>
+ $ ck pull repo:reproduce-ck-paper
+ $ ck pull repo:reproduce-ck-paper-large-experiments
+</pre>
+
+As usual, we store scripts to reproduce or validate technique in ''script'' module.
+You can list them via
+<pre>
+ $ ck list reproduce-ck-paper:script:reproduce-filter-*
+</pre>
+
+== Testing our remote demo repository ==
+
+We added to standard CK distribution ''remote-ck'' repository
+which transparently redirects all traffic to our pubic repository at http://cknowledge.org/repo
+
+You can test it by loading shared test ''unicode'' entry via
+<pre>
+ $ ck load remote-ck:test:unicode --min
+</pre>
+
+Normally, you should be able to see a dictionary with some unicoded text.
+In such case, you can proceed with next steps.
+
+== Analyzing program execution time variation versus CPU frequency ==
+
+
+
+
+== Analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ==
+
+
+
+
+
+
+
+== Using your CK installation as web service to collect experimental results from the community ==
