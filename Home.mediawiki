@@ -43,4 +43,4 @@
 * [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
 
-[[http://fursin.net/cgi-bin/stats/ref.cgi?dir=github/ck-wiki--home]]
+[[http://fursin.net/cgi-bin/stats/ref.cgi?dir=github/ck-wiki--home&image=bottom.png]]
