@@ -108,10 +108,75 @@ to properly register your remote repository in the CK via
 
 == Research scenario: analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ==
 
+Another common pitfall we observed in many papers on autotuning 
+is reporting results just for one data set. On the other hand,
+it is often due to a lack of available multiple data sets
+or possibility to adding your own ones to existing benchmarks.
 
+CK solves all above problems by providing an easy possibility
+to [[Getting_started_guide_new_artifacts_crowdtuning|add and share 
+your own benchmarks and data sets in a unified format]] while 
+taking advantage of the unified benchmark compilation and execution
+workflow (aka CK experimental pipeline) - 
+module ''program'' in ''ck-autotuning'' repository.
 
+When using CK as an autotuning buildbot, our colleagues
+noticed that one of the very simple image B&W filter
+applications (similar to neural network threshold filter)
+had some unexpected speedups on different shared JPEG images
+(see [[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 details]] 
+for more details). Later, we also noticed that some images
+were takes from the surveilance camera during the day and 
+some during the night thus allowing us to derive missing
+feature in the system - time of the day, and enable run-time
+adaptation for this statically compiled code. See our past 
+and related research for more details:
+* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC 2005]
+* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&cstart=20&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C 2009]
+* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC 2009]
+* [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 2014]
+* [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2015]
 
+Hence, we implemented a small script that attempts to check
+found GCC flags (if conversion optimization) versus 2 types of data sets 
+on your local machine and hence with different compilers/hardware!
 
+You can find and run this script interactively as following:
+<pre>
+ $ ck find reproduce-ck-paper:script:reproduce-filter-speedup
+ $ cd <above path>
+ $ python reproduce.py
+</pre>
 
+If unexpected behavior is detected, user is asked to share results with us
+via cknowledge.org/repo. You can see latest results [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:reproduce-ck-paper-filter-optimization here].
 
-== Using your CK installation as web service to collect experimental results from the community ==
+Note, that it is possible to compile and run this script for Android or MinGW
+(rather than automatically detected host OS such as Linux, MacOS X or Windows)
+simply via
+<pre>
+ $ python reproduce.py --target_os=android19-arm
+</pre>
+or
+<pre>
+ $ python reproduce.py --target_os=mingw-32
+</pre>
+
+You can see list of shared OS descriptions via:
+<pre>
+ $ ck list os
+</pre>
+
+Also note, that since this script (to calculate speed ups via expected values)
+became useful for other colleagues, we then converted it into standard
+CK module ''program.experiment.speedup'' and shared via ''ck-autotuning''
+repository.
+
+Finally, note that this script generates txt and html report in the same directory
+that we easily reuse in the [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-based interactive report] 
+for this article. This interactive publication is also
+shared in ''reproduce-ck-paper'' repository (to be used as template
+for your shared interactive articles) and can be found via
+<pre>
+ $ ck find dissemination.publication:cd11e3a188574d80
+</pre>
