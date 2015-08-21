@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Here we list main shared modules, repository alias and extra actions 
 (do not forget that each module has common actions such as ''add, rm, rename, update, list, search, ...'').

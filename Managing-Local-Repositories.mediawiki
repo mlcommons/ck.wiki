@@ -1,5 +1,4 @@
-''[[|Home]]''
-
+''[[Home|Home]]''
 
 
 === Obtaining path to a repository ===

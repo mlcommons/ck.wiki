@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 === Directory structure ===
 * '''''/bin''''' - Unix and Windows scripts to invoke CK python kernel

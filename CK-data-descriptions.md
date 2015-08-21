@@ -1,3 +1,5 @@
+''[[Home|Home]]''
+
 ** Descriptions of publicly shared CK entries (data and code) **
 
 Description of any shared CK entry (data) in format <module_uoa>:<data_uoa> can be added at this Wiki at page https://github.com/ctuning/ck/wiki/ckb_module_uid_data_uid. 

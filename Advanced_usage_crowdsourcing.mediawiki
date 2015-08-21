@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Unified API and web services in CK make it possible to crowdsource experimentation using spare mobile phones, tablets, PCs, cloud services and so on aka [http://setiathome.ssl.berkeley.edu SETI@home]. 
 

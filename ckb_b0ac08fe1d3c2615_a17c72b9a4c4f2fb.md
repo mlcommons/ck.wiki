@@ -1,3 +1,5 @@
+''[[Home|Home]]''
+
 # program:slambench-1.1-cpu-openmp
 ## program.species:kfusion
 

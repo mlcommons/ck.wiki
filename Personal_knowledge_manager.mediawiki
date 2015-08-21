@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 The main motivation behind developing cTuning, Collective Mind and CK technology
 was to preserve, organize, describe, cross-link and reuse our own сode and data 

@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Researchers spend considerable amount of time connecting various
 existing software together and then dealing with ever changing

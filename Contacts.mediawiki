@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Our long-term dream is to enable truly collaborative, rigorous and reproducible research and experimentation 
 in computer engineering similar to physics and open-source software movement:

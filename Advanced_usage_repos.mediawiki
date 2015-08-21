@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Here is the list of already shared CK repositories. If they are shared via GITHUB, 
 it is possible to install them using their name simply as:

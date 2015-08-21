@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 One of the main ideas behind CK is enable collaborative research, quickly prototype
 ideas and thus help boost innovation in computer engineering by reusing shared code 

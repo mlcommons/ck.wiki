@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 == Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
 

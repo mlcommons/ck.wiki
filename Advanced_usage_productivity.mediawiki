@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 In order for researchers to avoid wasting precious time developing 
 various auxiliary functions to deal with JSON/text files,

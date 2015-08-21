@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 When sharing code and data for our collaborative projects or during 
 [http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation for CGO/PPoPP], 

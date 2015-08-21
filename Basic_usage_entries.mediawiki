@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 = Adding entries =
 It is possible to add an entry for a given module using the following command:

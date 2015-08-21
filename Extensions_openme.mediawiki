@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 CK is written in Python for productivity reasons (it is very fast and 
 simple to develop new functionality while using JSON 

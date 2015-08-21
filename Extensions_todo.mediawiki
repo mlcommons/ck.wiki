@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 CK can open up many interesting, collaborative and reproducible research and development opportunities. We will be adding new scenarios here, or open [https://github.com/ctuning/ck/issues tickets] for enhancements here. 
 

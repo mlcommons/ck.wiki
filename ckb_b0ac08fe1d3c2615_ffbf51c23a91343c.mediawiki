@@ -1,3 +1,5 @@
+''[[Home|Home]]''
+
 Program: susan (image processing application)
 
 We noticed that most of the GCC versions (from 4.4 - 4.9) produce considerably suboptimal code and can be well improved with compiler flag autotuning (both execution time and code size):

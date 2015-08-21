@@ -1,3 +1,5 @@
+''[[Home|Home]]''
+
 = Module "soft" from package "ck-env" =
 
 Provides abstraction to setup up environment for various tools and their versions. Package can be obtained using

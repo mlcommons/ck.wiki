@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 = Example 2: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project =
 

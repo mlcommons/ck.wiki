@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 === Checking if CK is up-to-date ===
 * Check latest version of CK:

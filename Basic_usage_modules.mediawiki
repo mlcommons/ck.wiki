@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 Any user data, files and tools are grouped together via CK modules. For example, to clean up our own
 scripts, we added module ''script'' while we group our data sets via module ''dataset'', etc.

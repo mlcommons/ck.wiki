@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 We are interested to add CK to main file managers in Linux and Windows to let users reference and quickly find CK entries. Any help will be very appreciated!
 

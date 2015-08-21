@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 In CK concept, we want to make access to remote CK repositories as simple and transparent as possible (to be able to have P2P communication and distributed crowdsourcing of research and experimentation, particularly using commodity mobile phones or cloud services). 
 

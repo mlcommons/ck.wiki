@@ -1,4 +1,4 @@
-''[[|Home]]''
+''[[Home|Home]]''
 
 It is possible to obtain API of any function of any module via
  ck function (module_uoa) --help
