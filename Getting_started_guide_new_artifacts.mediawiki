@@ -290,10 +290,10 @@ You can find JSON API for CK ''load'' function via
 Note, that when executing action from a given module,
 CK converts command line
 <pre>
- $ ck my_action my_module --param1=value1 --param2 param3=value3 ...
+ $ ck my_action my_module --param1=value1 --param2 param3=value3 @input.json ...
 </pre>
 
-to the following JSON ''i'' variable before calling ''ck.access'' function:
+to the following Python dictionary ''i'' variable before calling ''ck.access'' function:
 <pre>
  i={
      "action":"my_action",
@@ -301,9 +301,13 @@ to the following JSON ''i'' variable before calling ''ck.access'' function:
      "param1":"value1",
      "param2":"yes",
      "param3":"value3"
+
+     *keys merged from input.json*
+
      ...
  }
 </pre>
+
 
 Also, note that in general you should not use aliases inside
 modules (i.e. ''my_data'') but rather their UID to avoid
@@ -365,17 +369,72 @@ You can find further details on CK API, various productivity functions
 unicode input and output supporting both Python 2.x and 3.x, etc) 
 and module extensions [[Basic_usage_modules|here]].
 
-=== Prototyping research ideas from shared components ===
+=== Prototyping (and possibly sharing) research techniques from shared components ===
 
 Above simple organization of code and data in CK with unified API
-is powerful enough to gradually implement and share complex
-research scenarios and experiment workflows such as universal
+appeared to be powerful enough to gradually assemble and share 
+complex research scenarios and experiment workflows as LEGO (TM)
+as conceptually shown in the following figure:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
+
+There two simple but not CK-reusable ways to create such pipelines or workflows:
+* as OS scripts (Linux, Windows, MacOS, etc)
+that take some JSON file as input and then chain together
+several modules while recording output to JSON and using
+it as input to another module via
+<pre>
+ ck {action} {module_uoa} @input.json --out=json_file --out_file=output.json
+ ck {action1} {module_uoa1} @output.json --out=json_file --out_file=output1.json
+ ...
+</pre>
+
+* by invoking modules from any language either via standard ''system'' call
+or preferably via [[Extensions_openme|small OpenME interface]] to access CK from
+C/C++/Fortran/Java/PHP or existing tools like GCC and LLVM.
+
+However, we suggest two other CK-reusable way to prototype (and possibly
+share) research ideas.
+
+* Installing CK as a standard package from CK root directory 
+(unless already installed) via
+<pre>
+ $ python setup.py install
+</pre>
+
+and then writing own python scripts while including ck.kernel and accessing
+all CK functionality as was shown above as following
+
+<pre>
+ import ck.kernel as ck
+
+ r=ck.load_json_file({'json_file':'input.json'})
+ if r['return']>0: ck.err(r)
+
+ input_meta=r['dict']
+
+ r=ck.access({'action':'list', 'module_uoa':'test'})
+ if r['return']>0: ck.err(r)
+
+ input_meta['list']=r['lst']
+
+ r=ck.save_json_to_file({'json_file':'output.json', 'dict':input_meta})
+ if r['return']>0: ck.err(r)
+</pre>
+
+Please, check out several such shared examples from our recent papers
+[[Getting_started_guide_example4|here]].
+
+*
+
+
+
+such as universal
 multi-dimensional and multi-objective compiler autotuning across
 any OS (see ''ck-autotuning'' repo).
 
 
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
 
 
