@@ -413,23 +413,17 @@ all CK functionality as was shown above as following
  if r['return']>0: ck.err(r)
 </pre>
 
-Please, check out several such shared examples from our recent papers that you may use as templates
-[[Getting_started_guide_example4|here]].
+* Adding standard CK module inside your new repository as described above. However, we suggest to use ''pipeline'' action to make users aware that it's an experimental workflow via
+<pre>
+ $ ck add_action my_module --func=pipeline
+</pre>
 
-*
+For example, module ''program'' from ''ck-autotuning'' repo has a pipeline action 
+that implements our extensible benchmark compilation and execution workflow,
+which in turn is used in machine-learning based autotuning and crowd-benchmarking.
 
+=== Unifying JSON input, output and experiments ===
 
-
-such as universal
-multi-dimensional and multi-objective compiler autotuning across
-any OS (see ''ck-autotuning'' repo).
-
-
-
-
-
-
-workflows and demos from shared components
 
 
 
