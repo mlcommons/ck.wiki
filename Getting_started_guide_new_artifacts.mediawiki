@@ -376,8 +376,6 @@ appeared to be powerful enough to gradually assemble and share
 complex research scenarios and experiment workflows as LEGO (TM)
 as conceptually shown in the following figures:
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
-
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
 There two simple but not CK-reusable ways to create such pipelines or workflows:
@@ -497,6 +495,11 @@ understand which artifats you shared):
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
 
+For example, we use it to share our program compilation and execution workflow
+that takes advantage of CK-based universal and machine-learning based autotuning 
+and adaptation scenarios:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
