@@ -424,6 +424,31 @@ which in turn is used in machine-learning based autotuning and crowd-benchmarkin
 
 === Unifying JSON input, output and experiments ===
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
+
+save experiments in a unified way ...
+
+
+using predictive analytics 
+
+
+=== Supporting different platforms ===
+
+OS
+platform.*
+
+env / soft
+
+package
+
+
+
+
+autotuning
+
+
 
 
 
