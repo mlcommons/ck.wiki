@@ -376,8 +376,6 @@ appeared to be powerful enough to gradually assemble and share
 complex research scenarios and experiment workflows as LEGO (TM)
 as conceptually shown in the following figures:
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
-
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
@@ -491,6 +489,14 @@ Alternatively, it is possible import CK archive from a local directory
 <pre>
  $ ck add repo:my_shared_ubs_repo --zip=ck-local-archive.zip --quiet
 </pre>
+
+Note, that we suggest you to add an extra page to your related 
+article or report describing your research technique
+as the following workflow template (to let readers quickly
+understand which artifats you shared):
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
+
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
