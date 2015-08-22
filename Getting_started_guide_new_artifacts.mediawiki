@@ -496,7 +496,9 @@ understand which artifats you shared):
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
 
 For example, we use it to share our program compilation and execution workflow
-that takes advantage of CK-based universal and machine-learning based autotuning 
+(see papers [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1]
+and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2]) 
+which can take advantage of CK-based universal and machine-learning based autotuning 
 and adaptation scenarios:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
