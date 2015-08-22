@@ -369,12 +369,16 @@ You can find further details on CK API, various productivity functions
 unicode input and output supporting both Python 2.x and 3.x, etc) 
 and module extensions [[Basic_usage_modules|here]].
 
-=== Prototyping research techniques from shared components ===
+=== Prototyping research techniques as workflows from shared components ===
 
 Above simple organization of code and data in CK with unified API
 appeared to be powerful enough to gradually assemble and share 
 complex research scenarios and experiment workflows as LEGO (TM)
-as conceptually shown in the following figure:
+as conceptually shown in the following figures:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
@@ -424,11 +428,12 @@ which in turn is used in machine-learning based autotuning and crowd-benchmarkin
 
 === Unifying JSON input, output and experiments ===
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
+
+
 
 save experiments in a unified way ...
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
 
 
 using predictive analytics 
