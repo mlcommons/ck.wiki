@@ -418,24 +418,48 @@ all CK functionality as was shown above as following
  $ ck add_action my_module --func=pipeline
 </pre>
 
-For example, module ''program'' from ''ck-autotuning'' repo has a pipeline action 
-that implements our extensible benchmark compilation and execution workflow,
-which in turn is used in machine-learning based autotuning and crowd-benchmarking.
 
 === Unifying JSON input, output and experiments ===
 
+Above format allows to easily extend and gradually unify inputs
+and outputs. At the same time, it also possibly to easily
+replay experiments with a given input and compare changed in 
+the output. 
 
+For example, module ''program'' from ''ck-autotuning'' repo has a ''pipeline'' action 
+that takes JSON input and procueds JSON output while implementing our 
+program compilation and execution workflow 
+(see papers [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1]
+and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2]):
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
-save experiments in a unified way ...
+There, we agreed with the community to use the following keys ''choices'', 
+''characteristics'', ''features'' and the ''state'' that unify machine-learning 
+based autotuning and run-time adaptation techniques:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
 
+Please, check out the following [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+to add your own data sets, benchmarks, scripts, etc in CK format, to be able to  take
+advantage of above autotuning and predictive analytics techniques.
 
-using predictive analytics 
 
 
-=== Supporting different platforms ===
+
+
+experiments
+visualization
+predictive analytics
+
+
+=== Supporting different platforms and environments ===
+
+VM - is not easily reusable
+Docker - is not portable across platfomrs
+
+  Not just sharing as package but reusable ...
+
 
 OS
 platform.*
@@ -448,7 +472,6 @@ package
 
 
 autotuning
-
 
 
 
@@ -490,28 +513,16 @@ Alternatively, it is possible import CK archive from a local directory
 
 Note, that we suggest you to add an extra page to your related 
 article or report describing your research technique
-as the following workflow template (to let readers quickly
-understand which artifats you shared):
+as the following workflow template together with a link to 
+your ziped CK archive, or BitTorrent or github/Bitbucket repository
+(to let readers quickly understand which artifats you shared):
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
-
-For example, we use it to share our program compilation and execution workflow
-(see papers [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1]
-and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2]) 
-which can take advantage of CK-based universal and machine-learning based autotuning 
-and adaptation scenarios:
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
 == Extra functionality ==
 
-
-=== Example of adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
-
-Please, check out these [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
-to add your own data sets, benchmarks, scripts, etc.
 
 === Example of crowdsourcing experimentation and validation of research ideas ===
 
