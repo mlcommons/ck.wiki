@@ -427,36 +427,59 @@ replay experiments with a given input and compare changed in
 the output. 
 
 For example, module ''program'' from ''ck-autotuning'' repo has a ''pipeline'' action 
-that takes JSON input and procueds JSON output while implementing our 
+that takes JSON input and produces JSON output while implementing our 
 program compilation and execution workflow 
 (see papers [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1]
 and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2]):
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
-There, we agreed with the community to use the following keys ''choices'', 
-''characteristics'', ''features'' and the ''state'' that unify machine-learning 
-based autotuning and run-time adaptation techniques:
+We also agreed with the community to use the following keys ''choices'', 
+''characteristics'', ''features'' and the ''state'' in the input and output
+dictionaries that can unify various autotuning and machine learning techniques
+as conceptually shown below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
 
-Please, check out the following [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+Furthermore, we added a module ''experiment'' in ''ck-analytics'' shared repository
+to provide a univeral container for experimental results. 
+
+It is possible to record new experiments to a new entry ''my_experiment'' as following:
+<pre>
+  r=ck.access({'action':'add',
+               'module_uoa':'experiment',
+               'data_uoa':'my_experiment',
+               'repo_uoa':'my_repo',
+               'dict': {
+                 'meta': { # any coarse-grain meta of the experiment to find this entry
+                   'platform':'my-platform',
+                   ...},
+                 'tags':['my exciting experiment', 'reproducible', 'changing the world'] # any tags to find this entry
+                 'characteristics':{...},
+                 'choices':{...},
+                 'features':{...}
+               }
+              }
+ if r['return']>0: return r
+</pre>
+
+Using this simple format allows you to take advanted of other
+modules already shared in CK to apply statistical analysis,
+predictive analytics, crowdsource experiments, plot graphs, 
+visualize table in HTML, prepare [[Getting_started_guide.mediawiki|web widgets]] 
+with interactive graphs (for interactive
+papers), replay shred experiments, and so on. Please, see first
+examples in this [[Getting_started_guide|Getting Staterd Guide]]
+for more details.
+
+Also, please check out the following [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
 to add your own data sets, benchmarks, scripts, etc in CK format, to be able to  take
 advantage of above autotuning and predictive analytics techniques.
-
-
-
-
-
-experiments
-visualization
-predictive analytics
-
 
 === Supporting different platforms and environments ===
 
 VM - is not easily reusable
-Docker - is not portable across platfomrs
+Docker - is not portable across platforms
 
   Not just sharing as package but reusable ...
 
@@ -467,12 +490,6 @@ platform.*
 env / soft
 
 package
-
-
-
-
-autotuning
-
 
 
 
@@ -508,40 +525,21 @@ Alternatively, it is possible import CK archive from a local directory
 (useful when downloading large archives first or sharing them via DVD disks, USB keys and other media):
 
 <pre>
- $ ck add repo:my_shared_ubs_repo --zip=ck-local-archive.zip --quiet
+ $ ck add repo:my_shared_usb_repo --zip=ck-local-archive.zip --quiet
 </pre>
 
 Note, that we suggest you to add an extra page to your related 
 article or report describing your research technique
-as the following workflow template together with a link to 
-your ziped CK archive, or BitTorrent or github/Bitbucket repository
-(to let readers quickly understand which artifats you shared):
+as the following workflow template to let readers quickly
+understand which artifacts you use:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow1.png]]
 
+You may also want to add a link to your zipped CK archive, torrent 
+or github/Bitbucket repository (unless you share your archive
+as a supplementary material via some official Digital Library).
+
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
-
-== Extra functionality ==
-
-
-=== Example of crowdsourcing experimentation and validation of research ideas ===
-
-
-
-remote repository to crowdsource experiments (crowd-benchmarking, crowd-tuning) or validate technique by the community.
-
-
-TBD: Example of HOG execution time variation, CPU frequency, a few compiler flags, slamebench crowd-benchmarking
-
-
-=== Web widgets to include CK-powered interactive graphs and reports to Digital Libraries ===
-
-TBD: Examples from our interactive graphs, tables and articles 
-
-
-
-
-
 
 == Further details ==
 Above organization considerably simplified development time and artifact 
@@ -598,4 +596,3 @@ At the same time, all participants including engineers get a credit if they impr
 if you are trying to use CK to pack your code and data for
 Artifact Evaluation. If you encounter problems or have
 suggestions, please do not hesitate to [[Contacts|get in touch]]!''
-
