@@ -478,6 +478,10 @@ advantage of above autotuning and predictive analytics techniques.
 
 === Supporting different platforms and environments ===
 
+
+
+
+
 VM - is not easily reusable
 Docker - is not portable across platforms
 
