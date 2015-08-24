@@ -1,3 +1,1 @@
-Current development is coordinated by the non-profit [http://cTuning.org cTuning foundation] and [http://fursin.net Grigori Fursin]. We would like to thank [http://www.tetracom.eu TETRACOM 609491 project] for initial funding. We are also very thankful to all volunteers for their feedback and support.
-
-''We are currently raising more funds to continue developing and improving CK - if you are interested to help us, please get in touch!''
+Current development is coordinated by the non-profit [http://cTuning.org cTuning foundation] and [http://fursin.net Grigori Fursin] (CTO of [http://www.dividiti.com dividiti]). 
