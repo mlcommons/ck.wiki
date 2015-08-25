@@ -2,7 +2,7 @@
 
 From our long research experience, it used to be a nightmare to migrate all our own artifacts 
 from old personal machines to new ones. CK makes it extremely simple. You just pack your
-CK directory (by default, ''$HOME/CK'' on Linux or ''%USERPROFILE%/CK'' on Windows)
+CK directory (by default, ''$HOME/CK'' on Linux or ''%USERPROFILE%\CK'' on Windows)
 and move it to the new computer. CK should immediately be able to use these files
 (provided that paths did not change, i.e. you use the same username).
 
