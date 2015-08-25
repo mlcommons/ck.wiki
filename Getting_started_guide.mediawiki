@@ -469,7 +469,7 @@ For this purpose, we developed a new CK module ''pipeline'' which currently has 
 The first function allows to run any other module with a ''pipeline'' function, 
 i.e. you can compile and run program ''cbench-automotive-susan'' via:
 <pre>
- $ ck run pipeline:program data_uoa=cbench-automotive-susan --speed 
+ $ ck run pipeline:program program_uoa=cbench-automotive-susan --speed 
 </pre>
 
 The ''autotune'' function takes various parameters as input describing
