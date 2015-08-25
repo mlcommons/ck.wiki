@@ -301,9 +301,7 @@ You can now compile susan benchmark simply via
  $ ck compile program:cbench-automotive-susan --speed
 </pre>
 
-By default, susan will be compiled using available GCC
-with the default optimization flag that should minimize
-execution time (usually -O3 for GCC).
+By default, ''susan'' will be compiled using the available GCC compiler with the default optimization flag that should minimize the execution time (usually "-O3").
 
 Note, that ''cbench-automotive-susan'' uses OpenME 
 plugin framework (''CID=package:lib-rtl-xopenme'')
@@ -750,8 +748,7 @@ separate sub-list).
 
 * ''choices_selection'' specifies exploration strategy for each sub-choice in ''choices_order''. In above example, we choose ''random'' search strategy with 10% probability to select a given flag having the tags ''basic,optimization''. If a flag is selected and is parametric, the parameter will also be randomly selected from its specified range (see the description of flags of available compilers: ''ck list compiler'').
 
-* ''pipeline_update'' allows to override input pipeline parameters that were predefined during the preparation step. Here we fix to repeat the kernel of the ''susan'' benchmark 200 times, and force selection of the "best"
-flag (''-O3'') during the first iteration to be able to detect speed ups during autotuning versus the "best" optimization.
+* ''pipeline_update'' allows to override input pipeline parameters that were predefined during the preparation step. Here we fix to repeat the kernel of the ''susan'' benchmark 200 times, and force selection of the "best" flag ("-O3") during the first iteration to be able to detect speed ups during autotuning versus the "best" optimization.
 
 * ''seed'' specifies a random seed be able to reproduce exact autotuning experiments.
 
