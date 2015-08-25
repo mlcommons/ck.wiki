@@ -751,17 +751,17 @@ separate sub-list).
 * ''choices_selection'' specifies exploration strategy for each sub-choice in ''choices_order''. In above example, we choose ''random'' search strategy with 10% probability to select a given flag having the tags ''basic,optimization''. If a flag is selected and is parametric, the parameter will also be randomly selected from its specified range (see the description of flags of available compilers: ''ck list compiler'').
 
 * ''pipeline_update'' allows to override input pipeline parameters that were predefined during the preparation step. Here we fix to repeat the kernel of the ''susan'' benchmark 200 times, and force selection of the "best"
-flag (''-O3'') during the first iteration to be able to detect speed ups during autotuning versus best available optimization.
+flag (''-O3'') during the first iteration to be able to detect speed ups during autotuning versus the "best" optimization.
 
-* ''seed'' specifies random seed using for autotuning to be able to reproduce exact experiments.
+* ''seed'' specifies a random seed be able to reproduce exact autotuning experiments.
 
-* ''iterations'' sets number of autotuning iterations.
+* ''iterations'' sets the number of autotuning experiment iterations (different combinations of compiler flags to try).
 
-* ''repetitions'' sets number of statistical repetitions of a single autotuning experiment.
+* ''repetitions'' sets the number of statistical repetitions of a single autotuning experiment.
 
-* ''record'' - if set to 'yes', experiments will be recorded in a repository (''local'' by default). Experiments are recorded under ''experiment'' module available in ''ck-analytics'' repository.
+* ''record'' - if set to 'yes', experiments will be recorded in a repository (''local'' by default). Experiments are recorded under the ''experiment'' module in the ''ck-analytics'' repository.
 
-* ''record_uoa'' - if ''record=="yes"', this key can explicitly specify entry alias. If omitted, entries will be found via meta information useful for crowdtuning programs across numerous compilers and hardware - it will be described later in the ''crowdtuning experiments'' section. For example, it is possible to add sub-dictionary ''meta'' explicitly describing host and target OS, architecture, program, compiler, etc.
+* ''record_uoa'' - if ''record=="yes"'', this key can explicitly specify an entry alias. If omitted, entries will be found via meta information useful for crowdtuning programs across numerous compilers and hardware - it will be described later in the ''crowdtuning experiments'' section. For example, it is possible to add sub-dictionary ''meta'' explicitly describing host and target OS, architecture, program, compiler, etc.
 
 * ''tags'' - these comma-separated tags will be added to the entry to be able to find experiments by these tags, i.e.
 <pre>
@@ -770,9 +770,9 @@ flag (''-O3'') during the first iteration to be able to detect speed ups during 
 
 * ''record_params'' - customizes recording procedure. For example, multiple experiments can be recorded in a given ''experiment'' entry (''individual exploration points''). To avoid duplicating points with the same choices (i.e. compiler flags in our case), it is possible to set  "search_point_by_features"="yes", to find similar points by some ''features'' (see next key), aggregate result and perform statistical analysis.
 
-* ''features_keys_to_process'' - specifies list of features (flat keys including wildcards) to let CK find the same sub-experiments and update these sub-experiments, rather than adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
+* ''features_keys_to_process'' - specifies a list of features (flat keys including wildcards) that CK will use to find similar sub-experiments and update these sub-experiments, instead of adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
 
-Note, that by default, experiments will be recorded in a ''local'' CK repository. You can find recorded experiment entries (with full CID) via
+Note that, by default, experiments will be recorded in a ''local'' CK repository. You can find recorded experiment entries (with full CID) via
 <pre>
  $ ck list experiment --print_full
 </pre>
@@ -781,7 +781,7 @@ However, users may want to create multiple repositories for different experiment
 <pre>
  $ ck add repo:my-repo --quiet
 </pre>
-This repository will be created in $HOME/CK/my-repo
+This repository will be created in ''$HOME/CK/my-repo''.
 
 It is also possible to create a CK repository in any active user directory via:
 <pre>
@@ -886,7 +886,7 @@ Whenever multi-objective optimization is needed, we developed a Pareto frontier 
 only points on a multi-dimensional frontier. 
 
 It is possible to customize autotuning pipeline to apply Pareto filter 
-(file ''autotuning_configuration.json'' above) simply via 2 keys:
+(the ''autotuning_configuration.json'' file above) simply via 2 keys:
 
 * ''frontier_keys'' - list of flat keys to leave only best points during multi-objective autotuning 
 * ''frontier_features_keys_to_ignore'' - list of keys to remove from ''features_keys_to_process'' to be able to prepare a subset of points in a given entry to detect frontier (usually removing optimization dimensions, such as compiler flags, to get all subpoints with different compiler flags, but leaving other dimensions such as data set features).
@@ -994,7 +994,7 @@ where self-explaining sample of ''plot_with_variation.json'' is following:
  }
 </pre>
 
-It is possible to save this graph (as well as CK table in JSON and CSV formats) to file by adding the following keys to above JSON input file:
+It is possible to save this graph (as well as CK table in JSON and CSV formats) to file by adding the following keys to the above JSON input file:
 <pre>
  {
   "out_to_file":"2d_points_time_vs_size.png",
