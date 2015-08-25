@@ -878,15 +878,12 @@ You may find various additional examples of replaying experiments in replay* scr
 
 === Applying Pareto filter during multi-objective autotuning ===
 
-Whenever multi-objective optimization is needed, we developed a Pareto frontier module
-''math.frontier'' that can be invoked at the end of pipeline execution and leave
-only points on a multi-dimensional frontier. 
+We provide a basic [https://en.wikipedia.org/wiki/Pareto_efficiency#Pareto_frontier Pareto frontier] module ''math.frontier'' for multi-objective optimization. This filter can be invoked at the end of a pipeline to only retain points lying on a multi-dimensional frontier.
 
-It is possible to customize autotuning pipeline to apply Pareto filter 
-(the ''autotuning_configuration.json'' file above) simply via 2 keys:
+To apply Pareto filter, customize the execution pipeline (the ''autotuning_configuration.json'' file above)  via 2 keys:
 
 * ''frontier_keys'' - list of flat keys to leave only best points during multi-objective autotuning 
-* ''frontier_features_keys_to_ignore'' - list of keys to remove from ''features_keys_to_process'' to be able to prepare a subset of points in a given entry to detect frontier (usually removing optimization dimensions, such as compiler flags, to get all subpoints with different compiler flags, but leaving other dimensions such as data set features).
+* ''frontier_features_keys_to_ignore'' - list of keys to remove from ''features_keys_to_process'' to be able to prepare a subset of points in a given entry to detect frontier (usually removing optimization dimensions, such as compiler flags, to get all sub-points with different compiler flags, but leaving other dimensions such as data set features).
 
 Such approach simplifies and unifies multi-objective autotuning. Users can simply select
 characteristics to tune depending on their requirements (execution time vs energy vs code size
@@ -896,28 +893,25 @@ compilation time vs execution time for JIT; execution time and soft errors for H
 For example, the following keys can be used to systematize benchmarking of compilers 
 and their optimization heuristics for mobile systems: execution time vs code size
 
+<pre>
  {
   "frontier_keys":["##characteristics#run#execution_time#min",
                    "##characteristics#compile#binary_size#min"],
 
   "frontier_features_keys_to_ignore":["##choices#compiler_flags#*"]
  }
+</pre>
 
-Note, that instead of #min, it is possible to use #mean or #exp values again depending
-on user requirements. For example, min value is useful to stress the hardware and know
-the best possible value, while expected value is useful to know realistic behavior
-of a given code on a given hardware and environment (after enough statistical repetitions).
+Depending on user requirements, the mean (''mean'') or expected (''exp'') values can be used instead of the minimum value (''min''). For example, the peak performance of a given program on a given platform can be estimated by using the minimum execution time, whereas typical behaviour is more readily indicated by the expected value (obtained after a sufficient number of statistical repetitions).
 
-Also, more than one expected value may suggest that there there are several "states"
-in a program behavior (similar to electrons in physics) which may in turn suggest that
-some features are missing in the pipeline to describe such states (such as frequency,
-for example).
+Also, more than one expected value may suggest that a program's behaviour has several "states" (similar to electrons in physics) which may in turn suggest that
+some features should be added to the pipeline to describe such states (such as, for example, the processor frequency).
 
 Finally, note that current implementation of a Pareto filter is not optimal,
-i.e. we keep all points on a frontier. It may result in many points being
-saved particularly when more than 2 characteristics are monitored. Ideally
+i.e. we keep all points on a frontier. This may result in too many points being
+saved particularly when more than two characteristics are monitored. Ideally,
 we would like to keep only a minimal set of equidistant points on a frontier - 
-this can be a possible extension project for the future Google Summer of Code.
+this can be a possible extension project for a Google Summer of Code project.
 
 === Retrieving and visualizing experimental results ===
 
