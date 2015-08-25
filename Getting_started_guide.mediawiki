@@ -744,21 +744,14 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
 
 Here, the ''choices_order'' key specifies the list of pipeline dictionary keys that
 the program will be tuned on. Wildcards are supported,
-so `##compiler_flags#*` means that the compiler flags will be tried
+so ''##compiler_flags#*'' means that the compiler flags will be tried
 in no particular order (otherwise, we would need to add each key as
 separate sub-list).
 
-* ''choices_selection'' specifies exploration strategy for each sub-choice
-in ''choices_order''. In above example, we choose ''random'' search
-strategy with 10% probability to select a given flag tagged with ''basic,optimization''. If a flag is selected and is parametric, the parameter will be
-also randomly selected from the specified range (see description of flags
-of available compilers: ''ck list compiler'').
+* ''choices_selection'' specifies exploration strategy for each sub-choice in ''choices_order''. In above example, we choose ''random'' search strategy with 10% probability to select a given flag having the tags ''basic,optimization''. If a flag is selected and is parametric, the parameter will also be randomly selected from its specified range (see the description of flags of available compilers: ''ck list compiler'').
 
-* ''pipeline_update'' allows to update some input pipeline parameters
-that were predefined during preparation step. Here we fix kernel
-repetition of susan benchmark to 200, and force selection of a best
-flag during first iteration to be able to detect speed ups during
-autotuning versus best available optimization.
+* ''pipeline_update'' allows to override input pipeline parameters that were predefined during the preparation step. Here we fix to repeat the kernel of the ''susan'' benchmark 200 times, and force selection of the "best"
+flag (''-O3'') during the first iteration to be able to detect speed ups during autotuning versus best available optimization.
 
 * ''seed'' specifies random seed using for autotuning to be able to reproduce exact experiments.
 
