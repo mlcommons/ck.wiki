@@ -636,7 +636,7 @@ to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast).
 === Adding and modifying description of compiler flags for autotuning ===
 
 Program pipeline attempts to detect compiler version and then find an associated
-CK entry under ''compiler'' module with full description of compiler flags:
+CK entry under the ''compiler'' module with full description of compiler flags:
 <pre>
  $ ck list compiler
 </pre>
@@ -653,24 +653,21 @@ for GCC 5.2.0 in [http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a707
 or in [https://github.com/ctuning/ck-autotuning/tree/master/compiler/gcc-5.2.0-auto/.cm GitHub (desc.json)]. 
 Whenever mistakes are found, it is possible to collaboratively patch those files and gradually improve common experimental setups (similar to Wikipedia).
 
-You may find full descriptions of automatically extracted compiler flags 
+You can find full descriptions of automatically extracted compiler flags 
 as CK entries via
 <pre>
  $ ck list compiler:gcc-*-auto
 </pre>
 
-However, it happens that local GCC version may support less flags 
-(or oppositely may have extra hardware specific flags).
-
-In such case, it is possible to copy any existing entry to a new entry and 
-edit it:
+However, your local GCC may not support all the automatically extracted flags
+(and on the other hand support hardware specific flags). You can copy any existing entry and then edit the copy e.g.:
 <pre>
  $ ck cp compiler:gcc-4.9.0-auto :gcc-4.9.0-user
- $ ck find compiler:gcc-4.9.0-user
- $ more [found path]/.cm/desc.json
+ $ CK_USER_COMPILER=`ck find compiler:gcc-4.9.0-user`
+ $ vim $CK_USER_COMPILER/.cm/desc.json
 </pre>
 
-You can simply edit above desc.json file to add or remove flags. 
+You can simply edit the above `desc.json` file to add or remove flags. 
 
 In order to reuse this description for your experiments, you need
 to re-setup experimental pipeline via:
