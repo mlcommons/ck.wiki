@@ -233,7 +233,7 @@ using this entry's JSON meta description via
 <pre>
  $ ck update my_module:my_new_data @@dict
 </pre>
-                                                              
+
 You can later check this meta description via
 
 <pre>
@@ -556,8 +556,75 @@ It is also possible to share this description with cknowledge.org/repo
 </pre>
 
 If platform is not supported, we hope that researchers will
-improve, extend and share above modules to gradually cover
-all possible platforms and operating systems.
+collaboratively improve, extend and share above modules to 
+gradually cover all possible platforms and operating systems.
+
+Now, researchers can reuse above modules from their
+own CK-based scripts and modules to detect default host
+and target OS and their parameters, or change them on demand:
+
+<pre>
+ def my_func(i):
+
+    # Check if user would like to change default host/target OS and device ID
+    hos=i.get('host_os','')
+    tos=i.get('target_os','')
+    tdid=i.get('target_device_id','')
+
+    # Detecting host OS params
+    r=ck.access({'action':'detect',
+                 'module_uoa':cfg['module_deps']['platform.os'],
+                 'os':hos})
+    if r['return']>0: return r
+    hos=r['os_uid']      # Meta descrpition (dict) of host OS
+    hosd=r['os_dict']
+
+    # Detecting target os params
+    r=ck.access({'action':'detect',
+                 'module_uoa':cfg['module_deps']['platform.os'],
+                 'os':tos,
+                 'device_id':tdid})
+    if r['return']>0: return r
+    tos=r['os_uid']
+    tosd=r['os_dict']    # Meta description (dict) of target OS
+    tdid=r['device_id']  # Device ID (if unique, otherwise will ask to select)
+</pre>
+
+Note, that JSON meta description of your module should have keys:
+<pre>
+{
+  "module_deps":{
+    "platform.os":"41e31cc4496b8a8e",
+    ...
+  }
+}
+
+Alternatively, you can simply substitute <pre>cfg['module_deps']['platform.os']</pre>
+with <pre>platform.os</pre> or <pre>41e31cc4496b8a8e</pre> directly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
