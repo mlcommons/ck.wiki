@@ -605,7 +605,7 @@ with <pre>platform.os or 41e31cc4496b8a8e .</pre>
 
 === Proxing (wrapping) native tools ===
 
-CK allows researchers to avoid hardwiring their native tools 
+CK allows researchers to [[Getting_started_guide_tools|avoid hardwiring their native tools]] 
 when assembling experimental setups. Instead researchers can 
 use CK modules as a proxy that will set up environment for
 a given version of a tool, abstract interface from constant
@@ -615,26 +615,135 @@ and convert some of them into JSON output (see our papers
 and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2] 
 for more details).
 
+For this purpose, we created two modules ''soft'' and ''env''
+in ''ck-env'' repository. 
 
+Module ''soft'' allows users to describe
+existing tools and libraries, i.e. ''compiler.llvm'', 
+''compiler.cuda'', ''lib.mpfr'', ''lib.lapack'', 
+''bench.spec.cpu2006'', etc.
 
+You can check already added software descriptions via
+<pre>
+ $ ck list soft
+</pre>
 
+Each software description entry has a meta information
+including tags (to let CK modules find related software
+by semantic information rather than hardwired names),
+preset environment variables, scripts to get installed
+version, etc.
 
+It also may have a python script ''customize.py'' to 
+detect and customize environment for a given version
+of a tool or library.
 
-gcc by default
- llvm
- or Microsoft cl/intel cc/cuda etc ...
- libs
+You can check an example of CK GCC description via
+<pre>
+ $ ck load soft:compiler.gcc --min
+</pre>
 
+You can also look at description of an OpenCL library (on Linux) via
+<pre>
+ $ ck load soft:lib.opencl.linux --min
+</pre>
 
+As usual, if you want to add your own software description,
+you may just check the most close entry and copy it to a new
+entry while using it as a template.
 
+We added 2 main actions to the ''soft'' module - to detect
+current version of a given tool or library (whenever supported)
+and to set up a CK environment entry using ''env'' for a given
+software version, host and target OS. Environment entries are
+used to preset environment before executing a given tool
+thus allowing easy co-existence of multiple versions of 
+the same tool (for example, it proved to be very useful 
+when doing machine learning and autotuning research across various compilers).
 
+You can detect installed version of a given software via:
+<pre>
+ $ ck detect soft:{soft UOA}
+</pre>
 
+For example, you can check the version of your currently used 
+python simply via
+<pre>
+ $ ck detect soft:compiler.python
+</pre>
 
-env / soft
+Finally, you can set up a given version of a software (tool,
+library, benchmark) via
+<pre>
+ $ ck setup soft:{soft UOA}
+</pre>
+
+For example, you can set up a given CUDA compiler on your
+machine via
+<pre>
+ $ ck setup soft:compiler.cuda
+</pre>
+
+CK will then ask you a question about version, path
+to the compiler installation (can be ''/usr'' on Linux)
+and integer version (to be able to sort multiple versions
+and automatically return researcher the latest one, if needed).
+
+Similarly, users can set up software for LLVM, Intel and Microsoft
+ compilers, PGI, etc.
+
+It is then possible to check available environment entries
+in CK via
+<pre>
+ $ ck show env
+</pre>
+
+It is possible to prune above list by tags, for example to 
+check all installed/registered compilers in CK via
+<pre>
+ $ ck show env --tags=compiler
+</pre>
+
+It is also possible to prune this list by host or target OS,
+for example to look only software for Android (if you installed
+some, otherwise nothing will be returned) via
+<pre>
+ $ ck show env target_os=android-32
+</pre>
+
+Note, that we already provided default environments for GCC
+on all major host platforms!
+
+Now, users can set up such environments in their own scripts 
+for a given software via semantic tags rather then hardwiring
+their paths and names:
+
+<pre>
+ $ ck set env tags=compiler,gcc bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+</pre>
+or on Windows (setting environment of any C compiler):
+<pre>
+ $ call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat
+ $ if %errorlevel% neq 0 exit /b %errorlevel%
+</pre>
+
+''We plan to provide more info about adding your own software,
+but we hope that above notes can already help you understand
+CK concept and even possibly figure out further details.''
 
 === Using CK packages to install native tools (rebuild experimental setups) ===
 
 package
+
+
+
+
+
+
+
+
+
+
 
 
 
