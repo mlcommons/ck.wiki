@@ -146,7 +146,7 @@ $ ck pull repo:ck-autotuning
 $ ck pull repo:ck-ae
 </pre>
 
-Note, that when pulling ''ck-autotuning'' repository, CK will automaticaly
+Note, that when pulling ''ck-autotuning'' repository, CK will automatically
 pull all other dependencies, i.e. ''ck-env'' and ''ck-analytics'' repositories.
 
 You can find the list of shared CK repositories [[Advanced_usage_repos|here]]
@@ -444,7 +444,7 @@ as conceptually shown below:
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow3.png]]
 
 Furthermore, we added a module ''experiment'' in ''ck-analytics'' shared repository
-to provide a univeral container for experimental results. 
+to provide a universal container for experimental results. 
 
 It is possible to record new experiments to a new entry ''my_experiment'' as following:
 <pre>
@@ -465,13 +465,13 @@ It is possible to record new experiments to a new entry ''my_experiment'' as fol
  if r['return']>0: return r
 </pre>
 
-Using this simple format allows you to take advanted of other
+Using this simple format allows you to take advantage of other
 modules already shared in CK to apply statistical analysis,
 predictive analytics, crowdsource experiments, plot graphs, 
 visualize table in HTML, prepare [[Getting_started_guide.mediawiki|web widgets]] 
 with interactive graphs (for interactive
 papers), replay shred experiments, and so on. Please, see first
-examples in this [[Getting_started_guide|Getting Staterd Guide]]
+examples in this [[Getting_started_guide|Getting Started Guide]]
 for more details.
 
 Also, please check out the following [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
@@ -482,7 +482,7 @@ advantage of above autotuning and predictive analytics techniques.
 
 One of the major problems we faced when sharing experimental setups 
 across our collaborators is that they often use considerably different
-OS (different flavours of Linux, Windows, Android). 
+OS (different flavors of Linux, Windows, Android). 
 
 Since CK is more a unifying JSON API proxy between user's code 
 and native OS programs, users still need to somehow have 
@@ -576,7 +576,7 @@ and target OS and their parameters, or change them on demand:
                  'module_uoa':cfg['module_deps']['platform.os'],
                  'os':hos})
     if r['return']>0: return r
-    hos=r['os_uid']      # Meta descrpition (dict) of host OS
+    hos=r['os_uid']      # Meta description (dict) of host OS
     hosd=r['os_dict']
 
     # Detecting target os params
@@ -605,7 +605,25 @@ with <pre>platform.os or 41e31cc4496b8a8e .</pre>
 
 === Proxing (wrapping) native tools ===
 
+CK allows researchers to avoid hardwiring their native tools 
+when assembling experimental setups. Instead researchers can 
+use CK modules as a proxy that will set up environment for
+a given version of a tool, abstract interface from constant
+changes, prepare input files, call native tool, collect results
+and convert some of them into JSON output (see our papers
+[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1] 
+and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2] 
+for more details).
 
+
+
+
+
+
+gcc by default
+ llvm
+ or Microsoft cl/intel cc/cuda etc ...
+ libs
 
 
 
@@ -623,7 +641,11 @@ package
 
 == Manually sharing CK repositories ==
 
-If you repository is local and not already shared via GITHUB, 
+Now you should be ready to share your experimental setups with your
+colleagues, the community or Artifact Evaluation Committee as
+CK repositories.
+
+If your repository is local and not already shared via GITHUB, 
 you can easily share it with your colleagues, submit for
 Artifact Evaluation or add it to Digital Libraries as a 
 standard zip (or any other) archive.
