@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-= Example 5: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning =
+= Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning =
 
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 

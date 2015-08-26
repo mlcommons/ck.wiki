@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-Currently being heavily updated - PLEASE, CHECK IT LATER!
+= Example 6: Adding and sharing new user artifacts and workflows =
 
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections and familiar with CK high-level concepts and basic usage.''
 
