@@ -598,9 +598,10 @@ Note, that JSON meta description of your module should have keys:
     ...
   }
 }
+</pre>
 
 Alternatively, you can simply substitute <pre>cfg['module_deps']['platform.os']</pre>
-with <pre>platform.os</pre> or <pre>41e31cc4496b8a8e</pre> directly.
+with <pre>platform.os or 41e31cc4496b8a8e</pre> directly.
 
 
 
