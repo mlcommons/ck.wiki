@@ -2,3 +2,78 @@
 
 = Example 5: compiling and running simple CUDA application via CK =
 
+Some of our colleagues use CUDA for their HPC applications
+and they asked us to provide support in CK. 
+
+We shared all necessary functionality (Linux and Windows) 
+as well as various benchmarks which you can check by pulling 
+the following repository:
+
+<pre>
+ $ ck pull repo:ctuning-programs
+</pre>
+
+We expect that you have CUDA drivers and toolkit (with nvcc compiler)
+installed on your system.
+
+You just need to register nvcc compiler in CK via
+<pre>
+ $ ck setup soft:compiler.cuda
+</pre>
+
+CK will ask you the version number, path to CUDA toolkit 
+(you should enter ''/usr'' if your nvcc compiler is in ''/usr/bin''
+on Linux), and integer version number (for sorting).
+
+In case of success, you can see registered CUDA environment in CK via
+<pre>
+ $ ck show env --tags=cuda
+</pre>
+
+Now, you can check our demo CUDA program which should print 
+CUDA device and its compute capabilities:
+<pre>
+ $ ck compile program:tool-print-cuda-devices
+</pre>
+
+In case of successful compilation, you can run this code as following
+<pre>
+ $ ck run program:tool-print-cuda-devices
+</pre>
+
+Normally, you should see brief information about your device.
+
+Sometimes, you may need sudo to run such code. In such case
+add flag ''--sudo'', i.e.
+<pre>
+ $ ck run program:tool-print-cuda-devices --sudo
+</pre>
+
+If you can see information about device, you can use all shared CUDA
+benchmarks for compilation, execution, autotuning and run-time adaptation
+as any other standard CK benchmark described in previous "Getting Started Guide"
+sections.
+
+You can see shared CUDA benchmarks via
+<pre>
+ $ ck list program:*cuda*
+</pre>
+
+Just note, that above benchmarks use our OpenME plugin library to 
+expose internal application parameters and characteristics to
+outside world. However, it can not be compiled with nvcc,
+hence you need either to install it using any standard compiler
+or compile and run non CUDA benchmark first (above library
+will be then installed automatically).
+
+For example, compile first benchmark ''cbench-automotive-susan'' via
+<pre>
+ $ ck compile program:cbench-automotive-susan
+</pre>
+
+In case of successful compilation, you can now compile and run your
+CUDA benchmarks using our universal program compilation and execution
+workflow (pipeline) simply as:
+<pre>
+ $ ck run pipeline:program program_uoa=polybench-cuda-2mm
+</pre>
