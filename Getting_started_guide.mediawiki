@@ -838,14 +838,14 @@ For example, it is possible to list all points for above compiler flags autotuni
  $ ck list_points experiment:demo-autotune-flags-susan-linux-i10
 </pre>
 
-We found such organization of experiments via native file system and schema-free, extensible
+We have found such organization of experiments via native file system and schema-free, extensible
 JSON file very convenient for quick prototyping of ideas and sharing of results
-either via CK or even via standard OS tools, rather than spending enormous time
-to deal with MySQL (or any other database queries), specification, changes in tables,  
-etc and still keeping duplicates in some ad-hoc CVS, TXT and HTML files. 
-However, when idea is validated, it is possible to document API, provide data 
-specification (for example along with a publication) 
-or even connect MySQL or any other database as a fast backend to CK if needed.
+either via CK or even via standard OS tools, instead of spending lots of time
+dealing with MySQL (or any other database) queries, specification, changes in tables,  
+etc., and still duplicating information in ad-hoc CSV, TXT and HTML files. 
+When you have validated an idea, however, you can always document an API, provide a data 
+specification (for example, along with a publication),
+or even connect MySQL (or any other database) as a fast backend to CK.
 
 === Reproducing experiments ===
 
