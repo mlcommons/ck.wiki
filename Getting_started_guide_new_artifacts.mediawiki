@@ -719,11 +719,11 @@ for a given software via semantic tags rather then hardwiring
 their paths and names:
 
 <pre>
- $ ck set env tags=compiler,gcc bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+ $ ck set env tags=compiler,gcc bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && gcc --version
 </pre>
 or on Windows (setting environment of any C compiler):
 <pre>
- $ call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat
+ $ call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat && gcc --version
  $ if %errorlevel% neq 0 exit /b %errorlevel%
 </pre>
 
@@ -733,20 +733,79 @@ CK concept and even possibly figure out further details.''
 
 === Using CK packages to install native tools (rebuild experimental setups) ===
 
-package
+Another common problem that researchers face when rebuilding experimental
+setups is a difficulty to reinstall all missing tools (unless already
+installed as a standard OS package) and lack of portability across
+different operating systems. 
 
+CK helped our colleagues unify this process and make it portable.
+For this purpose, we introduced a module ''package'' in ''ck-env''
+repository to serve as a container for different software while
+providing ''install'' action. Such action will not only install
+a given package but will also automatically set up an environment
+entry described above.
 
+We already shared several commonly used packages for Linux and Windows
+which you can list via (more to come)
+<pre>
+ $ ck list package
+</pre>
 
+For example, you can check the meta information of a package
+''demo-compiler-llvm-trunk-linux64'' which is used to install
+latest LLVM for Linux from a truck via:
+<pre>
+ $ ck load package:demo-compiler-llvm-trunk-linux64 --min
+</pre>
 
+Such entries have an archive of a tool (binary or sources)
+as well as OS-dependent script to perform all the actions 
+to install this tool (usually ''process.sh'' on Linux
+or ''process.bat'' on Windows). Note, that this script
+may also download an archive of a given tool version 
+from the web to avoid keeping and exchanging very large
+archives.
 
+For example, you can try to install above LLVM package via
+<pre>
+ $ ck install package:demo-compiler-llvm-trunk-linux64
+</pre>
 
+During installation , CK will execute ''process.sh'' script
+in ''package:demo-compiler-llvm-trunk-linux64'' CK entry. 
+This script will download latest LLVM version via SVN from 
+http://llvm.org/svn/llvm-project, install it and will 
+register associated ''env'' entry in CK ''local'' repository. 
 
+If installation succeeded, you will see this LLVM ''env'' entry:
+<pre>
+ $ ck show env --tags=llvm
+</pre>
 
+You can now test it via
 
+<pre>
+ $ ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
+</pre>
 
+Furthermore, unified CK entries and meta description 
+makes it simple to resolve environment dependencies, i.e.
+if user's script attempts to set environment which is not
+registered. In such case, CK will search for a given package 
+with the same tags and will try to automatically install it 
+until all dependencies are resolved.
 
+This functionality, although quite basic and simple, 
+was enough to cover many of our collaborative research 
+and experimental scenarios including machine-learning based
+software/hardware performance/energy/resiliency/cost analysis, 
+tuning and run-time adaptation.
 
-
+In the future, we would also like to provide support
+for various native OS package managers to be able
+to install not only user or unreleased software (it takes
+time before latest tool is included as standard
+OS package) but also standard tools and libraries.
 
 == Manually sharing CK repositories ==
 
