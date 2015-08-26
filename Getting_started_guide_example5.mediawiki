@@ -77,3 +77,15 @@ workflow (pipeline) simply as:
 <pre>
  $ ck run pipeline:program program_uoa=polybench-cuda-2mm
 </pre>
+
+By the way, you can similarly use OpenCL library provided by CUDA
+by registering it in CK via 
+<pre>
+ $ ck setup soft:lib.opencl.cuda
+</pre>
+
+In such case, you should be able to compile and run various
+shared OpenCL benchmarks such as 2mm via
+<pre>
+ $ ck run pipeline:program program_uoa=polybench-opencl-2mm
+</pre>
