@@ -140,12 +140,14 @@ shared CK repositories such as ''ck-env'' to support multiple
 versions of tools and libraries, ''ck-analytics'' for collaborative
 experimentation and predictive analytics, ''ck-autotuning'' for 
 universal multi-objective exploration of multi-dimensional design
-and optimization spaces (choices):
+and optimization spaces (choices), and ''ck-ae'' for generic artifacts:
 <pre>
-$ ck pull repo:ck-env
-$ ck pull repo:ck-analytics
 $ ck pull repo:ck-autotuning
+$ ck pull repo:ck-ae
 </pre>
+
+Note, that when pulling ''ck-autotuning'' repository, CK will automaticaly
+pull all other dependencies, i.e. ''ck-env'' and ''ck-analytics'' repositories.
 
 You can find the list of shared CK repositories [[Advanced_usage_repos|here]]
 (and you may add your own one there too). You can also find a list of all 
@@ -478,18 +480,89 @@ advantage of above autotuning and predictive analytics techniques.
 
 === Supporting different platforms and environments ===
 
+One of the major problems we faced when sharing experimental setups 
+across our collaborators is that they often use considerably different
+OS (different flavours of Linux, Windows, Android). 
+
+Since CK is more a unifying JSON API proxy between user's code 
+and native OS programs, users still need to somehow have 
+all necessary native tools installed.
+
+It is already possible to easily share experimental setups 
+with CK installed as a Virtual Machine image (for example via 
+[http://www.docker.com Docker] or [http://www.virtualbox.org Virtual Box]).
+
+However, since we are doing computer systems' R&D where software
+and even hardware is changing every day and becomes outdated very
+quickly, we noticed that most of our colleagues want to actually
+rebuild and rerun experimental setups using their own native
+tools (latest or different operating systems, compilers and
+libraries) rather than using VM images. 
+
+Furthermore, in CK concept, we want all artifacts and
+experimental setups to be easily evolvable, extensible and
+reusable rather than being kept as snapshots.
+
+Hence, we reserved 3 keys in CK JSON API to identify
+host OS, target OS and target device ID (for example,
+for multiple Android devices connected to host):
+* ''host_os''
+* ''target_os''
+* ''target_device_id''
+
+The first two keys are actually UOA of a module ''os''
+(''ck-env'' repository) used to describe changes between
+different operating systems. You can see available
+OS descriptions via:
+
+<pre>
+ $ ck list os
+</pre>
+
+To have an idea about which kind of parameters we describe
+in OS, you can check meta description of the 64 bit generic
+Linux via:
+<pre>
+ $ ck load os:linux-64 --min
+</pre>
+
+You can also check out shared Android OS description via
+<pre>
+ $ ck load os:android19-arm --min
+</pre>
+
+We also added several CK module ''platform*'' that help
+researchers get or set parameters of host and target platforms:
+<pre>
+ $ ck list module:platform*
+</pre>
+
+For example, it is possible to detect all host platform
+parameters simply via
+<pre>
+ $ ck detect platform
+</pre>
+
+If you have an Android device connected to your host machine
+via ''adb'', you can obtain its parameters via
+<pre>
+ $ ck detect platform --target_os=android-32
+</pre>
+
+It is also possible to share this description with cknowledge.org/repo
+(to keep track of CK-compatible devices) via:
+<pre>
+ $ ck detect platform --share
+</pre>
+
+If platform is not supported, we hope that researchers will
+improve, extend and share above modules to gradually cover
+all possible platforms and operating systems.
 
 
 
 
-VM - is not easily reusable
-Docker - is not portable across platforms
 
-  Not just sharing as package but reusable ...
-
-
-OS
-platform.*
 
 env / soft
 
