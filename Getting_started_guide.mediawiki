@@ -178,17 +178,17 @@ We have gradually converged on this repository structure after many years of R&D
 
 The CK command line front-end ''ck'' is invoked as follows:
 <pre>
- $ ck [module_function] [module_UOA] (parameters) (@input.json)
+ $ ck [module_function] [module_UOA] (options)
 </pre>
 
-CK prepares a dictionary from ''parameters'' and passes the prepared dictionary to the ''module_function'' function from the ''module_UOA'' module.
+CK prepares a dictionary from options and passes the prepared dictionary to the ''module_function'' function from the ''module_UOA'' module.
 
 For example, 
 
 <pre>
- $ ck list program uoa key1=value1 --key2=value2 --key3 
+ $ ck list program uoa key1=value1 --key2=value2 --key3 @input1.json @input2.json
 </pre>
-will internally results in the following input dictionary:
+will first result in the following input dictionary:
 
 <pre>
   input={
@@ -199,6 +199,9 @@ will internally results in the following input dictionary:
     "key2":"yes"
   }
 </pre>
+
+Next, JSON dictionary from input1.json and input2.json will be merged with 
+this input.
 
 Further, any CK function also returns a dictionary with at least entry:
 <pre>
@@ -404,7 +407,7 @@ For our research on making performance/energy/size autotuning and modeling
 practical, we implemented a universal program pipeline (i.e. function ''pipeline''
 in module ''program''). We gradually extend it whenever new 
 technology is being available or whenever users report some unexpected 
-behavior that has to be fixed (see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]).
+behaviour that has to be fixed (see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-program-pipeline.png]]
 
@@ -458,7 +461,7 @@ as conceptually shown below.
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
 This allows us to collaboratively explore large design and optimization spaces,
-model behavior of various components of computer systems, correlate multiple 
+model behaviour of various components of computer systems, correlate multiple 
 characteristics with choices and features, and predict better optimizations or hardware 
 designs when enough knowledge is collected (as described in [http://hal.inria.fr/hal-01054763 1] 
 and [http://arxiv.org/abs/1506.06256 2]).
@@ -484,7 +487,7 @@ The ''autotune'' function takes various parameters as input describing
 To demonstrate basic autotuning, we decided to implement an old but yet unsolved
 compiler flag tuning scenario. For simplicity, we added all Linux scripts to 
 the entry ''demo:autotuning-compiler-flags-susan-linux'' in ''ck-autotuning'' repository
-(there are also demos available for Windows or exploring behavior of various kernels 
+(there are also demos available for Windows or exploring behaviour of various kernels 
 including OpenCL-based versus multiple data sets [https://hal.inria.fr/inria-00436034 Paper]).
 
 You can find this entry simply as:
@@ -871,7 +874,7 @@ Now it is possible either just to check that output is the same (replaying exper
 or validating varying characteristics (reproducing experiment). In the latter case, 
 all characteristics will be compared with the recorded one and any difference of more 
 than 10% (customizable via --threshold_to_compare) will be reported.
-This allows us to analyze unexpected behavior and collaboratively improve experimental pipelines
+This allows us to analyze unexpected behaviour and collaboratively improve experimental pipelines
 to improve reproducibility, i.e. adding to program pipeline detection/setting of CPU/GPU frequency, 
 state of the network or cache, pinning of threads, etc as described conceptually in the following
 papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
