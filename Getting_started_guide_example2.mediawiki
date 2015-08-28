@@ -37,10 +37,10 @@ Note that HOG requires a C++11 compatible compiler (e.g. GCC 4.9). Please see ou
 
 == Installing software dependencies ==
 We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program has a dependency on 4 third-party libraries: 
-* OpenCL - vendor library
-* Intel TBB - Intel's thread basic blocks
-* OpenCV - popular open-source image/video processing library
-* xOpenME - our run time library to expose various parameters to outside world via JSON files (or to tune internal application parameters) - it's a stripped and simplified version of our OpenME plugin framework
+* OpenCL - your GPU vendor's OpenCL library.
+* [https://www.threadingbuildingblocks.org TBB] - Intel's Threading Building Blocks.
+* [http://opencv.org/ OpenCV] - popular open-source image/video processing library.
+* xOpenME - our runtime library to expose via JSON files various parameters to outside world (or to tune internal application parameters) - it's a stripped-down version of our [https://github.com/ctuning/openme OpenME] plugin framework.
 
 We provide CK packages for all above dependencies except OpenCL. 
 We expect that OpenCL is already installed for your target machine 
