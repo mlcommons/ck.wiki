@@ -18,4 +18,4 @@ Basic idea behind predictive analytics, is to speed up exploration of large and 
 * [http://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:2osOgNQ5qMEC paper 2]
 * [https://hal.inria.fr/hal-01054763 paper 3]
 
-It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-mind mailing list]!
+It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-knowledge mailing list]!

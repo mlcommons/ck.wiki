@@ -12,9 +12,9 @@ Hence, if you have any questions, comments, feedback or issues, do not hesitate
 to get in touch - our bandwidth is very limited but we still try to answer to
 everyone!
 
-* Questions about using CK for sharing code/data/results for Artifact Evaluation:[http://groups.google.com/group/collective-mind mailing list], [irc://irc.freenode.com:6667/ctuning cTuning IRC channel (ping us before)], [mailto:Grigori.Fursin@cTuning.org Grigori Fursin]
+* Questions about using CK for sharing code/data/results for Artifact Evaluation:[http://groups.google.com/group/collective-knowledge mailing list], [irc://irc.freenode.com:6667/ctuning cTuning IRC channel (ping us before)], [mailto:Grigori.Fursin@cTuning.org Grigori Fursin]
 
-* General discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-mind Google group]
+* General discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-knowledge Google group]
 
 * Research and development discussions related to collaborative analysis, optimization and co-design of faster, smaller, more power efficient and reliable software and hardware (using CK): [http://groups.google.com/group/ctuning-discussions Google group]
 

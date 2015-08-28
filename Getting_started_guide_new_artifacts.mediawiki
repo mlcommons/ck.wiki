@@ -363,7 +363,7 @@ for some module:
 Note, that we expect the community to share info about new modules
 and actions or ask questions via various public forums including
 our mailing lists:
-* http://groups.google.com/group/collective-mind - for general topic about CK, APIs, knowledge sharing and reproducibility
+* http://groups.google.com/group/collective-knowledge - for general topic about CK, APIs, knowledge sharing and reproducibility
 * http://groups.google.com/group/ctuning-discussions - related to collaborative SW/HW performance (energy, reliability, accuracy) analysis, optimization and adaptation.
   
 You can find further details on CK API, various productivity functions

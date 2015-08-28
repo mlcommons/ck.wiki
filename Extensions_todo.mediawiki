@@ -2,7 +2,7 @@
 
 CK can open up many interesting, collaborative and reproducible research and development opportunities. We will be adding new scenarios here, or open [https://github.com/ctuning/ck/issues tickets] for enhancements here. 
 
-You are very welcome to suggest your own scenarios, provide links to your own CK repositories or use our [https://groups.google.com/forum/#!forum/collective-mind mailing list] for discussions.
+You are very welcome to suggest your own scenarios, provide links to your own CK repositories or use our [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] for discussions.
 
 ''Note: we are currently looking for universities interested to host our interdisciplinary lab with our advanced MS and PhD courses based on CK technology. If you are interested or want to know more, 
 do not hesitate to [[Contacts|get in touch]].''
