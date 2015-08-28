@@ -523,12 +523,18 @@ a pipeline input file ''_setup_program_pipeline_tmp.json'' will be created.
 
 It is now possible to execute this pipeline via
 <pre>
- $ ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json (--repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json)
+ $ ck run pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json --repetitions=4 --save_to_file=$PWD/_program_pipeline_output_tmp.json
 </pre>
 where it is possible to optionally specify number of repetition of an experiment
 (if more than 1, statistical analysis will be performed via ''math.variation'' module), 
 and record pipeline output with updated ''characteristics'', ''features'' and ''state'' to 
 ''_program_pipeline_output_tmp.json''.
+
+Note, that --repetitions and --save_to_file are optional.
+Also, note that --save_to_file takes full path to the output file, 
+otherwise it will be created in the ''tmp'' directory of a compiled program. 
+You may hence want to substitute $PWD (returns current directory in Linux) 
+with your own full path.
 
 The output JSON file has 3 main keys:
 * ''experiment_desc'' - to describe pipeline and default parameters (for reproducibility)

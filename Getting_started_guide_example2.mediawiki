@@ -198,6 +198,10 @@ First, let's try to run HOG while setting CPU and GPU frequency to max:
  $ ck run pipeline:program program_uoa=realeyes-hog-opencl-tbb --speed --cpu_freq=max --gpu_freq=max dataset_uoa=3fe364dc4d218734 --repetitions=3 --save_to_file=$PWD/tmp-output-max.json
 </pre>
 
+Here, $PWD will be substituted by Linux bash with a current directory
+(otherwise, output wlil be recorded in the tmp directory of
+a compiler program). On Windows you may want to use ''%CD%'' instead.
+
 It should set CPU/GPU freq to max, select one of the available datasets, 
 run program 3 times, perform some basic statistical analysis of variation,
 and save workflow (pipeline) state into tmp-output-max.json 
