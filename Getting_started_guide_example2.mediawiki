@@ -69,26 +69,26 @@ or for Android via
 You will be asked a few questions about the installation path for this library
 excluding /lib, i.e. /usr if it is installed in /usr/lib!
 
-If OpenCL library is installed correctly, it is possible to compile and run a simple
-OpenCL program which prints number of available devices:
+To test whether the OpenCL library is installed correctly, compile and run a simple
+OpenCL program that prints some device info:
 <pre>
  $ ck compile program:tool-print-opencl-devices
  $ ck run program:tool-print-opencl-devices
 </pre>
-Sometimes, you may need to run OpenCL program as root. In such case, you can run 
-above program as root via
+
+To run an OpenCL program as root, add ``--sudo''
 <pre>
- $ ck run program:tool-print-opencl-devices --root
+ $ ck run program:tool-print-opencl-devices --sudo
 </pre>
 
-Installing Intel TBB and OpenCV is possible via shared CK packages via:
+You can also install TBB and OpenCV from shared CK packages:
 <pre>
  $ ck install package:lib-tbb43-20150424oss-src
  $ ck install package:lib-opencv-2.4.11-opencl-tbb-src-linux
 </pre>
 
-In both above cases, installation scripts will download sources 
-from the TBB and OpenCV websites and will rebuild them.
+In both cases, installation scripts will download sources 
+from the TBB and OpenCV websites, and will rebuild them.
 
 Due to some complexities of OpenCV installation, we provided
 separate packages for Windows and Android, i.e. on Windows
