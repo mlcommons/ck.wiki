@@ -2,29 +2,17 @@
 
 = Example 2: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project =
 
-We expect that you already read previous sections of [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts and have CK installed on your machine.
+We expect that you have already followed the previous section of the [[Getting_started_guide|Getting Started Guide]], so you are familiar with the main CK concepts and have installed CK on your machine.
 
-We started recently using CK to enable code and data sharing in the EU FP7 CARP
-project as well as rebuilding environment to reproduce experimental workflow.
+In this part, we will demonstrate how to reproduce performance/energy autotuning, modeling and predictive CPU/GPU scheduling experiments using a compute-intensive image processing program. The program computes [https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients Histogram of Oriented Gradients] (HOG), a feature descriptor frequently used in computer vision for object detection. 
 
-Here we will demonstrate how to reproduce performance/energy autotuning, modeling 
-and predictive CPU/GPU scheduling experiments of a real image processing OpenCL-based 
-HOG application used this project via CK. 
+This program was extracted by [http://www.realeyesit.com/ Realeyes] from their flagship emotion estimation application, as part of the EU FP7 [http://carpproject.eu CARP project]. We imported the HOG program into Collective Knowledge to make it easy to compile, run and tune across multiple platforms (and eventually convert it into a self-tuning adaptive library as we describe in our [http://arxiv.org/abs/1506.06256 long-term vision paper]).
 
-Note, that rather than adding large and monolithic application, we add a striped version 
-of HOG as a small library function manually moved out of a real application to minimize 
-dependencies, simplify its compilation, sharing and tuning across available
-platforms, and gradually convert it into self-tuning adaptive library
-(see our [http://arxiv.org/abs/1506.06256 long-term vision paper]). 
-
-This library takes just one jpeg image as an input and then process it 
-first on CPU and then on GPU with OpenCL. Execution times for CPU, 
-GPU without memory transfer and GPU with memory transfer are reported
-at the end.
+The program takes one JPEG image as input and computes a feature descriptor, first on the CPU and then on the GPU (using OpenCL). The program compares output from the CPU and the GPU for correctness. Finally, the program reports the wall-clock execution time on the CPU, the wall-clock execution time on the GPU (including memory copies) and the kernel execution time on the GPU (obtained via the OpenCL [https://www.khronos.org/registry/cl/sdk/1.2/docs/man/xhtml/clGetEventProfilingInfo.html profiling API]).
 
 == Obtaining repository with shared artifacts ==
 
-You can obtain shared components from GITHUB (source code, data set, packages) via
+You can obtain shared components from GitHub (source code, data set, packages) via
 <pre>
  $ ck pull repo:reproduce-carp-project
 </pre>
