@@ -563,12 +563,6 @@ If all the steps were correct, you should be able to compile and run your new ap
  $ ck run program:my-app
 </pre>
 
-== Adding new libraries ==
-
-
-
-
-
 
 == Adding new compiler descriptions ==
 
