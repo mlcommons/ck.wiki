@@ -76,7 +76,7 @@ OpenCL program that prints some device info:
  $ ck run program:tool-print-opencl-devices
 </pre>
 
-To run an OpenCL program as root, add ``--sudo``
+If you need to run an OpenCL program as root, add ''--sudo'' and enter your root password when prompted:
 <pre>
  $ ck run program:tool-print-opencl-devices --sudo
 </pre>
