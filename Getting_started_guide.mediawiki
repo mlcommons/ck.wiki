@@ -534,7 +534,8 @@ Note, that --repetitions and --save_to_file are optional.
 Also, note that --save_to_file takes full path to the output file, 
 otherwise it will be created in the ''tmp'' directory of a compiled program. 
 You may hence want to substitute $PWD (returns current directory in Linux) 
-with your own full path.
+with your own full path. If you use Windows, you should use %CD% instead
+(or full path).
 
 The output JSON file has 3 main keys:
 * ''experiment_desc'' - to describe pipeline and default parameters (for reproducibility)
