@@ -26,12 +26,11 @@ or
  $ ck search program --tags=hog
 </pre>
 
-Normally, you should see:
-* realeyes-hog-opencl ''- CPU version does not use parallelization''
-* realeyes-hog-opencl-tbb ''- CPU version uses Intel TBB for parallelization''
+You should see two entries: 
+* realeyes-hog-opencl '' - sequential CPU version''
+* realeyes-hog-opencl-tbb '' - parallel CPU version (uses [https://www.threadingbuildingblocks.org/ Intel TBB])''
 
-Note, that HOG requires C++ compiler with C++11 capabilities. We tested it successfully
-with GCC 4.9 and with some latest Intel compilers. You may check out our public notes via
+Note that HOG requires a C++11 compatible compiler (e.g. GCC 4.9). Please see our public notes via
 <pre>
  $ ck wiki program:realeyes-hog-opencl
 </pre>
