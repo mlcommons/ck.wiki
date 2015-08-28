@@ -1,5 +1,8 @@
 ''[[Home|Home]]''
 
+''We strongly suggest you to read [[Motivation|this motivation section]]
+to understand basic CK concepts before proceeding with this tutorial!''
+
 == Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
 
 The purpose of this tutorial is to give you a high-level overview of the CK capabilities.
