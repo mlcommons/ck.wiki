@@ -507,7 +507,7 @@ including OpenCL, OpenCV and Intel TBB:
 You can find details about how to register environment for above
 libraries (and thus elegantly supporting multiple version of the
 same library or tool installed on user platform) and tools in the
-following [[Getting_started_guide_example2|Getting Started Guide for this benchmark]].
+following [[Getting_started_guide_example_slambench|Getting Started Guide for this benchmark]].
 
 It has extra build variables:
 <pre>

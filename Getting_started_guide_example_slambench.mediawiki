@@ -218,7 +218,7 @@ The typical std output of the execution will be as following:
 
 Importantly, these parameters including ''run_time_state'' are exposed 
 via our OpenME interface, briefly described in the 
-[[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interface|next section]]
+[[Getting_started_guide_example_hog#Exposing_runtime_parameters_via_xOpenME_interface|next section]]
 of this Getting Started Guide.
 
 It allows to expose video width and height, accelerator name,

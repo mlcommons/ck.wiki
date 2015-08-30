@@ -25,7 +25,7 @@ It is possible to easily install them via CK (for any target including Android):
  $ ck install package:lib-rtl-xopenme
 </pre>
 
-Brief description and examples are available in [[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interface|Getting Started Guide]].
+Brief description and examples are available in [[Getting_started_guide_example_hog#Exposing_runtime_parameters_via_xOpenME_interface|Getting Started Guide]].
 
 Note, that OpenME can be used as a standalone event-based plugin framework 
 that we already successfully used in:

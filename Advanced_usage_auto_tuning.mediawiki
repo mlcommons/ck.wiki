@@ -34,4 +34,4 @@ Further details of the current implementation of universal autotuning
 in CK are available in the following reproducible examples: 
 [[Getting_started_guide|E1 (Getting Started Guide)]], 
 [[Getting_started_guide_example_slambench|E2]]
-and [[Getting_started_guide_example2|E3]]. 
+and [[Getting_started_guide_example_hog|E3]]. 
