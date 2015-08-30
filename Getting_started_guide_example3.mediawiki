@@ -53,7 +53,44 @@ OpenCL version of slambench has the following dependencies:
 * xOpenME - our run time library to expose various parameters to outside world via JSON files (or to tune internal application parameters) - it's a stripped and simplified version of our OpenME plugin framework
 * hardware and OS dependent scripts to change CPU/GPU frequency and monitor energy
 
-Please, check out [[Getting_started_guide_example2#Installing_software_dependencies|here]] how to register your vendor's OpenCL library in CK.
+We provide CK packages for all above dependencies except OpenCL. 
+We expect that OpenCL is already installed for your target machine 
+and you only have to register its path in CK via ''soft'' module.
+For this purpose, find the most close CK software description for your
+OpenCL library via:
+<pre>
+ $ ck list soft:lib.opencl.*
+</pre>
+
+You can register a generic Linux OpenCL library (libOpenCL.so) in CK via:
+<pre>
+ $ ck setup soft:lib.opencl.linux
+</pre>
+
+If you use MALI GPUs you can install a related OpenCL version for Linux (for example
+for Chromebooks) via
+<pre>
+ $ ck setup soft:lib.opencl.mali
+</pre>
+or for Android via
+<pre>
+ $ ck setup soft:lib.opencl.mali --target_os=android19-arm
+</pre>
+
+You will be asked a few questions about the installation path for this library
+excluding /lib, i.e. /usr if it is installed in /usr/lib!
+
+If OpenCL library is installed correctly, it is possible to compile and run a simple
+OpenCL program which prints number of available devices:
+<pre>
+ $ ck compile program:tool-print-opencl-devices
+ $ ck run program:tool-print-opencl-devices
+</pre>
+Sometimes, you may need to run OpenCL program as root. In such case, you can run 
+above program as root via
+<pre>
+ $ ck run program:tool-print-opencl-devices --root
+</pre>
 
 As for toon, we prepared and shared a CK package including archive with version 2.2. 
 You can install it on your machine via:
@@ -69,8 +106,62 @@ installation of this package:
  $ ck install package:lib-rtl-xopenme
 </pre>
 
-Finally, you may need to install shared and OS dependent scripts for your platform
-as described [[Getting_started_guide_example2#Installing_hardware_and_OS_dependent_scripts|here]].
+== Installing hardware and OS dependent scripts ==
+
+Some of the low-level hardware functionality such as setting CPU and GPU frequency,
+obtaining hardware counters or monitoring energy consumed by various parts
+of hardware may require OS tools and scripts. 
+
+We started collecting and unifying such scripts using entry ''script:platform.init''
+in ''ck-autotuning'' repository. You can check available sub-directories in
+this entry found via
+<pre>
+ $ ck find script:platform.init
+</pre>
+
+Currently we provided support for the following platforms:
+* chromebook-ubuntu
+* generic-android
+* generic-linux
+* generic-odroid
+
+Before starting experiments, you need to copy (and possibly customize) scripts 
+from the directory with the most close platform to any directory in your PATH environment.
+Alternatively, you can create a new directory $HOME/bin, copy there all scripts
+and add it to your PATH directory:
+<pre>
+ $ export PATH=$HOME/bin:$PATH
+</pre>
+
+Now, you can try several scripts (may require SUDO password):
+<pre>
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq 
+</pre>
+
+Then, you can try to set you system to max frequency:
+<pre>
+ $ ck-set-performance
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq
+</pre>
+
+Next, you can try to set you system to powersaving mode:
+<pre>
+ $ ck-set-powersave
+ $ ck-print-cpu-freq
+ $ ck-print-gpu-freq
+</pre>
+
+If something is not working, you may customize your local scripts
+or even share them for your platform.
+
+Note, that if you use Android-based target, you should copy
+those scripts to /data/local/tmp .
+
+Also note, that Odroid platform has scripts that can measure
+voltage, current, power and energy for GPU, memory system,
+A7 and A15 cores as well as processor temperature and fan speed.
 
 == Compiling and running slambench via universal program pipeline ==
 
@@ -125,7 +216,11 @@ The typical std output of the execution will be as following:
   "total_execution_time_from_kernels": 0.18812500000000001
  } 
 
-Note, that these parameters including ''run_time_state'' are exposed via our [[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interfaceOpenME interface]].
+Importantly, these parameters including ''run_time_state'' are exposed 
+via our OpenME interface, briefly described in the 
+[[Getting_started_guide_example2#Exposing_runtime_parameters_via_xOpenME_interface|next section]]
+of this Getting Started Guide.
+
 It allows to expose video width and height, accelerator name,
 number of compute units, number of OpenMP threads, number of executed
 frames, execution time and FPS (frames per second).

@@ -33,5 +33,5 @@ Further details of the current implementation of universal autotuning
 (for execution time, energy, accuracy, code size, compilation time, etc) 
 in CK are available in the following reproducible examples: 
 [[Getting_started_guide|E1 (Getting Started Guide)]], 
-[[Getting_started_guide_example2|E2]] 
-and [[Getting_started_guide_example3|E3]].
+[[Getting_started_guide_example_slambench|E2]]
+and [[Getting_started_guide_example2|E3]]. 
