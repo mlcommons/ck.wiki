@@ -90,7 +90,17 @@ You can also install TBB and OpenCV from shared CK packages:
 In both cases, installation scripts will download sources 
 from the TBB and OpenCV websites, and will rebuild them.
 
-Due to some complexities of OpenCV installation, we provided
+Due to some complexities of OpenCV installation, we strongly 
+suggest alternative solution - installing OpenCV as a binary
+package using standard OS procedures 
+(for example, using ''sudo apt-get install libopencv-dev''
+or by downloading and installing OpenCV .exe package on Windows)
+and then registering it in CK similarly to OpenCL via 
+<pre>
+ $ ck setup soft:lib.opencv
+</pre>
+
+If you are still willing to recompile OpenCV, we provided
 separate packages for Windows and Android, i.e. on Windows
 it is possible to install it via:
 <pre>
