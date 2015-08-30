@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-= Example 2: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project =
+= Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project =
 
 We expect that you have already followed the previous section of the [[Getting_started_guide|Getting Started Guide]], so you are familiar with the main CK concepts and have installed CK on your machine.
 
