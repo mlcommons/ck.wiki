@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-= Example 3: design space exploration of the OpenCL KFusion program from the PAMELA project =
+= Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project =
 
 We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], familiar with the main CK concepts, have CK installed on your machine.
 
