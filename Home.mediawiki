@@ -13,7 +13,7 @@
 *** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application via CK]]
 *** [[Getting_started_guide_new_artifacts|Example 6: adding and sharing new user artifacts and workflows]]
 *** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
-*** [[Getting_started_guide_new_artifacts_clsmith|Example 8: converting clsmith to CK (OpenCL compiler testing)]]
+*** [[Getting_started_guide_clsmith|Example 8: converting clsmith to CK (OpenCL compiler testing)]]
 *** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 ** [[Installation|Full installation and customization]]
 ** [[Description|Description of shared CK entries (code and data)]]
