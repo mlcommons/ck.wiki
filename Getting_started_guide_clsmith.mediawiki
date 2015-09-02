@@ -36,3 +36,28 @@ You can obtain clsmith artifact in CK format simply via
 Extra repositories including ''ck-autotuning'', ''ck-analytics'' and ''ck-env'' 
 will also be automatically pulled.
 
+== Repository structure ==
+
+This repository has the following entries:
+* ''program:tool-cl-launcher-1.0'' - universal OpenCL launcher in CK format (as ''program'')
+* ''dataset:clsmith-basic-100'' - a number of OpenCL kernels as CK data sets for above program
+* ''dataset:clsmith-vector-100'' - a number of vector OpenCL kernels as CK data sets for above program
+* ''script:explore-datasets'' - scripts to run and check all above kernels for correctness and share results (crowdsourcing experiments)
+* ''experiment.view:explore-clsmith-datasets'' - description of experiments to build HTML tables with results
+
+== Prerequisites ==
+
+To run experiments with clsmith, you need to following additional artifacts:
+* Any standard compiler (for example, GCC, ICC, LLVM or CL)
+* OpenCL - vendor OpenCL library
+* xOpenME - our run time library to expose various parameters to outside world via JSON files 
+
+You can check how to install/register above tools in CK in one of the previous example
+[[Getting_started_guide_example_slambench#Installing_software_dependencies|here]].
+
+
+== Testing ==
+
+
+
+- Universal launcher for OpenCL kernels (CK format allows to run it on Linux, Windows, Android whil 
