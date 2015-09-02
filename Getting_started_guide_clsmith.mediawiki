@@ -142,4 +142,17 @@ analysis tools.
 
 == Crowdsourcing experiments ==
 
+Briefly, clsmith needs to run the same experiments on many machines to statistically detect whether 
+there is a bug in an OpenCL kernel or a given compiler. We provided two additional scripts to crowdsource such experiments among volunteers and aggregate results in some CK server (for a demo, we used our public [http://cknowledge.org/repo cknowledge.org/repo] server).
+
+You can run the same experiments as above and also share info about bugs via
+<pre>
+ $ ./explore_datasets_basic_100_crowd.bat
+ $ ./explore_datasets_vector_100_crowd.bat
+</pre>
+
+You can view live results via web for basic kernels [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+You can also see all results at [http://cknowledge.org/repo cknowledge.org/repo] - just select ''Experiments''
+and ''clsmith'' as tags.
+
 == Explaining CK-based clsmith format ==
