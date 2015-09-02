@@ -40,8 +40,8 @@ will also be automatically pulled.
 
 This repository has the following entries:
 * ''program:tool-cl-launcher-1.0'' - universal OpenCL launcher in CK format (as ''program'')
-* ''dataset:clsmith-basic-100'' - a number of OpenCL kernels as CK data sets for above program
-* ''dataset:clsmith-vector-100'' - a number of vector OpenCL kernels as CK data sets for above program
+* ''dataset:clsmith-basic-100'' - 100 basic OpenCL kernels as CK data sets for above program
+* ''dataset:clsmith-vector-100'' - 100 vector OpenCL kernels as CK data sets for above program
 * ''script:explore-datasets'' - scripts to run and check all above kernels for correctness and share results (crowdsourcing experiments)
 * ''experiment.view:explore-clsmith-datasets'' - description of experiments to build HTML tables with results
 
@@ -60,7 +60,85 @@ and start running experiments via CK immediately!
 
 == Running local experiments ==
 
-Universal launcher for OpenCL kernels (CK format allows to run it on Linux, Windows, Android whil 
+clsmith runs multiple and slightly modified OpenCL kernels on multiple machines
+to detect when compiler crashes, collect statistic and statistically decide
+whether there is a compiler or application bug.
+
+We prepared several scripts to perform such experiments. 
+They are available in the following directory:
+<pre>
+ $ ck find script:explore-datasets
+</pre>
+
+Please, change your current directory to above one.
+
+CK format allows us to implement universal OpenCL kernel launcher
+as standard CK program which takes as parameters dataset entry with kernels,
+and OpenCL platform and device IDs. This, in turn, allows us to reuse
+universal autotuning/exploration functionality from CK via ''program'' pipeline,
+and run it on any supported OS (Windows, Linux, Android, OS X, etc).
+
+First, you need to prepare OpenCL launcher pipeline:
+<pre>
+$ ./_clean_tool_clsmith_pipeline.bat
+$ ./_setup_tool_clsmith_pipeline.bat
+</pre>
+
+You can pre-select any default values (some of them will be changed
+during data set exploration).
+
+Now, you can test that pipeline runs on your system (and thus all
+libraries and compilers are properly installed) via
+<pre>
+$ ./_start_tool_clsmith_pipeline.bat
+</pre>
+
+In case of success, you can now explore all available datasets while
+compiling and running code for each of them via 2 pre-defined scripts:
+<pre>
+$ ./explore_datasets_basic_100.bat
+$ ./explore_datasets_vector_100.bat
+</pre>
+
+These scripts record only failed experiments in a reproducible way in two CK ''experiment'' entries:
+<pre>
+$ ck find experiment:explore-clsmith-datasets-*
+</pre>
+
+Note, that it is possible to record all experiments but we just want to demonstrate
+how to implement continuous CK build bot that continuously crawls for unexpected
+behavior (see this paper [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 for more details]).
+
+== Visualizing, replaying and analyzing results ==
+
+It is possible to visualize results via user-friendly CK web front-end.
+To do so, you will need ''ck-web'' package installed and ck web service stared:
+<pre>
+ $ ck pull repo:ck-web
+ $ ck start web
+<pre>
+
+Now you can open your favourite web browser with the following link:
+<pre>
+ http://localhost:3344
+</pre>
+
+Select ''Experiments'' in the top menu, then enter ''clsmith'' in ''Tags'' under ''Prune entries by'' and click ''Search''. If only one entry is found, CK will automatically select it and you will see your experiment table which you can sort by clicking on the header (for example, by clicking on ''Dataset file'').
+
+Note, that in the right most column, you have buttons to replay experiments. You can click on any such button, copy contents to clipboard, and then rerun this command from CMD!
+
+You can obtain the same results in raw JSON format from CMD via 
+<pre>
+$ ./get_results_basic_100.bat
+</pre>
+
+Finally, we prepared a python script that shows you how to obtain above table, print it and convert it to CSV:
+<pre>
+$ ./start_analysis.py
+</pre>
+
+This script will create ''start_analysis_tmp.csv'' and can be used as a template to write your own
+analysis tools.
 
 == Crowdsourcing experiments ==
 
