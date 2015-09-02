@@ -60,10 +60,8 @@ and start running experiments via CK immediately!
 
 == Running local experiments ==
 
+Universal launcher for OpenCL kernels (CK format allows to run it on Linux, Windows, Android whil 
 
-==  ==
+== Crowdsourcing experiments ==
 
-
-
-
-- Universal launcher for OpenCL kernels (CK format allows to run it on Linux, Windows, Android whil 
+== Explaining CK-based clsmith format ==
