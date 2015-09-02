@@ -54,9 +54,26 @@ OpenCL version of slambench has the following dependencies:
 * hardware and OS dependent scripts to change CPU/GPU frequency and monitor energy
 
 We provide CK packages for all above dependencies except OpenCL. 
-We expect that OpenCL is already installed for your target machine 
-and you only have to register its path in CK via ''soft'' module.
-For this purpose, find the most close CK software description for your
+We expect that OpenCL is already natively installed for your target machine 
+and you only have to register its path in CK. 
+
+We remind that in CK rather than hardwiring paths to binaries
+and libraries, we use ''env'' entries that contain ''env.sh''
+or ''env.bat'' with pre-set OS environment for a given tool
+and its version.
+
+Hence, inside CK, before calling a tool (say GCC), we find
+all related ''env'' entries by tags (say ''compiler'',''gcc''),
+give user a choice which compiler version to use (in case of
+multiple environments), then set this environment and only
+then call GCC.
+
+However, rather than preparing such ''env'' entries manually,
+we created a module ''soft'' which automates this process
+for many existing and standard tools and libraries.
+
+Therefore, to register you installed OpenCL library in CK,
+you need ещ find the most close CK software description for your
 OpenCL library via:
 <pre>
  $ ck list soft:lib.opencl.*
@@ -67,7 +84,7 @@ You can register a generic Linux OpenCL library (libOpenCL.so) in CK via:
  $ ck setup soft:lib.opencl.linux
 </pre>
 
-If you use MALI GPUs you can install a related OpenCL version for Linux (for example
+If you use MALI GPUs, you can install a related OpenCL version for Linux (for example
 for Chromebooks) via
 <pre>
  $ ck setup soft:lib.opencl.mali
@@ -105,6 +122,8 @@ installation of this package:
 <pre>
  $ ck install package:lib-rtl-xopenme
 </pre>
+
+''Note, that we plan to improve and automate this process further! Please, keep in touch about the progress!''
 
 == Installing hardware and OS dependent scripts ==
 
