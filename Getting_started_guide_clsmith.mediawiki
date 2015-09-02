@@ -23,7 +23,7 @@ in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 PPoPP],
 [http://adapt-workshop.org ADAPT], [http://cTuning.org/event/ae-cgo2016 CGO],
 and other conferences and workshops).
 
-== Obtaining artifacts ==
+== Obtaining reusable artifacts ==
 
 ''We expect that you have read previous [[Motivation|"Motivation"]] and [[Home|"Getting Started Guide"]], and familiar with CK high-level concepts and basic usage.''
 
