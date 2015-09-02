@@ -4,10 +4,8 @@
 
 = Example 8: converting clsmith tool to CK format (OpenCL compiler testing) =
 
-<center>
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
-</center>
 
 '''clsmith''' is a tool to address the compiler correctness problem for many-core systems 
 through novel applications of fuzz testing to OpenCL compilers.
