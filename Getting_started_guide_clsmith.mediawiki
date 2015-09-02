@@ -52,11 +52,17 @@ To run experiments with clsmith, you need to following additional artifacts:
 * OpenCL - vendor OpenCL library
 * xOpenME - our run time library to expose various parameters to outside world via JSON files 
 
-You can check how to install/register above tools in CK in one of the previous example
+You can check how to install/register above tools in CK from one of the previous example
 [[Getting_started_guide_example_slambench#Installing_software_dependencies|here]].
 
+Note, that if you already set up above environment, you can skip this section 
+and start running experiments via CK immediately!
 
-== Testing ==
+== Running local experiments ==
+
+
+==  ==
+
 
 
 
