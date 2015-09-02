@@ -116,7 +116,7 @@ To do so, you will need ''ck-web'' package installed and ck web service stared:
 <pre>
  $ ck pull repo:ck-web
  $ ck start web
-<pre>
+</pre>
 
 Now you can open your favourite web browser with the following link:
 <pre>
