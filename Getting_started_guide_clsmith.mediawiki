@@ -4,10 +4,10 @@
 
 = Example 8: converting clsmith tool to CK format (OpenCL compiler testing) =
 
-''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
-
+<center>
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
+</center>
 
 '''clsmith''' is a tool to address the compiler correctness problem for many-core systems 
 through novel applications of fuzz testing to OpenCL compilers.
@@ -22,6 +22,8 @@ It can also serve as a template to describe and share other artifacts
 in CK format.
 
 == Obtaining artifacts ==
+
+''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
 <pre>
  $ ck pull repo:ck-autotuning
