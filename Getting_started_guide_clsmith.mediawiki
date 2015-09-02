@@ -25,7 +25,7 @@ and other conferences and workshops).
 
 == Obtaining artifacts ==
 
-''We expect that you have read previous [[Motivation|Motivation]] and [[Home|"Getting Started Guide"]], and familiar with CK high-level concepts and basic usage.''
+''We expect that you have read previous [[Motivation|"Motivation"]] and [[Home|"Getting Started Guide"]], and familiar with CK high-level concepts and basic usage.''
 
 You can obtain clsmith artifact in CK format simply via
 
