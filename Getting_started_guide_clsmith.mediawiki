@@ -25,6 +25,8 @@ in CK format.
 
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
+You can obtain clsmith artifact in CK format simply via
+
 <pre>
  $ ck pull repo:ck-clsmith
 </pre>
