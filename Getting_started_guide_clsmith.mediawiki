@@ -6,6 +6,21 @@
 
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
+
+'''clsmith''' is a tool to address the compiler correctness problem for many-core systems 
+through novel applications of fuzz testing to OpenCL compilers.
+It was shared as artifact along with PLDI'15 paper 
+"[http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html Many-Core Compiler Fuzzing]"
+(Christopher Lidbury, Andrei Lascu, Nathan Chong, Alastair F. Donaldson).
+We converted this artifact to CK format (finer-grain and reusable components) 
+and validated it on several machines. 
+
+Next, we will decribe how to obtain and use it via CK.
+It can also serve as a template to describe and share other artifacts
+in CK format.
+
 == Obtaining artifacts ==
 
 <pre>
