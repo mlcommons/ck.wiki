@@ -12,10 +12,12 @@ for many-core systems through novel applications of fuzz testing to OpenCL compi
 It was shared as artifact along with PLDI'15 paper 
 "[http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html Many-Core Compiler Fuzzing]"
 (Christopher Lidbury, Andrei Lascu, Nathan Chong, Alastair F. Donaldson).
-We converted this artifact to CK format (finer-grain and reusable components) 
-and validated it on several machines. 
+We converted this artifact to CK format (finer-grain and reusable components),
+shared as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB], 
+and validated it via experiment crowdsourcing on several machines (see 
+[http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 live results]).
 
-Next, we will decribe how to obtain and use it via CK.
+Next, we will decribe how to obtain and use clsmith via CK.
 It can also serve as a template to describe and share other artifacts
 in CK format.
 
@@ -24,7 +26,7 @@ in CK format.
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
 <pre>
- $ ck pull repo:ck-autotuning
+ $ ck pull repo:ck-clsmith
 </pre>
 
 Extra repositories including ''ck-autotuning'', ''ck-analytics'' and ''ck-env'' 
