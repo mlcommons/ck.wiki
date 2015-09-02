@@ -7,8 +7,8 @@
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
-'''clsmith''' is a tool to address the compiler correctness problem for many-core systems 
-through novel applications of fuzz testing to OpenCL compilers.
+'''clsmith''' is a tool designed to address the compiler correctness problem 
+for many-core systems through novel applications of fuzz testing to OpenCL compilers.
 It was shared as artifact along with PLDI'15 paper 
 "[http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html Many-Core Compiler Fuzzing]"
 (Christopher Lidbury, Andrei Lascu, Nathan Chong, Alastair F. Donaldson).
