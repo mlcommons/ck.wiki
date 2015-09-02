@@ -107,7 +107,7 @@ OpenCL program which prints number of available devices:
 Sometimes, you may need to run OpenCL program as root. In such case, you can run 
 above program as root via
 <pre>
- $ ck run program:tool-print-opencl-devices --root
+ $ ck run program:tool-print-opencl-devices --sudo
 </pre>
 
 As for toon, we prepared and shared a CK package including archive with version 2.2. 
