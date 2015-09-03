@@ -288,6 +288,7 @@ in CK with automatic search for libraries and data sets):
   "data_name": "cl-launcher-1.0",          # user-friendly name of the program
   "extra_ld_vars": "$<<CK_EXTRA_LIB_M>>$", # extra libs, if needed (will be taken from compiler environment
   "main_language": "c",                    # informative: program language
+  "program":"yes",                         # tells CK that it has a source code that can be compiled and executed via CK
   "process_in_tmp": "yes",                 # tells CK to compile and run program in a temp directory 
                                            #   (not to pollute original repository)
   "run_cmds": {
@@ -348,3 +349,167 @@ in CK with automatic search for libraries and data sets):
   "target_file": "cl_launcher"  # describes compiler output name for this tool
 }
 </pre>
+
+Then, we copy cl_launcher.c, cl_safe_math_macros.h, CLSmith.h and safe_math_macros.h
+to the newly created entry. We also create a small ''ck_postprocess.py''
+python script that demonstrating how to postprocess XOPENME JSON run-time output
+and possibly embedd own keys/values there:
+
+<pre>
+import json
+
+d={}
+
+print ('  (processing OpenME output ...)')
+
+# Preload tmp-ck-timer.json from OpenME if there
+exists=True
+try:
+  f=open('tmp-ck-timer.json', 'r')
+except Exception as e:
+  exists=False
+  pass
+
+if exists:
+   try:
+     s=f.read()
+     d=json.loads(s)
+   except Exception as e:
+     exists=False
+     pass
+
+   if exists:
+      f.close()
+
+d['post_processed']='yes'
+
+# Write CK json
+f=open('tmp-ck-timer.json','wt')
+f.write(json.dumps(d, indent=2, sort_keys=True)+'\n')
+f.close()
+</pre>
+
+This allows us to immediately reuse compile and run functions
+(provided that OpenCL is already registered in CK environment):
+<pre>
+ $ ck compile program:tool-cl-launcher-1.0
+ $ ck run program:tool-cl-launcher-1.0
+</pre>
+
+=== Organizing scripts ===
+
+We also created an entry to organize all scripts 
+that perform experiments:
+<pre>
+ $ ck add ck-clsmith:script:explore-datasets
+</pre>
+
+There we created various cusomizable OS or python 
+scripts to prepare program pipeline, run experiments,
+analyze and replay them, and visualize tables
+(as described at the beginning of this page).
+
+We also provided a python script ''start_analysis.py''
+that demonstrates how to query repository to obtain
+results, convert them to CSV or perform some analysis
+of the results, etc.
+
+=== Adding experiment view ===
+CK provides a possibility to view produced experiments
+via user-friendly web browser with customized views
+(i.e. selecting only specific fields). Hence, we
+added such entry via:
+<pre>
+$ ck add experiment:experiment.view @@dict
+</pre>
+where we described which ''flat'' keys to show
+and what they mean:
+
+<pre>
+{
+  "flat_keys": [
+    "##choices#data_uoa", 
+    "##choices#dataset_uoa", 
+    "##choices#dataset_file", 
+    "##choices#host_os", 
+    "##choices#target_os", 
+    "##characteristics#run#run_time_state#opencl_platform", 
+    "##characteristics#run#run_time_state#opencl_device", 
+    "##characteristics#run#run_time_state#opencl_device_units", 
+    "##features#compiler_version#raw@0", 
+    "##choices#cmd_key",
+    "##characteristics#run#return_code",
+    "##characteristics#run#run_time_state#positive_results",
+    "##characteristics#run#run_time_state#negative_results"
+  ], 
+  "flat_keys_desc": [
+    {
+      "desc": "Program", 
+      "module_uoa": "b0ac08fe1d3c2615", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "Dataset UOA", 
+      "module_uoa": "8a7141c59cd335f5", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "Dataset file", 
+      "type": "text"
+    }, 
+    {
+      "desc": "Host OS", 
+      "module_uoa": "0440cb72c2bc5cc6", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "Target OS", 
+      "module_uoa": "0440cb72c2bc5cc6", 
+      "type": "uoa"
+    }, 
+    {
+      "desc": "OpenCL platform"
+    }, 
+    {
+      "desc": "OpenCL device"
+    }, 
+    {
+      "desc": "OpenCL cores"
+    }, 
+    {
+      "desc": "Raw compiler name"
+    }, 
+    {
+      "desc": "CMD key"
+    }, 
+    {
+      "desc": "Run return code"
+    },
+    {
+      "desc": "TBD: Positive results (crowdsourcing)"
+    }, 
+    {
+      "desc": "TBD: Negative results (crowdsourcing)"
+    } 
+  ]
+}
+</pre>
+
+You can see the sample of this output [http://cknowledge.ddns.net/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+
+=== Packing CK repo for Artifact Evaluation ===
+If authors would like to share CK repository with the Artifact Evaluation
+committee, they can simply pack above CK repo via
+<pre>
+ $ ck zip repo:ck-clsmith
+</pre>
+
+CK will then create a standard zip archive ''ckr-ck-clsmith.zip'' 
+that can be shared by any standard means with colleagues.
+
+When downloaded, such archive can be easily installed via
+<pre>
+ $ ck add repo:ck-clsmith --zip=ckr-ck-clsmith.zip --quiet
+</pre>
+
+That's all! Comments are welcome!
