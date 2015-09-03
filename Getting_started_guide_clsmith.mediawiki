@@ -1,7 +1,5 @@
 ''[[Home|Home]]''
 
-''Under development - please check out later''
-
 = Example 8: converting clsmith tool (PLDI'15 artifact) to CK format =
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
@@ -17,11 +15,12 @@ shared as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB
 and validated it via experiment crowdsourcing on several machines (see 
 [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 live results]).
 
-Next, we will decribe how to obtain and use clsmith via CK.
-It can also serve as a template to describe and share other artifacts
-in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
+clsmith converted to CK can also serve as a template to describe and share other 
+artifacts in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
 [http://adapt-workshop.org ADAPT], [http://cTuning.org/event/ae-cgo2016 CGO],
 and other conferences and workshops).
+
+Next, we will decribe how to obtain and use clsmith via CK.
 
 == Obtaining reusable artifacts ==
 
@@ -156,3 +155,5 @@ You can also see all results at [http://cknowledge.org/repo cknowledge.org/repo]
 and ''clsmith'' as tags.
 
 == Explaining CK-based clsmith format ==
+
+Here we would like to explain how we converted clsmith to CK format. 
