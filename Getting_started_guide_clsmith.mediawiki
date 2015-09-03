@@ -157,3 +157,6 @@ and ''clsmith'' as tags.
 == Explaining CK-based clsmith format ==
 
 Here we would like to explain how we converted clsmith to CK format. 
+We used the [[Getting_started_guide_new_artifacts|following guide]] 
+to add new repositories and artifacts to CK.
+
