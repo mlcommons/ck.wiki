@@ -125,6 +125,11 @@ Now you can open your favourite web browser with the following link:
 Select ''Experiments'' in the top menu, then enter ''clsmith'' in ''Tags'' under ''Prune entries by'' and click ''Search''. If only one entry is found, CK will automatically select it and you will see your experiment table which you can sort by clicking on the header (for example, by clicking on ''Dataset file'').
 
 Note, that in the right most column, you have buttons to replay experiments. You can click on any such button, copy contents to clipboard, and then rerun this command from CMD!
+Alternatively, you can use two predefined script to replay experiments:
+<pre>
+ $ ./replay_experiment_basic_100.bat
+ $ ./replay_experiment_vector_100.bat
+</pre>
 
 You can obtain the same results in raw JSON format from CMD via 
 <pre>
