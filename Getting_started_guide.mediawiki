@@ -745,7 +745,7 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
   "repetitions":3,
   "record":"yes",
   "record_uoa":"demo-autotune-flags-susan-linux-i10",
-  "tags":"my experiments, autotuning, compiler flags, gcc 5.1"
+  "tags":"my experiments, autotuning, compiler flags, gcc 5.1",
   "record_params": {
     "search_point_by_features":"yes"
   },
