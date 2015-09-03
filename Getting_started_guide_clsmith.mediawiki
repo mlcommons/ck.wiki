@@ -241,5 +241,110 @@ We just add slightly different tags to meta:
 === Adding OpenCL launcher as a standard CK program ===
 
 We decided to add OpenCL launcher using CK ''program'' container
-since it will allow us to reuse all shared, unified and portable compilation 
-and execution infrastructure
+since it will allow us to reuse all shared, unified and portable compilation,
+execution and choices exploration infrastructure from CK.
+
+In addition, we added to the source our xOpenME library to 
+expose run-time info such as OpenCL platform name, device name, 
+number of compute units and options passed to OpenCL compiler.
+However, it is not strictly necessary.
+
+We also added a flag to pass include path to the OpenCL compiler
+(to be able to provide path to CK entry).
+
+First, we added program dummy:
+<pre>
+ $ ck add ck-clsmith:program:tool-cl-launcher-1.0 @@dict
+</pre>
+
+with the following meta description (may look a bit complex,
+but in fact, it just described all compilation and execution steps
+in CK with automatic search for libraries and data sets):
+
+<pre>
+{
+  "backup_data_uid": "4eca01a57df4dfb2",   # not strictly necessary (should be UID of this entry)
+  "build_compiler_vars": {
+    "XOPENME": "1"                         # tells compiler to use XOPENME
+  }, 
+  "compile_deps": {
+    "compiler": {                          # dependency on any standard C compiler
+      "local": "yes", 
+      "sort": 10, 
+      "tags": "compiler,lang-c"
+    }, 
+    "lib.xopenme": {                       # dependency on our XOPENME library
+      "local": "yes", 
+      "sort": 30, 
+      "tags": "lib,xopenme"
+    }, 
+    "lib_opencl": {                        # dependency on OpenCL library
+      "local": "yes", 
+      "sort": 15, 
+      "tags": "lib,opencl"
+    }
+  }, 
+  "compiler_env": "CK_CC",                 # environment key to pass compiler name
+  "data_name": "cl-launcher-1.0",          # user-friendly name of the program
+  "extra_ld_vars": "$<<CK_EXTRA_LIB_M>>$", # extra libs, if needed (will be taken from compiler environment
+  "main_language": "c",                    # informative: program language
+  "process_in_tmp": "yes",                 # tells CK to compile and run program in a temp directory 
+                                           #   (not to pollute original repository)
+  "run_cmds": {
+    "default": {                           # here we describe one and default CMD to run this tool
+      "dataset_tags": [                    # tags to automatically find all available data sets in CK
+        "dataset", 
+        "clsmith",
+        "opencl kernel" 
+      ], 
+      "ignore_return_code": "no",         # fail program pipeline, if return code !=0
+      "run_time": {
+        "fine_grain_timer_file": "tmp-ck-timer.json",     # tells CK that XOPENME returns this file
+                                                          # to be appended to JSON characteristics
+        "post_process_cmds": [
+          "python $#src_path_local#$ck_postprocess.py"    # just a demo to show that we can run 
+                                                          # some scripts just after program finishes execution
+                                                          # and before CK pipeline resumes
+        ],
+        # next is the command line to run program ($#dataset_path#$ and $#dataset_filename#$ 
+        # will be automatically substituted with the CK entry info
+        # PLATFORM_ID and DEVICE_ID will be taken from the environment variables
+        # ($<< and >>$ will be automatically substituted with the OS specific characters
+        #   such as ${ and } on Linux and % on Windows)
+        # $#src_path#$ will point to CK program entry thus allowing us to provide include path
+        "run_cmd_main": "$#BIN_FILE#$ -f $#dataset_path#$$#dataset_filename#$ -p $<<PLATFORM_ID>>$ -d $<<DEVICE_ID>>$ -i $#src_path#$ ---debug", 
+        "run_cmd_out1": "", # we do not save stdout to file (can do it in the future)
+        "run_cmd_out2": "", # we do not save stderr to file (can do it in the future)
+        "run_correctness_output_files": [], # check output files for correctness (TBD)
+        "run_input_files": [
+          "CLSmith.h"          # described which files are required for tool to run
+                               # (when running code on remote machine such as Android,
+                               #  these files will be automatically copied there)
+        ], 
+        "run_output_files": [
+          "tmp-output.tmp",    # when running on remote machine, these files
+          "tmp-ck-timer.json"  # will be automatically pulled back
+        ]
+      }
+    } 
+  }, 
+  "run_vars": {           # specifies default environment variables
+   "PLATFORM_ID":0,
+   "DEVICE_ID":0
+  }, 
+  "source_files": [
+    "cl_launcher.c"       # provide sources files of the tool
+  ], 
+  "species": [
+  ], 
+  "tags": [               # describe unique tags for this tool 
+    "opencl", 
+    "program", 
+    "slsmith", 
+    "v1.0", 
+    "v1", 
+    "lang-c"
+  ], 
+  "target_file": "cl_launcher"  # describes compiler output name for this tool
+}
+</pre>
