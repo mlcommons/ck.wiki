@@ -238,3 +238,8 @@ We just add slightly different tags to meta:
   ]
 </pre>
 
+=== Adding OpenCL launcher as a standard CK program ===
+
+We decided to add OpenCL launcher using CK ''program'' container
+since it will allow us to reuse all shared, unified and portable compilation 
+and execution infrastructure
