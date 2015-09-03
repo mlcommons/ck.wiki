@@ -160,3 +160,81 @@ Here we would like to explain how we converted clsmith to CK format.
 We used the [[Getting_started_guide_new_artifacts|following guide]] 
 to add new repositories and artifacts to CK.
 
+=== Repository ===
+We prepare a dummy repository on GITHUB (ck-clsmith), and pulled it via CK:
+<pre>
+ $ ck pull repo:ck-clsmith
+</pre>
+
+=== Dependencies ===
+We noticed that original clsmith has 3 groups of files:
+* OpenCL launcher program
+* Datasets (generated openCL kernels)
+* Scripts to run experiments, record results and analyze bugs
+
+At the same time, we need a standard compiler and OpenCL library
+to compile and run experiments. All this functionality already
+exists in CK repository ''ck-autotuning''. Hence we just
+added this dependency to ck-clsmith via:
+<pre>
+ $ ck update repo:ck-clsmith
+</pre>
+
+We just need to follow questions, answer Yes to ''add extra dependencies''
+and then add ''ck-autotuning''.
+
+We should also pull ''ck-autotuning'' once (afterwards 
+this will be done automatically whenever you pull/update 
+all repositories) to be able to use  its modules 
+as containers for clsmith components:
+<pre>
+ $ ck pull repo:ck-autotuning
+</pre>
+
+=== Adding data sets ===
+
+Next, we noticed that clsmith has 2 groups of data sets, 100 OpenCL basic kernels
+and 100 OpenCL vector kernels. Hence we added two CK entries:
+<pre>
+ $ ck add ck-clsmith:dataset:clsmith-basic-100 @@dict
+</pre>
+
+Then we interactively added meta description of this data set 
+(it can be done later by directly editing ''.cm/meta.json''
+in the newly created entry):
+<pre>
+{
+  "dataset_files": [
+    "00001.cl",
+    "00002.cl",
+    ...
+  ],
+  "tags": [
+    "dataset", 
+    "clsmith",
+    "opencl kernel",
+    "basic"
+  ]
+}
+</pre>
+
+In ''dataset_files'' we listed all OpenCL kernels (that will be later added to a command line of OpenCL launcher). In ''tags'' we added some list of tags uniquely describing this data set (will be needed by OpenCL launcher to automatically find all compatible data sets in CK).
+
+Above command will return path to a newly created entry. We then copied
+all related OpenCL kernels to this path.
+
+In a similar way, we also added ''clsmith-vector-100'':
+<pre>
+ $ ck add ck-clsmith:dataset:clsmith-vector-100 @@dict
+</pre>
+
+We just add slightly different tags to meta:
+<pre>
+  "tags": [
+    "dataset", 
+    "clsmith",
+    "opencl kernel",
+    "vector
+  ]
+</pre>
+
