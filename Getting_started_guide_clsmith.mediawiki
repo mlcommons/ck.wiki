@@ -1,13 +1,13 @@
 ''[[Home|Home]]''
 
-= Converting clsmith tool (PLDI'15 artifact) to CK format =
+= Converting CLsmith tool (PLDI'15 artifact) to CK format =
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
-'''clsmith''' is a tool designed to address the compiler correctness problem 
+'''CLsmith''' is a tool designed to address the compiler correctness problem 
 for many-core systems through novel applications of fuzz testing to OpenCL compilers.
-It was shared as artifact along with PLDI'15 paper 
+It was shared it as artifact along with PLDI'15 paper 
 "[http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html Many-Core Compiler Fuzzing]"
 (Christopher Lidbury, Andrei Lascu, Nathan Chong, Alastair F. Donaldson).
 We converted this artifact to CK format (finer-grain and reusable components),
@@ -15,18 +15,18 @@ shared as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB
 and validated it via experiment crowdsourcing on several machines (see 
 [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 live results]).
 
-clsmith converted to CK can also serve as a template to describe and share other 
+CLsmith converted to CK can also serve as a template to describe and share other 
 artifacts in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
 [http://adapt-workshop.org ADAPT], [http://cTuning.org/event/ae-cgo2016 CGO],
 and other conferences and workshops).
 
-Next, we will decribe how to obtain and use clsmith via CK.
+Next, we will decribe how to obtain and use CLsmith via CK.
 
 == Obtaining reusable artifacts ==
 
 ''We expect that you have read previous [[Motivation|"Motivation"]] and [[Home|"Getting Started Guide"]], and familiar with CK high-level concepts and basic usage.''
 
-You can obtain clsmith artifact in CK format simply via
+You can obtain CLsmith artifact in CK format simply via
 
 <pre>
  $ ck pull repo:ck-clsmith
@@ -46,7 +46,7 @@ This repository has the following entries:
 
 == Prerequisites ==
 
-To run experiments with clsmith, you need to following additional artifacts:
+To run experiments with CLsmith, you need to following additional artifacts:
 * Any standard compiler (for example, GCC, ICC, LLVM or CL)
 * OpenCL - vendor OpenCL library
 * xOpenME - our run time library to expose various parameters to outside world via JSON files 
@@ -59,7 +59,7 @@ and start running experiments via CK immediately!
 
 == Running local experiments ==
 
-clsmith runs multiple and slightly modified OpenCL kernels on multiple machines
+CLsmith runs multiple and slightly modified OpenCL kernels on multiple machines
 to detect when compiler crashes, collect statistic and statistically decide
 whether there is a compiler or application bug.
 
@@ -141,7 +141,7 @@ analysis tools.
 
 == Crowdsourcing experiments ==
 
-Briefly, clsmith needs to run the same experiments on many machines to statistically detect whether 
+Briefly, CLsmith needs to run the same experiments on many machines to statistically detect whether 
 there is a bug in an OpenCL kernel or a given compiler. We provided two additional scripts to crowdsource such experiments among volunteers and aggregate results in some CK server (for a demo, we used our public [http://cknowledge.org/repo cknowledge.org/repo] server).
 
 You can run the same experiments as above and also share info about bugs via
@@ -156,7 +156,7 @@ and ''clsmith'' as tags.
 
 == Explaining CK-based clsmith format ==
 
-Here we would like to explain how we converted clsmith to CK format. 
+Here we would like to explain how we converted CLsmith to CK format. 
 We used the [[Getting_started_guide_new_artifacts|following guide]] 
 to add new repositories and artifacts to CK.
 
@@ -167,7 +167,7 @@ We prepare a dummy repository on GITHUB (ck-clsmith), and pulled it via CK:
 </pre>
 
 === Dependencies ===
-We noticed that original clsmith has 3 groups of files:
+We noticed that original CLsmith has 3 groups of files:
 * OpenCL launcher program
 * Datasets (generated openCL kernels)
 * Scripts to run experiments, record results and analyze bugs
@@ -186,14 +186,14 @@ and then add ''ck-autotuning''.
 We should also pull ''ck-autotuning'' once (afterwards 
 this will be done automatically whenever you pull/update 
 all repositories) to be able to use  its modules 
-as containers for clsmith components:
+as containers for CLsmith components:
 <pre>
  $ ck pull repo:ck-autotuning
 </pre>
 
 === Adding data sets ===
 
-Next, we noticed that clsmith has 2 groups of data sets, 100 OpenCL basic kernels
+Next, we noticed that CLsmith has 2 groups of data sets, 100 OpenCL basic kernels
 and 100 OpenCL vector kernels. Hence we added two CK entries:
 <pre>
  $ ck add ck-clsmith:dataset:clsmith-basic-100 @@dict
