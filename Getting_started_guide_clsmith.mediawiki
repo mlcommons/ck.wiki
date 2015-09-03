@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-= Example 8: converting clsmith tool (PLDI'15 artifact) to CK format =
+= Converting clsmith tool (PLDI'15 artifact) to CK format =
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
