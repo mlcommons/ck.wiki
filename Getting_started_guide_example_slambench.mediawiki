@@ -487,7 +487,7 @@ platforms (ARM, Intel).
 
 === Autotuning algorithmic parameters ===
 
-We also provide an even more exciting example of exploring the algorithm design space of KFusion. We cordially thank [Bruno Bodin](http://homepages.inf.ed.ac.uk/bbodin/) for providing us with algorithmic parameters that can be tuned.
+We also provide an even more exciting example of exploring the algorithm design space of KFusion. We cordially thank [http://homepages.inf.ed.ac.uk/bbodin/ Bruno Bodin] for providing us with algorithmic parameters that can be tuned.
 
 Autotuning the algorithmic parameters changes the algorithm accuracy but can dramatically improve FPS and energy usage. Surprisingly, the design space exploration can find parameters that make the computation both much faster (up to an order of magnitude!) and more accurate!
 
