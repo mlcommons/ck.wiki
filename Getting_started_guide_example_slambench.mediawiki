@@ -202,7 +202,7 @@ and output some run-time characteristics.
 
 Note, that you should not select ''cmd_dse'' as a command line 
 since it has dummies to autotune algorithmic parameters 
-to balance precision vs fps and energy, as shown later.
+to balance accuracy vs fps and energy, as shown later.
 
 The typical std output of the execution will be as following:
  {
@@ -274,10 +274,7 @@ and execution from the community at the CK wiki via:
 
 == Collecting slambench behavior on multiple platforms ==
 
-Users of slambench or any other application are typically interested to find 
-such a device that can maximize FPS without loosing precision and minimize energy,
-or to tune their applications and hardware for a given device for various
-requirements and constraints.
+Application developers are typically interested to tune their applications for a given device under various constraints e.g. to maximize FPS and minimize energy without loosing accuracy.
 
 Therefore, we prepared and shared a scenario ''script:aggregate-executions''
 where users can compile and run slambench, and share information about hardware
@@ -438,7 +435,7 @@ We prepared several scripts to demonstrate slambench autotuning via CK:
 
 * ''autotuning-compiler-flags-linux'' - traditional compiler flag autotuning on Linux
 * ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
-* ''algorithm-exploration'' - exploring algorithm parameters to balance precision versus execution time and energy
+* ''algorithm-exploration'' - exploring algorithm parameters to balance accuracy versus execution time and energy
 
 === Autotuning compiler flags ===
 
@@ -490,10 +487,10 @@ platforms (ARM, Intel).
 
 === Autotuning algorithmic parameters ===
 
-We also provide an even more exciting example of exploring the algorithm design space of KFusion. (We thank [Bruno Bodin](http://homepages.inf.ed.ac.uk/bbodin/) for providing us with algorithmic parameters that can be tuned.) 
+We also provide an even more exciting example of exploring the algorithm design space of KFusion. (We cordially thank [Bruno Bodin](http://homepages.inf.ed.ac.uk/bbodin/) for providing us with algorithmic parameters that can be tuned.)
 
-Autotuning the algorithmic parameters changes the algorithm accuracy but can dramatically improve FPS and energy usage. Surprisingly, the design space exploration can find points that are both much faster (up to an order of magnitude!) and result in better accuracy.
- 
+Autotuning the algorithmic parameters changes the algorithm accuracy but can dramatically improve FPS and energy usage. Surprisingly, the design space exploration can find parameters that make the computation both much faster (up to an order of magnitude!) and more accurate!
+
 The script to do algorithmic exploration can be found in 
 <pre>
  $ ck find script:algorithm-exploration
@@ -579,7 +576,7 @@ This scripts can be customized via ''plot_with_variation.json'':
 </pre>
 
 Unlike compiler flag tuning, such exploration can easily improve FPS by nearly an order of magnitude
-(on ARM and Intel GPUs, we can get ~8x speedup) but at the cost of very low precision
+(on ARM and Intel GPUs, we can get ~8x speedup) but at the cost of very low accuracy
 or even failing algorithm. However, this exploration demonstrates well our CK top-down 
 analysis, tuning and co-design methodology for software and hardware similar to physics
 (see our [http://hal.inria.fr/hal-01054763 long-term vision paper]), 
@@ -592,7 +589,7 @@ mitigates such reordering).
 
 Furthermore, we use this approach and our universal CK exploration 
 in current collaborative projects to create adaptive, self-tuning applications that gradually reduce 
-precision while keeping stable FPS to save energy when battery of the mobile device
+accuracy while keeping stable FPS to save energy when battery of the mobile device
 is exhausted. We can also use CK to fix an energy budget and find the
 best FPS, or to implement any other user scenario that can be
 shared and reused for other applications thus enabling collaborative
