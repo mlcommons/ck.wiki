@@ -1,11 +1,11 @@
 ''[[Home|Home]]''
 
-= Example 4: crowdsourcing experiments and validation of research ideas via CK =
+= Example 4: crowdsourcing experiments and validating research ideas via CK =
 
 We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], 
-familiar with the main CK concepts, have CK installed on your machine.
+are familiar with the main CK concepts, and have CK installed on your machine.
 
-Universal CK artifact format and very simple JSON based API allows users 
+The universal CK artifact format and very simple JSON based API allows users 
 to access all functionality as a simple web service. This in turn, opens up
 exciting opportunities for open, collaborative and reproducible R&D 
 where researchers can share their experimental setups, validate their techniques
@@ -15,9 +15,9 @@ Such behavior can be analyzed to improve research techniques
 building predictive models of SW/HW behavior possibly using
 active learning, checking run-time adaptation scenarios, etc).
 
-We successfully used such approach to validate our past MILEPOST project 
-(2006-2009), Collective Mind project to crowd-benchmark/crowd-tune applications
-using Android mobiles, and latest projects on collaborative and machine-learning 
+We successfully used such approach to validate our [http://ctuning.org/project-milepost/ MILEPOST] project 
+(2006-2009), the Collective Mind project to crowd-benchmark/crowd-tune applications
+[https://play.google.com/store/apps/details?id=com.collective_mind.node using Android mobiles], and latest projects on collaborative and machine-learning 
 based autotuning and run-time adaptation.
 
 Here we present two shared research findings from the latest 2 papers 
