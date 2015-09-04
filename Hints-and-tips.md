@@ -19,7 +19,7 @@ If you find setting up remote access [via HTTPS](https://help.github.com/article
 If you have already pulled via HTTPS, you can still [update to SSH](https://help.github.com/articles/changing-a-remote-s-url/):
 
 <pre>
- $ cd $CK_ROOT/../ctuning-programs
+ $ cd `ck where repo:ctuning-programs`
  $ git remote -v
 <span style="color: green;"> origin  https://github.com/ctuning/ctuning-programs (fetch)
  origin  https://github.com/ctuning/ctuning-programs (push)</span>
