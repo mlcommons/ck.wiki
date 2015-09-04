@@ -129,9 +129,9 @@ installation of this package:
 
 == Installing hardware and OS dependent scripts ==
 
-Some of the low-level hardware functionality such as setting CPU and GPU frequency,
+Some of the low-level hardware functionality such as setting the CPU and GPU frequency,
 obtaining hardware counters or monitoring energy consumed by various parts
-of hardware may require OS tools and scripts. 
+of hardware may require OS tools and scripts.
 
 We started collecting and unifying such scripts using entry ''script:platform.init''
 in ''ck-autotuning'' repository. You can check available sub-directories in
@@ -140,11 +140,12 @@ this entry found via
  $ ck find script:platform.init
 </pre>
 
-Currently we provided support for the following platforms:
-* chromebook-ubuntu
+Currently we support the following platforms:
+
 * generic-android
 * generic-linux
-* generic-odroid
+* generic-odroid ([Hardkernel Odroid-XU3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G140448267127))
+* chromebook-ubuntu ([Samsung Chromebook 2](community.arm.com/groups/arm-mali-graphics/blog/2014/12/18/installing-opencl-on-chromebook-2-in-30-minutes))
 
 Before starting experiments, you need to copy (and possibly customize) scripts 
 from the directory with the most close platform to any directory in your PATH environment.
@@ -180,7 +181,7 @@ or even share them for your platform.
 Note, that if you use Android-based target, you should copy
 those scripts to /data/local/tmp .
 
-Also note, that Odroid platform has scripts that can measure
+Also note, that the Odroid-XU3 platform has scripts that can measure
 voltage, current, power and energy for GPU, memory system,
 A7 and A15 cores as well as processor temperature and fan speed.
 
@@ -439,7 +440,7 @@ We prepared several scripts to demonstrate slambench autotuning via CK:
 * ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
 * ''algorithm-exploration'' - exploring algorithm parameters to balance precision versus execution time and energy
 
-Compiler autotuning is performed similarly to the first two examples in the Getting Started Guide.
+Compiler autotuning is performed similarly to the [first example](https://github.com/ctuning/ck/wiki/Getting_started_guide#Autotuning_program_and_recording_experiments_via_CK) in the [Getting Started Guide](https://github.com/ctuning/ck/wiki/Getting_started_guide).
 
 Basically, you need to clean and prepare program pipeline (to set default parameters and resolve
 dependencies) via
@@ -448,7 +449,7 @@ dependencies) via
  $ ./_setup_program_pipeline.sh
 </pre>
 
-On Odroid platform, you can add '"energy":"yes"' to ''_setup_program_pipeline.json'' 
+On the Odroid platform, you can add '"energy":"yes"' to ''_setup_program_pipeline.json'' 
 before setting up pipeline to monitor energy besides FPS.
 
 After that you can start compiler flag autotuning via
