@@ -14,6 +14,8 @@ If you find setting up remote access [via HTTPS](https://help.github.com/article
  $ ck pull repo:ctuning-programs --url=git@github.com:ctuning/ctuning-programs
 </pre>
 
+## Updating Git protocol from HTTPS to SSH
+
 If you have already pulled via HTTPS, you can still [update to SSH](https://help.github.com/articles/changing-a-remote-s-url/):
 
 <pre>
