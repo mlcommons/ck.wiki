@@ -372,7 +372,7 @@ after executing kernels ''depthrender'', ''trackrender'' and ''volumerender'':
 
 Original slambench application requires heavy Qt and various dependencies
 to visualize run-time state via GUI which works fast, but is not always easy 
-for simple and portable benchmarking. 
+to port and use (e.g. on monitorless platforms).
 
 Using OpenME and dumping state as raw files allows us to keep slambench
 very compact, portable and simple while reusing standard web browser to 
@@ -382,13 +382,13 @@ You can test this functionality via several scripts prepared in ''program:slambe
 <pre>
  $ ck find program:slambench-1.1-opencl
 </pre>
-Go to above directory and then run ''_compile_speed.bat'' (Windows) or ''_compile_run.sh'' (Linux)
+Go to the above directory and then run ''_compile_speed.bat'' (Windows) or ''_compile_run.sh'' (Linux).
 
 Run the following script in the background (preferably in another CMD interpreter):
 <pre>
  $ python continuous_convert_of_images_local_tmp.py
 </pre>
-Above script will be detecting new raw images (arrays) and continuously convert them in .png or .jpeg ...
+Above script will be detecting new raw images (arrays) and continuously convert them in PNG or JPEG.
 
 Start web browser:
 <pre>
@@ -440,6 +440,8 @@ We prepared several scripts to demonstrate slambench autotuning via CK:
 * ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
 * ''algorithm-exploration'' - exploring algorithm parameters to balance precision versus execution time and energy
 
+=== Autotuning compiler flags ===
+
 Compiler autotuning is performed similarly to the [first example](https://github.com/ctuning/ck/wiki/Getting_started_guide#Autotuning_program_and_recording_experiments_via_CK) in the [Getting Started Guide](https://github.com/ctuning/ck/wiki/Getting_started_guide).
 
 Basically, you need to clean and prepare program pipeline (to set default parameters and resolve
@@ -486,11 +488,12 @@ Note, that even on relatively recent GCC 4.9.x, we can get
 ~15% improvement in code size on both embedded and server
 platforms (ARM, Intel).
 
-We also provided a more interesting autotuning example
-of exploring various algorithmic parameters of slambench
-that influence precision that can considerably improve
-FPS and energy usage. 
+=== Autotuning algorithmic parameters ===
 
+We also provide an even more exciting example of exploring the algorithm design space of KFusion. (We thank [Bruno Bodin](http://homepages.inf.ed.ac.uk/bbodin/) for providing us with algorithmic parameters that can be tuned.) 
+
+Autotuning the algorithmic parameters changes the algorithm accuracy but can dramatically improve FPS and energy usage. Surprisingly, the design space exploration can find points that are both much faster (up to an order of magnitude!) and result in better accuracy.
+ 
 The script to do algorithmic exploration can be found in 
 <pre>
  $ ck find script:algorithm-exploration
