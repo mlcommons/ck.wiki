@@ -213,10 +213,9 @@ Note that on Odroid board it is possible to add energy to characteristics
 simply via extra flag ''--energy'' as one of sub cases of CK-powered universal and
 multi-objective autotuning such as balancing performance, energy, speed, code size.
 
-Note, that it is also possible to record pipeline output directly to ''experiment'' entry 
-with some tags via
+To record the pipeline output to the ''experiment'' entry with some tags:
 <pre>
- $ ck run pipeline:program ... --record --record_uoa=my_experiment --tags=autotuning,slambench
+ $ ck run pipeline:program ... --record --record_uoa=my_experiment --tags=autotuning,hog
 </pre>
 
 If you start CK web front-end via ''ck start web'', you can then view experimental results 
