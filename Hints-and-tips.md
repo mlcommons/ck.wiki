@@ -19,8 +19,8 @@ If you have already pulled via HTTPS, you can still [update to SSH](https://help
 <pre>
  $ cd $CK_ROOT/../ctuning-programs
  $ git remote -v
- origin  https://github.com/ctuning/ctuning-programs (fetch)
- origin  https://github.com/ctuning/ctuning-programs (push)
+<span style="color: green;"> origin  https://github.com/ctuning/ctuning-programs (fetch)
+ origin  https://github.com/ctuning/ctuning-programs (push)</span>
  $ git remote set-url origin git@github.com:ctuning/ctuning-programs
  $ git remote -v
  origin  git@github.com:ctuning/ctuning-programs (fetch)
