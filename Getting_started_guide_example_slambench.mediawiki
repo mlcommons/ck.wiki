@@ -433,13 +433,13 @@ We prepared several scripts to demonstrate slambench autotuning via CK:
  $ ck list reproduce-pamela-project:script:
 </pre>
 
-* ''autotuning-compiler-flags-linux'' - traditional compiler flag autotuning on Linux
-* ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows
-* ''algorithm-exploration'' - exploring algorithm parameters to balance accuracy versus execution time and energy
+* ''autotuning-compiler-flags-linux'' - traditional compiler flag autotuning on Linux.
+* ''autotuning-compiler-flags-windows'' - traditional compiler flag autotuning on Windows.
+* ''algorithm-exploration'' - exploring algorithm parameters to balance accuracy versus execution time and energy.
 
 === Autotuning compiler flags ===
 
-Compiler autotuning is performed similarly to the [first example](https://github.com/ctuning/ck/wiki/Getting_started_guide#Autotuning_program_and_recording_experiments_via_CK) in the [Getting Started Guide](https://github.com/ctuning/ck/wiki/Getting_started_guide).
+Compiler autotuning is performed similarly to the [https://github.com/ctuning/ck/wiki/Getting_started_guide#Autotuning_program_and_recording_experiments_via_CK first example] in the [https://github.com/ctuning/ck/wiki/Getting_started_guide Getting Started Guide].
 
 Basically, you need to clean and prepare program pipeline (to set default parameters and resolve
 dependencies) via
@@ -448,10 +448,9 @@ dependencies) via
  $ ./_setup_program_pipeline.sh
 </pre>
 
-On the Odroid platform, you can add '"energy":"yes"' to ''_setup_program_pipeline.json'' 
-before setting up pipeline to monitor energy besides FPS.
+(On the Odroid-XU3 platform, you additionally monitor energy consumption, by adding '"energy":"yes"' to ''_setup_program_pipeline.json'' when setting up the pipeline.)
 
-After that you can start compiler flag autotuning via
+To perform compiler flag autotuning, run:
 <pre>
  $ ./autotune_program_pipeline_base_best.sh
  $ ./autotune_program_pipeline_i100.sh
