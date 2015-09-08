@@ -1,0 +1,9 @@
+''[[Home|Home]]''
+
+=== Glossary and Abbreviations ===
+
+* CK - Collective Knowledge Framework
+* ckr - Collective Knowledge Repository (collection of CK modules and data)
+* cm - Collective Meta
+* CK module == CK plugin == CK container - python code with JSON API abstracting some data in Collective Knowledge Repository
+ 
