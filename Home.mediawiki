@@ -3,6 +3,7 @@
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
 
 * Introduction
+** [[Glossary|Abbreviations and Glossary]]
 ** [[Motivation|Motivation and related publications]]
 ** Getting Started Guide: by examples
 *** [[Getting_started_guide|Example 1: basic usage and compiler flag autotuning]]
