@@ -129,15 +129,15 @@ installation of this package:
 
 == Installing hardware and OS dependent scripts ==
 
-Some of the low-level hardware functionality such as setting the CPU and GPU frequency,
+Some of the low-level hardware functionality such as setting CPU and GPU frequency,
 obtaining hardware counters or monitoring energy consumed by various parts
-of hardware may require OS tools and scripts.
+of hardware may require OS tools and scripts. 
 
-We started collecting and unifying such scripts using entry ''script:platform.init''
+We started collecting and unifying such scripts using container ''platform.init''
 in ''ck-autotuning'' repository. You can check available sub-directories in
 this entry found via
 <pre>
- $ ck find script:platform.init
+ $ ck list platform.init
 </pre>
 
 Currently we support the following platforms:
