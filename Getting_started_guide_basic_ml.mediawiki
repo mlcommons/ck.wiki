@@ -4,6 +4,9 @@
 
 = Example: using basic predictive modeling capabilities in CK =
 
+Here we will demonstrate how to build a very simple decision tree, how to validate it
+and how to use it to predict new values.
+
 ''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
 
 == Obtaining artifacts ==
@@ -11,5 +14,6 @@
 <pre>
  $ ck pull repo:ck-analytics
 </pre>
+
 
 
