@@ -586,8 +586,86 @@ only at the end tune fine-grain behavior
 with no improvements in real application, if, for example, out-of-order execution processor 
 mitigates such reordering).
 
-Furthermore, we use this approach and our universal CK exploration 
-in current collaborative projects to create adaptive, self-tuning applications that gradually reduce 
+== Using predictive analytics to prune exploration space ==
+
+We usually use predictive analytics to focus search on most profitable areas (better execution time, power consumption, code size, reliability). However, unified representation of experiments in CK allows you to easily re-target learning to other cases. 
+
+While performing above exploration on one of the real platforms, we had 20 failures out of 100 experiments.
+Normally, engineers will have to spend considerable amount of time understanding those failures. Instead, we decided to see if standard decision trees can help engineers in this case. 
+
+We prepared a few sample scripts (CID=''script:algorithm-exploration-analyze-failures'') and shared experiments (CID=''experiment:algorithm-exploration-slambench-failures-demo'') to demonstrate this approach.
+You can find scripts via
+<pre>
+ $ ck find script:algorithm-exploration-analyze-failures
+</pre>
+
+In this directory, you can find the following scripts:
+* ''model-sklearn-dtc-build.bat'' - build decision tree with depth 2
+* ''model-sklearn-dtc-validate.bat'' - validate model
+
+There are also 2 JSON input files:
+* ''model-sklearn-dtc.json'' - describes the model used (decision tree from sklearn-kit)
+* ''model-input.json'' - describes experiment entries to process, features and objectives
+
+The last input file is as following:
+<pre>
+{
+  "data_uoa":"algorithm-exploration-slambench-failures-demo",
+
+  "features_flat_keys_ext":"#min",
+
+  "features_flat_keys_list":[
+      "##choices#run_cmd_key_c",
+      "##choices#run_cmd_key_r",
+      "##choices#run_cmd_key_l",
+      "##choices#run_cmd_key_m",
+      "##choices#run_cmd_key_y1",
+      "##choices#run_cmd_key_y2",
+      "##choices#run_cmd_key_y3",
+      "##choices#run_cmd_key_v"
+   ],
+
+   "features_flat_keys_desc": {
+      "##choices#run_cmd_key_c":{"name":"c"},
+      "##choices#run_cmd_key_r":{"name":"r"},
+      "##choices#run_cmd_key_l":{"name":"l"},
+      "##choices#run_cmd_key_m":{"name":"m"},
+      "##choices#run_cmd_key_y1":{"name":"y1"},
+      "##choices#run_cmd_key_y2":{"name":"y2"},
+      "##choices#run_cmd_key_y3":{"name":"y3"},
+      "##choices#run_cmd_key_v":{"name":"v"}
+   },
+
+  "characteristics_flat_keys_list":[
+    "##characteristics#run#return_code#min"
+  ],
+
+  "remove_points_with_none":"yes",
+
+  "keep_temp_files":"yes"
+}
+</pre>
+
+Basically, we entered all exploration dimensions as features, 
+while using key which specifies whether SLAMBench failed or not 
+as our objective.
+
+Interestingly, automatically built decision tree managed to find
+nearly perfect correlation (99% prediction rate) between failures
+and exploration parameter "volume size" > 384. Only one case
+remained unsolved. 
+
+This approach helped our engineers find the problem in 19 cases
+and let them focus only one 1 renaming case!
+
+Furthermore, this model can be publicly shared to be validated and
+improved by others, for example via [ our public CK server]
+or privately in companies' workgroups.
+
+== Future work ==
+
+We plan to use this CK-based approach in several collaborative projects 
+to create adaptive, self-tuning applications that gradually reduce 
 accuracy while keeping stable FPS to save energy when battery of the mobile device
 is exhausted. We can also use CK to fix an energy budget and find the
 best FPS, or to implement any other user scenario that can be
