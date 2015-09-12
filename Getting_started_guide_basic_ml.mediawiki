@@ -26,6 +26,55 @@ You can find a prepared demo entry via
 </pre>
 
 This CK entry has several scripts to build, validate and reuse decision
-tree from a simple JSON input file.
+tree from a simple JSON input file (asked in ticket #31).
 
-== Input ==
+== Understanding input ==
+
+Our input file to build a model is ''model-input.json'':
+<pre>
+{
+  "ftable":          # Table with features
+     [
+       [20, "O3"],   # Feature vector 1
+       [20, "O2"],   # Feature vector 2
+       [20, "Os"]    ...
+     ],
+
+   "fkeys":          # Some key for each above feature
+     [
+        "program_size",
+        "opt_flag"
+     ],
+
+   "features_flat_keys_desc": {  # User friendly description 
+                                 # of each feature (via above key)
+                                 # as well as possibility to add types, ranges, etc
+      "program_size":{"name":"Program Size"},
+      "opt_flag":{"name":"Optimization Flag"}
+   },
+
+
+  "ctable": # Table of results (we will build model 
+            # to correlate these results with above features) 
+     [
+       [false], 
+       [true], 
+       [true] 
+     ],
+
+   "ckeys": # Key of the result
+     [
+        "is_cmov_expected"
+     ],
+
+  "keep_temp_files":"yes", # tells CK to keep all intermediate files
+                           # (useful for validation and debugging)
+
+  "model_module_uoa":"model.sklearn", # Select high-level modeling engine
+                                      # (currently model.sklearn or model.r) 
+  "model_name":"dtc",                 # Select algorithm (DTC - decision trees)
+  "model_file":"model-sklearn-dtc",   # Select filename to record model to
+  "model_params":{"max_depth":3}      # Customize algorithm (for example, select depth of the tree)
+}
+</pre>
+
