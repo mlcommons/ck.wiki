@@ -26,7 +26,7 @@ You can find a prepared demo entry via
 </pre>
 
 This CK entry has several scripts to build, validate and reuse decision
-tree from a simple JSON input file (asked in ticket #31).
+tree from a simple JSON input file (asked in ticket [https://github.com/ctuning/ck/issues/31 #31]).
 
 == Understanding input ==
 
