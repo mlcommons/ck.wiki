@@ -146,6 +146,11 @@ Note, that you can record model in CK entry to be shared and reused as demonstra
 * ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
+== Related examples ==
+You can find related examples on helping researchers prune exploration spaces and find bugs using machine learning here:
+* [[Getting_started_guide_example_slambench#Using_predictive_analytics_to_prune_exploration_space|detecting bugs in SLAMBench exploraiton space ]]
+* [[Getting_started_guide_example_hog|Enabling predictive run-time scheduling in HOG]]
+
 == Improving models ==
 
 Our long term vision is to make experimentation and predictive analytics simple enough and liberate researchers and engineers from manual tasks while using collective wisdom to improve predictions by finding and sharing missing features, selecting more appropriate models for a given task or existing modeling algorithms. You may check out our following papers ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 1],[https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029 3]) for more details.
