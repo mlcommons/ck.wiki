@@ -1,4 +1,4 @@
-= Documentation for Collective Knowledge Management Framework =
+== Documentation for Collective Knowledge Management Framework ==
 
 ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
 
