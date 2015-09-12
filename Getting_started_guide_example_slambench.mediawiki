@@ -586,7 +586,7 @@ only at the end tune fine-grain behavior
 with no improvements in real application, if, for example, out-of-order execution processor 
 mitigates such reordering).
 
-== Using predictive analytics to prune exploration space ==
+=== Using predictive analytics to prune exploration space ===
 
 We usually use predictive analytics to focus search on most profitable areas (better execution time, power consumption, code size, reliability). However, unified representation of experiments in CK allows you to easily re-target learning to other cases. 
 
@@ -653,13 +653,15 @@ as our objective.
 Interestingly, automatically built decision tree managed to find
 nearly perfect correlation (99% prediction rate) between failures
 and exploration parameter "volume size" > 384. Only one case
-remained unsolved. 
+remained unsolved:
+
+ 
 
 This approach helped our engineers find the problem in 19 cases
 and let them focus only one 1 renaming case!
 
 Furthermore, this model can be publicly shared to be validated and
-improved by others, for example via [ our public CK server]
+improved by others, for example via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our public CK server]
 or privately in companies' workgroups.
 
 == Future work ==
