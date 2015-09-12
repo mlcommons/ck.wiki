@@ -655,7 +655,7 @@ nearly perfect correlation (99% prediction rate) between failures
 and exploration parameter "volume size" > 384. Only one case
 remained unsolved:
 
- 
+[[http://cknowledge.org/repo/web.php?action=pull&common_func=yes&cid=model:predictive-model-of-some-slambench-opencl-failures&filename=model-sklearn-dtc.model.png]]
 
 This approach helped our engineers find the problem in 19 cases
 and let them focus only one 1 renaming case!
