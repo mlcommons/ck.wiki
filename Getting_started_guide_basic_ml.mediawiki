@@ -147,7 +147,7 @@ Note, that you can record model in CK entry to be shared and reused as demonstra
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
 == Related examples ==
-You can find related examples on helping researchers prune exploration spaces and find bugs using machine learning here:
+You can find related examples on helping researchers prune and exploration spaces or find bugs using machine learning here:
 * [[Getting_started_guide_example_slambench#Using_predictive_analytics_to_prune_exploration_space|Detecting bugs in SLAMBench exploraiton space ]]
 * [[Getting_started_guide_example_hog|Enabling predictive run-time scheduling in HOG]]
 
