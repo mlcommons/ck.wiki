@@ -113,3 +113,39 @@ Model RMSE =      0.0
 Prediction rate = 100.000%
 Mispredictions =  0 out of 3
 </pre>
+
+== Using model ==
+
+Now you can use model to predict values based on some new (unseen) features. You can check it via prepared script ''model-sklearn-dtc-use.bat'' or from CMD:
+<pre>
+ $ ck use model @model-input-use.json
+</pre>
+
+where ''model-input-use.json'' contains crated model file (without extension) and feature vector (not that you should now use floats instead of strings) as following
+<pre>
+ {
+  "features": [10, 1], 
+
+  "model_module_uoa":"model.sklearn",
+  "model_name":"dtc",
+  "model_file":"model-sklearn-dtc"
+ }
+</pre>
+
+As an output, you should received the following prediction
+<pre>
+Features:
+  ft0 -> 10
+  ft1 -> 1
+Prediction:
+  [True]
+</pre>
+
+Note, that you can record model in CK entry to be shared and reused as demonstrated in the following scripts:\
+* ''model-sklearn-dtc-build-and-record.bat'' - will record above model files to CK ''model:demo-ml-decision-tree'' entry
+* ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
+* ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
+
+== Improving models ==
+
+Our long term vision is to make experimentation and predictive analytics simple enough and liberate researchers and engineers from manual tasks while using collective wisdom to improve predictions by finding and sharing missing features, selecting more appropriate models for a given task or existing modeling algorithms. You may check out our following papers ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 1],[https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029 3]) for more details.
