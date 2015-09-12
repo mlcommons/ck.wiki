@@ -28,6 +28,10 @@ in shared ''ck-autotuning'' and ''ck-analytics'' repositories.
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
 * '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for Artifact Evaluation
 
+* '''[https://github.com/ctuning/ck-clsmith ck-clismith]''' - CLSmith tool from Imperial College to detect OpenCL bugs shared in CK format (published at PLDI'15)
+* '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from EU FP7 CARP project shared in CK format
+* '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) from UK PAMELA project shared in CK format (SLAMBench)
+
 === List of other GIT repositories ===
 
 If repositories are not shared via github.com/ctuning, you need to explicitly specify repository GIT URL (we support both http and git protocols):
