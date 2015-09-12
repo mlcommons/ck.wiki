@@ -78,3 +78,16 @@ Our input file to build a model is ''model-input.json'':
 }
 </pre>
 
+== Building model ==
+
+You can build a model using prepared script ''model-sklearn-dtc-build.bat'' or via
+<pre>
+ $ ck build model @model-input.json
+</pre>
+
+You should normally see the following new and model-related files in this directory:
+* ''model-sklearn-dtc.model.obj'' - model (python internal format)
+* ''model-sklearn-dtc.model.pdf'' - decision tree in pdf format (can be embedded to papers)
+* ''model-sklearn-dtc.model.png'' - decision tree as png image (can be embedded to web papers)
+* ''model-sklearn-dtc.model.dot'' - decision tree in dot format
+* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive software] 
