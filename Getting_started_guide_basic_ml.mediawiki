@@ -11,9 +11,21 @@ and how to use it to predict new values.
 
 == Obtaining artifacts ==
 
+You can obtain CK repository with various predictive analytics capabilities
+(currently via scikit-learn or R) as following:
+
 <pre>
  $ ck pull repo:ck-analytics
 </pre>
 
+== Finding demo entry ==
 
+You can find a prepared demo entry via
+<pre>
+ $ ck find demo:ml-decision-tree
+</pre>
 
+This CK entry has several scripts to build, validate and reuse decision
+tree from a simple JSON input file.
+
+== Input ==
