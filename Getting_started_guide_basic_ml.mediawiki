@@ -90,4 +90,26 @@ You should normally see the following new and model-related files in this direct
 * ''model-sklearn-dtc.model.pdf'' - decision tree in pdf format (can be embedded to papers)
 * ''model-sklearn-dtc.model.png'' - decision tree as png image (can be embedded to web papers)
 * ''model-sklearn-dtc.model.dot'' - decision tree in dot format
-* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive software] 
+* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive programs and compilers]
+
+If you had categorical feature dimensions such as in our example, CK will make an internal conversion to 
+float. However, you may want to do it on your side to keep consistency between experiments.
+
+== Validating model ==
+
+You can validate your new model using prepared script ''model-sklearn-dtc-validate.bat'' or via
+<pre>
+ $ ck validate model @model-input.json
+</pre>
+
+For each feature vector, you should see the oracle and predicted value together with ''overall prediction rate'' and RMSE:
+
+<pre>
+1) [20, "O3"] => False False 
+2) [20, "O2"] => True True 
+3) [20, "Os"] => True True 
+
+Model RMSE =      0.0
+Prediction rate = 100.000%
+Mispredictions =  0 out of 3
+</pre>
