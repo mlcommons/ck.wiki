@@ -586,12 +586,12 @@ only at the end tune fine-grain behavior
 with no improvements in real application, if, for example, out-of-order execution processor 
 mitigates such reordering).
 
-=== Using predictive analytics to prune exploration space ===
+=== Using predictive analytics to prune the exploration space ===
 
-We usually use predictive analytics to focus search on most profitable areas (better execution time, power consumption, code size, reliability). However, unified representation of experiments in CK allows you to easily re-target learning to other cases. 
+We usually use predictive analytics to focus search on most profitable areas (better execution time, power consumption, code size, reliability). The unified representation of experiments in CK, however, allows us to easily re-target analytics to other cases. 
 
-While performing above exploration on one of the real platforms, we had 20 failures out of 100 experiments.
-Normally, engineers will have to spend considerable amount of time understanding those failures. Instead, we decided to see if standard decision trees can help engineers in this case. 
+While performing above the exploration on a new platform, we observed 20 failures out of 100 experiments.
+Normally, engineers would have to spend considerable amount of time understanding those failures. Instead, we decided to see if the standard decision trees can help engineers triage these failures. 
 
 We prepared a few sample scripts (CID=''script:algorithm-exploration-analyze-failures'') and shared experiments (CID=''experiment:algorithm-exploration-slambench-failures-demo'') to demonstrate this approach.
 You can find scripts via
@@ -658,7 +658,7 @@ remained unsolved:
 [[http://cknowledge.org/repo/web.php?action=pull&common_func=yes&cid=model:predictive-model-of-some-slambench-opencl-failures&filename=model-sklearn-dtc.model.png]]
 
 This approach helped our engineers find the problem in 19 cases
-and let them focus only one 1 renaming case!
+and let them focus only on one remaining case!
 
 Furthermore, this model can be publicly shared to be validated and
 improved by others, for example via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our public CK server]
