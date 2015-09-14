@@ -590,7 +590,7 @@ mitigates such reordering).
 
 We usually use predictive analytics to focus search on most profitable areas (better execution time, power consumption, code size, reliability). The unified representation of experiments in CK, however, allows us to easily re-target analytics to other cases. 
 
-While performing above the exploration on a new platform, we observed 20 failures out of 100 experiments.
+While performing above the exploration on a new platform, we observed 22 failures out of 100 experiments.
 Normally, engineers would have to spend considerable amount of time understanding those failures. Instead, we decided to see if the standard decision trees can help engineers triage these failures. 
 
 We prepared a few sample scripts (CID=''script:algorithm-exploration-analyze-failures'') and shared experiments (CID=''experiment:algorithm-exploration-slambench-failures-demo'') to demonstrate this approach.
@@ -650,15 +650,15 @@ Basically, we entered all exploration dimensions as features,
 while using key which specifies whether SLAMBench failed or not 
 as our objective.
 
-Interestingly, automatically built decision tree managed to find
-nearly perfect correlation (99% prediction rate) between failures
+Interestingly, the automatically built decision tree managed to find a
+nearly perfect correlation (99% prediction rate) between the failures
 and exploration parameter "volume size" > 384. Only one case
 remained unsolved:
 
 [[http://cknowledge.org/repo/web.php?action=pull&common_func=yes&cid=model:predictive-model-of-some-slambench-opencl-failures&filename=model-sklearn-dtc.model.png]]
 
-This approach helped our engineers find the problem in 19 cases
-and let them focus only on one remaining case!
+This approach helped our engineers eliminate the failures in 21 cases
+and let them focus only on a single remaining case!
 
 Furthermore, this model can be publicly shared to be validated and
 improved by others, for example via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our public CK server]
