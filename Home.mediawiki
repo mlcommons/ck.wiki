@@ -2,9 +2,9 @@
 
 ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
-
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
 
 * Introduction
 ** [[Glossary|Glossary and abbreviations]]
