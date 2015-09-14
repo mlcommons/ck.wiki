@@ -4,6 +4,8 @@
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 * Introduction
 ** [[Glossary|Glossary and abbreviations]]
 ** [[Motivation|Motivation and related publications]]
