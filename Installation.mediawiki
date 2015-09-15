@@ -5,7 +5,16 @@
 * OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1/10
 * Mobile OS: tested on Android >=2.2 via CK client and OpenME library
 
-== Minimal installation ==
+== Simple installation via pip or conda ==
+
+You can install official CK release via PIP:
+ $ pip install ck
+
+If you use Anaconda Scientific python distribution, you can install 
+official CK release via Conda:
+ $ conda install -c https://conda.anaconda.org/gfursin ck 
+
+== Installation of latest development (and self-updatable) version from GIT ==
 
 * Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
 
