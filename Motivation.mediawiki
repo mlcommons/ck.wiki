@@ -2,7 +2,7 @@
 
 === Motivation ===
 
-Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community.
+Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
 
 In the end, we have decided to develop a lightweight knowledge management system that can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
 
@@ -20,9 +20,24 @@ Such relatively simple approach already allowed us to gradually abstract, organi
 
 At the end, CK is just a small python module with JSON API that glues together 
 user's code and data in local directories registered as CK repositories 
-(to be able to always find any code and data by CID).
+(to be able to always find any code and data by CID). 
 
-Above organization allows users to gradually convert any ad-hoc and hardwired analysis and experimental setups into unified pipelines (or workflows) assembled as LEGO (R) from interconnected CK modules and data entries. Furthermore, simple CK API with unified input and output allows to expose information flow to existing and powerful statistical analysis, classification and predictive modeling tools including R and SciPy. For example, CK helped us to convert and share all hardwired and script-based experimental setups from our past and current R&D on program auto-tuning and machine learning into the shareable CK pipelines conceptually presented in the following figure:
+Furthermore, CK can help deal with ever changing and possibly proprietary
+software and hardware by abstracting access to them via CK tool wrappers
+as conceptually shown below:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
+
+For example, users just need to set up CK environment for a given version
+of already pre-installed software (such as Intel compilers or SPEC benchmarks)
+and then use CK modules with JSON API to access such software as described
+in detail in this [[Getting_started_guide_tools|section]]. This allows
+researchers share their experimental setups while excluding proprietary 
+software and providing simple recipe how to install it and set up CK environment
+for unified communication. It also allows easy co-existence of multiple
+versions of related tools such as different version of LLVM and GCC compilers.
+
+Such organization allows users to gradually convert any ad-hoc and hardwired analysis and experimental setups into unified pipelines (or workflows) assembled as LEGO (R) from interconnected CK modules and data entries. Furthermore, simple CK API with unified input and output allows to expose information flow to existing and powerful statistical analysis, classification and predictive modeling tools including R and SciPy. For example, CK helped us to convert and share all hardwired and script-based experimental setups from our past and current R&D on program auto-tuning and machine learning into the shareable CK pipelines conceptually presented in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
