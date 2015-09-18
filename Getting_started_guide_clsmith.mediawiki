@@ -7,13 +7,25 @@
 
 '''CLsmith''' is a tool designed to address the compiler correctness problem 
 for many-core systems through novel applications of fuzz testing to OpenCL compilers.
-It was shared it as artifact along with PLDI'15 paper 
+It was shared it as an artifact along with PLDI'15 paper 
 "[http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html Many-Core Compiler Fuzzing]"
 (Christopher Lidbury, Andrei Lascu, Nathan Chong, Alastair F. Donaldson).
-We converted this artifact to CK format (finer-grain and reusable components),
-shared as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB], 
+You can find authors' guide to reproduce results (and rebuild proprietary
+tools) [http://multicore.doc.ic.ac.uk/tools/CLsmith/PLDI15 here].
+
+We are currently converting CLSmith, related artifacts and experiment workflow 
+to CK format (finer-grain and reusable components) to simplify installation, 
+enable communication with pre-installed (and possibly proprietary) 
+OpenCL compilers, reuse existing and share data sets, 
+validate and improve technique via experiment crowdsourcing, 
+and apply CK-based predictive analytics to automatically detect unexpected
+behavior.
+
+We shared CK-powered CLSMith as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB], 
 and validated it via experiment crowdsourcing on several machines (see 
 [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 live results]).
+
+We plan to add CLSMith OpenCL kernel generator soon.
 
 CLsmith converted to CK can also serve as a template to describe and share other 
 artifacts in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
