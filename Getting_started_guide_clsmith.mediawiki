@@ -24,7 +24,6 @@ behavior.
 We shared CK-powered CLSMith as standard [http://github.com/ctuning/ck-clsmith CK repository at GITHUB], 
 and validated it via experiment crowdsourcing on several machines (see 
 [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 live results]).
-
 We plan to add CLSMith OpenCL kernel generator soon.
 
 CLsmith converted to CK can also serve as a template to describe and share other 
