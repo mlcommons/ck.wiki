@@ -74,9 +74,8 @@ However, rather than preparing such ''env'' entries manually,
 we created a module ''soft'' which automates this process
 for many existing and standard tools and libraries.
 
-Therefore, to register you installed OpenCL library in CK,
-you need ещ find the most close CK software description for your
-OpenCL library via:
+Therefore, to register your OpenCL library in CK,
+find the most similar CK software description via:
 <pre>
  $ ck list soft:lib.opencl.*
 </pre>
