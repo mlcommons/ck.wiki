@@ -655,12 +655,12 @@ The automatically built decision tree shows that 22 failures can be attributed t
 
 This strongly suggests that when performing design space exploration on this platform the "volume size" dimension should not exceed 384 to avoid failures.
 
-The remaining 78 samples (the left child of the root node) result in only two failures. One failure occurs when "l <= 1.7860" (the leftmost leaf node). The other failure is an odd one out of 77 samples for which the built model predicts no failures (for "v <= 384" and "l > 1.7860"). Thus, the model's prediction rate is 99%.
+The remaining 78 samples (the left child of the root node) result in only two failures. One failure occurs when "l &le; 1.7860" (the leftmost leaf node). The other failure is an odd one out of 77 samples for which the built model predicts no failures (for "v &le; 384" and "l > 1.7860"). Thus, the model's prediction rate is 99%.
 
-Using this approach, allows engineers investigating the failures to focus only on a handful of samples: perhaps one case when "v > 384", one case when v <= 384" and "l <= 1.7860", and one case when "v <= 384" and "l > 1.7860".
+Using this approach, allows engineers investigating the failures to focus only on a handful of samples: perhaps one case when "v > 384", one case when "v &le; 384" and "l &le; 1.7860", and one case when "v &le; 384" and "l > 1.7860".
 
 Furthermore, this model can be shared to be validated and
-improved by others, for example publicly via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our pilot CK server]
+improved by others, for example, publicly via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our pilot CK server]
 or privately in work groups (e.g. in companies).
 
 The constraints derived from initial sampling can be used to focus exploration on areas where no failures occur. Similarly, building a model for performance can focus exploration on areas where improvements are more likely to occur.
