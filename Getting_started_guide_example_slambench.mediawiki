@@ -599,15 +599,16 @@ You can find scripts via
  $ ck find script:algorithm-exploration-analyze-failures
 </pre>
 
-In this directory, you can find the following scripts:
-* ''model-sklearn-dtc-build.bat'' - build decision tree with depth 2
-* ''model-sklearn-dtc-validate.bat'' - validate model
+In this directory, you can find two scripts:
+* ''model-sklearn-dtc-build.bat'' - build a model
+* ''model-sklearn-dtc-validate.bat'' - validate the model
 
-There are also 2 JSON input files:
-* ''model-sklearn-dtc.json'' - describes the model used (decision tree from sklearn-kit)
+and two JSON input files:
+
+* ''model-sklearn-dtc.json'' - describes the model used (decision tree with depth 2 from sklearn-kit)
 * ''model-input.json'' - describes experiment entries to process, features and objectives
 
-The last input file is as following:
+The ''model-input.json'' file is as follows:
 <pre>
 {
   "data_uoa":"algorithm-exploration-slambench-failures-demo",
@@ -646,23 +647,23 @@ The last input file is as following:
 }
 </pre>
 
-Basically, we entered all exploration dimensions as features, 
-while using key which specifies whether SLAMBench failed or not 
-as our objective.
+Basically, the features are all the exploration dimensions, while the objective is the key that specifies whether SLAMBench failed ("YES" - 24 cases) or not ("NO" - 76 cases).
 
-Interestingly, the automatically built decision tree managed to find a
-nearly perfect correlation (99% prediction rate) between the failures
-and exploration parameter "volume size" > 384. Only one case
-remained unsolved:
+The automatically built decision tree shows that 22 failures can be attributed to the exploration parameter "volume size" exceeding 384 (the right child of the root node):
 
 [[http://cknowledge.org/repo/web.php?action=pull&common_func=yes&cid=model:predictive-model-of-some-slambench-opencl-failures&filename=model-sklearn-dtc.model.png]]
 
-This approach helped our engineers eliminate the failures in 21 cases
-and let them focus only on a single remaining case!
+This strongly suggests that when performing design space exploration on this platform the "volume size" dimension should not exceed 384 to avoid failures.
 
-Furthermore, this model can be publicly shared to be validated and
-improved by others, for example via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our public CK server]
-or privately in companies' workgroups.
+The remaining 78 samples (the left child of the root node) result in only two failures. One failure occurs when "l <= 1.7860" (the leftmost leaf node). The other failure is an odd one out of 77 samples for which the built model predicts no failures (for "v <= 384" and "l > 1.7860"). Thus, the model's prediction rate is 99%.
+
+Using this approach, allows engineers investigating the failures to focus only on a handful of samples: perhaps one case when "v > 384", one case when v <= 384" and "l <= 1.7860", and one case when "v <= 384" and "l > 1.7860".
+
+Furthermore, this model can be shared to be validated and
+improved by others, for example publicly via [http://cknowledge.org/repo/web.php?wcid=model:predictive-model-of-some-slambench-opencl-failures our pilot CK server]
+or privately in work groups (e.g. in companies).
+
+The constraints derived from initial sampling can be used to focus exploration on areas where no failures occur. Similarly, building a model for performance can focus exploration on areas where improvements are more likely to occur.
 
 == Future work ==
 
