@@ -181,7 +181,7 @@ You can run the same experiments as above and also share info about bugs via
 </pre>
 
 You can view live results via web for basic kernels
-[http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+[http://cknowledge.ddns.net/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:explore-clsmith-datasets-any&table_sort=2 here].
 
 You can also see all results at [http://cknowledge.org/repo cknowledge.org/repo] - just select ''Experiments''
 and ''clsmith'' as tags.
