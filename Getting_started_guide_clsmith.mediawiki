@@ -514,16 +514,14 @@ and what they mean:
 You can see the sample of this output [http://cknowledge.ddns.net/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
 
 === Packing CK repo for Artifact Evaluation ===
-If authors would like to share CK repository with the Artifact Evaluation
-committee, they can simply pack above CK repo via
+To share the above CK repository with an Artifact Evaluation
+committee, the authors can create ''ckr-ck-clsmith.zip'', a standard zip archive containing the artifact, using:
+
 <pre>
  $ ck zip repo:ck-clsmith
 </pre>
 
-CK will then create a standard zip archive ''ckr-ck-clsmith.zip'' 
-that can be shared by any standard means with colleagues.
-
-When downloaded, such archive can be easily installed via
+On the receiving end, this archive can be trivially installed using:
 <pre>
  $ ck add repo:ck-clsmith --zip=ckr-ck-clsmith.zip --quiet
 </pre>
