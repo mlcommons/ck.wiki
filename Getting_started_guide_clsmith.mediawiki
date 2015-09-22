@@ -50,8 +50,8 @@ will also be automatically pulled.
 
 This repository has the following entries:
 * ''program:tool-cl-launcher-1.0'' - universal OpenCL launcher in CK format (as ''program'')
-* ''dataset:clsmith-basic-100'' - 100 basic OpenCL kernels as CK data sets for above program
-* ''dataset:clsmith-vector-100'' - 100 vector OpenCL kernels as CK data sets for above program
+* ''dataset:clsmith-*'' - 100 basic and vector OpenCL kernels as CK data sets for above program (old)
+* ''dataset:clsmith1-*'' - 100 new OpenCL kernels (all, atomic reduction, atomic section, barrier, basic, vector) as CK data sets
 * ''script:explore-datasets'' - scripts to run and check all above kernels for correctness and share results (crowdsourcing experiments)
 * ''experiment.view:explore-clsmith-datasets'' - description of experiments to build HTML tables with results
 
@@ -103,21 +103,17 @@ libraries and compilers are properly installed) via
 $ ./_start_tool_clsmith_pipeline.bat
 </pre>
 
-In case of success, you can now explore all available datasets while
-compiling and running code for each of them via 2 pre-defined scripts:
+In case of success, you can automatically explore all kernels from a selected
+data set (compiling and running all OpeNCL kernels) via a pre-defined script:
 <pre>
-$ ./explore_datasets_basic_100.bat
-$ ./explore_datasets_vector_100.bat
+$ ./explore_datasets_any.bat
 </pre>
 
-These scripts record only failed experiments in a reproducible way in two CK ''experiment'' entries:
+This script records all experiments (failed or passed) in a reproducible way 
+in a CK ''experiment'' entry:
 <pre>
-$ ck find experiment:explore-clsmith-datasets-*
+$ ck find experiment:explore-clsmith-datasets-any
 </pre>
-
-Note, that it is possible to record all experiments but we just want to demonstrate
-how to implement continuous CK build bot that continuously crawls for unexpected
-behavior (see this paper [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 for more details]).
 
 == Visualizing, replaying and analyzing results ==
 
@@ -133,19 +129,34 @@ Now you can open your favourite web browser with the following link:
  http://localhost:3344
 </pre>
 
-Select ''Experiments'' in the top menu, then enter ''clsmith'' in ''Tags'' under ''Prune entries by'' and click ''Search''. If only one entry is found, CK will automatically select it and you will see your experiment table which you can sort by clicking on the header (for example, by clicking on ''Dataset file'').
+Select ''Experiments'' in the top menu, then enter ''clsmith''
+in ''Tags'' under ''Prune entries by'' and click ''Search''.
+If only one entry is found, CK will automatically select it and
+you will see your experiment table which you can sort by clicking
+on the header (for example, by clicking on ''Dataset file'').
 
-Note, that in the right most column, you have buttons to replay experiments. You can click on any such button, copy contents to clipboard, and then rerun this command from CMD!
-Alternatively, you can use two predefined script to replay experiments:
+Note, that in the right most column, you have buttons to replay
+experiments. You can click on any button, copy contents
+to clipboard, and then simply rerun this command from a command line!
+Alternatively, you can use the following predefined script to replay experiments:
 <pre>
- $ ./replay_experiment_basic_100.bat
- $ ./replay_experiment_vector_100.bat
+ $ ./replay_experiment.sh
+   or
+ $ replay_experiment.bat
 </pre>
 
-You can obtain the same results in raw JSON format from CMD via 
+It will ask you to select a given point inside an entry (individual experiment).
+You can add it as following
 <pre>
-$ ./get_results_basic_100.bat
+ $ ./replay_experiment.sh --point={UID}
 </pre>
+
+You can also obtain all results in a raw JSON format from CMD via 
+<pre>
+$ ./get_results_all.bat
+</pre>
+This script will produce ''get_results_tmp.json'' file with all
+points and meta info.
 
 Finally, we prepared a python script that shows you how to obtain above table, print it and convert it to CSV:
 <pre>
@@ -157,16 +168,21 @@ analysis tools.
 
 == Crowdsourcing experiments ==
 
-Briefly, CLsmith needs to run the same experiments on many machines to statistically detect whether 
-there is a bug in an OpenCL kernel or a given compiler. We provided two additional scripts to crowdsource such experiments among volunteers and aggregate results in some CK server (for a demo, we used our public [http://cknowledge.org/repo cknowledge.org/repo] server).
+Briefly, CLsmith needs to run the same experiments on many
+machines to statistically detect whether there is a bug in an
+OpenCL kernel or a given compiler. We provided an additional
+script to crowdsource such experiments among volunteers and
+aggregate results in some CK server (for a demo, we used our public
+[http://cknowledge.org/repo cknowledge.org/repo] server).
 
 You can run the same experiments as above and also share info about bugs via
 <pre>
- $ ./explore_datasets_basic_100_crowd.bat
- $ ./explore_datasets_vector_100_crowd.bat
+ $ ./explore_datasets_any_crowd.bat
 </pre>
 
-You can view live results via web for basic kernels [http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+You can view live results via web for basic kernels
+[http://cknowledge.org/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+
 You can also see all results at [http://cknowledge.org/repo cknowledge.org/repo] - just select ''Experiments''
 and ''clsmith'' as tags.
 
