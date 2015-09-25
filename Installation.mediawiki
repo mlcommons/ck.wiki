@@ -10,9 +10,9 @@
 You can install official CK release via PIP:
  $ pip install ck
 
-If you use Anaconda Scientific python distribution, you can install 
-official CK release via Conda:
- $ conda install -c https://conda.anaconda.org/gfursin ck 
+Note, that if you use Linux and Python3, you may need the following:
+ $ pip3 install ck
+ $ export CK_PYTHON=python3
 
 == Installation of latest development (and self-updatable) version from GIT ==
 
