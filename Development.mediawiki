@@ -42,8 +42,3 @@ We specially use no-schema data representation in CK to allow researchers quickl
 CK uses our own ''flat key format'' to reference any key in the dictionary. Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
 
 For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
-
-=== Future work ===
-* Add CK to Debian distribution
-* Add CK to Anaconda distribution
-* Provide development conventions, including description of API for DoxyGen/CK help (though should be like in any Python development)

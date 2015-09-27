@@ -5,7 +5,7 @@
 * OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1/10
 * Mobile OS: tested on Android >=2.2 via CK client and OpenME library
 
-== Simple installation via pip or conda ==
+== Simple installation via PIP ==
 
 You can install official CK release via PIP:
  $ pip install ck
