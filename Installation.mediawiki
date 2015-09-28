@@ -5,33 +5,102 @@
 * OS: tested on Ubuntu, CentOS, OpenSUSE, Debian, RedHat, Windows XP/Vista/7/8/8.1/10
 * Mobile OS: tested on Android >=2.2 via CK client and OpenME library
 
-== Simple installation via PIP ==
+We made a special effort to make CK installation 
+as simple as possible - it requires only standard 
+Python version 2.6 or above (3.x is supported). 
 
-You can install official CK release via PIP:
- $ pip install ck
+CK has been successfully tested by volunteers on various 
+platforms including Ubuntu, OpenSUSE, CentOS, MacOS X, 
+Android (partial support through web services and OpenME) 
+and most of the recent Windows versions. 
 
-Note, that if you use Linux and Python3, you may need the following:
- $ pip3 install ck
- $ export CK_PYTHON=python3
+Note: since user packages may require extra functionality
+such as scipy and scikit-learn, we have been 
+successfully using Anaconda python distribution
+which includes all scientific packages required 
+for predictive analytics in CK.
 
-== Installation of latest development (and self-updatable) version from GIT ==
+=== Root installation ===
+Root installation will automatically add ck script 
+to your PATH and will also install CK as standard
+python module.
 
-* Get latest version from GIT: ''git pull https://github.com/ctuning/ck.git ck-dev''
+You can install CK either via GIT (latest, 
+self-updatable, development version) or via PIP
+(please, remove 'sudo' on Windows).
 
-* Set environment variable ''CK_ROOT'' pointing to the CK root directory
-** Linux: ''export CK_ROOT='''PATH_TO_CK'''/ck-dev''
-** Windows: ''set CK_ROOT='''PATH_TO_CK'''\ck-dev''
+'''PIP installation'''
 
-* Add CK to default path as following:
-** Linux: ''export PATH=$CK_ROOT/bin:$PATH''
-** Windows: ''set PATH=%CK_ROOT%\bin;%PATH%''
+Official stable release via PyPi archive:
 
-* Test CK installation: 
-** ''ck help'' - should print internal CK commands
-** ''ck load test:unicode'' - should load test entry with unicode characters in UTF-8
-** ''ck guide'' - should open a wiki page with user/developer guide
+ $ sudo pip install ck
 
-* Install CK as standard python package (must be root): ''python setup.py install''
+Latest development version from GitHub:
+
+ $ sudo pip install https://github.com/ctuning/ck/archive/master.zip
+
+'''Git installation (latest from GitHub)'''
+
+ $ git clone https://github.com/ctuning/ck.git ck
+
+ $ cd ck
+
+ $ sudo python setup.py install
+
+=== Non-root installation ===
+
+Non-root installation will just require you to add
+path to bin/ck to your PATH environment variable.
+
+'''PIP installation'''
+
+Official stable release via PyPi archive:
+
+ $ pip install --user ck
+
+Latest development version from GitHub:
+
+ $ pip install --user https://github.com/ctuning/ck/archive/master.zip
+
+On Linux, it will most likely install ck script in
+".local/bin" so you should add it to your PATH, i.e.
+
+ $ export PATH=$HOME/.local/bin:$PATH
+
+On Windows, it will most likely install ck script
+in "C:\Users\{YOUR LOGIN}\AppData\Roaming\Python\Scripts
+that you should add to PATH environment variable:
+
+ $ set PATH=C:\Users\{YOUR LOGIN}\AppData\Roaming\Python\Scripts;%PATH%
+
+'''Git installation (latest from GitHub)'''
+
+ $ git clone https://github.com/ctuning/ck.git ck
+
+Linux:
+
+ $ export PATH=$PWD/ck/bin:$PATH
+
+Windows:
+
+ $ export PATH={Current path}\ck\bin:$PATH
+
+If you plan to use CK as standard python package say from iPython
+or reproducibility scripts, you should run the following command:
+
+Windows:
+ $ cd ck
+ $ python setup.py install
+
+Linux:
+ $ cd ck
+ $ sudo python setup.py install
+
+== Test CK installation == 
+
+* ''ck'' or ''ck help'' - should print internal CK commands
+* ''ck load test:unicode'' - should load test entry with unicode characters in UTF-8
+* ''ck guide'' - should open a wiki page with user/developer guide
 
 == Advanced installation and configuration ==
 * Run advanced CK configuration: ''ck setup kernel''
