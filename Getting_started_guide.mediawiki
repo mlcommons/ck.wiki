@@ -35,7 +35,7 @@ Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment va
 </pre>
 
 Alternatively, we added CK to PyPi and you should be able to install 
-it as root (ck will be automatically added to your Path and will be 
+it as root (CK will be automatically added to your Path and will be 
 installed as a standard Python package) via:
 <pre>
  $ sudo pip install ck
