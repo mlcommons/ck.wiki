@@ -34,7 +34,14 @@ Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment va
  $ ck version
 </pre>
 
-''We plan to add CK to standard Linux/Windows/MacOS distributions. Please [[Contacts|get in touch]] if you can help - it will be greatly appreciated!''
+Alternatively, we added CK to PyPi and you should be able to install 
+it as root (ck will be automatically added to your Path and will be 
+installed as a standard Python package) via:
+<pre>
+ $ sudo pip install ck
+</pre>
+
+Note: remove sudo from the above command if you are on Windows.
 
 === Obtaining the workflow and autotuning plugins ===
 
