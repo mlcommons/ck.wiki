@@ -21,9 +21,9 @@ You just need to register nvcc compiler in CK via
  $ ck setup soft:compiler.cuda
 </pre>
 
-CK will ask you the version number, path to CUDA toolkit 
+CK will ask you the version number and path to CUDA toolkit 
 (you should enter ''/usr'' if your nvcc compiler is in ''/usr/bin''
-on Linux), and integer version number (for sorting).
+on Linux).
 
 In case of success, you can see registered CUDA environment in CK via
 <pre>

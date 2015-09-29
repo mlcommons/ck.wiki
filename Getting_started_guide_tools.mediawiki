@@ -144,10 +144,6 @@ module for Android 19 ARM target (for example):
 </pre>
 
 Note that you will be asked a user-friendly text version number of the software
-and then integer number (for "1.01" we use 101 and for 2.03.05 we use 20305). 
-This integer number is needed to sort versions of the same tool/library and return
-the latest one when automatically resolving dependencies if the version
-is not specified.
 
 During execution of this module, a python submodule ''customize.py'' from ''soft:compiler.gcc.android.ndk'' will be executed and will ask various questions about registration CK module will ask various questions 
 about installation paths and extensions, and will then register ''env'' variable.

@@ -684,10 +684,8 @@ machine via
  $ ck setup soft:compiler.cuda
 </pre>
 
-CK will then ask you a question about version, path
-to the compiler installation (can be ''/usr'' on Linux)
-and integer version (to be able to sort multiple versions
-and automatically return researcher the latest one, if needed).
+CK will then ask you a question about version and path
+to the compiler installation (can be ''/usr'' on Linux).
 
 Similarly, users can set up software for LLVM, Intel and Microsoft
  compilers, PGI, etc.
