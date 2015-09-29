@@ -144,11 +144,8 @@ module for Android 19 ARM target (for example):
 </pre>
 
 Note that you will be asked:
-* a user-friendly text version number of the software (for example, 4.9 - 
-this will allow CK check if there is already a registered Android NDK environment
-with this version and update it)
-* full path to the gcc compiler (for example, it will be something like
-''...android-ndk-r10d\toolchains\arm-linux-androideabi-4.9\prebuilt\windows-x86_64'' on Windows)
+* a user-friendly text version number of the software (for example, 4.9 - this will allow CK check if there is already a registered Android NDK environment with this version and update it)
+* full path to the gcc compiler (for example, it will be something like ''...android-ndk-r10d\toolchains\arm-linux-androideabi-4.9\prebuilt\windows-x86_64'' on Windows)
 * compiler name predix (such as aarch64-linux-android-)
 * full path to pre-built Android tools (such as ...prebuilt/linux-x86_64/bin)
 * full path to directory with Android NDK platforms
