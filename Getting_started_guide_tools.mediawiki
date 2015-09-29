@@ -143,12 +143,23 @@ module for Android 19 ARM target (for example):
  $ ck setup soft:compiler.gcc.android.ndk --target_os=android19-arm
 </pre>
 
-Note that you will be asked a user-friendly text version number of the software
+Note that you will be asked:
+* a user-friendly text version number of the software (for example, 4.9 - 
+this will allow CK check if there is already a registered Android NDK environment
+with this version and update it)
+* full path to the gcc compiler (for example, it will be something like
+''...android-ndk-r10d\toolchains\arm-linux-androideabi-4.9\prebuilt\windows-x86_64'' on Windows)
+* compiler name predix (such as aarch64-linux-android-)
+* full path to pre-built Android tools (such as ...prebuilt/linux-x86_64/bin)
+* full path to directory with Android NDK platforms
+* full path full path to include directory with libstdc++ (such as ...sources/cxx-stl/gnu-libstdc++/4.9/inlcude)
 
-During execution of this module, a python submodule ''customize.py'' from ''soft:compiler.gcc.android.ndk'' will be executed and will ask various questions about registration CK module will ask various questions 
-about installation paths and extensions, and will then register ''env'' variable.
+Note that most of these questions (except version)
+are asked by ''customize.py'' from ''soft:compiler.gcc.android.ndk''
+which allows user to customize and collaboratively improve
+such installation process!
 
-In case of success, it is possible to check this environment via:
+In case of success, it is possible to see the newly registered environment via:
 <pre>
  $ ck show env --target_os=android19-arm
 </pre>
