@@ -31,21 +31,32 @@ self-updatable, development version) or via PIP
 
 '''PIP installation'''
 
-Official stable release via PyPi archive:
-
+Official stable release via PyPi python repository:
+<pre>
  $ sudo pip install ck
+</pre>
+
+Official stable release via Anaconda python repository:
+
+<pre>
+ $ conda install -c http://conda.anaconda.org/ctuning ck
+</pre>
 
 Latest development version from GitHub:
 
+<pre>
  $ sudo pip install https://github.com/ctuning/ck/archive/master.zip
+</pre>
 
 '''Git installation (latest from GitHub)'''
 
+<pre>
  $ git clone https://github.com/ctuning/ck.git ck
 
  $ cd ck
 
  $ sudo python setup.py install
+</pre>
 
 === Non-root installation ===
 
@@ -56,45 +67,63 @@ path to bin/ck to your PATH environment variable.
 
 Official stable release via PyPi archive:
 
+<pre>
  $ pip install --user ck
+</pre>
 
 Latest development version from GitHub:
 
+<pre>
  $ pip install --user https://github.com/ctuning/ck/archive/master.zip
+</pre>
 
 On Linux, it will most likely install ck script in
 ".local/bin" so you should add it to your PATH, i.e.
 
+<pre>
  $ export PATH=$HOME/.local/bin:$PATH
+</pre>
 
 On Windows, it will most likely install ck script
 in "C:\Users\{YOUR LOGIN}\AppData\Roaming\Python\Scripts
 that you should add to PATH environment variable:
 
+<pre>
  $ set PATH=C:\Users\{YOUR LOGIN}\AppData\Roaming\Python\Scripts;%PATH%
+</pre>
 
 '''Git installation (latest from GitHub)'''
 
+<pre>
  $ git clone https://github.com/ctuning/ck.git ck
+</pre>
 
 Linux:
 
+<pre>
  $ export PATH=$PWD/ck/bin:$PATH
+</pre>
 
 Windows:
 
+<pre>
  $ export PATH={Current path}\ck\bin:$PATH
+</pre>
 
 If you plan to use CK as standard python package say from iPython
 or reproducibility scripts, you should run the following command:
 
 Windows:
+<pre>
  $ cd ck
  $ python setup.py install
+</pre>
 
 Linux:
+<pre>
  $ cd ck
  $ sudo python setup.py install
+</pre>
 
 == Test CK installation == 
 
@@ -110,10 +139,12 @@ Linux:
 
 * Check CK installation as a Python package (for example, to use CK interactively from ''ipython'' and enable reproducible experiments and interactive papers):
 
+<pre>
  ipython
  import ck.kernel as ck
  ck.test()
  ck.access('load kernel default')
+</pre>
 
 * Run CK web service: ''ck start web''
 ** The web service will be waiting for http commands on the localhost:3344

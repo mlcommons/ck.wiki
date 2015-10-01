@@ -34,11 +34,17 @@ Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment va
  $ ck version
 </pre>
 
-Alternatively, we added CK to PyPi and you should be able to install 
-it as root (CK will be automatically added to your Path and will be 
-installed as a standard Python package) via:
+Alternatively, since we added CK to PyPi and Anaconda python repositories, 
+you should be able to install it as root (CK will be automatically added to 
+your Path and will be  installed as a standard Python package) via:
 <pre>
  $ sudo pip install ck
+</pre>
+
+or 
+
+<pre>
+ $ conda install -c http://conda.anaconda.org/ctuning ck
 </pre>
 
 Note: remove sudo from the above command if you are on Windows.
