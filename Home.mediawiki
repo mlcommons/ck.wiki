@@ -1,7 +1,7 @@
 == Documentation for Collective Knowledge Management Framework ==
 
+* ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
 * ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
-* ''CK-powered live demo repository with interactive reports is available [http://cknowledge.org/repo here].
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
