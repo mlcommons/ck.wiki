@@ -3,8 +3,8 @@
 == Tutorial on Collective Knowledge: an open SDK for artifact sharing, evaluation and reuse ==
 
 Will be held at [http://cgo.org/cgo2016 CGO 2016], 12 March 2016, Barcelona, Spain
-(co-located with PPoPP 2016, HPCA 2016, CC 2016, EuroLLVM 2016)
 
+(co-located with PPoPP 2016, HPCA 2016, CC 2016, EuroLLVM 2016)
 
 ''Please, do not forget to register at CGO'16''
 
