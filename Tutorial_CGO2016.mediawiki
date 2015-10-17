@@ -38,16 +38,17 @@ The main objective of this tutorial is to demonstrate how to use the Collective 
 ** installing CK (Linux, MacOS, Windows)
 ** understanding the CK concept
 ** getting started with basic functions (managing repositories and artifacts)
-** converting user artifacts to CK (benchmarks, data sets, tools, models)
+** converting user artifacts to CK ([http://github.com/ctuning/ctuning-programs benchmarks], [http://github.com/ctuning/ctuning-dataset-min data sets], tools, models)
 ** assembling basic experimental workflows
 ** validating experiments by the community
 ** crowdsourcing and improving experimental setups
+** creating interactive reports with experiment replay ([http://cknowledge.org/repo live example])
 * Demos: reproducing CK-based and publicly shared experiments:
-** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs
-** Machine learning based adaptive CPU/GPU scheduling via CK (EU FP7 CARP project)
-** Crowdsourced compiler flag autotuning across multiple platforms (JSP’14)
-** Universal algorithm autotuning (UK PAMELA project)
-* On-going CK extensions for ACM and ACM-sponsored conferences
+** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs ([https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith link])
+** Machine learning based adaptive CPU/GPU scheduling via CK (EU FP7 CARP project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
+** Crowdsourced compiler flag autotuning across multiple platforms including mobile phones (JSP’14, [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en link])
+** Universal algorithm autotuning (UK PAMELA project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
+* On-going CK extensions for [http://cTuning.org/ae Artifact Evaluation] at ACM and ACM-sponsored conferences
 * Conclusions and open discussions
 
 === Prerequisite knowledge ===
