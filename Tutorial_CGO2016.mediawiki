@@ -8,7 +8,7 @@
 
 * '''Other co-located events''': [http://conf.researchr.org/home/PPoPP-2016 PPoPP 2016, [http://hpca22.site.ac.upc.edu HPCA 2016], [http://cc2016.eew.technion.ac.il CC 2016], EuroLLVM 2016
 
-Please, do not hesitate to [mailto:@Grigori.Fursin@cTuning.org;anton@dividiti.com;alastair.donaldson@imperial.ac.uk contact us] if you have any questions, suggestions and feedback! Also, please do not forget to tick our tutorial when you register at CGO'16! 
+Please, do not hesitate to contact us if you have any questions, suggestions and feedback! Also, please do not forget to tick our tutorial when you register at CGO'16! 
 
 <p>Looking forward to see you at our tutorial in sunny Barcelona! 
 
