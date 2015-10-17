@@ -27,7 +27,7 @@ With the help of the community, we started converting various existing research 
 The purpose of this tutorial is to give researchers a high-level overview of CK capabilities including how to organize, share and reuse artifacts and experimental workflows. We will also demonstrate various real CK-based experimental scenarios (performance autotuning, machine learning based run-time adaptation, collaborative compiler bug detection, etc.) used by our colleagues. Considering our continuing Artifact Evaluation effort for [http://ctuning.org/ae/cgo2016.html CGO'16] and [http://ctuning.org/ae/ppopp2016.html PPoPP’16], we expect that this tutorial will help the CGO community reuse and extend common experimental scenarios and quickly prototype research ideas rather than wasting time on developing from scratch their own ad-hoc experimental setups. 
 
 === Keywords ===
-''artifact evaluation, reproducible research, experiment crowdsourcing, OpenCL, benchmarking, performance autotuning, CPU/GPU predictive scheduling'''
+''artifact evaluation, reproducible research, experiment crowdsourcing, OpenCL, benchmarking, performance autotuning, CPU/GPU predictive scheduling''
 
 === An outline of tutorial content and objectives ===
 
@@ -57,5 +57,3 @@ Minimal knowledge required:
 Python (basics)
 JSON format (basics)
 C/C++ compilers (basics)
-
-
