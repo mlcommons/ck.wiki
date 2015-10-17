@@ -58,3 +58,7 @@ Minimal knowledge required:
 * Python (basics)
 * JSON format (basics)
 * C/C++ compilers (basics)
+
+=== Feedback ===
+
+If you have any questions, suggestions and feedback, do not hesitate to get in touch with organizers!
