@@ -50,5 +50,7 @@
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper| Automatically generating research papers via CK]]
 * [[Development|Development]]
+* Tutorials:
+** [[Tutorial_CGO2016|CGO 2016]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Contacts|Contacts]]
