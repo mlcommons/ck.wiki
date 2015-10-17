@@ -7,7 +7,8 @@
 * '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
 
 * '''Other co-located events''': [http://conf.researchr.org/home/PPoPP-2016 PPoPP 2016, [http://hpca22.site.ac.upc.edu HPCA 2016], [http://cc2016.eew.technion.ac.il CC 2016], EuroLLVM 2016
-
+<br>
+<br>
 Please, do not hesitate to contact us if you have any questions, suggestions and feedback! Also, please do not forget to tick our tutorial when you register at CGO'16! 
 
 
