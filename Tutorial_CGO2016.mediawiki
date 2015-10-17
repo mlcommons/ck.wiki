@@ -5,6 +5,7 @@
 * '''Place:''' [http://cgo.org/cgo2016 CGO 2016], Barcelona, Spain
 * '''Date:''' 12 March 2016, morning session, 9:00 - 12:30
 * '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
+* '''Related initiative:''' [http://cTuning.org/ae Artifact Evaluation at CGO'16]
 
 * '''Other co-located events''': [http://conf.researchr.org/home/PPoPP-2016 PPoPP 2016, [http://hpca22.site.ac.upc.edu HPCA 2016], [http://cc2016.eew.technion.ac.il CC 2016], EuroLLVM 2016
 
@@ -15,7 +16,7 @@ Do not hesitate to contact us if you have any questions, suggestions and feedbac
 
 === Abstract ===
 
-[http://cTuning.org/ae Sharing research artifacts] along with publications or at the end of research projects is gradually becoming a must. At the same time, the lack of a common methodology to validate such artifacts and reproduce experimental results places a huge burden on both authors and reviewers. [https://www.virtualbox.org Virtual Machines] and [https://www.docker.com Docker] can help make a snapshot of research software, but do not yet help with automating experimentation, enabling reuse of artifacts, or reproducing results, particularly on ever changing hardware and associated software environments.
+Sharing research artifacts along with publications or at the end of research projects is gradually becoming a must. At the same time, the lack of a common methodology to validate such artifacts and reproduce experimental results places a huge burden on both authors and reviewers. [https://www.virtualbox.org Virtual Machines] and [https://www.docker.com Docker] can help make a snapshot of research software, but do not yet help with automating experimentation, enabling reuse of artifacts, or reproducing results, particularly on ever changing hardware and associated software environments.
 <br>
 <br>
 After experiencing all these problems during [http://cTuning.org/ae Artifact Evaluation] for [http://cTuning.org/event/ae-cgo2015 CGO’15], [http://cTuning.org/event/ae-ppopp2015 PPoPP’15] and [http://adapt-workshop.org/2014 ADAPT'14], we decided to create a small, portable and open framework ([http://github.com/ctuning/ck Collective Knowledge, or CK for short]) to simplify artifact sharing through reusable Python-based components interacting via a simple JSON-based API and meta-description. Researchers can now assemble experimental workflows (pipelines) from common components, in the spirit of LEGO™, share them together with all related artifacts (benchmarks, data sets, tools), connect them to plugins with statistical analysis, universal autotuning and predictive analytics, crowdsource experiments, and even report unexpected behavior. 
