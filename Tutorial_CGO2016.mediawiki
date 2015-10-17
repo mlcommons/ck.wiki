@@ -54,6 +54,6 @@ The main objective of this tutorial is to demonstrate how to use the Collective 
 
 Minimal knowledge required:
 
-Python (basics)
-JSON format (basics)
-C/C++ compilers (basics)
+* Python (basics)
+* JSON format (basics)
+* C/C++ compilers (basics)
