@@ -47,6 +47,17 @@ Internally, modules and data should always be referenced by UID and not by alias
 
 Finally, CK implementation as a simple and open knowledge management SDK makes it easy to integrate it with other third-party technology such as iPython, web services, file managers, GUI frameworks, MediaWiki, Drupal, Visual Studio, Android Studio, Eclipse, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We expect that if our community will find CK useful, it will help us improve CK and and develop extensions for various practical research and experimentation scenarios.
 
+We hope that our approach will let industry, academia and volunteers work together
+to gradually improve research techniques and continuously share realistic benchmarks 
+and data sets. We believe that this can eventually enable truly open, collaborative, 
+interdisciplinary and reproducible research to some extent similar to physics, other 
+natural sciences, Wikipedia and open-source movement. It may also help computer engineers 
+and researchers become data scientists and focus on innovation while liberating them 
+from ad-hoc, repetitive, boring and time consuming tasks. It should also help solve some 
+of big data problems we faced since 1993 by preserving predictive models (knowledge)
+and finding missing features rather than keeping large and possible useless amounts of 
+raw data.
+
 === Further reading ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
