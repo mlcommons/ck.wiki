@@ -2,6 +2,7 @@
 
 * ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
 * ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
+* ''Concepts described in the following publications: [http://arxiv.org/abs/1506.06256 2015], [https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009].''
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
