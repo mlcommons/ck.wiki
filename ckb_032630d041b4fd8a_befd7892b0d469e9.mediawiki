@@ -86,6 +86,13 @@ $ ck zip repo:ck-experiments
 It will create an archive ck-experiments.zip in your current directory.
 
 If you would like to add individual entries use the following command:
+
+<pre>
+$ ck zip (repo wildcards:)module wild cards:<data wild cards>
+</pre>
+
+or
+
 <pre>
 $ ck zip repo data=(repo wildcards:)module wild cards:<data wild cards>
 </pre>
