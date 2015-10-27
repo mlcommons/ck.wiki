@@ -3,18 +3,30 @@
 
 === Obtaining path to a repository ===
 A user can obtain a path to a repository as following:
+<pre>
  ck where repo:[repo_name]
+</pre>
+or 
+<pre>
+ ck find repo:[repo_name]
+</pre>
 
 A user can obtain a path to a CK entry describing a given repository using the following command:
- ck find repo:[repo_name]
+<pre>
+ ck find repo:[repo_name] --meta
+</pre>
 
 === Re-caching all paths to all repositories ===
 Descriptions and paths of all repositories are transparently cached in cK (to speed up search). In case of faults, some descriptions/paths may become corrupted. In such case, it is possible to recache all descriptions and paths of all local repositories using the following command:
+<pre>
  ck recache repo
+</pre>
 
 === Importing GIT repository ===
 When cK repository is shared through GIT (for example, using github.com), it is possible to quickly import it as following:
+<pre>
  ck add repo:[repo_name] --share --quiet (--url=[git_url]) (--sync)
+</pre>
 
 where
 * ''repo_name'' - local alias for this repository (to allow user easily reference this repo by alias)
@@ -23,31 +35,47 @@ where
 * ''--sync'' - this option will force cK sync with GIT for each write operation to this repository instead of user manually adding/deleting files before pushing back to GIT repository (experimental - was not thoroughly tested ...)
 
 Note, that we already have several shared repositories with modules for collaborative experimentation, predictive analytics and auto-tuning at http://github.com/ctuning (ck-analytics, ck-auto-tuning). To import such repositories, simply use the following command:
+<pre>
  ck add repo:[name_of_ctuning_github_repo] --share --quiet 
+</pre>
 
 Example:
+<pre>
  ck add repo:ck-analytics --share --quiet
+</pre>
 
 === Pulling from shared repositories ===
 
 A user can update a given shared cK repository as following:
+<pre>
  ck pull repo:[repo_name]
+</pre>
 
 A user can update all repositories as following:
+<pre>
  ck pull repo:
+</pre>
 
 === Pushing to shared repositories ===
 
 A user can push local updates for a given repo to server as following:
+<pre>
  ck push repo:[repo_name]
+</pre>
 
 A user can push local updates for all repos to servers as following:
+<pre>
  ck push repo:
+</pre>
 
 === Deleting shared repositories ===
 
 A user can delete a reference to a shared repository locally in a same way as a deleting non-shared repository as following:
+<pre>
  ck rm repo:[repo_name]
+</pre>
 
 Note, that since repository itself is physically not deleted, and user decide to import it, GIT will complain saying that directory already exists and non-empty. Therefore, a user has to delete such directory. The path to this directory (before reference is deleted in cK) can be found using the following command:
+<pre>
  ck where repo:[repo_name]
+</pre>

@@ -12,6 +12,10 @@ It is possible to check where this repository is physically located using the fo
 <pre>
  $ ck where repo:my-repo
 </pre>
+or via
+<pre>
+ $ ck find repo:my-repo
+</pre>
 
 Note, that it is possible to create a CK repository in any directory on a disk.
 Simply make it active and then execute the following command:
