@@ -362,7 +362,7 @@ in CK with automatic search for required tools, libraries and data sets):
   "tags": [
     "opencl", 
     "program", 
-    "slsmith", 
+    "clsmith", 
     "v1.0", 
     "v1", 
     "lang-c"
@@ -453,7 +453,7 @@ Next you can find the same JSON with explanations (do not copy/paste it):
   "tags": [               # describe unique tags for this tool 
     "opencl", 
     "program", 
-    "slsmith", 
+    "clsmith", 
     "v1.0", 
     "v1", 
     "lang-c"
