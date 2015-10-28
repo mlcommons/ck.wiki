@@ -294,7 +294,8 @@ further and which you can simply copy/paste (may look a bit complex,
 but in fact, it just describes all compilation and execution steps
 in CK with automatic search for required tools, libraries and data sets):
 
-{
+<pre>
+ {
   "backup_data_uid": "4eca01a57df4dfb2",
   "build_compiler_vars": {
     "XOPENME": "1"
@@ -367,13 +368,13 @@ in CK with automatic search for required tools, libraries and data sets):
     "lang-c"
   ], 
   "target_file": "cl_launcher"
-}
+ }
 </pre>
 
 Next you can find the same JSON with explanations (do not copy/paste it): 
 
 <pre>
-{
+ {
   "backup_data_uid": "4eca01a57df4dfb2",   # not strictly necessary (should be UID of this entry)
   "build_compiler_vars": {
     "XOPENME": "1"                         # tells compiler to use XOPENME
@@ -458,7 +459,7 @@ Next you can find the same JSON with explanations (do not copy/paste it):
     "lang-c"
   ], 
   "target_file": "cl_launcher"  # describes compiler output name for this tool
-}
+ }
 </pre>
 
 Then, we copy cl_launcher.c, cl_safe_math_macros.h, CLSmith.h and safe_math_macros.h
