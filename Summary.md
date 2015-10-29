@@ -1,5 +1,8 @@
 ''[[Home|Home]]''
 
+CK README
+=========
+
 Collective Knowledge Infrastructure - enabling open,
 collaborative and reproducible experimentation, 
 knowledge sharing and predictive analytics.
