@@ -607,7 +607,7 @@ and what they mean:
 }
 </pre>
 
-You can see the sample of this output [http://cknowledge.ddns.net/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:0d9e443249d38187&table_sort=2 here].
+You can see the sample of this output [http://cknowledge.ddns.net/repo/web.php?subview=a9143fb9593da7f9&wcid=bc0409fb61f0aa82:1b437e72c74fe782&table_sort=2 here].
 
 === Packing CK repo for Artifact Evaluation ===
 To share the above CK repository with an Artifact Evaluation
