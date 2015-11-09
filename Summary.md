@@ -9,14 +9,14 @@ to help:
 
 * preserve, organize, share and reuse your local research artifacts and workflows; 
 * quickly prototype research ideas from shared components; 
-* reproduce and crowdsource experiments;
+* crowdsource and reproduce experiments;
 * apply predictive analytics and accelerate knowledge discovery;
+* design competitions with knowledge sharing;
 * enable interactive graphs and articles.
 
 Our long term goal is to enable truly open, collaborative and
 reproducible research, experimentation and knowledge sharing
-to some extent similar to Wikipedia, literate programming
-and open source developments.
+while making it as simple and powerful as Wikipedia.
 
 Documentation, demo, CGO/PPoPP artifact evaluation and video 
 ============================================================
@@ -37,12 +37,11 @@ Requirements
 
 Optional dependencies
 =====================
-* Python package 'Tkinter' or 'tkinter' or 'pyperclip' 
-  if copy to clipboard functionality is required
-* Python package 'matplotlib' to plot graphs
-  (during autotuning or performance/energy/accuracy modeling)
-* Python package 'psutil' to properly terminate running process 
-  on Windows after timeout
+* Python packages:
+** 'Tkinter' or 'tkinter' or 'pyperclip' if copy to clipboard functionality is required
+** 'matplotlib','scipy' and 'numpy' to plot graphs and perform statistical analysis (during autotuning or performance/energy/accuracy modeling)
+** 'sklearn-kit' for predictive analytics
+** 'psutil' to properly terminate running process on Windows after timeout (during program autotuning)
 
 Introduction
 ============
@@ -75,6 +74,7 @@ as shown in the following examples:
 * https://github.com/ctuning/ctuning-datasets-min
 * https://github.com/ctuning/ck-analytics
 * https://github.com/ctuning/ck-autotuning
+* https://github.com/ctuning/ck-env
 
 CK also helps abstract access to ever-changing (and possibly
 proprietary) tools and hardware via wrappers with the same JSON
@@ -120,10 +120,10 @@ systems, compilers and libraries) rather than using VM images -
 CK was also developed to solve this issue. For example,
 various research projects already use CK to share their
 research artifacts and scenarios:
-$ http://github.com/ctuning/reproduce-carp-project
-$ http://github.com/ctuning/reproduce-pamela-project
-$ http://github.com/ctuning/reproduce-clsmith
-$ http://github.com/ctuning/reproduce-ck-paper 
+* http://github.com/ctuning/reproduce-carp-project
+* http://github.com/ctuning/reproduce-pamela-project
+* http://github.com/ctuning/reproduce-clsmith
+* http://github.com/ctuning/reproduce-ck-paper 
 
 CK can be invoked in a unified way via command line or JSON web service.
 It can also be directly invoked from other programs and tools
@@ -200,6 +200,30 @@ successfully using Anaconda python distribution
 which includes all scientific packages required 
 for predictive analytics in CK.
 
+Also, if CK does not pick up the correct python
+version (python or python3), you can explicitly
+set it via environment variable "CK_PYTHON". 
+For example:
+
+ $ export CK_PYTHON=python3
+
+## Non-root manual installation of the latest version from GitHub
+
+ $ git clone https://github.com/ctuning/ck.git ck
+
+ $ export PATH=$PWD/ck/bin:$PATH
+
+On Windows, you should manually add full path to ck/bin 
+to you PATH environment variable.
+
+If you would like to use CK as a standard python module
+from python or ipython, you may need root privileges 
+(unless python is installed in user space):
+
+ $ cd ck
+
+ $ sudo python setup.py install
+
 ## Root installation
 Root installation will automatically add ck script 
 to your PATH and will also install CK as standard
@@ -233,7 +257,7 @@ Official stable release:
 
  $ sudo python setup.py install
 
-## Non-root installation
+## Non-root automatic installation
 Non-root installation will just require you to add
 path to bin/ck to your PATH environment variable.
 
@@ -409,12 +433,3 @@ and preserve all personal coda and data via simple JSON
 meta with UIDs and semantic tags.
 
 You are welcome to add your own CK-powered project here!
-
-Acknowledgments
-===============
-
-CK development is coordinated by the non-profit cTuning foundation
-(cTuning.org). We would like to thank the EU TETRACOM 609491 project
-(www.tetracom.eu) for initial funding and dividiti (www.dividiti.com)
-for continuing support. We are also extremely grateful to all volunteers
-for their valuable feedback and contributions.
