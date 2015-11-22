@@ -1,5 +1,7 @@
 ''[[Home|Home]]''
 
+= Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices =
+
 == Concept ==
 
 One of the main problems users face when sharing experimental setups (workflows) 
