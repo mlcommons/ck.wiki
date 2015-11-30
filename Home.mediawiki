@@ -1,5 +1,6 @@
 == Documentation for Collective Knowledge Management Framework ==
 
+* ''Our vision paper was accepted for <a href="http://www.date-conference.com/">DATE'16</a>: "Collective Knowledge: towards R&D sustainability" by G.Fursin, A.Lokhmotov and E.Plowman''.
 * ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
 * ''CK-powered [http://cTuning.org/ae Artifact Evaluation website] for CGO and PPoPP''.
 * ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
