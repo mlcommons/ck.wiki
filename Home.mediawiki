@@ -10,8 +10,8 @@
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
 
-* [[Summary|Summary (readme)]]
 * Introduction
+** [http://github.com/ctuning/ck Brief readme and installation]
 ** [[Motivation|Motivation and related publications]]
 ** [[Glossary|Glossary and abbreviations]]
 ** '''Getting Started Guide: by examples'''
