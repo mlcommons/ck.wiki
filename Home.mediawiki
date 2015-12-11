@@ -12,7 +12,7 @@
 
 * Introduction
 ** [https://github.com/ctuning/ck/blob/master/README.md CK readme (brief intro and installation guide)]
-** [[Motivation|Motivation and related publications]]
+** [[Motivation|Motivation, long-term vision and related publications]]
 ** [[Glossary|Glossary and abbreviations]]
 ** '''Getting Started Guide: by examples'''
 *** '''[[Getting_started_guide|Example 1: basic usage and compiler flag autotuning]]'''
