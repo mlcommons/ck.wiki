@@ -4,9 +4,9 @@
 
 * '''CK''' - Collective Knowledge Framework
 * '''cm''' - Collective Meta (usually directory with meta.json)
-* '''CK repository''' == '''ckr''' - Collective Knowledge Repository (directory with collection of CK modules and data)
-* '''CK module''' == '''CK plugin''' == '''CK container''' == '''CK code''' - Python code with JSON API abstracting some data in Collective Knowledge Repository
-* '''CK data''' == '''CK entry''' - some data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
+* '''CK repository''' == '''CKR''' - Collective Knowledge Repository (directory with collection of CK modules and data)
+* '''CK module''' == '''CK plugin''' == '''CK container''' == '''CK code''' - Python wrapper with JSON API abstracting some data class in CKR
+* '''CK data''' == '''CK entry''' - data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
 * '''CK UID''' - 16 hexadecimal characters
 * '''CK UOA''' - CK UID or alias
 * '''CID''' - Collective ID to uniquely reference any CK data similar to DOI (CK repository UOA):CK module UOA:CK data UOA 
