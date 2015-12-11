@@ -14,6 +14,7 @@
 ** [https://github.com/ctuning/ck/blob/master/README.md CK readme (brief intro and installation guide)]
 ** [[Motivation|Motivation, long-term vision and related publications]]
 ** '''Getting Started Guide: by examples'''
+*** '''[[Getting_started_guide_basic|Example 0: converting ad-hoc artifacts into reusable components with JSON API]]'''
 *** '''[[Getting_started_guide|Example 1: basic usage and compiler flag autotuning]]'''
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 *** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
