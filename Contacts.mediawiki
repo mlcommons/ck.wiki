@@ -1,8 +1,10 @@
 ''[[Home|Home]]''
 
-Our long-term dream is to enable truly collaborative, rigorous and reproducible research and experimentation 
+Our long-term dream is to enable truly open, collaborative, rigorous and reproducible research and experimentation 
 in computer engineering similar to physics and open-source software movement:
 
+* http://bit.ly/ck-date16
+* http://arxiv.org/abs/1506.06256
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58
 * http://arxiv.org/abs/1406.4020
@@ -12,12 +14,10 @@ Hence, if you have any questions, comments, feedback or issues, do not hesitate
 to get in touch - our bandwidth is very limited but we still try to answer to
 everyone!
 
-* Questions about using CK for sharing code/data/results for Artifact Evaluation:[http://groups.google.com/group/collective-knowledge mailing list], [irc://irc.freenode.com:6667/ctuning cTuning IRC channel (ping us before)], [mailto:Grigori.Fursin@cTuning.org Grigori Fursin]
-
-* General discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-knowledge Google group]
+* Questions about using CK for sharing code/data/results for [http://cTuning.org Artifact Evaluation for conferences and journals]; general discussions about collaborative and reproducible research and experimentation using CK: [http://groups.google.com/group/collective-knowledge Google group]
 
 * Research and development discussions related to collaborative analysis, optimization and co-design of faster, smaller, more power efficient and reliable software and hardware (using CK): [http://groups.google.com/group/ctuning-discussions Google group]
 
-* Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin (CK author)]
+* Questions related to the CK concept, long-term vision, participation in joint projects, sponsoring our activities: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] or [mailto:anton@dividiti.com Anton Lokhmotov] (CK authors)
 
-* We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate there how to use CK (for example for program/hardware autotuning and performance/energy modeling) or answer questions. 
+* We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate there how to use CK (for example, to convert your ad-hoc research objects to reusable components with unified JSON API, to demo program/hardware autotuning, to crowdsource autotuning across mobile devices, to show how to use machine learning to build adaptive, self-tuning applications, etc.) or answer questions. 
