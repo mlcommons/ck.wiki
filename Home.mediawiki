@@ -14,8 +14,8 @@
 ** [https://github.com/ctuning/ck/blob/master/README.md CK readme (brief intro and installation guide)]
 ** [[Motivation|Motivation, long-term vision and related publications]]
 ** '''Getting Started Guide: by examples'''
-*** '''[[Getting_started_guide_basic|Example 0: first CK steps including converting your ad-hoc scripts, code and data into reusable components with JSON API]]'''
-*** '''[[Getting_started_guide|Example 1: using shared CK-based compiler flag autotuning workflow]]'''
+*** '''[[Getting_started_guide_basic|Example 0: basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]'''
+*** '''[[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]'''
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 *** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
 *** '''[[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]'''
