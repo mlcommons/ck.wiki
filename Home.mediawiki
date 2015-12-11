@@ -56,5 +56,5 @@
 * Tutorials:
 ** [[Tutorial_CGO2016|CGO 2016]]
 * [[Acknowledgments|Acknowledgments]]
-** [[Glossary|Glossary and abbreviations]]
+* [[Glossary|Glossary and abbreviations]]
 * [[Contacts|Contacts]]
