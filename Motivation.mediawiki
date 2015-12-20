@@ -23,14 +23,11 @@ We are developing CK with the help of the interdisciplinary community
 to help scientists and research engineers:
 
 * abstract and unify access to any software, hardware and data using CK modules (wrappers) with a simple JSON API while handling all continuous low-level changes;
-* use CK modules to slightly reorganize local artifacts (scripts, benchmarks, data sets, tools, predictive models, 
-graphs, articles) into searchable, customizable, reusable and interconnected components with unique IDs and JSON-based meta information which can be easily shared via GitHub, BitBucket and other public or private
+* use CK modules to slightly reorganize local artifacts (scripts, benchmarks, data sets, tools, predictive models, graphs, articles) into searchable, customizable, reusable and interconnected components with unique IDs and JSON-based meta information which can be easily shared via GitHub, BitBucket and other public or private
 services;
-* quickly prototype research ideas (experimental workflows) from shared components as LEGO(TM) and exchange
-results in schema-free JSON format (for example, performance benchmarking and empirical multi-objective
+* quickly prototype research ideas (experimental workflows) from shared components as LEGO(TM) and exchange results in schema-free JSON format (for example, performance benchmarking and empirical multi-objective
 program autotuning);
-* involve interdisciplinary community to crowdsource and reproduce experiments using spare computational resources,
-report unexpected behavior, collaboratively explain and solve it by improving shared CK modules, and immediately push improvements back to the community (similar to Wikipedia);
+* involve interdisciplinary community to crowdsource and reproduce experiments using spare computational resources, report unexpected behavior, collaboratively explain and solve it by improving shared CK modules, and immediately push improvements back to the community (similar to Wikipedia);
 * easily reuse statistical analysis and predictive analytics techniques via CK modules to process large experimental results (possibly on the fly via active learning), share and improve predictive models (knowledge), and effectively compact "bit data";
 * use built-in web server to enable interactive graphs and articles.
 
