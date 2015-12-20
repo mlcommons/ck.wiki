@@ -1,7 +1,5 @@
 ''[[Home|Home]]''
 
-You may also want to check out [https://github.com/ctuning/ck/blob/master/README.md CK readme] with a brief summary of problems we are trying to solve and the targe audience.
-
 === Motivation ===
 
 Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
@@ -24,32 +22,16 @@ You may find Collective Knowledge Framework (CK) useful if you are a researcher 
 We are developing CK with the help of the interdisciplinary community
 to help scientists and research engineers:
 
-* abstract and unify access to any software, hardware 
-and data using CK modules (wrappers) with a simple  
-JSON API while handling all continuous low-level changes;
-* use CK modules to slightly reorganize local artifacts 
-(scripts, benchmarks, data sets, tools, predictive models, 
-graphs, articles) into searchable, customizable, 
-reusable and interconnected components with unique IDs 
-and JSON-based meta information which can be easily
-shared via GitHub, BitBucket and other public or private
+* abstract and unify access to any software, hardware and data using CK modules (wrappers) with a simple JSON API while handling all continuous low-level changes;
+* use CK modules to slightly reorganize local artifacts (scripts, benchmarks, data sets, tools, predictive models, 
+graphs, articles) into searchable, customizable, reusable and interconnected components with unique IDs and JSON-based meta information which can be easily shared via GitHub, BitBucket and other public or private
 services;
-* quickly prototype research ideas (experimental
-workflows) from shared components as LEGO(TM) and exchange
-results in schema-free JSON format (for example,
-performance benchmarking and empirical multi-objective
+* quickly prototype research ideas (experimental workflows) from shared components as LEGO(TM) and exchange
+results in schema-free JSON format (for example, performance benchmarking and empirical multi-objective
 program autotuning);
-* involve interdisciplinary community to crowdsource and
-reproduce experiments using spare computational resources,
-report unexpected behavior, collaboratively
-explain and solve it by improving shared CK modules, 
-and immediately push improvements back to the community
-(similar to Wikipedia);
-* easily reuse statistical analysis and predictive
-analytics techniques via CK modules to process large
-experimental results (possibly on the fly via active
-learning), share and improve predictive models (knowledge),
-and effectively compact "bit data";
+* involve interdisciplinary community to crowdsource and reproduce experiments using spare computational resources,
+report unexpected behavior, collaboratively explain and solve it by improving shared CK modules, and immediately push improvements back to the community (similar to Wikipedia);
+* easily reuse statistical analysis and predictive analytics techniques via CK modules to process large experimental results (possibly on the fly via active learning), share and improve predictive models (knowledge), and effectively compact "bit data";
 * use built-in web server to enable interactive graphs and articles.
 
 === Collective Knowledge solution ===
