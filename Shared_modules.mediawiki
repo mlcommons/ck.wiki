@@ -1,0 +1,676 @@
+''[[Home|Home]]''
+
+Here we list main shared modules, repository alias and extra actions 
+(do not forget that each module has common actions such as ''add, rm, rename, update, list, search, ...'').
+
+This list is automatically generated via:
+<pre>
+ $ ck show module --out=mediawiki
+</pre>
+
+You can also see it in a more user-friendly way [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here].
+
+You can obtain JSON API for a given module and action (function) via:
+<pre>
+ $ ck <action> <module UOA> --help
+</pre>
+
+== Main shared modules and their actions ==
+
+
+=== advice ===
+
+Desc: universal advice (about features, models, optimizations, community remarks)
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+
+=== ae.person.table ===
+
+Desc: generate AE table
+URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
+
+Actions (functions):
+
+* ''generate'' - generate table with AE members per year
+
+=== algorithm ===
+
+Desc: algorithm
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''transform'' - transform algorithm
+
+=== all ===
+
+Desc: common operations for the whole CK
+URL: default
+
+Actions (functions):
+
+* ''pull'' - update CK and all repos
+
+=== announcements.funding ===
+
+Desc: announcments about funding
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== announcements.job ===
+
+Desc: announcements about jobs
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== choice ===
+
+Desc: exploring choices in multi-dimensional spaces (customizing autotuning)
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''make'' - make next choice in multi-dimensional space
+* ''select_list'' - select from a list of choices in console mode
+
+=== class ===
+
+Desc: universal classifications
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== compiler ===
+
+Desc: describing compilers and their optimization choices
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''extract_opts'' - extract optimization flags and parameters from a compiler for autotuning (currently from GCC sources)
+* ''extract_opts_new'' - extract optimization flags and parameters from a compiler for autotuning (currently from GCC --help:optimizers and sources)
+* ''extract_to_pipeline'' - prepare compiler flag choices for universal tuning via program pipeline (experimental workflow)
+* ''html_viewer'' - viewing compiler description as HTML
+
+=== compiler.flags ===
+
+Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)
+URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdtune'' - 
+* ''prune'' - prune compiler flags
+
+=== compiler.opencl ===
+
+Desc: crowdtune OpenCL algorithms
+URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdtune'' - crowdtune OpenCL algorithms
+
+=== dataset ===
+
+Desc: datasets
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''import_all_files'' - 
+
+=== dataset.features ===
+
+Desc: dataset features
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''convert_raw_rgb_image'' - convert raw RGB image to png (originally used for SLAM application tuning)
+* ''extract'' - extract data set features
+
+=== demo ===
+
+Desc: demos
+URL: default
+
+
+=== dissemination.announcement ===
+
+Desc: dissemination: announcements
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.conference ===
+
+Desc: dissemination: conference titles
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.event ===
+
+Desc: dissemination: events
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.hardware ===
+
+Desc: dissemination: hardware
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.journal ===
+
+Desc: dissemination: journal titles
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.keynote ===
+
+Desc: dissemination: keynotes
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.lecture ===
+
+Desc: dissemination: lectures
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.patent ===
+
+Desc: dissemination: patents
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.pitfall ===
+
+Desc: dissemination: pitfalls
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.poster ===
+
+Desc: dissemination: posters
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.presentation ===
+
+Desc: dissemination: presentations
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.press-release ===
+
+Desc: dissemination: press-releases
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.publication ===
+
+Desc: dissemination: publications (can be interactive)
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+Actions (functions):
+
+* ''generate'' - generate research paper title
+* ''html_viewer'' - view experiment as html
+
+=== dissemination.publication.artifact ===
+
+Desc: dissemination: artifacts along with publications
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.repo ===
+
+Desc: dissemination: public repositories of knowledge/artifacts
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.soft ===
+
+Desc: dissemination: software
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.workshop ===
+
+Desc: dissemination: workhsop titles
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== env ===
+
+Desc: software environments (to abstract multiple tools and their versions)
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''refresh'' - refresh environment setup (re-setup related software version)
+* ''resolve'' - resolve all dependencies for a given software
+* ''set'' - prepare and set environment for a given software
+* ''show'' - show all installed software environments
+
+=== experiment ===
+
+Desc: universal experiment entries
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''add'' - process and add experiment
+* ''convert_table_to_csv'' - Convert experiment table to CSV
+* ''delete_points'' - delete multiple points from multiple entries
+* ''filter'' - filter / pre-process data
+* ''get'' - get points from multiple entries
+* ''get_all_meta'' - get all meta information from all entries
+* ''html_viewer'' - view experiment as html
+* ''list_points'' - list all points in a given entry
+* ''load_point'' - load all info about a given point (and subpoint)
+* ''multi_stat_analysis'' - perform statistical analysis (with multiple points at the same time)
+* ''replay'' - replay experiment == the same as reproduce
+* ''reproduce'' - reproduce/replay/rerun a given experiment
+* ''rerun'' - rerun experiment == the same as reproduce
+* ''sort_table'' - sort table, substitute index with a sequence (html)
+* ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
+* ''substitute_x_with_loop'' - substitute x axis in table with a sequence
+
+=== experiment.view ===
+
+Desc: customizable views for experiments
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+
+=== fgg.misc ===
+
+Desc: auxiliary functions shared by Grigori Fursin
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''process_all_files_recursively'' - process all files recursively using some action
+* ''refresh_json'' - update json file
+* ''replace_string_in_file'' - replace string in a file
+
+=== graph ===
+
+Desc: universal graphs for experiments
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''continuous_plot'' - update plot periodically (useful to demonstrate continuous experiments and active learning)
+* ''html_viewer'' - view graph in html
+* ''plot'' - plot graph
+* ''replay'' - replay saved graph (to always keep default graphs for interactive papers)
+
+=== graph.dot ===
+
+Desc: .dot graphs (graphviz - useful ot customize decision trees from predictive analytics)
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
+
+=== index ===
+
+Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search
+URL: default
+
+Actions (functions):
+
+* ''clean'' - flush whole index
+* ''off'' - turn transparent indexing off
+* ''on'' - turn transparent indexing on
+* ''show'' - show transparent indexing status (ON or OFF)
+* ''test'' - test ElasticSearch indexing server
+
+=== kernel ===
+
+Desc: kernel configuration
+URL: default
+
+Actions (functions):
+
+* ''setup'' - setup CK (user, license, indexing, web service, etc)
+
+=== math.frontier ===
+
+Desc: detecting (Pareto) frontier for multi-objective optimizations
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''filter'' - filter experiments with multiple characteristics (performance, energy, accuracy, size, etc) to leave only points on a (Pareto) frontier
+
+=== math.variation ===
+
+Desc: analyzing variation of experimental results (min,max,average,expected values,etc)
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''analyze'' - analyze variation of experimental results including multiple expected values
+
+=== model ===
+
+Desc: universal predictive modeling
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''build'' - build predictive model
+* ''convert_to_csv'' - convert table to CSV
+* ''use'' - use existing model to predict values
+* ''validate'' - validate predictive model (detect mispredictions, calculate RMSE, etc)
+
+=== model.r ===
+
+Desc: predictive modeling via R
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''build'' - build predictive model
+* ''validate'' - validate predictive model
+
+=== model.sklearn ===
+
+Desc: predictive modeling via python-based scikit-learn
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''build'' - build predictive model
+* ''convert_categories_to_floats'' - convert categories to floats
+* ''validate'' - validate predictive model
+
+=== module ===
+
+Desc: CK modules (aka wrappers or containers)
+URL: default
+
+Actions (functions):
+
+* ''add'' - add new module (aka plugin, wrapper, container) with a dummy python code
+* ''show'' - list all modules with their actions (txt, html, mediawiki)
+
+=== organization ===
+
+Desc: dissemination: organizations
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== os ===
+
+Desc: description of operating systems (OS)
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''find_close'' - find the most close description for the host OS
+
+=== package ===
+
+Desc: managing software packages (installing tools, registering in CK environments)
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''install'' - install CK package (download a tool if needed, install it, and register environment
+* ''setup'' - setup package (only register environment but do not install it)
+
+=== person ===
+
+Desc: dissemination: people
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+Actions (functions):
+
+* ''html_viewer'' - view person as html
+
+=== photo ===
+
+Desc: photos (can be used as data sets)
+URL: [https://github.com/ctuning/ck-ae ck-ae]
+
+
+=== pipeline ===
+
+Desc: defining universal pipelines (experiment workflows)
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''autotune'' - perform autotuning of any available CK pipeline (workflow)
+* ''run'' - run a given pipeline (workflow) once
+* ''run_stat'' - run a given pipeline (workflow) N times and perform statistical analysis
+* ''setup'' - setup a given pipeline (workflow) for execution/autotuning
+
+=== pipeline.cmd ===
+
+Desc: demonstrating command line pipeline (for CMD-based autotuning)
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''pipeline'' - run universal command line pipeline (demo)
+
+=== platform ===
+
+Desc: detecting and describin platforms
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''deinit'' - de-initialize device (put shared computational devices to powersave mode after experiments)
+* ''detect'' - detect various properties (features) of a given platform
+* ''exchange'' - exchange various information with a public server (for crowd-benchmarking/crow-tuning)
+* ''get_from_wmic'' - get information from WMIC tool on Windows
+* ''init_device'' - init remote device (useful when preparing shared computational device)
+
+=== platform.accelerator ===
+
+Desc: describing and detecting platform's accelerators
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given accelerator (GPU, FPGA, neural network accelerator, etc)
+* ''set_freq'' - set frequency of a given acelerator (if supported)
+
+=== platform.cpu ===
+
+Desc: describing and detecting platform's CPUs
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given CPU
+* ''set_freq'' - set frequency of a given CPU (if supported)
+
+=== platform.init ===
+
+Desc: scripts and tools to initialize a given platform
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+
+=== platform.os ===
+
+Desc: describing and detecting platform's operating systems
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a host and target OS
+
+=== program ===
+
+Desc: program compilation and execution workflow (pipeline)
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''autotune'' - universal, multi-objective, multi-dimensional software/hardware autotuning
+* ''clean'' - clean temporal files and directories of a given program
+* ''compile'' - compile a given program
+* ''cp'' - copy program
+* ''pipeline'' - universal program compilation and execution pipeline (workflow)
+* ''process_in_dir'' - process program in a given directory (clean, compile or run)
+* ''run'' - run a given program
+* ''select_uoa'' - select program UOA in console mode
+* ''substitute_some_ck_keys'' - substitute some CK reserved keys
+
+=== program.experiment.speedup ===
+
+Desc: example of a script to reproduce and crowdsource experiments: checking program speedups vs a set of compiler flags vs a few data sets
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''describe'' - describe experiment
+* ''reproduce'' - reproduce experiment
+
+=== program.species ===
+
+Desc: classification of similar programs using machine learning or manually by the community
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+
+=== program.static.features ===
+
+Desc: program semantic features
+URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+
+=== qr-code ===
+
+Desc: generating QR codes
+URL: [https://github.com/ctuning/ck-web.git ck-web]
+
+Actions (functions):
+
+* ''generate'' - generate QR code
+
+=== repo ===
+
+Desc: CK repositories
+URL: default
+
+Actions (functions):
+
+* ''add'' - register new repository in CK
+* ''create'' - register new repository in CK
+* ''delete'' - remove repository from CK
+* ''deps'' - resolve dependencies on other repositories for a given repository
+* ''find'' - find path to repo
+* ''get_and_unzip_archive'' - (receive repository from web if needed in zip), unzip and register repository in CK
+* ''import'' - register repository from current path in CK
+* ''print_deps'' - print dependencies on other shared repositories
+* ''pull'' - if a given repository is shared, pull it from GIT
+* ''push'' - if a given repository is shared shared, push and commit it to GIT
+* ''recache'' - recache all local repositories (to speed up search)
+* ''remove'' - remove repository from CK
+* ''rm'' - remove repository from CK
+* ''unzip'' - unzip entries from an archive to a given CK repository
+* ''update'' - update repository description
+* ''where'' - find local path to a given repository
+* ''zip'' - archive repository to zip (can be shared with public, for Artifact Evaluation, etc)
+
+=== report ===
+
+Desc: preparing experimental reports (html)
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''html_viewer'' - view report as html
+
+=== research.topic ===
+
+Desc: systematizing research topics
+URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== script ===
+
+Desc: scripts
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''run'' - run a given script (host OS dependent)
+
+=== soft ===
+
+Desc: managing software (registering in CK environment)
+URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect version of a given software
+* ''setup'' - setup CK environment for a given software
+
+=== table ===
+
+Desc: preparing experimental tables (txt,html)
+URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''draw'' - draw experiment table (in txt or html)
+
+=== test ===
+
+Desc: functionality tests
+URL: default
+
+Actions (functions):
+
+* ''cmd'' - show cmd
+* ''test'' - test CK functionality (under development)
+
+=== tmp ===
+
+Desc: temporary code or data
+URL: default
+
+
+=== video ===
+
+Desc: videos (can be used as data sets)
+URL: [https://github.com/ctuning/ck-ae ck-ae]
+
+
+=== web ===
+
+Desc: CK web service
+URL: default
+
+Actions (functions):
+
+* ''start'' - start CK web service (by default at http://localhost:3344)
+* ''test'' - test CK web service
+
+=== wfe ===
+
+Desc: CK web front-end (browsing repository and entries, visualizing experiments, viewing interactive graphs and articles, etc)
+URL: [https://github.com/ctuning/ck-web.git ck-web]
+
+Actions (functions):
+
+* ''clean'' - clean tmp cache of a CK web service
+* ''convert_ck_list_to_select_data'' - convert CK list to html to select data
+* ''create_button'' - create html button
+* ''create_input'' - create html search
+* ''create_selector'' - create html universal selector
+* ''index'' - browse CK repositories
+* ''parse_txt'' - parse text or json files to process, high-light and cross-link special CK words including $#cm_, $#ck_, http ...
+* ''process_all_pages'' - process all pages and convert them into static ones (to create static websites)
+* ''process_ck_page'' - process special CK words in html pages
+* ''start_form'' - start html form
+* ''view_page'' - view a given CK page
+* ''webadd'' - add/update CK entries via html
