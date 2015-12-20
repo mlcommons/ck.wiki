@@ -17,12 +17,14 @@
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 
+* [[Shared_repos|All shared CK repositories]]
+* [[Shared_modules|All shared CK modules and their actions]]
+
 * CK specification
 ** [[Installation|Full installation and customization]]
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
 ** [[Basic_usage_modules|Adding and calling modules via universal JSON API]]
-** [[Basic_usage_all_modules|Listing all main and shared modules with their actions]]
 ** [[Basic_usage_search|Searching entries]]
 ** [[Basic_usage_web_service|Accessing CK as a web service (including remote repositories)]]
 ** [[Basic_usage_misc|Using some productivity functions in CK kernel]]
