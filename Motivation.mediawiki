@@ -4,7 +4,7 @@
 
 Over the past 20 years, we have worked on many issues related to improving performance, power consumption and reliability of computer systems via machine-learning based autotuning and run-time adaptation ([http://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2], [http://arxiv.org/abs/1406.4020 3], [https://hal.inria.fr/inria-00436029 4], [http://bit.ly/ck-date16 5]).
 
-By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
+By now, we have expected to solve at least some of them and move on to addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
 
 In the end, we have decided to develop a lightweight and portable knowledge management system that can run on Linux, Windows, MacOS, Android and can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including Open [http://www.json.org JSON]-based APIs, [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy] and [http://scikit-learn.org scikit-learn] for statistical analysis and predictive analytics, [http://cknowledge.org/repo web services] and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
 
@@ -21,8 +21,7 @@ You may find Collective Knowledge Framework (CK) useful if you are a researcher 
 
 === What we are trying to solve ===
 
-We are developing CK with the help of the interdisciplinary community
-to help scientists and research engineers:
+We are developing CK with the help of the interdisciplinary community to:
 
 * abstract and unify access to any software, hardware and data using CK modules (wrappers) with a simple JSON API while handling all continuous low-level changes;
 * use CK modules to slightly reorganize local artifacts (scripts, benchmarks, data sets, tools, predictive models, graphs, articles) into searchable, customizable, reusable and interconnected components with unique IDs and JSON-based meta information which can be easily shared via GitHub, BitBucket and other public or private services;
