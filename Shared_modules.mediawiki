@@ -18,71 +18,72 @@ You can obtain JSON API for a given module and action (function) via:
 == Main shared modules and their actions ==
 
 
-=== advice ===
 
-Desc: universal advice (about features, models, optimizations, community remarks)
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+=== advice (ck-analytics) ===
+
+Desc: universal advice (about features, models, optimizations, community remarks)<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 
-=== ae.person.table ===
+=== ae.person.table (ck-web-artifact-evaluation) ===
 
-Desc: generate AE table
-URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
+Desc: generate AE table<br>
+CK Repo URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
 
 Actions (functions):
 
 * ''generate'' - generate table with AE members per year
 
-=== algorithm ===
+=== algorithm (ck-autotuning) ===
 
-Desc: algorithm
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: algorithm<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''transform'' - transform algorithm
 
-=== all ===
+=== all (default) ===
 
-Desc: common operations for the whole CK
-URL: default
+Desc: common operations for the whole CK<br>
+CK Repo URL: default
 
 Actions (functions):
 
 * ''pull'' - update CK and all repos
 
-=== announcements.funding ===
+=== announcements.funding (ck-dissemination-modules) ===
 
-Desc: announcments about funding
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== announcements.job ===
-
-Desc: announcements about jobs
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: announcments about funding<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== choice ===
+=== announcements.job (ck-dissemination-modules) ===
 
-Desc: exploring choices in multi-dimensional spaces (customizing autotuning)
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: announcements about jobs<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== choice (ck-autotuning) ===
+
+Desc: exploring choices in multi-dimensional spaces (customizing autotuning)<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''make'' - make next choice in multi-dimensional space
 * ''select_list'' - select from a list of choices in console mode
 
-=== class ===
+=== class (ck-dissemination-modules) ===
 
-Desc: universal classifications
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: universal classifications<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== compiler ===
+=== compiler (ck-autotuning) ===
 
-Desc: describing compilers and their optimization choices
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: describing compilers and their optimization choices<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
@@ -91,160 +92,160 @@ Actions (functions):
 * ''extract_to_pipeline'' - prepare compiler flag choices for universal tuning via program pipeline (experimental workflow)
 * ''html_viewer'' - viewing compiler description as HTML
 
-=== compiler.flags ===
+=== compiler.flags (ck-crowdtuning) ===
 
-Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)
-URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 
 Actions (functions):
 
 * ''crowdtune'' - 
 * ''prune'' - prune compiler flags
 
-=== compiler.opencl ===
+=== compiler.opencl (ck-crowdtuning) ===
 
-Desc: crowdtune OpenCL algorithms
-URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+Desc: crowdtune OpenCL algorithms<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 
 Actions (functions):
 
 * ''crowdtune'' - crowdtune OpenCL algorithms
 
-=== dataset ===
+=== dataset (ck-autotuning) ===
 
-Desc: datasets
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: datasets<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''import_all_files'' - 
 
-=== dataset.features ===
+=== dataset.features (ck-autotuning) ===
 
-Desc: dataset features
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: dataset features<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''convert_raw_rgb_image'' - convert raw RGB image to png (originally used for SLAM application tuning)
 * ''extract'' - extract data set features
 
-=== demo ===
+=== demo (default) ===
 
-Desc: demos
-URL: default
-
-
-=== dissemination.announcement ===
-
-Desc: dissemination: announcements
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: demos<br>
+CK Repo URL: default
 
 
-=== dissemination.conference ===
+=== dissemination.announcement (ck-dissemination-modules) ===
 
-Desc: dissemination: conference titles
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.event ===
-
-Desc: dissemination: events
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: announcements<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.hardware ===
+=== dissemination.conference (ck-dissemination-modules) ===
 
-Desc: dissemination: hardware
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.journal ===
-
-Desc: dissemination: journal titles
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: conference titles<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.keynote ===
+=== dissemination.event (ck-dissemination-modules) ===
 
-Desc: dissemination: keynotes
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.lecture ===
-
-Desc: dissemination: lectures
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: events<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.patent ===
+=== dissemination.hardware (ck-dissemination-modules) ===
 
-Desc: dissemination: patents
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.pitfall ===
-
-Desc: dissemination: pitfalls
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: hardware<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.poster ===
+=== dissemination.journal (ck-dissemination-modules) ===
 
-Desc: dissemination: posters
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.presentation ===
-
-Desc: dissemination: presentations
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: journal titles<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.press-release ===
+=== dissemination.keynote (ck-dissemination-modules) ===
 
-Desc: dissemination: press-releases
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: keynotes<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.publication ===
+=== dissemination.lecture (ck-dissemination-modules) ===
 
-Desc: dissemination: publications (can be interactive)
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: lectures<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.patent (ck-dissemination-modules) ===
+
+Desc: dissemination: patents<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.pitfall (ck-dissemination-modules) ===
+
+Desc: dissemination: pitfalls<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.poster (ck-dissemination-modules) ===
+
+Desc: dissemination: posters<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.presentation (ck-dissemination-modules) ===
+
+Desc: dissemination: presentations<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.press-release (ck-dissemination-modules) ===
+
+Desc: dissemination: press-releases<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.publication (ck-dissemination-modules) ===
+
+Desc: dissemination: publications (can be interactive)<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 Actions (functions):
 
 * ''generate'' - generate research paper title
 * ''html_viewer'' - view experiment as html
 
-=== dissemination.publication.artifact ===
+=== dissemination.publication.artifact (ck-dissemination-modules) ===
 
-Desc: dissemination: artifacts along with publications
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.repo ===
-
-Desc: dissemination: public repositories of knowledge/artifacts
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: artifacts along with publications<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== dissemination.soft ===
+=== dissemination.repo (ck-dissemination-modules) ===
 
-Desc: dissemination: software
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
-
-
-=== dissemination.workshop ===
-
-Desc: dissemination: workhsop titles
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: public repositories of knowledge/artifacts<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== env ===
+=== dissemination.soft (ck-dissemination-modules) ===
 
-Desc: software environments (to abstract multiple tools and their versions)
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: dissemination: software<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== dissemination.workshop (ck-dissemination-modules) ===
+
+Desc: dissemination: workhsop titles<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== env (ck-env) ===
+
+Desc: software environments (to abstract multiple tools and their versions)<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
@@ -253,10 +254,10 @@ Actions (functions):
 * ''set'' - prepare and set environment for a given software
 * ''show'' - show all installed software environments
 
-=== experiment ===
+=== experiment (ck-analytics) ===
 
-Desc: universal experiment entries
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: universal experiment entries<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
@@ -277,16 +278,16 @@ Actions (functions):
 * ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
 * ''substitute_x_with_loop'' - substitute x axis in table with a sequence
 
-=== experiment.view ===
+=== experiment.view (ck-analytics) ===
 
-Desc: customizable views for experiments
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: customizable views for experiments<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 
-=== fgg.misc ===
+=== fgg.misc (ck-env) ===
 
-Desc: auxiliary functions shared by Grigori Fursin
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: auxiliary functions shared by Grigori Fursin<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
@@ -294,10 +295,10 @@ Actions (functions):
 * ''refresh_json'' - update json file
 * ''replace_string_in_file'' - replace string in a file
 
-=== graph ===
+=== graph (ck-analytics) ===
 
-Desc: universal graphs for experiments
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: universal graphs for experiments<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
@@ -306,19 +307,19 @@ Actions (functions):
 * ''plot'' - plot graph
 * ''replay'' - replay saved graph (to always keep default graphs for interactive papers)
 
-=== graph.dot ===
+=== graph.dot (ck-analytics) ===
 
-Desc: .dot graphs (graphviz - useful ot customize decision trees from predictive analytics)
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: .dot graphs (graphviz - useful ot customize decision trees from predictive analytics)<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
 
-=== index ===
+=== index (default) ===
 
-Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search
-URL: default
+Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search<br>
+CK Repo URL: default
 
 Actions (functions):
 
@@ -328,37 +329,37 @@ Actions (functions):
 * ''show'' - show transparent indexing status (ON or OFF)
 * ''test'' - test ElasticSearch indexing server
 
-=== kernel ===
+=== kernel (default) ===
 
-Desc: kernel configuration
-URL: default
+Desc: kernel configuration<br>
+CK Repo URL: default
 
 Actions (functions):
 
 * ''setup'' - setup CK (user, license, indexing, web service, etc)
 
-=== math.frontier ===
+=== math.frontier (ck-analytics) ===
 
-Desc: detecting (Pareto) frontier for multi-objective optimizations
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: detecting (Pareto) frontier for multi-objective optimizations<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''filter'' - filter experiments with multiple characteristics (performance, energy, accuracy, size, etc) to leave only points on a (Pareto) frontier
 
-=== math.variation ===
+=== math.variation (ck-analytics) ===
 
-Desc: analyzing variation of experimental results (min,max,average,expected values,etc)
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: analyzing variation of experimental results (min,max,average,expected values,etc)<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''analyze'' - analyze variation of experimental results including multiple expected values
 
-=== model ===
+=== model (ck-analytics) ===
 
-Desc: universal predictive modeling
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: universal predictive modeling<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
@@ -367,20 +368,20 @@ Actions (functions):
 * ''use'' - use existing model to predict values
 * ''validate'' - validate predictive model (detect mispredictions, calculate RMSE, etc)
 
-=== model.r ===
+=== model.r (ck-analytics) ===
 
-Desc: predictive modeling via R
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: predictive modeling via R<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''build'' - build predictive model
 * ''validate'' - validate predictive model
 
-=== model.sklearn ===
+=== model.sklearn (ck-analytics) ===
 
-Desc: predictive modeling via python-based scikit-learn
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: predictive modeling via python-based scikit-learn<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
@@ -388,60 +389,60 @@ Actions (functions):
 * ''convert_categories_to_floats'' - convert categories to floats
 * ''validate'' - validate predictive model
 
-=== module ===
+=== module (default) ===
 
-Desc: CK modules (aka wrappers or containers)
-URL: default
+Desc: CK modules (aka wrappers or containers)<br>
+CK Repo URL: default
 
 Actions (functions):
 
 * ''add'' - add new module (aka plugin, wrapper, container) with a dummy python code
 * ''show'' - list all modules with their actions (txt, html, mediawiki)
 
-=== organization ===
+=== organization (ck-dissemination-modules) ===
 
-Desc: dissemination: organizations
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: organizations<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== os ===
+=== os (ck-env) ===
 
-Desc: description of operating systems (OS)
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: description of operating systems (OS)<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''find_close'' - find the most close description for the host OS
 
-=== package ===
+=== package (ck-env) ===
 
-Desc: managing software packages (installing tools, registering in CK environments)
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: managing software packages (installing tools, registering in CK environments)<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
 * ''setup'' - setup package (only register environment but do not install it)
 
-=== person ===
+=== person (ck-dissemination-modules) ===
 
-Desc: dissemination: people
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: dissemination: people<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 Actions (functions):
 
 * ''html_viewer'' - view person as html
 
-=== photo ===
+=== photo (ck-ae) ===
 
-Desc: photos (can be used as data sets)
-URL: [https://github.com/ctuning/ck-ae ck-ae]
+Desc: photos (can be used as data sets)<br>
+CK Repo URL: [https://github.com/ctuning/ck-ae ck-ae]
 
 
-=== pipeline ===
+=== pipeline (ck-autotuning) ===
 
-Desc: defining universal pipelines (experiment workflows)
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: defining universal pipelines (experiment workflows)<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
@@ -450,19 +451,19 @@ Actions (functions):
 * ''run_stat'' - run a given pipeline (workflow) N times and perform statistical analysis
 * ''setup'' - setup a given pipeline (workflow) for execution/autotuning
 
-=== pipeline.cmd ===
+=== pipeline.cmd (ck-autotuning) ===
 
-Desc: demonstrating command line pipeline (for CMD-based autotuning)
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: demonstrating command line pipeline (for CMD-based autotuning)<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''pipeline'' - run universal command line pipeline (demo)
 
-=== platform ===
+=== platform (ck-env) ===
 
-Desc: detecting and describin platforms
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: detecting and describin platforms<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
@@ -472,45 +473,45 @@ Actions (functions):
 * ''get_from_wmic'' - get information from WMIC tool on Windows
 * ''init_device'' - init remote device (useful when preparing shared computational device)
 
-=== platform.accelerator ===
+=== platform.accelerator (ck-env) ===
 
-Desc: describing and detecting platform's accelerators
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: describing and detecting platform's accelerators<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''detect'' - detect various properties (features) of a given accelerator (GPU, FPGA, neural network accelerator, etc)
 * ''set_freq'' - set frequency of a given acelerator (if supported)
 
-=== platform.cpu ===
+=== platform.cpu (ck-env) ===
 
-Desc: describing and detecting platform's CPUs
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: describing and detecting platform's CPUs<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''detect'' - detect various properties (features) of a given CPU
 * ''set_freq'' - set frequency of a given CPU (if supported)
 
-=== platform.init ===
+=== platform.init (ck-env) ===
 
-Desc: scripts and tools to initialize a given platform
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: scripts and tools to initialize a given platform<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 
-=== platform.os ===
+=== platform.os (ck-env) ===
 
-Desc: describing and detecting platform's operating systems
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: describing and detecting platform's operating systems<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''detect'' - detect various properties (features) of a host and target OS
 
-=== program ===
+=== program (ck-autotuning) ===
 
-Desc: program compilation and execution workflow (pipeline)
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: program compilation and execution workflow (pipeline)<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
@@ -524,41 +525,41 @@ Actions (functions):
 * ''select_uoa'' - select program UOA in console mode
 * ''substitute_some_ck_keys'' - substitute some CK reserved keys
 
-=== program.experiment.speedup ===
+=== program.experiment.speedup (ck-autotuning) ===
 
-Desc: example of a script to reproduce and crowdsource experiments: checking program speedups vs a set of compiler flags vs a few data sets
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: example of a script to reproduce and crowdsource experiments: checking program speedups vs a set of compiler flags vs a few data sets<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
 * ''describe'' - describe experiment
 * ''reproduce'' - reproduce experiment
 
-=== program.species ===
+=== program.species (ck-autotuning) ===
 
-Desc: classification of similar programs using machine learning or manually by the community
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-
-
-=== program.static.features ===
-
-Desc: program semantic features
-URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+Desc: classification of similar programs using machine learning or manually by the community<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 
-=== qr-code ===
+=== program.static.features (ck-autotuning) ===
 
-Desc: generating QR codes
-URL: [https://github.com/ctuning/ck-web.git ck-web]
+Desc: program semantic features<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+
+=== qr-code (ck-web) ===
+
+Desc: generating QR codes<br>
+CK Repo URL: [https://github.com/ctuning/ck-web.git ck-web]
 
 Actions (functions):
 
 * ''generate'' - generate QR code
 
-=== repo ===
+=== repo (default) ===
 
-Desc: CK repositories
-URL: default
+Desc: CK repositories<br>
+CK Repo URL: default
 
 Actions (functions):
 
@@ -580,85 +581,85 @@ Actions (functions):
 * ''where'' - find local path to a given repository
 * ''zip'' - archive repository to zip (can be shared with public, for Artifact Evaluation, etc)
 
-=== report ===
+=== report (ck-analytics) ===
 
-Desc: preparing experimental reports (html)
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: preparing experimental reports (html)<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''html_viewer'' - view report as html
 
-=== research.topic ===
+=== research.topic (ck-dissemination-modules) ===
 
-Desc: systematizing research topics
-URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+Desc: systematizing research topics<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
-=== script ===
+=== script (ck-env) ===
 
-Desc: scripts
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: scripts<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''run'' - run a given script (host OS dependent)
 
-=== soft ===
+=== soft (ck-env) ===
 
-Desc: managing software (registering in CK environment)
-URL: [https://github.com/ctuning/ck-env ck-env]
+Desc: managing software (registering in CK environment)<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
 * ''detect'' - detect version of a given software
 * ''setup'' - setup CK environment for a given software
 
-=== table ===
+=== table (ck-analytics) ===
 
-Desc: preparing experimental tables (txt,html)
-URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+Desc: preparing experimental tables (txt,html)<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
 Actions (functions):
 
 * ''draw'' - draw experiment table (in txt or html)
 
-=== test ===
+=== test (default) ===
 
-Desc: functionality tests
-URL: default
+Desc: functionality tests<br>
+CK Repo URL: default
 
 Actions (functions):
 
 * ''cmd'' - show cmd
 * ''test'' - test CK functionality (under development)
 
-=== tmp ===
+=== tmp (default) ===
 
-Desc: temporary code or data
-URL: default
-
-
-=== video ===
-
-Desc: videos (can be used as data sets)
-URL: [https://github.com/ctuning/ck-ae ck-ae]
+Desc: temporary code or data<br>
+CK Repo URL: default
 
 
-=== web ===
+=== video (ck-ae) ===
 
-Desc: CK web service
-URL: default
+Desc: videos (can be used as data sets)<br>
+CK Repo URL: [https://github.com/ctuning/ck-ae ck-ae]
+
+
+=== web (default) ===
+
+Desc: CK web service<br>
+CK Repo URL: default
 
 Actions (functions):
 
 * ''start'' - start CK web service (by default at http://localhost:3344)
 * ''test'' - test CK web service
 
-=== wfe ===
+=== wfe (ck-web) ===
 
-Desc: CK web front-end (browsing repository and entries, visualizing experiments, viewing interactive graphs and articles, etc)
-URL: [https://github.com/ctuning/ck-web.git ck-web]
+Desc: CK web front-end (browsing repository and entries, visualizing experiments, viewing interactive graphs and articles, etc)<br>
+CK Repo URL: [https://github.com/ctuning/ck-web.git ck-web]
 
 Actions (functions):
 
