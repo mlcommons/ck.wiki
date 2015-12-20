@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-Our long-term dream is to involve the interdisciplinary community to enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia. Hence, we are open to collaborations and interested in your feedback! If you have any questions and comments, do not hesitate to get in touch with the authors: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] or [mailto:anton@dividiti.com Anton Lokhmotov].
+Our long-term dream is to involve the interdisciplinary community to enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia. Hence, we are open to collaborations and interested in your feedback! If you have any questions and comments, do not hesitate to get in touch with the authors: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] and [mailto:anton@dividiti.com Anton Lokhmotov].
 
 You can also join several CK-related mailing lists:
 
