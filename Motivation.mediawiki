@@ -89,8 +89,10 @@ raw data.
 * [http://github.com/ctuning/ck-autotuning ck-autotuning] - Unifying multi-objective SW/HW optimization and design space exploration
 * [http://github.com/ctuning/ctuning-programs ctuning-programs] - Collection of public benchmarks
 * [http://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min] - Collection of public data sets for above benchmarks
-* [http://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project] - Shared artifacts and workflows from the UK PAMELA project (3D vision)
-* [http://github.com/ctuning/reproduce-carp-project reproduce-carp-project] - Shared artifacts and workflows from the UE FP7 CARP project (polyhedral optimization and run-time adaptation)
+* [http://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project] - Shared artifacts, workflows, experimental results and interactive reports from the UK PAMELA project (3D vision)
+* [http://github.com/ctuning/reproduce-carp-project reproduce-carp-project] - Shared artifacts, workflows, experimental results and interactive reports from the UE FP7 CARP project (polyhedral optimization and run-time adaptation)
+* [http://github.com/ctuning/ck-clsmith ck-clsmith] - Public tool CLSmith to automatically detecting bugs in OpenCL libs and apps (published at PLDI'15) converted into CK format 
+* [http://github.com/dividiti/gemmbench gemmbench] - Matrix Multiply benchmark converted into CK format for collaborative validation and extension
 
 === Further reading ===
 
