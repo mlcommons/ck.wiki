@@ -7,7 +7,7 @@ Over the past 20 years, we have worked on many issues related to improving perfo
 In the end, we have decided to develop a lightweight and portable knowledge management system that can run on Linux, Windows, MacOS, Android and can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services, powerful predictive analytics and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
 
 === Target audience ===
-You may find Collective Knowledge Framework (CK) useful if you are a researcher performing many experiments on a regular basis and experiencing similar problems:
+You may find Collective Knowledge Framework (CK) useful if you are a researcher or organization performing many experiments on a regular basis and experiencing similar problems:
 
 * spending more and more time on adapting your experimental setups to ever changing software, hardware, interfaces and numerous data formats, rather than innovating;
 * having difficulty finding, managing and reusing your own past scripts, tools, data sets and experimental results;
