@@ -58,4 +58,4 @@ In such case, you should install CK as following (may require sudo on Linux):
 </pre>
 
 Finally, you can check other types of CK installation (via PIP, Debian, Conda) 
-[[Installation.mediawiki|here]].
+[[Installation|here]].
