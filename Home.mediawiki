@@ -2,7 +2,7 @@
 
 * [[Motivation|Introduction (motivation, target audience, long-term vision and related publications)]]
 
-* [[Getting_started_guide_basic|'''Getting Started Guide''' - quick installation and basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]
+* '''[[Getting_started_guide_basic|Getting Started Guide]]''' - quick installation and basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API
 
 * Tutorials
 ** '''''[[Tutorial_CGO2016|Upcoming tutorial at CGO 2016]]'''''
