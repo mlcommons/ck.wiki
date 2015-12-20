@@ -6,7 +6,18 @@ You may also want to check out [https://github.com/ctuning/ck/blob/master/README
 
 Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
 
-In the end, we have decided to develop a lightweight knowledge management system that can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
+In the end, we have decided to develop a lightweight and portable knowledge management system that can run on Linux, Windows, MacOS, Android and can evolve along the ever changing hardware and software artifacts, while taking advantage of the best modern techniques, including [https://git-scm.com/ Git], [https://www.elastic.co/ ElasticSearch], [http://www.scipy.org/ SciPy], web services, powerful predictive analytics and agile R&D methodology. We have called this system "Collective Knowledge", for knowledge is most powerful when it is created and shared collectively.
+
+=== Target audience ===
+You may find Collective Knowledge Framework (CK) useful if you are a researcher performing many experiments on a regular basis and experiencing similar problems:
+
+* spending more and more time on adapting your experimental setups to ever changing software, hardware, interfaces and numerous data formats, rather than innovating;
+* having difficulty finding, managing and reusing your own past scripts, tools, data sets and experimental results;
+* experiencing problems sharing the whole experimental setups and knowledge with your colleagues to be reproduced, customized and built upon (particularly if they use different operating systems, software and hardware);
+* suffering from a raising amount of experimental choices to explore (design and optimization spaces) and experimental results to process (big data problem);
+* receiving increasing bills for computational resources (particularly in data centers and supercomputers);
+* finding it complex or simply too long to master powerful predictive analytics techniques that could help automatically process your "big data" (experimental results);
+* finding it very time consuming to rebuild papers/reports whenever new experimental results are available.
 
 === Collective Knowledge solution ===
 
