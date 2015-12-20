@@ -149,7 +149,7 @@ $ ck pull repo:ck-ae
 Note, that when pulling ''ck-autotuning'' repository, CK will automatically
 pull all other dependencies, i.e. ''ck-env'' and ''ck-analytics'' repositories.
 
-You can find the list of shared CK repositories [[Advanced_usage_repos|here]]
+You can find the list of shared CK repositories [[Shared_repos|here]]
 (and you may add your own one there too). You can also find a list of all 
 available shared CK modules and their functions [[Shared_modules|here]] 
 or as an automatically generated and update table [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here].

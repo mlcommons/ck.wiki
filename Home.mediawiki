@@ -33,7 +33,6 @@
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 
 * CK high-level practical usage scenarios:
-** [[Advanced_usage_repos|List of shared CK repositories]]
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
 *** [[Advanced_usage_productivity|Reusing CK kernel common productivity functions]]

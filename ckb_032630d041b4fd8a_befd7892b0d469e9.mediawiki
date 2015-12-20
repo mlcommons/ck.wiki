@@ -114,7 +114,7 @@ $ ck zip repo:<repo UOA> --bittorrent
 
 This command will create a ''ckr-<repo UID>-YYYYMMDD.zip'' archive of a given repository
 ready to be shared via BitTorrent. See the list of current CK repositories shared via 
-BitTorrent [[Advanced_usage_repos|here]].
+BitTorrent [[Shared_repos|here]].
 
 == Importing zip archive as a new CK repo ==
 If you received a zipped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
