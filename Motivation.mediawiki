@@ -82,6 +82,16 @@ of big data problems we faced since 1993 by preserving predictive models (knowle
 and finding missing features rather than keeping large and possible useless amounts of 
 raw data.
 
+=== Examples of public CK repositories ===
+
+* [http://github.com/ctuning/ck-env ck-env] - Description and wrappers for various software and hardware
+* [http://github.com/ctuning/ck-analytics ck-analytics] - Unifying and crowdsourcing experimentation, applying predictive analytics
+* [http://github.com/ctuning/ck-autotuning ck-autotuning] - Unifying multi-objective SW/HW optimization and design space exploration
+* [http://github.com/ctuning/ctuning-programs ctuning-programs] - Collection of public benchmarks
+* [http://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min] - Collection of public data sets for above benchmarks
+* [http://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project] - Shared artifacts and workflows from the UK PAMELA project (3D vision)
+* [http://github.com/ctuning/reproduce-carp-project reproduce-carp-project] - Shared artifacts and workflows from the UE FP7 CARP project (polyhedral optimization and run-time adaptation)
+
 === Further reading ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
