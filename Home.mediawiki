@@ -17,8 +17,6 @@
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 
-* [[Description|Description of shared and reusable CK components (code and data)]]
-
 * CK specification
 ** [[Installation|Full installation and customization]]
 ** [[Managing_repositories|Managing repositories]]
@@ -50,7 +48,9 @@
 * [[Development|Development]]
 
 * [[Acknowledgments|Acknowledgments]]
+
 * [[Glossary|Glossary and abbreviations]]
+
 * [[Contacts|Contacts]]
 
 ----
