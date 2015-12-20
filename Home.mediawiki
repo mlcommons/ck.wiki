@@ -1,33 +1,24 @@
 == Documentation for Collective Knowledge Management Framework ==
 
-* ''Our vision paper was accepted for <a href="http://www.date-conference.com/">DATE'16</a>: "Collective Knowledge: towards R&D sustainability" by G.Fursin, A.Lokhmotov and E.Plowman'' ([http://bit.ly/ck-date16 PDF]).
-* ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
-* ''CK-powered [http://cTuning.org/ae Artifact Evaluation website] for CGO and PPoPP''.
-* ''If you have any suggestions how to improve this documentation or would like to add more examples, please [[Contacts|get in touch]]!''
-* ''Concepts described in the following publications: [http://bit.ly/ck-date16 2016], [http://arxiv.org/abs/1506.06256 2015], [https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009].''
+* [[Motivation|Introduction, motivation, long-term vision and related publications]]
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+* Getting Started Guide and research scenarios
+** '''[[Getting_started_guide_basic|Quick installation and basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]'''
+** '''[[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]'''
+** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
+** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
+** '''[[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]'''
+** [[Getting_started_guide_example4|Example 4: crowdsourcing experiments and validating research ideas via CK]]
+** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application via CK]]
+** '''[[Getting_started_guide_new_artifacts|Example 6: adding and sharing new user artifacts and workflows]]'''
+** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
+** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
+** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
+* [[Description|Description of shared and reusable CK components (code and data)]]
 
-* Introduction
-** [https://github.com/ctuning/ck/blob/master/README.md CK readme (brief intro and installation guide)]
-** [[Motivation|Motivation, long-term vision and related publications]]
-** '''Getting Started Guide: by examples'''
-*** '''[[Getting_started_guide_basic|Example 0: basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]'''
-*** '''[[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]'''
-*** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
-*** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
-*** '''[[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]'''
-*** [[Getting_started_guide_example4|Example 4: crowdsourcing experiments and validating research ideas via CK]]
-*** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application via CK]]
-*** '''[[Getting_started_guide_new_artifacts|Example 6: adding and sharing new user artifacts and workflows]]'''
-*** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
-*** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
-*** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
+* CK specification
 ** [[Installation|Full installation and customization]]
-** [[Description|Description of shared CK entries (code and data)]]
-* CK low-level SDK usage and specification
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
 ** [[Basic_usage_modules|Adding and calling modules via universal JSON API]]
@@ -39,6 +30,7 @@
 ** [[Extensions_openme|Instrumenting programs and tools using OpenME plugin interface]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 ** [[Extensions_todo|Future plans]]
+
 * CK high-level practical usage scenarios:
 ** [[Advanced_usage_repos|List of shared CK repositories]]
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
@@ -49,13 +41,26 @@
 *** [[Advanced_usage_analytics|Using predictive analytics]]
 *** [[Advanced_usage_crowdsourcing|Crowdsourcing experiments; validating results by the community]]
 *** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
-*** '''[[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]'''
+*** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
 ** [[Advanced_usage_websites|Creating websites powered by CK]]
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
-** [[Advanced_usage_auto_paper| Automatically generating research papers via CK]]
+** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
+
 * [[Development|Development]]
+
 * Tutorials:
 ** [[Tutorial_CGO2016|CGO 2016]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Glossary|Glossary and abbreviations]]
 * [[Contacts|Contacts]]
+
+----
+
+* ''Concepts described in the following publications: [http://bit.ly/ck-date16 2016], [http://arxiv.org/abs/1506.06256 2015], [https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009].''
+* ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
+* ''CK-powered [http://cTuning.org/ae Artifact Evaluation] for CGO and PPoPP''.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
+
