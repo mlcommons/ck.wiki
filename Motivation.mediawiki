@@ -1,5 +1,7 @@
 ''[[Home|Home]]''
 
+You may also want to check out [https://github.com/ctuning/ck/blob/master/README.md CK readme] with a brief summary of problems we are trying to solve and the targe audience.
+
 === Motivation ===
 
 Over the past 20 years, we have worked on many issues related to improving performance of computer systems. By now, we have expected to solve at least some of them and move on onto addressing important societal issues. Only that, instead of unleashing our creativity and innovating, we have had to spend more and more time on ad-hoc management of growing numbers of research artifacts such as numerous and ever changing platforms, tools, benchmarks, datasets, scripts, predictive models, experimental results and publications. At the same time, we have been struggling to find convenient ways to share, reproduce and reuse knowledge across the research community. Furthermore, since we often work with proprietary software (compilers, benchmarks), we could not use Virtual Machines and Docker to publicly share our experimental setups and results.
