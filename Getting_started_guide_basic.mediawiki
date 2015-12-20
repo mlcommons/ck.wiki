@@ -59,3 +59,7 @@ In such case, you should install CK as following (may require sudo on Linux):
 
 Finally, you can check other types of CK installation (via PIP, Debian, Conda) 
 [[Installation|here]].
+
+== Basic usage ==
+
+TBD
