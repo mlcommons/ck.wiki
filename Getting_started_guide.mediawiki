@@ -1,54 +1,5 @@
 ''[[Home|Home]]''
 
-''We strongly recommend you to read this [[Motivation| motivation]] section
-to understand basic CK concepts before proceeding with this tutorial!''
-
-== Getting started guide (via tutorial to reproduce shared autotuning workflow) ==
-
-The purpose of this tutorial is to give you a high-level overview of the CK capabilities.
-If you find CK useful, you can find more details about CK internals in the following 
-sections or or by contacting the authors ([[Contacts|email, IRC or public mailing list]]).
-
-=== Installing Collective Knowledge Framework ===
-
-You can check if CK is already installed on your machine via the command line interface (CMD):
-<pre>
- $ ck version
-</pre>
-If CK is not found, you can easily download and install it yourself. 
-
-First, make sure that you have Python with version &gt; 2.6 installed (3.x is natively supported):
-<pre>
- $ python --version
-</pre>
-
-If you do not have Python, we suggest you to install either any minimal version if you just need it to organize and share files, or some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you wish to apply statistical analysis and predictive analytics to experimental results.
-
-After validating the Python version, you can either download and unpack [https://github.com/ctuning/ck/archive/master.zip the latest CK zip archive] or clone the latest development version from GitHub:
-<pre>
- $ git clone https://github.com/ctuning/ck.git ck-master
-</pre>
-
-Finally, add the full path to <tt>ck-master/bin</tt> to your PATH environment variable (check your Linux/MacOS/Windows procedure). You should now be able to print the CK version:
-<pre>
- $ ck version
-</pre>
-
-Alternatively, since we added CK to PyPi and Anaconda python repositories, 
-you should be able to install it as root (CK will be automatically added to 
-your Path and will be  installed as a standard Python package) via:
-<pre>
- $ sudo pip install ck
-</pre>
-
-or 
-
-<pre>
- $ conda install -c http://conda.anaconda.org/ctuning ck
-</pre>
-
-Note: remove sudo from the above command if you are on Windows.
-
 === Obtaining the workflow and autotuning plugins ===
 
 We share our code and data as reusable components with JSON API and meta-description packed in so-called CK repositories. CK repositories can be shared via GitHub or any other Git repositories.
