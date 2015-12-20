@@ -2,8 +2,9 @@
 
 * [[Motivation|Introduction (motivation, target audience, long-term vision and related publications)]]
 
-* Getting Started Guide and research scenarios
-** [[Getting_started_guide_basic|Quick installation and basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]
+* [[Getting_started_guide_basic|Getting Started Guide - quick installation and basic CK usage including converting your ad-hoc scripts, code and data into reusable components with JSON API]]
+
+* Tutorials
 ** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
 ** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 ** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
@@ -14,6 +15,7 @@
 ** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
+** '''''[[Tutorial_CGO2016|Upcoming tutorial at CGO 2016]]'''''
 
 * [[Description|Description of shared and reusable CK components (code and data)]]
 
@@ -48,8 +50,6 @@
 
 * [[Development|Development]]
 
-* Tutorials:
-** [[Tutorial_CGO2016|CGO 2016]]
 * [[Acknowledgments|Acknowledgments]]
 * [[Glossary|Glossary and abbreviations]]
 * [[Contacts|Contacts]]
