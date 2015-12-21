@@ -1,5 +1,7 @@
 == Documentation for Collective Knowledge Management Framework ==
 
+''We are now considerably updating the whole documentation based on your feedback - thank you very much for your suggestions!''
+
 * [[Motivation|Introduction (motivation, target audience, long-term vision and related publications)]]
 
 * '''[[Getting_started_guide_basic|Getting Started Guide]]''' - quick CK installation and basic usage including converting your ad-hoc scripts, code and data into reusable components with JSON API
