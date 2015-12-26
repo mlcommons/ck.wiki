@@ -36,7 +36,7 @@ you can find its repository [[Shared_modules|here]].
 
 === List of cTuning GitHub repositories ===
 
-* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
+* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration for heterogeneous multicore systems (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
 * '''[https://github.com/ctuning/ck-env ck-env]''' - enable package installation across different platforms (hardware, OS, libs) and simplify co-existance of multiple versions of tools and libraries during experimentation;
 * '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis, predictive analytics and graphs
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
