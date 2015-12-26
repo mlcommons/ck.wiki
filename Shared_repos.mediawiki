@@ -1,5 +1,7 @@
 ''[[Home|Home]]''
 
+=== Brief installation notes ===
+
 Here you can find a manually updated list of shared CK repositories. 
 
 If CK repository is shared via cTuning GitHub, it is possible to install it simply by name:
