@@ -1,48 +1,60 @@
 ''[[Home|Home]]''
 
-Here is the list of already shared CK repositories. If they are shared via GITHUB, 
-it is possible to install them using their name simply as:
+Here you can find a manually updated list of shared CK repositories. 
+
+If CK repository is shared via cTuning GitHub, it is possible to install it simply by name:
 <pre>
  $ ck pull repo:[repo_name]
 </pre>
 
-Note, that very often you may find various demos
-under ''demo'' or ''script'' modules. Just list
-them in the pulled repository via 
+For example, you can pull CK repository for universal and multi-objective autotuning via
 <pre>
- $ ck list repo_name:demo:
- $ ck list repo_name:script:
+ $ ck pull repo:ck-autotuning
 </pre>
 
-For example, you can find many graph plotting demos,
-machine learning examples or autotuning scripts
-in shared ''ck-autotuning'' and ''ck-analytics'' repositories.
+If repositories are not shared via github.com/ctuning, you need to explicitly specify repository Git URL (we support both http and git protocols):
+<pre>
+ $ ck pull repo:[repo_name] --url=[URL to a Git-based CK repository]
+</pre>
+ 
+All pulled repositories are stored in ''CK'' directory in USER space (can be changed via ''CK_REPOS'' environment variable). 
 
-=== List of cTuning GITHUB repositories ===
+At any time, it is possible to update all such Git-based CK repositories via:
+<pre>
+ $ ck pull all
+</pre>
 
-* '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end (see example of our live CK-powered repo [http://cknowledge.org/repo here])
-* '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis and predictive analytics
-* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - CK universal software and hardware autotuning/exploration
-* '''[https://github.com/ctuning/ck-env ck-env]''' - support for multiple versions of used tools and libraries during experimentation
+You can list all new entries from a pulled repository via:
+<pre>
+ $ ck list repo_name:: --all
+</pre>
+
+=== List of cTuning GitHub repositories ===
+
+* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
+* '''[https://github.com/ctuning/ck-env ck-env]''' - enable simple co-existance of multiple versions of tools and libraries during experimentation 
+* '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis, predictive analytics and graphs
+* '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
 * '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for Artifact Evaluation
 
-* '''[https://github.com/ctuning/ck-clsmith ck-clismith]''' - CLSmith tool from Imperial College to detect OpenCL bugs shared in CK format (published at PLDI'15)
-* '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from EU FP7 CARP project shared in CK format
-* '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) from UK PAMELA project shared in CK format (SLAMBench)
+'''Projects with whole experimental setups shared in CK format:'''
 
-=== List of other GIT repositories ===
+* '''[https://github.com/ctuning/ck-clsmith ck-clismith]''' - CLSmith tool from Imperial College to detect OpenCL bugs (originally published at PLDI'15) [ [http://arxiv.org/abs/1511.02725 ADAPT'16 paper] ]
+* '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from EU FP7 CARP project (polyhedral optimization)
+* '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) from UK PAMELA project (SLAMBench) [ see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report] ]
 
-If repositories are not shared via github.com/ctuning, you need to explicitly specify repository GIT URL (we support both http and git protocols):
-<pre>
- $ ck pull repo:[repo_name] --url=[URL to GIT repository]
-</pre>
- 
-For example, we shared the following repositories used as a personal knowledge manager for researchers:
+=== List of non-cTuning Git-based CK repositories ===
 
-* ''ck pull repo:[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori Fursin's modules to systematize and disseminate his research and development notes
-* ''ck pull repo:[https://github.com/gfursin/ck-dissemination ck-dissemination] --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori Fursin's R&D notes
+'''Projects with whole experimental setups shared in CK format:'''
+
+* '''[https://github.com/dividiti/gemmbench gemmbench]''' - Various implementations of GEMM with multiple workloads shared by the community [ [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] ]
+
+Grigori Fursin also shared the following repositories used as a personal knowledge manager for researchers:
+
+* ''ck pull repo:[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori's modules to systematize and disseminate his research and development notes
+* ''ck pull repo:[https://github.com/gfursin/ck-dissemination ck-dissemination] --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori's R&D notes
 
 === List of repositories shared as zip ===
 
