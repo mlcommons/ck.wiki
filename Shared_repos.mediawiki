@@ -18,7 +18,7 @@ If repositories are not shared via github.com/ctuning, you need to explicitly sp
 <pre>
  $ ck pull repo:[repo_name] --url=[URL to a Git-based CK repository]
 </pre>
- 
+
 All pulled repositories are stored in ''CK'' directory in USER space (can be changed via ''CK_REPOS'' environment variable). 
 
 At any time, it is possible to update all such Git-based CK repositories via:
