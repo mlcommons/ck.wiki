@@ -39,7 +39,7 @@ You can list all new entries from a pulled repository via:
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
-* '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for Artifact Evaluation
+* '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for [http://cTuning.org Artifact Evaluation]
 
 '''Projects with whole experimental setups shared in CK format:'''
 
