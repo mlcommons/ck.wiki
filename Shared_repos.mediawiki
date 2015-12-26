@@ -32,7 +32,7 @@ You can list all new entries from a pulled repository via:
 </pre>
 
 When you want to reuse a specific CK module (wrapper), 
-you can find which repository to pull at [[Shared_modules|this page]].
+you can find its repository [[Shared_modules|here]].
 
 === List of cTuning GitHub repositories ===
 
