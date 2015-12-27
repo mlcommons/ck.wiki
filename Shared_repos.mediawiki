@@ -49,6 +49,7 @@ you can find its repository [[Shared_modules|here]].
 * '''[https://github.com/ctuning/ck-clsmith ck-clismith]''' - CLSmith tool from Imperial College to detect OpenCL bugs (originally published at PLDI'15) [ [http://arxiv.org/abs/1511.02725 ADAPT'16 paper] ]
 * '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from the EU FP7 CARP project (polyhedral optimization)
 * '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) related to SLAMBench from the UK PAMELA project (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report])
+* '''[https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper]''' - misc artifacts from our [http://arxiv.org/abs/1506.06256 CPC'15] paper on performance- and cost-aware software engineering (not yet completed)
 
 === List of non-cTuning Git-based CK repositories ===
 
