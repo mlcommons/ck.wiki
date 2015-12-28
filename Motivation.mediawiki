@@ -2,7 +2,7 @@
 
 === Brief motivation ===
 
-[https://github.com/ctuning/ck/blob/master/README.md CK readme] (brief introduction, target audience and our solution)]
+[https://github.com/ctuning/ck/blob/master/README.md CK readme] (brief introduction, target audience and our solution).
 
 === Collective Knowledge concept ===
 
