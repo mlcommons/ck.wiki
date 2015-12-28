@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-== Reminder ==
+== CK modules ==
 
 CK modules (sometimes also called wrappers or containers) are intended to unify 
 and abstract access to similar groups of files (code or data) via JSON API. 
