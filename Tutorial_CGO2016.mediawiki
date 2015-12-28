@@ -1,5 +1,7 @@
 ''[[Home|Home]]''
 
+We will present various encountered issues from our past Artifact Evaluations, and how to solve them using open-source Collective Knowledge Framework.
+
 == Collective Knowledge Tutorial: an open SDK for artifact sharing, evaluation and reuse ==
 
 * '''Place:''' [http://cgo.org/cgo2016 CGO 2016], Barcelona, Spain
