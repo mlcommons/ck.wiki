@@ -1,29 +1,44 @@
 ''[[Home|Home]]''
 
+== Reminder ==
 
+CK modules (sometimes also called wrappers or containers) are intended to unify 
+and abstract access to similar groups of files (code or data) via JSON API. 
+Whenever shared, such modules help gradually systematize current code and data 
+mess while adding JSON meta-description and reusing them as LEGO(TM) components:
 
-Here we list main shared modules, repository alias and extra actions 
-(do not forget that each module has common actions such as ''add, rm, rename, update, list, search, ...'').
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+All modules has common actions similar to any traditional database 
+(''add, rm, rename, load, update, find, list, search,...'') implemented via CK kernel, 
+as well as some actions implemented as Python functions inside a given module 
+and specific to a given group of files.
+
+Note, that you can obtain JSON API for a given module and an action (Python function) via:
+<pre>
+ $ ck <action> <module UOA> --help
+</pre>
+
+Here we list already shared modules with a repository name 
+(which you can pull via CK to be able to reuse such module)
+and their actions.
 
 This list is automatically generated via:
 <pre>
  $ ck show module --out=mediawiki
 </pre>
 
-You can also see it in a more user-friendly way [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here].
+You can also see it as HTML using our live cknowledge.org repository [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here]. In the future,
+we plan to develop an improved service similar to DOI to let users register 
+and find all such CK modules (see ticket #47). In the mean time, you can add
+your modules manually at the end of this list.
 
-You can obtain JSON API for a given module and action (function) via:
-<pre>
- $ ck <action> <module UOA> --help
-</pre>
-
-== Main shared modules and their actions ==
+== Shared modules and their actions (automatically generated list) ==
 
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
 CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-
 
 === ae.person.table (ck-web-artifact-evaluation) ===
 
