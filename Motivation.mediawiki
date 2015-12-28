@@ -59,6 +59,8 @@ List of public repositories, data, modules and actions (customizable and multi-o
 * [[Shared_repos|Shared repositories]]
 * [[Shared_modules|Shared modules and their actions]]
 
+We gradually convert and share all artifacts and experimental workflows from [https://scholar.google.com/citations?user=IwcnpkwAAAAJ our past publications] as reusable and customizable CK components.
+
 === Papers with our long term vision ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
@@ -74,7 +76,5 @@ in the following recent publications:
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014 [ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
-
-We gradually share all artifacts and experimental workflows from all [https://scholar.google.com/citations?user=IwcnpkwAAAAJ our past publications] as reusable and customizable CK components.
 
 ''If you find CK useful, feel free to reference any of the above publications in your reports.''
