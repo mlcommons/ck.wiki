@@ -30,7 +30,7 @@ This list is automatically generated via:
 
 You can also see it as HTML using our live cknowledge.org repository [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here]. In the future,
 we plan to develop an improved service similar to DOI to let users register 
-and find all such CK modules (see ticket #47). In the mean time, you can add
+and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/47 #47]). In the mean time, you can add
 your modules manually at the end of this list.
 
 == Shared modules and their actions (automatically generated list) ==
