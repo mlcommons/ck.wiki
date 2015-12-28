@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-We will present various encountered issues from our past Artifact Evaluations, and how to solve them using open-source Collective Knowledge Framework.
+We will present various encountered issues from our past PPoPP/CGO/ADAPT Artifact Evaluations, and how we can solve them using open-source [http://github.com/ctuning/ck Collective Knowledge Framework]. We will also demonstrate several shared and customizable CK-based experimental scenarios including multi-objective autotuning and design space exploration for heterogeneous multi-core systems (algorithm/OpenCL/compiler level), and crowdsourcing OpenCL compiler bug detection (CLSmith) - researchers will be able to reproduce our results and customize shared scenarios for their own needs.
 
 == Collective Knowledge Tutorial: an open SDK for artifact sharing, evaluation and reuse ==
 
