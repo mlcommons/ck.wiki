@@ -55,7 +55,7 @@ you can find its repository [[Shared_modules|here]].
 
 '''Projects with whole experimental setups shared in CK format:'''
 
-* '''[https://github.com/dividiti/gemmbench gemmbench]''' - Various implementations of GEMM with multiple workloads shared by the community [ [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] ]
+* '''[https://github.com/dividiti/gemmbench gemmbench]''' (ck pull repo:gemmbench --url=https://github.com/dividiti/gemmbench) - Various implementations of GEMM with multiple workloads shared by the community [ [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] ]
 
 Grigori Fursin also shared the following repositories used as a personal knowledge manager for researchers:
 
