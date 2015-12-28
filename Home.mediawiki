@@ -2,7 +2,7 @@
 
 ''We are now considerably updating the whole documentation based on your feedback - thank you very much for your suggestions!''
 
-* [https://github.com/ctuning/ck/blob/master/README.md Brief Readme]
+* [https://github.com/ctuning/ck/blob/master/README.md Brief motivation (including target audience)]
 
 * [[Motivation|Introduction (basic concepts and related publications)]]
 
