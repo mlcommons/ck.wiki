@@ -1,6 +1,8 @@
 ''[[Home|Home]]''
 
-* [https://github.com/ctuning/ck/blob/master/README.md Brief motivation (including target audience)]
+=== Brief motivation including target audience ===
+
+[https://github.com/ctuning/ck/blob/master/README.md CK readme]
 
 === Collective Knowledge concept ===
 
