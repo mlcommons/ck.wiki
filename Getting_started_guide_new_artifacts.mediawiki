@@ -138,12 +138,11 @@ $ ck list module
 Note, that more CK modules will appear when installing various
 shared CK repositories such as ''ck-env'' to support multiple
 versions of tools and libraries, ''ck-analytics'' for collaborative
-experimentation and predictive analytics, ''ck-autotuning'' for 
+experimentation and predictive analytics and ''ck-autotuning'' for 
 universal multi-objective exploration of multi-dimensional design
-and optimization spaces (choices), and ''ck-ae'' for generic artifacts:
+and optimization spaces (choices):
 <pre>
 $ ck pull repo:ck-autotuning
-$ ck pull repo:ck-ae
 </pre>
 
 Note, that when pulling ''ck-autotuning'' repository, CK will automatically

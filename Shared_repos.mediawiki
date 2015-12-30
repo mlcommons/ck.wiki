@@ -42,7 +42,8 @@ you can find which repository to pull at [[Shared_modules|this page]].
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
-* '''[https://github.com/ctuning/ck-ae ck-ae]''' - CK modules to describe and share experimental workflows for [http://cTuning.org Artifact Evaluation] (under development)
+* '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] - modules for artifact evaluation and knowledge dissemination
+
 
 '''Projects with whole experimental setups shared in CK format:'''
 
@@ -58,7 +59,6 @@ you can find which repository to pull at [[Shared_modules|this page]].
 
 Grigori Fursin also shared the following repositories used as a personal knowledge manager for researchers:
 
-* ''ck pull repo:[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] --url=https://github.com/gfursin/ck-dissemination-modules.git'' - Grigori's modules to systematize and disseminate his research and development notes
 * ''ck pull repo:[https://github.com/gfursin/ck-dissemination ck-dissemination] --url=https://github.com/gfursin/ck-dissemination.git'' - Grigori's R&D notes
 
 === List of repositories shared as zip ===
