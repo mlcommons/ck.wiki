@@ -32,11 +32,11 @@ You can list all new entries from a pulled repository via:
 </pre>
 
 When you want to reuse a specific CK module (wrapper), 
-you can find which repository to pull at [[Shared_modules|this page]].
+you can find its repository [[Shared_modules|here]].
 
 === List of cTuning GitHub repositories ===
 
-* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
+* '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration for heterogeneous multicore systems (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
 * '''[https://github.com/ctuning/ck-env ck-env]''' - enable package installation across different platforms (hardware, OS, libs) and simplify co-existance of multiple versions of tools and libraries during experimentation;
 * '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis, predictive analytics and graphs
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
@@ -50,12 +50,13 @@ you can find which repository to pull at [[Shared_modules|this page]].
 * '''[https://github.com/ctuning/ck-clsmith ck-clismith]''' - CLSmith tool from Imperial College to detect OpenCL bugs (originally published at PLDI'15) [ [http://arxiv.org/abs/1511.02725 ADAPT'16 paper] ]
 * '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from the EU FP7 CARP project (polyhedral optimization)
 * '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) related to SLAMBench from the UK PAMELA project (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report])
+* '''[https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper]''' - misc artifacts from our [http://arxiv.org/abs/1506.06256 CPC'15] paper on performance- and cost-aware software engineering (not yet completed)
 
 === List of non-cTuning Git-based CK repositories ===
 
 '''Projects with whole experimental setups shared in CK format:'''
 
-* '''[https://github.com/dividiti/gemmbench gemmbench]''' - Various implementations of GEMM with multiple workloads shared by the community [ [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] ]
+* '''[https://github.com/dividiti/gemmbench gemmbench]''' (ck pull repo:gemmbench --url=https://github.com/dividiti/gemmbench) - Various implementations of GEMM with multiple workloads shared by the community [ [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] ]
 
 Grigori Fursin also shared the following repositories used as a personal knowledge manager for researchers:
 

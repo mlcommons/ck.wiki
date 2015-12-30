@@ -1,9 +1,11 @@
 ''[[Home|Home]]''
 
+''The purpose of this tutorial is to give researchers a high-level overview of the open-source [http://github.com/ctuning/ck Collective Knowledge Framework (CK)] (see our recent [http://bit.ly/ck-date16 DATE'16] and [http://arxiv.org/abs/1506.06256 CPC'16] papers). CK was designed to solve various encountered problems during [http://cTuning.org/ae CGO/PPoPP Artifact Evaluation] and to simplify artifact sharing as reusable and customizable Python-based components with simple JSON-based API. We will demonstrate several CK-based experimental scenarios (multi-objective OpenCL autotuning, predictive scheduling, crowdsourced compiler bug detection) shared via GitHub for collaborative extension and reuse.''
+
 == Collective Knowledge Tutorial: an open SDK for artifact sharing, evaluation and reuse ==
 
 * '''Place:''' [http://cgo.org/cgo2016 CGO 2016], Barcelona, Spain
-* '''Date:''' 12 March 2016, morning session, 9:00 - 12:30
+* '''Date:''' 12 March 2016, morning session, 9:00 - 12:30 (Montjuic room)
 * '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
 * '''Related initiative:''' [http://cTuning.org/ae Artifact Evaluation at CGO'16]
 * '''Other co-located events''': [http://conf.researchr.org/home/PPoPP-2016 PPoPP 2016], [http://hpca22.site.ac.upc.edu HPCA 2016], [http://cc2016.eew.technion.ac.il CC 2016], EuroLLVM 2016
@@ -47,7 +49,7 @@ The main objective of this tutorial is to demonstrate how to use the Collective 
 ** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs ([https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith link])
 ** Machine learning based adaptive CPU/GPU scheduling via CK (EU FP7 CARP project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
 ** Crowdsourced compiler flag autotuning across multiple platforms including mobile phones (JSP’14, [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en link])
-** Universal algorithm autotuning (UK PAMELA project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
+** Universal OpenCL algorithm space exploration balancing execution time, accuracy and energy (UK PAMELA project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
 * On-going CK extensions for [http://cTuning.org/ae Artifact Evaluation] at ACM and ACM-sponsored conferences
 * Conclusions and open discussions
 
