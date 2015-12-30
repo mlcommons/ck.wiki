@@ -40,6 +40,7 @@ your modules manually at the end of this list.
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
 CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
+
 === ae.person.table (ck-web-artifact-evaluation) ===
 
 Desc: generate AE table<br>
@@ -448,10 +449,10 @@ Actions (functions):
 
 * ''html_viewer'' - view person as html
 
-=== photo (ck-ae) ===
+=== photo (ck-dissemination-modules) ===
 
 Desc: photos (can be used as data sets)<br>
-CK Repo URL: [https://github.com/ctuning/ck-ae ck-ae]
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === pipeline (ck-autotuning) ===
@@ -655,10 +656,10 @@ Desc: temporary code or data<br>
 CK Repo URL: default
 
 
-=== video (ck-ae) ===
+=== video (ck-dissemination-modules) ===
 
 Desc: videos (can be used as data sets)<br>
-CK Repo URL: [https://github.com/ctuning/ck-ae ck-ae]
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === web (default) ===
