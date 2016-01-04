@@ -5,3 +5,5 @@ Unified API and web services in CK make it possible to crowdsource experimentati
 As a proof-of-concept, we crowdsourced compiler flag tuning, predictive modeling and detection of unexpected behavior in previous Collective Mind Framework using a small client for Android mobile phones ([https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node available in Google Play Store]) as described in these papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
 
 We plan to re-implement such a crowdtuning (for compiler flags, algorithm parameters, CPU/GPU frequency, etc) in Collective Knowledge around Fall 2015 - please follow our news!
+
+== Current statistics ==
