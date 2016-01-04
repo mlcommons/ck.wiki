@@ -13,10 +13,10 @@ We are re-implementing crowdtuning from cM for compiler flags, algorithm paramet
 
 Platforms participated in crowdsourcing program optimization (mobile phones, tables, laptops, cloud services, supercomputers):
 
-* [http://localhost/ck/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform Platforms]
-* [http://localhost/ck/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.os Operating Systems]
-* [http://localhost/ck/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
-* [http://localhost/ck/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu Accelerators]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform Platforms]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.os Operating Systems]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
+* [http://cknowledge.org//repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu Accelerators]
 
 == Prizes ==
 
