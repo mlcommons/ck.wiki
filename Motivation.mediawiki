@@ -56,21 +56,22 @@ of big data problems we faced since 1993 by preserving predictive models (knowle
 and finding missing features rather than keeping large and possible useless amounts of 
 raw data.
 
-<<<<<<< HEAD
-=== Shared repositories and components ===
-
-* [[Shared_repos|List of shared CK repositories]
-* [[Shared_modules|List of shared CK components (modules and actions)]]
-=======
 === Shared artifacts ===
 
-List of public repositories, data, modules and actions (customizable and multi-objective autotuning, realistic benchmarks and workloads, experiment crowdsourcing, predictive analytics, co-existance of multiple tools, interactive graphs and articles, etc):
+List of public repositories, data, modules and actions
+(customizable and multi-objective autotuning, realistic
+benchmarks and workloads, experiment crowdsourcing,
+predictive analytics, co-existance of multiple tools,
+interactive graphs and articles, etc):
 
 * [[Shared_repos|Shared repositories]]
 * [[Shared_modules|Shared modules and their actions]]
->>>>>>> 69e0724e12bda3075346f617cdcd1aadbdc9f8b1
 
-We gradually convert and share all artifacts and experimental workflows from [https://scholar.google.com/citations?user=IwcnpkwAAAAJ our past publications] as reusable and customizable CK components.
+We gradually convert and share all artifacts and
+experimental workflows from
+[https://scholar.google.com/citations?user=IwcnpkwAAAAJ our
+past publications] as reusable and customizable
+CK components.
 
 === Papers with our long term vision ===
 
