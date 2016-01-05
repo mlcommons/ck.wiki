@@ -45,7 +45,7 @@ Platforms participated in crowdsourcing program optimization (mobile phones, tab
 
 == Prizes ==
 
-[http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] regularly provides some prizes such as Google Play vouchers for the most actively participating users (see [http://adapt-workshop.org ADAPT] for example). We currently discuss new arrangements, so please follow our news or get in touch!
+[http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] regularly provides some prizes such as Google Play vouchers for the most actively participating users (see [http://adapt-workshop.org ADAPT'16] for example). We currently discuss new arrangements, so please follow our news or get in touch!
 
 == Previous work ==
 === Collective Mind (2012-2014) === 
