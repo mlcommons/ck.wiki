@@ -15,8 +15,8 @@ after manual and auto-tuning on newest hardware
 (see [http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
 [http://arxiv.org/abs/1506.06256 CPC'15 ])!
 
-During past 10 years, we have been developing methodology
-and tools to crowdsource optimization and testing
+During past 10 years, we have been developing [http://cTuning.org methodology
+and tools] to crowdsource optimization and testing
 across numerous and diverse computer systems,
 process results using machine learning, and 
 use continuously growing collective knowledge
