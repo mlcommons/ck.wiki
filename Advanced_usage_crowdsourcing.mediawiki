@@ -1,15 +1,43 @@
 ''[[Home|Home]]''
 
-Unified API and web services in CK make it possible to crowdsource experimentation using spare mobile phones, tablets, PCs, cloud services and so on aka [http://setiathome.ssl.berkeley.edu SETI@home]. 
+== Motivation ==
 
-As a proof-of-concept, we crowdsourced compiler flag tuning, predictive modeling and detection of unexpected behavior in previous Collective Mind Framework using a small client for Android mobile phones ([https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node available in Google Play Store]) as described in these papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
+Co-designing, testing and optimizing software and hardware is 
+intolerably complex, ad-hoc, time consuming and error prone due to enormous
+number of available design and optimization choices, complex interactions
+between all software and hardware components, multiple strict
+requirements placed on performance, power consumption, size, reliability
+and cost, and lack of universal knowledge exchange.
 
-We are re-implementing crowdtuning from cM for compiler flags, algorithm parameters, CPU/GPU frequency, OpenCL parameter tuning, run-time adaptation in Collective Knowledge around now - please follow our news!
+It is now uncommon to get 10x speedups, 2x size reduction 
+and 40% energy reductions for popular algorithms (DNN, vision, BLAS) 
+after manual and auto-tuning on newest hardware 
+(see [http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
+[http://arxiv.org/abs/1506.06256 CPC'15 ])!
+
+During past 10 years, we have been developing methodology
+and tools to crowdsource optimization and testing
+across numerous and diverse computer systems,
+process results using machine learning, and 
+use continuously growing collective knowledge
+to predict optimal program optimizations and hardware designs.
+
+Unified API and web services of CK considerably simplifies
+this task. It is now possible to crowdsource various experimentation 
+(compiler/OpenCL multi-objective auto-tuning, bug detection, benchmarking)
+across spare mobile phones, tablets, PCs, HPC servers, data centers, 
+cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@home]
+(''new version for Android is coming at the beginning of 2016'').
+
+''We would like to sincerely thank all participants for helping 
+our community optimize computer systems to accelerate knowledge discovery, 
+boost innovation in science and technology, and eventually make our 
+planet greener!''
 
 == Current statistics ==
 
-'''Under heavy development.'''
-
+'''Under heavy development - preliminary results are below. We are re-implementing crowdtuning from previous Collective Mind framework for compiler flags, algorithm CPU/GPU frequency and OpenCL parameter tuning in CK - please follow our news!
+'''
 
 Platforms participated in crowdsourcing program optimization (mobile phones, tables, laptops, cloud services, supercomputers):
 
@@ -19,4 +47,13 @@ Platforms participated in crowdsourcing program optimization (mobile phones, tab
 * [http://cknowledge.org//repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu Accelerators]
 
 == Prizes ==
+
+[http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] regularly provides some prizes such as Google Play vouchers for the most actively participating users. We currently discuss new arrangements, so please follow our news or get in touch!
+
+== Previous work ==
+=== Collective Mind (2012-2014) === 
+
+As a proof-of-concept, we crowdsourced compiler flag tuning, predictive modeling and detection of unexpected behavior in previous Collective Mind Framework using a small client for Android mobile phones ([https://play.google.com/store/apps/details?id=com.collective_mind.node Collective Mind Node available in Google Play Store]) as described in these papers: [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2]. 
+
+=== Collective Tuning (2006-2010) ===
 
