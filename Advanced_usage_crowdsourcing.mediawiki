@@ -43,6 +43,9 @@ Platforms participated in crowdsourcing program optimization (mobile phones, tab
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
 * [http://cknowledge.org//repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu Accelerators]
 
+Aggregated results of crowdsourced experiments (under heavy development):
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=program.optimization All results]
+
 == Prizes ==
 
 [http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] regularly provides some prizes such as Google Play vouchers for the most actively participating users (see [http://adapt-workshop.org ADAPT'16] for example). We currently discuss new arrangements, so please follow our news or get in touch!
