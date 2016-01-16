@@ -43,8 +43,8 @@ Platforms participated in crowdsourcing program optimization (mobile phones, tab
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
 * [http://cknowledge.org//repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu Accelerators]
 
-Aggregated results of crowdsourced experiments (under heavy development):
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=program.optimization All results]
+Crowdsourced experiments (under heavy development):
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=program.optimization All aggregated results]
 
 == Prizes ==
 
