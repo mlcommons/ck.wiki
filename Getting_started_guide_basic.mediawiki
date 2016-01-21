@@ -414,7 +414,8 @@ def find(i):
 
     # Print entry alias, UID and path
     for x in l:
-        # Get entry's UID and UOA (if there is an alias then UOA=alias, if there is only UID then UOA=UID)
+        # Get entry's UID and UOA (if there is an alias then UOA=alias, 
+        #                          if there is only UID then UOA=UID)
         duoa=x['data_uoa']
         duid=x['data_uid']
         
