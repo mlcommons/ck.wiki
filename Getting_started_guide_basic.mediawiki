@@ -24,7 +24,7 @@ command from your terminal window:
 
 If CK is not found, you can quickly install it as following.
 
-First, make sure that you have Python with version &gt; 2.6 
+Make sure that you have Python with version &gt; 2.6 
 installed (3.x is natively supported):
 <pre>
  $ python --version
