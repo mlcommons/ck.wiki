@@ -5,15 +5,14 @@ community to enable truly open, collaborative, rigorous and
 reproducible computer systems' research and experimentation
 similar to physics, open-source software movement and
 Wikipedia. Hence, we are open to collaborations and
-interested in your feedback! If you have any questions and
-comments, do not hesitate to get in touch with the authors:
-[mailto:Grigori.Fursin@cTuning.org Grigori Fursin] and
-[mailto:anton@dividiti.com Anton Lokhmotov].
+interested in your feedback! If you have any questions,
+comments and suggestions, do not hesitate to get in touch
+with Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]).
 
-You can also join several CK-related mailing lists:
+You can also participate in discussions via our open mailing lists:
 
-* [http://groups.google.com/group/collective-knowledge collective-knowledge google group] to discuss CK development or collaborative and reproducible research and experimentation; 
-* [http://groups.google.com/group/ctuning-discussions ctuning-discussions google group] to discuss how to systematize and accelerate computer systems's research including benchmarking, multi-objective optimization, run-time adaptation and HW/SW co-design of faster, smaller, more power efficient and reliable computer systems (from mobile and IoT devices to data centers and exascale super computers].
+* [http://groups.google.com/group/collective-knowledge collective-knowledge Google group] to ask questions about CK, suggest improvements, and have general discussions related to open research; 
+* [http://groups.google.com/group/ctuning-discussions ctuning-discussions Google group] to discuss how to systematize and accelerate computer systems's research including benchmarking, multi-objective optimization, run-time adaptation and HW/SW co-design of faster, smaller, more power efficient and reliable computer systems (from mobile and IoT devices to data centers and Exascale super computers].
 
 We are sometimes available via IRC channel #ctuning
 at freenode.net. To join our channel, please click
