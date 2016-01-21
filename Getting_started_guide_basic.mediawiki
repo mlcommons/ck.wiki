@@ -145,6 +145,10 @@ For example, you can always list all registered CK repositories (projects) via
  $ ck list repo
 </pre>
 
+Note, that after clean installation, you always have two repositories:
+* default - internal CK repository  
+* local - temporal (scratch pad) repository created during the first CK invocation
+
 === Converting ad-hoc script to a unified CK module ===
 
 Next, we create a new CK module inside this repository 
@@ -272,7 +276,7 @@ alias in all user repositories. This allows us to effectively reuse a given
 module and abstract data in other repositories!
 
 Note that each repository, module and entry alias has an associated
-internal Unique ID (UID). You can find it via
+internal Unique ID (UID) - 16-digit hexadecimal number. You can find it via
 <pre>
  $ ck info text:my_dataset1
  $ ck info module:text
@@ -282,24 +286,65 @@ internal Unique ID (UID). You can find it via
 This allows us to find the same entry by Unique IDs while
 possibly renaming its user-friendly alias later. Hence
 any entry in the CK can be references by both UID
-and alias - we call such reference UOA ('''U'''nique ID '''O'''r '''A'''lias)
+and alias - we call such reference UOA ('''U'''nique ID '''O'''r '''A'''lias).
 A combination (repository UOA:)module UOA:entry UOA is called
 CID or Collective ID and is used similar to DOI. However,
 the main difference is that it is decentralized, i.e. it is locally 
 generated and do not require any centralized web service from
 the start (eventually we still need some service to find entries
 which a user decides to share).
- 
+
 === Understanding CK repository structure ===
 
+Let's now investigate how ''my_cool_project'' looks like.
+If you are on Linux and use command line, do not forget
+to use ''ls -a'' to list files starting with a dot.
+
+You can find repository path via
+<pre>
+ $ ck find repo:my_cool_project
+</pre>
+
+Any CK repository has the following format:
+
+* .cmr.json - internal CK description (used to find a given
+repository or describe dependencies on other repositories)
+
+* various auxilary files added by a user to describe this
+project such as Readme(.md), COPYRIGHT.txt, LICENSE.txt,
+AUTHORS, CHANGES, CONTRIBUTIONS)
+
+* directories named by a module alias or UIDs - they serve
+as containers for related entries. ''Note that if a given
+module has an alias, we provide a explicit convertion from
+UID to alias and backwards using the following files inside
+.cm directory: alias-a-{alias name} which contains UID, and
+alias-u-{UID} which contains alias. This allows CK to
+dramatically speed up search for a given entry both
+by alias and UID''.
 
 
 
 
 
+as before except ck prefix and providing structure,
+IDs and API to your files.
+
+Helped us organize all the mess on the local disk
 
 On your local disk, human readable, searchable, 
-referable and reusable.
+referable, reusable and customizable.
 
-TBD
+unified cmd
+
+
+
+== Implementing simple experimental workflow ==
+
+
+
+== Reusing shared components ==
+
+
+To be continued ...
 
