@@ -1,10 +1,12 @@
-== Documentation for Collective Knowledge Management Framework ==
-
 ''We are currently rewrting the whole documentation based on your feedback - please stay tuned and thank you very much for your suggestions!''
+
+== Documentation for Collective Knowledge Management Framework ==
 
 * [[Getting_started_guide_basic|Getting Started Guide]]
 
-== Documentation under revision ==
+
+
+'''Documentation under revision:'''
 
 * [[Motivation|Motivation, concept and related publications]]
 
