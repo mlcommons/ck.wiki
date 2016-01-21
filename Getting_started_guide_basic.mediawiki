@@ -52,7 +52,7 @@ Now, you are ready to download the latest CK version from GitHub:
 
 To finalize installation of CK, just add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
 * On Linux/MacOS: export PATH=$PWD/ck-master/bin:$PATH
-* On Windows: set PATH=[FULL PATH]/ck-master/bin:%PATH%
+* On Windows: set PATH=[Your current path]\ck-master\bin:%PATH%
 
 Now you should be able to check that CK command line front-end is working via:
 <pre>
