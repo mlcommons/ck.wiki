@@ -590,12 +590,17 @@ repository. To use this module you just need to ask CK pull these repository via
  $ ck pull repo:ck-autotuning
 </pre>
 
-You can now check that this module is visible in CK via:
+You can check that this module is visible in CK via:
 <pre>
  $ ck find module:dataset
 </pre>
+or
+<pre>
+ $ ck list module:data*
+</pre>
 
-Now you can add a new dataset container for above examples with a ''text'' tag via:
+You can now add a new dataset container for above examples with a ''text'' tag 
+to the ''my_cool_project'' repository via:
 <pre>
  $ ck add my_cool_project:dataset:my_dataset1 --tags=project1,experiment1,text
 </pre>
