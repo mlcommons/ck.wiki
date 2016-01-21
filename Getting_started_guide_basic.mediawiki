@@ -580,8 +580,8 @@ Below you may see a list of public repositories and modules (with their
 actions) shared by the [http://cTuning.org non-profit cTuning foundation] 
 and [http://dividiti.com dividiti]:
 
-* [[Shared_repos|All shared CK repositories]]
 * [[Shared_modules|All shared CK modules and their actions]]
+* [[Shared_repos|All shared CK repositories]]
 
 For example, rather than inventing a module ''text'' to abstract data sets,
 we could reuse an existing module ''dataset'' from the public ''ck-autotuning'' 
