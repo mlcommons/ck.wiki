@@ -2,10 +2,12 @@
 
 = Getting started guide (first steps) =
 
-Here we will give you a quick overview of basic Collective Knowledge 
-(CK) capabilities. If you find CK useful and would like to know more 
-details, please check out further sections of CK documentation or contact 
-the authors ([[Contacts|email, IRC or public mailing list]]).
+Here we will give you a quick overview of basic Collective
+Knowledge (CK) capabilities. If you find CK useful and
+would like to know more details, please check out further
+sections of the CK documentation or contact the CK
+community via
+[https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
 
 == Why CK? ==
 
@@ -58,10 +60,10 @@ Now you should be able to check that CK command line front-end is working via:
  $ ck version
 </pre>
 
-Up to now, we managed to run CK without problems
+By now, we managed to run CK without problems
 on all major Linux, MacOS and Windows distributions.
 However, if you encounter any problems at this or any
-other stage, do not hesitate to contact CK community 
+other stage, do not hesitate to contact the CK community 
 via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
 
 == Basic usage ==
