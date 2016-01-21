@@ -17,8 +17,8 @@ share them with our colleagues (internally in a workgroup
 or publicly) or receive a feedback from colleagues.
 
 First, we would create a directory with the name of the project 
-"my_cool_project". Then we usually create a bash, batch or 
-Python script "find_patterns" where we will most likely hardwire
+''my_cool_project''. Then we usually create a bash, batch or 
+Python script ''find_patterns'' where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
 iterate over files, prepare input to R, call R, collect output,
@@ -47,7 +47,7 @@ colleagues.
 Virtual Machines and Docker can automatically create snapshots 
 of experimental setups and help share them across workgroups. 
 Hence they are extremely useful to share already stable experimental 
-workflows. However, they do not help develop reusale and customizable 
+workflows. However, they do not help develop reusable and customizable 
 experimental setups that can take advantage of the latest user environment, 
 code and data sets (it is not their purpose). Furthermore, 
 they do not capture all hardware dependencies or run-time state 
@@ -62,7 +62,7 @@ workflows from such components including your our own ones or
 shared by the community just as LEGO (TM), unify command line and information flow 
 between all components in the system using JSON and Python dictionaries, 
 save schema-free results in human readable format, 
-and exchange whole experiental setups and results with all dependencies 
+and exchange whole experimental setups and results with all dependencies 
 between workgroups using GIT or JSON-based web services.
 
 Next, we will demonstrate how to convert above ad-hoc
@@ -145,7 +145,37 @@ For example, you can always list all registered CK repositories (projects) via
  $ ck list repo
 </pre>
 
-=== Abstracting datasets ===
+=== Converting ad-hoc script to a unified CK module ===
+
+Next, we create a new CK module inside this repository 
+with a unified invocation instead of "find_patterns" 
+simply as following:
+
+<pre>
+ $ ck add my_cool_project:module:patterns --func=find --quiet
+</pre>
+
+Now you have a working dummy module ''patterns'' with an action ''find''
+inside your project repository ''my_cool_project''. You can invoke it
+from command line as following:
+
+<pre>
+ $ ck find patterns
+</pre>
+
+It simply prints command line options converted into Python dictionary (JSON).
+
+This dummy module is implemented in Python and you can find it via:
+<pre>
+ $ ck find module:patterns
+</pre>
+
+There, you should find Python source file ''module.py'' with a function ''find''
+where you can re-implement your script functionality as we will demonstrate later.
+
+=== Converting data sets to Ck format ===
+
+
 
 
 
