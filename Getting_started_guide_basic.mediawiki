@@ -372,7 +372,117 @@ For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following
 
 == Implementing simple experimental workflow ==
 
+Let's now re-implement our original and ad-hoc ''find_patterns''
+script as a CK-based experimental workflow
+to obtain all data sets which have text files, 
+find some pattern there and return Unique IDs 
+and aliases of those entries where this pattern is found.
 
+We need to find our module ''patterns''
+<pre>
+ $ ck find module:patterns
+</pre>
+
+and add the following to the function ''find''
+(you can remove the dummy functionality).
+
+<pre>
+    # Call CK kernel to invoke a given module with a given action and an input
+    r=ck.access({'action':'search',
+                 'module_uoa':'text'})
+    # If error, quit (CK will print an error)
+    if r['return']>0: return r
+
+    # Get a list of entries in a special format 
+    # To get an API of a function, use 'ck search --help'
+    # Alternatively, you can just print this variable
+    # to quickly figure out the schema
+    l=r['lst']
+
+    # Print entry alias, UID and path
+    for x in l:
+        # Get entry's UID and UOA (if there is an alias then UOA=alias, if there is only UID then UOA=UID)
+        duoa=x['data_uoa']
+        duid=x['data_uid']
+        
+        # Get entry's repo UOA and UID
+        ruoa=x['repo_uoa']
+        ruid=x['repo_uid']
+
+        # Get path to an entry
+        path=x['path']
+
+        print ('')
+        print (path)
+        print (duoa, duid)
+        print (ruoa, ruid)
+
+    # Return at least 
+    return {'return':0}
+</pre>
+
+Now you can run it simply via
+<pre>
+ $ ck find patterns
+</pre>
+
+Normally, you should see information about all ''text'' entries.
+
+Note, that CK command line 
+<pre>
+ $ ck find patterns param1=value1 -param2=value2 --param3=value3 --param4 @input.json @@param5
+</pre>
+is converted to function input dictionary ''i'' as following:
+<pre>
+ {
+  'action':'find',
+  'module_uoa':'patterns',
+  'param1':'value1',
+  'param2':'value2',
+  'param3':'value3',
+  'param4':'yes'
+ }
+</pre>
+
+At the same time, input.json will be merged with the above array,
+and CK will also ask user to enter a dictionary from the command line 
+that will be added to ''i'' under ''param5'' key.
+
+Also note that when you specify repository alias and data alias in CK command line
+as following:
+<pre>
+ $ ck find my_cool_project:patterns:xyz -- anything else here
+</pre>
+it will be translated into the following input ''i'':
+<pre>
+ {
+  'action':'find',
+  'module_uoa':'patterns',
+  'repo_uoa':'my_cool_project',
+  'data_uoa':'xyz',
+  'cid': 'my_cool_project:patterns:xyz', 
+  'unparsed': ['anything', 'else', 'here']
+ }
+</pre>
+
+Unparsed key is useful to use CK modules as wrappers for tools
+such as GCC, LLVM, R while detecting their version and ensuring
+compatibility and reproducibility for experimental workflows
+(as described in advanced CK tutorials).
+
+Now, we can make a more sophisticated workflow where we
+specify a text pattern to find in text files in entries 
+from the command line. You need to substitute above code
+with the following:
+<pre>
+</pre>
+
+
+These are all major conventions that you need to know when using CK.
+
+
+
+module UID -> cfg 
 
 
 == Reusing shared components ==
@@ -389,14 +499,17 @@ For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following
 == Conclusions ==
 
 As you can see, CK allowed us to create a self-contained repository
-that is extremely similar to the original project, but also have 
-modules and entries with Unique ID, unified JSON API and JSON meta
+that is extremely similar to the original project, but also with 
+modules and entries that have Unique IDs, unified JSON API and JSON meta
 description which makes it searchable, referable, movable, human readable, 
 reusable and customizable. It also helps convert existing,
 ad-hoc, messy and unportable projects into some common 
-and gradually evolving format.
+and gradually evolving format. Basically we just warp and glue 
+together all existing software, hardware and data 
+while gradually unifying information flow between them. 
 
 
 
+Specification
 To be continued ...
 
