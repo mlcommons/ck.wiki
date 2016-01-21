@@ -1,6 +1,6 @@
 ''We are currently rewrting the whole documentation based on your feedback - please stay tuned and thank you very much for your suggestions!''
 
-== Documentation for Collective Knowledge Management Framework ==
+== CK full documentation ==
 
 * [[Getting_started_guide_basic|Getting Started Guide]]
 
