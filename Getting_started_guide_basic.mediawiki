@@ -607,7 +607,8 @@ to the ''my_cool_project'' repository via:
 
 Furthermore, now you can easily add more datasets shared by others to your 
 experimental workflows. For example, you can pull ''ctuning-datasets-min'' repository 
-that we were actively using in our past machine-learning based autotuning research via
+with images, text files, audio files, crypted files, etc. which we were actively 
+using in our past machine-learning based autotuning research via
 <pre>
  $ ck pull repo:ctuning-datasets-min
 </pre>
@@ -637,5 +638,7 @@ while gradually unifying information flow between them.
 
 
 Specification
+A few papers + bibs
+
 To be continued ...
 
