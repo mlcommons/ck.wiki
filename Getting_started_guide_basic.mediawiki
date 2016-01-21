@@ -1,18 +1,18 @@
 ''[[Home|Home]]''
 
-== Getting started guide (first steps) ==
+= Getting started guide (first steps) =
 
 Here we will give you a quick overview of basic Collective Knowledge 
 (CK) capabilities. If you find CK useful and would like to know more 
 details, please check out further sections of CK documentation or contact 
 the authors ([[Contacts|email, IRC or public mailing list]]).
 
-=== Why CK? ===
+== Why CK? ==
 
 
 
 
-=== Quick CK installation ===
+== Quick CK installation ==
 
 First, you should check whether CK is already 
 installed on your machine by invoking the following
