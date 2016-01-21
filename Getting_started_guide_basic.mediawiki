@@ -377,22 +377,21 @@ reusable and customizable. It also helps convert existing,
 ad-hoc, messy and unportable projects into some common 
 and gradually evolving format.
 
-=== Sharing repositories ===
-
-Share - no hardwired paths
-
 == Implementing simple experimental workflow ==
 
-add text
- serves as a container
-
-copy files there and possibly describe them
- update
 
 
 
 == Reusing shared components ==
 
 
-To be continued ...
+* [[Shared_repos|All shared CK repositories]]
+* [[Shared_modules|All shared CK modules and their actions]]
 
+
+== Exchanging results ==
+
+
+
+
+To be continued ...
