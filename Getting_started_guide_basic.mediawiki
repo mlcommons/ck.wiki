@@ -17,7 +17,7 @@ share them with our colleagues (internally in a workgroup
 or publicly) or receive a feedback from colleagues.
 
 First, we would create a directory with the name of the project 
-"my_data_project". Then we usually create a bash, batch or 
+"my_cool_project". Then we usually create a bash, batch or 
 Python script "find_patterns" where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
@@ -123,7 +123,31 @@ via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing lis
 
 == Converting scripts and data sets into CK format ==
 
-  
+=== Creating research project repository ===
+
+Now we are ready to convert our ad-hoc scripts and datasets into CK format.
+
+First, we create a so-called CK repository with a name "my_cool_project" simply via:
+<pre>
+ $ ck add repo:my_cool_project --quiet
+</pre>
+
+It is just a new directory created in your user space (in CK directory).
+You can find it via
+<pre>
+ $ ck find repo:my_cool_project 
+</pre>
+
+However, your research project is now registered in the CK and is searchable.
+
+For example, you can always list all registered CK repositories (projects) via
+<pre>
+ $ ck list repo
+</pre>
+
+=== Abstracting datasets ===
+
+
 
 
 
