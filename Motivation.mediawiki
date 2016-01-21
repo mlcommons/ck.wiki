@@ -4,6 +4,14 @@
 
 [https://github.com/ctuning/ck/blob/master/README.md CK readme] (brief introduction, target audience and our solution).
 
+
+
+
+
+
+
+
+
 === Collective Knowledge concept ===
 
 The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 

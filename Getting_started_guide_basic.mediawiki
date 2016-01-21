@@ -1,31 +1,45 @@
 ''[[Home|Home]]''
 
-''We strongly recommend you to read this [[Motivation| motivation]] section
-to understand the target audience, problems we are trying to solve
-and basic CK concepts before proceeding with this tutorial!''
-
 == Getting started guide (first steps) ==
 
-The purpose of this tutorial is to give you a high-level overview of the CK capabilities.
-If you find CK useful, you can find more details about CK internals in the following 
-sections or or by contacting the authors ([[Contacts|email, IRC or public mailing list]]).
+Here we will give you a quick overview of basic Collective Knowledge 
+(CK) capabilities. If you find CK useful and would like to know more 
+details, please check out further sections of CK documentation or contact 
+the authors ([[Contacts|email, IRC or public mailing list]]).
+
+=== Why CK? ===
+
+
+
 
 === Quick CK installation ===
 
-You can check if CK is already installed on your machine via the command line interface (CMD):
+First, you should check whether CK is already 
+installed on your machine by invoking the following
+command from your terminal window:
 <pre>
  $ ck version
 </pre>
-If CK is not found, you can easily download and install it yourself. 
 
-First, make sure that you have Python with version &gt; 2.6 installed (3.x is natively supported):
+If CK is not found, you can quickly install it as following.
+
+First, make sure that you have Python with version &gt; 2.6 
+installed (3.x is natively supported):
 <pre>
  $ python --version
 </pre>
 
-If you do not have Python, we suggest you to install either any minimal version if you just need it to organize and share files, or to install some scientific distribution such as [http://continuum.io/downloads Anaconda python] if you wish to apply statistical analysis and predictive analytics to experimental results, or enable interactive graphs and articles.
+If you do not have Python, we suggest you to install either
+any minimal version if you just need it to organize and
+share files, or to install some scientific distribution
+such as [http://continuum.io/downloads Anaconda python]
+if you wish to apply statistical analysis and predictive
+analytics to experimental results, or enable interactive
+graphs and articles.
 
-You should also have git command line client installed (since we use it to share research objects). You can check if it is installed simply via
+You should also have git command line client installed
+(since we use it to share research objects). You can check
+if it is installed simply via
 <pre>
  $ git --version
 </pre>
@@ -44,22 +58,20 @@ Now you should be able to check that CK command line front-end is working via:
  $ ck version
 </pre>
 
-Note, that you can also use CK as a standard CK package, i.e. using it in ipython notebook or invoking it from other Python modules as following:
-<pre>
- import ck.kernel as ck
- ck.test()
- ck.access('load kernel default')
-</pre>
-
-In such case, you should install CK as following (may require sudo on Linux):
-<pre>
- $ cd ck-master
- $ (sudo) python setup.py install
-</pre>
-
-Finally, you can check other types of CK installation (via PIP, Debian, Conda) 
-[[Installation|here]].
+Up to now, we managed to run CK without problems
+on all major Linux, MacOS and Windows distributions.
+However, if you encounter any problems at this or any
+other stage, do not hesitate to contact CK community 
+via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
 
 == Basic usage ==
+
+Let's imagine that you are working on some reseach project
+where you need to process some text data sets, detect
+some patterns there and record the result.
+
+  
+
+
 
 TBD
