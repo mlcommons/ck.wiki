@@ -479,7 +479,7 @@ it will be translated into the following input ''i'':
 </pre>
 
 Unparsed key is useful when CK modules are used as wrappers 
-for existing tools such as GCC, LLVM, R, DNN while unfiying their IO,
+for existing tools such as GCC, LLVM, R, DNN while unifying their IO,
 detecting their version and ensuring compatibility and reproducibility 
 for experimental workflows (as described later in advanced CK tutorials).
 
@@ -536,7 +536,7 @@ def find(i):
         duoa=x.get('data_uoa','')
         duid=x.get('data_uid','')
         muid=x.get('module_uid','')
-        ruid=x.get('repi_uid','')
+        ruid=x.get('repo_uid','')
 
         r=ck.access({'action':'load',
                      'module_uoa':muid,
@@ -570,12 +570,48 @@ These are all major conventions that you need to know when using CK.
 
 == Reusing shared components ==
 
+One of the main ideas behind CK is to eventually enable open and collaborative research.
+Therefore, we already started sharing various repositories with common modules 
+via GitHub and Bitbucket to let users reuse them, improve them and build upon them.
+ 
+Below you may see a list of public repositories and modules (with their
+actions) shared by the [http://cTuning.org non-profit cTuning foundation] 
+and [http://dividiti.com dividiti]:
 
 * [[Shared_repos|All shared CK repositories]]
 * [[Shared_modules|All shared CK modules and their actions]]
 
+For example, rather than inventing a module ''text'' to abstract data sets,
+we could reuse an existing module ''dataset'' from the public ''ck-autotuning'' 
+repository. To use this module you just need to ask CK pull these repository via
+<pre>
+ $ ck pull repo:ck-autotuning
+</pre>
 
-== Exchanging results ==
+You can now check that this module is visible in CK via:
+<pre>
+ $ ck find module:dataset
+</pre>
+
+Now you can add a new dataset container for above examples with a ''text'' tag via:
+<pre>
+ $ ck add my_cool_project:dataset:my_dataset1 --tags=project1,experiment1,text
+</pre>
+
+Furthermore, now you can easily add more datasets shared by others to your 
+experimental workflows. For example, you can pull ''ctuning-datasets-min'' repository 
+that we were actively using in our past machine-learning based autotuning research via
+<pre>
+ $ ck pull repo:ctuning-datasets-min
+</pre>
+
+Note, that above command will also automatically pull extra repositories 
+it is dependent on including ''ctuning-programs'' with various small benchmarks
+and kernels from our past research on crowdsourcing experiments and program 
+optimization across voluntarily contributed computing devices (such as mobile phones)
+[http://arxiv.org/abs/1506.06256 CPC'2015].
+
+== Exchanging results between researchers ==
 
 
 
