@@ -307,21 +307,11 @@ You can find repository path via
 
 Any CK repository has the following format:
 
-* .cmr.json - internal CK description (used to find a given
- repository or describe dependencies on other repositories)
+* .cmr.json - internal CK description (used to find a given repository or describe dependencies on other repositories)
 
-* various auxiliary files added by a user to describe this
- project such as Readme(.md), COPYRIGHT.txt, LICENSE.txt,
- AUTHORS, CHANGES, CONTRIBUTIONS)
+* various auxiliary files added by a user to describe this project such as Readme(.md), COPYRIGHT.txt, LICENSE.txt, AUTHORS, CHANGES, CONTRIBUTIONS)
 
-* directories named by a module alias or UIDs - they serve
- as containers for related entries. ''Note that if a given
- module has an alias, we provide a explicit conversion from
- UID to alias and backward using the following files inside
- .cm directory: alias-a-{alias name} which contains UID, and
- alias-u-{UID} which contains alias. This allows CK to
- dramatically speed up search for a given entry both
- by alias and UID''.
+* directories named by a module alias or UIDs - they serve as containers for related entries. ''Note that if a given module has an alias, we provide a explicit conversion from UID to alias and backward using the following files inside .cm directory: alias-a-{alias name} which contains UID, and alias-u-{UID} which contains alias. This allows CK to dramatically speed up search for a given entry both by alias and UID''. 
 
 
 
@@ -340,6 +330,12 @@ unified cmd
 
 
 == Implementing simple experimental workflow ==
+
+add text
+ serves as a container
+
+copy files there and possibly describe them
+ update
 
 
 
