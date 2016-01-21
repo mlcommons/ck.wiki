@@ -201,7 +201,7 @@ text files via
 In fact, all functionality in CK is implemented as such CK modules.
 
 Note, that any module in CK has some internal actions
-standard to any repository and similar to a natural language:
+standard for any repository and similar to a natural language:
 * add - add new entry for a given module
 * list - list all entries for a given module
 * find - return path of an entry
@@ -210,7 +210,7 @@ standard to any repository and similar to a natural language:
 * load - load meta-description of an entry
 * update - update meta-description of an entry
 * cp - copy entry to a different repository
-* help - list module's actions
+* help - list module's actions (if description exists)
 
 Now, we can add ''text'' entries inside our project repository
 simply as following:
@@ -282,7 +282,7 @@ internal Unique ID (UID). You can find it via
 This allows us to find the same entry by Unique IDs while
 possibly renaming its user-friendly alias later. Hence
 any entry in the CK can be references by both UID
-and alias - we call such reference UOA (<U>nique ID <O>r <A>lias)
+and alias - we call such reference UOA ('''U'''nique ID '''O'''r '''A'''lias)
 A combination (repository UOA:)module UOA:entry UOA is called
 CID or Collective ID and is used similar to DOI. However,
 the main difference is that it is decentralized, i.e. it is locally 
