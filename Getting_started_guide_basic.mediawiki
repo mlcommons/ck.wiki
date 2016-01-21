@@ -127,7 +127,7 @@ via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing lis
 
 Now we are ready to convert our ad-hoc scripts and datasets into CK format.
 
-First, we create a so-called CK repository with a name "my_cool_project" simply via:
+First, we create a so-called CK repository with an alias "my_cool_project" simply via:
 <pre>
  $ ck add repo:my_cool_project --quiet
 </pre>
@@ -165,6 +165,7 @@ from command line as following:
 
 It simply prints command line options converted into Python dictionary (JSON).
 
+
 This dummy module is implemented in Python and you can find it via:
 <pre>
  $ ck find module:patterns
@@ -176,11 +177,120 @@ where you can re-implement your script functionality as we will demonstrate late
 Note, that such functions should always return a dictionary
 with an integer key ''return'' and text key ''error'' if ''return''>0.
 
-This allows us to build hierachy of modules on top of existing ones
-while easily propogating errors.
+This allows us to build hierarchy of modules on top of existing ones
+while easily propagating errors.
+
+You can now probably notice the CK command line standard:
+<pre>
+ $ ck [action] [module alias] options
+</pre>
 
 === Converting data sets to CK format ===
 
+We would also like to add our text files to CK repository
+to be able to automatically find or reference them.
+
+We can do it by creating a new abstraction in CK for a group 
+of similar files via a new CK module. For example, lets add
+a new module ''text'' that will serve as a container for  
+text files via
+<pre>
+ $ ck add my_cool_project:module:text --quiet
+</pre>
+
+In fact, all functionality in CK is implemented as such CK modules.
+
+Note, that any module in CK has some internal actions
+standard to any repository and similar to a natural language:
+* add - add new entry for a given module
+* list - list all entries for a given module
+* find - return path of an entry
+* rm - remove entry
+* ren - rename entry
+* load - load meta-description of an entry
+* update - update meta-description of an entry
+* cp - copy entry to a different repository
+* help - list module's actions
+
+Now, we can add ''text'' entries inside our project repository
+simply as following:
+
+<pre>
+ $ ck add my_cool_project:text:my_dataset1
+</pre>
+
+You can find path to this new data set entry via:
+<pre>
+ $ ck find text:my_dataset1
+</pre>
+
+We can also add entries with some comma-separated informal tags
+<pre>
+ $ ck add my_cool_project:text:my_dataset2 --tags=project1,experiment1
+ $ ck add my_cool_project:text:my_dataset3 --tags=project1,experiment2
+</pre>
+
+You can now list all of them via:
+<pre>
+ $ ck list text
+</pre>
+
+You can also use patterns:
+<pre>
+ $ ck list text:my*
+</pre>
+
+You can search entries by tags:
+<pre>
+ $ ck search text --tags=experiment1
+</pre>
+
+You can delete a given entry:
+<pre>
+ $ ck rm text:my_dataset3
+</pre>
+
+You can rename a given entry:
+<pre>
+ $ ck ren text:my_dataset2 :my_dataset2x
+ $ ck list text
+</pre>
+
+=== Referencing CK entries similar to DOI ===
+
+You now probably noticed how we reference CK entries in the command line:
+by repository, module and entry aliases separated by a colon.
+Whenever only one alias is present, it is a module alias. Whenever
+two aliases are present, these are aliases of a module and an entry.
+Whenever three aliases are present, these are aliases of a repository,
+a module and an entry respectively. 
+
+Whenever aliases are omitted but colon is present, CK attempts to guess an alias
+from related references in the command line (see above example with entry 
+renaming). Whenever repository is not mentioned, CK searches for an entry
+alias in all user repositories. This allows us to effectively reuse a given
+module and abstract data in other repositories!
+
+Note that each repository, module and entry alias has an associated
+internal Unique ID (UID). You can find it via
+<pre>
+ $ ck info text:my_dataset1
+ $ ck info module:text
+ $ ck info repo:my_cool_project
+</pre>
+
+This allows us to find the same entry by Unique IDs while
+possibly renaming its user-friendly alias later. Hence
+any entry in the CK can be references by both UID
+and alias - we call such reference UOA (<U>nique ID <O>r <A>lias)
+A combination (repository UOA:)module UOA:entry UOA is called
+CID or Collective ID and is used similar to DOI. However,
+the main difference is that it is decentralized, i.e. it is locally 
+generated and do not require any centralized web service from
+the start (eventually we still need some service to find entries
+which a user decides to share).
+ 
+=== Understanding CK repository structure ===
 
 
 
@@ -188,7 +298,8 @@ while easily propogating errors.
 
 
 
-
+On your local disk, human readable, searchable, 
+referable and reusable.
 
 TBD
 
