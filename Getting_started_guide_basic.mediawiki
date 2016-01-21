@@ -369,13 +369,6 @@ For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following
  }
 </pre>
 
-As you can see, CK allowed us to create a self-contained repository
-that is extremely similar to the original project, but also have 
-modules and entries with Unique ID, unified JSON API and JSON meta
-description which makes it searchable, referable, movable, human readable, 
-reusable and customizable. It also helps convert existing,
-ad-hoc, messy and unportable projects into some common 
-and gradually evolving format.
 
 == Implementing simple experimental workflow ==
 
@@ -393,5 +386,17 @@ and gradually evolving format.
 
 
 
+== Conclusions ==
+
+As you can see, CK allowed us to create a self-contained repository
+that is extremely similar to the original project, but also have 
+modules and entries with Unique ID, unified JSON API and JSON meta
+description which makes it searchable, referable, movable, human readable, 
+reusable and customizable. It also helps convert existing,
+ad-hoc, messy and unportable projects into some common 
+and gradually evolving format.
+
+
 
 To be continued ...
+
