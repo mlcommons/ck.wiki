@@ -260,6 +260,32 @@ You can rename a given entry:
  $ ck list text
 </pre>
 
+You can update meta-description of a given entry (besides tags) from command line as following:
+<pre>
+ $ ck update text:my_dataset3 @@dict
+<pre>
+
+You will then need to enter JSON, for example to describe that a given entry may have a given data set file:
+<pre>
+ {
+  "dataset_files": [
+    "text1.txt"
+  ]
+ }
+</pre>
+
+You can then check that meta-description was updated as following:
+<pre>
+ $ ck load text:my_dataset3 --min
+</pre>
+
+Now, you can create a text file text1.txt, for example with the following text
+<pre>
+ This is my test
+</pre>
+and move it to the above entry - we will need it later to implement
+simple experimental scenario.
+
 === Referencing CK entries by a local identifier CID similar to DOI ===
 
 You now probably noticed how we reference CK entries in the command line:
@@ -296,9 +322,12 @@ which a user decides to share).
 
 === Understanding CK repository structure ===
 
-Let's now investigate how ''my_cool_project'' looks like.
-If you are on Linux and use command line, do not forget
-to use ''ls -a'' to list files starting with a dot.
+Let's now investigate how ''my_cool_project'' looks like
+(alternatively, you can browse any CK repository on 
+the web, for example: [https://github.com/ctuning/ck-autotuning universal autotuning]
+or [https://github.com/ctuning/ck-analytics unified predictive analytics]).
+''If you are on Linux and use command line, do not forget
+to use ''ls -a'' to list files starting with a dot.''
 
 You can find repository path via
 <pre>
@@ -311,23 +340,46 @@ Any CK repository has the following format:
 
 * various auxiliary files added by a user to describe this project such as Readme(.md), COPYRIGHT.txt, LICENSE.txt, AUTHORS, CHANGES, CONTRIBUTIONS)
 
-* directories named by a module alias or UIDs - they serve as containers for related entries. ''Note that if a given module has an alias, CK provides an explicit conversion from UID to alias and backward using the following files inside .cm directory: alias-a-{alias name} which contains UID, and alias-u-{UID} which contains alias. This allows CK to dramatically speed up search for a given entry both by alias and UID''. 
+* directories named by a module alias or UIDs - they serve as containers for related entries. ''Note that if a given module has an alias, CK provides an explicit conversion from UID to alias and backward using two files inside .cm directory: alias-a-{alias name} which contains UID, and alias-u-{UID} which contains an alias. This allows CK to dramatically speed up search for a given entry both by alias and by UID''. 
 
+For example, you can see ''text'', ''module'' and ''.cm'' directories in the root path of ''my_cool_project'' repository.
 
+* Each above module directory has sub-directories named by an entry alias or UID. It may also contain .cm directory for fast alias to UID conversion.
 
+For example, you can see ''my_dataset1'', ''my_dataset2x'', ''my_dataset3'' and ''.cm'' directories in the ''text'' directory.
+You can also find ''patterns'' and ''text'' directories in the ''module'' directory.
 
+Finally, each entry in CK has a ''.cm'' directory with
+several files including:
+* ''meta.json'' with any JSON meta description of an entry required by a user for a research project
+* ''info.json'' with some internal info about this entry including date of creation, author, etc,
+* ''desc.json'' with a schema for a meta description (optional - useful only before sharing when research project becomes stable)
+* ''updates.json'' to keep the history of all updates of this entry (optional)
 
-as before except ck prefix and providing structure,
-IDs and API to your files.
+For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following JSON:
+<pre>
+ {
+  "dataset_files": [
+    "text1.txt"
+  ], 
+  "tags": [
+    "project1", 
+    "experiment2"
+  ]
+ }
+</pre>
 
-Helped us organize all the mess on the local disk
+As you can see, CK allowed us to create a self-contained repository
+that is extremely similar to the original project, but also have 
+modules and entries with Unique ID, unified JSON API and JSON meta
+description which makes it searchable, referable, movable, human readable, 
+reusable and customizable. It also helps convert existing,
+ad-hoc, messy and unportable projects into some common 
+and gradually evolving format.
 
-On your local disk, human readable, searchable, 
-referable, reusable and customizable.
+=== Sharing repositories ===
 
-unified cmd
-
-
+Share - no hardwired paths
 
 == Implementing simple experimental workflow ==
 
