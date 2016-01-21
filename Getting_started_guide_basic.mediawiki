@@ -615,8 +615,8 @@ that we were actively using in our past machine-learning based autotuning resear
 Note, that above command will also automatically pull extra repositories 
 it is dependent on including ''ctuning-programs'' with various small benchmarks
 and kernels from our past research on crowdsourcing experiments and program 
-optimization across voluntarily contributed computing devices (such as mobile phones)
-[http://arxiv.org/abs/1506.06256 CPC'2015].
+optimization across voluntarily contributed computing devices such as mobile phones
+([http://arxiv.org/abs/1506.06256 CPC'2015 paper]).
 
 == Exchanging results between researchers ==
 
