@@ -6,8 +6,7 @@ Here we will give you a quick overview of basic Collective
 Knowledge (CK) capabilities. If you find CK useful and
 would like to know more details, please check out further
 sections of the CK documentation or contact the CK
-community via
-[https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
+community and the authors via [[Contacts|mailing lists, emails and IRC]].
 
 == Why CK? ==
 

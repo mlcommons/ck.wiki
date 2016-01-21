@@ -1,10 +1,27 @@
 ''[[Home|Home]]''
 
-Our long-term dream is to involve the interdisciplinary community to enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia. Hence, we are open to collaborations and interested in your feedback! If you have any questions and comments, do not hesitate to get in touch with the authors: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] and [mailto:anton@dividiti.com Anton Lokhmotov].
+Our long-term dream is to involve the interdisciplinary
+community to enable truly open, collaborative, rigorous and
+reproducible computer systems' research and experimentation
+similar to physics, open-source software movement and
+Wikipedia. Hence, we are open to collaborations and
+interested in your feedback! If you have any questions and
+comments, do not hesitate to get in touch with the authors:
+[mailto:Grigori.Fursin@cTuning.org Grigori Fursin] and
+[mailto:anton@dividiti.com Anton Lokhmotov].
 
 You can also join several CK-related mailing lists:
 
 * [http://groups.google.com/group/collective-knowledge collective-knowledge google group] to discuss CK development or collaborative and reproducible research and experimentation; 
 * [http://groups.google.com/group/ctuning-discussions ctuning-discussions google group] to discuss how to systematize and accelerate computer systems's research including benchmarking, multi-objective optimization, run-time adaptation and HW/SW co-design of faster, smaller, more power efficient and reliable computer systems (from mobile and IoT devices to data centers and exascale super computers].
 
-We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate there how to use CK (for example, to convert your ad-hoc research objects to reusable components with unified JSON API, to demo program/hardware autotuning, to crowdsource autotuning across mobile devices, to show how to use machine learning to build adaptive, self-tuning applications, etc.) or answer questions. 
+We are sometimes available via IRC channel #ctuning
+at freenode.net. To join our channel, please click
+[irc://irc.freenode.com:6667/ctuning here] (you may just
+need to ping us in advance). We occasionally demonstrate
+there how to use CK (for example, to convert your ad-hoc
+research objects to reusable components with unified JSON
+API, to demo program/hardware autotuning, to crowdsource
+autotuning across mobile devices, to show how to use
+machine learning to build adaptive, self-tuning
+applications, etc.) or answer questions.
