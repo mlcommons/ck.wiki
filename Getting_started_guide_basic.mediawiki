@@ -698,6 +698,6 @@ research scenarios implemented in CK in the next sections of
 the [[Home|CK documentation]]. 
 
 You may also check out (and reference if useful) our [[Publications|related publications]]
-with long term vision, [http://cTuning.org/ae Artifact Evaluation initiave] for major ACM 
+with long term vision, [http://cTuning.org/ae Artifact Evaluation initiate] for major ACM 
 computer systems' conferences, [http://cknowledge.org/interactive-report interactive and
 reproducible article] about OpenCL autotuning and machine learning based run-time adaptation.
