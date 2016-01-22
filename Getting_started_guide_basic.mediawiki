@@ -623,22 +623,34 @@ optimization across voluntarily contributed computing devices such as mobile pho
 
 
 
+
+
+
 == Conclusions ==
 
 As you can see, CK allowed us to create a self-contained repository
-that is extremely similar to the original project, but also with 
-modules and entries that have Unique IDs, unified JSON API and JSON meta
-description which makes it searchable, referable, movable, human readable, 
-reusable and customizable. It also helps convert existing,
-ad-hoc, messy and unportable projects into some common 
-and gradually evolving format. Basically we just warp and glue 
-together all existing software, hardware and data 
-while gradually unifying information flow between them. 
+that is extremely similar to the original project, but just with some
+extra structure including modules and entries with Unique IDs, 
+unified JSON API and JSON meta description.
 
+Basically we just warp and glue together all existing software, 
+hardware and data while gradually unifying information flow between them.
 
+This helps us convert existing, ad-hoc, messy and unportable projects 
+into some common and gradually evolving format while making
+all artifacts searchable, referable, movable, human readable, 
+reusable and customizable.
 
-Specification
-A few papers + bibs
+Moreover, we do not lock users on our or any other technology since
+all the used formats are totally open and already have considerable 
+support from the community. 
 
-To be continued ...
-
+Though seemingly simple, such approach already allowed us 
+to implement extremely complex and stable experimental workflows such
+as crowdsourcing multi-objective software and hardware optimization 
+(OpenCL, CUDA, compiler passes, algorithmic parameters) in terms 
+of performance, energy, accuracy, resilience, size and costs 
+across multiple users, unify and apply statistical analysis and 
+predictive analytics, and even enable adaptive self-tuning 
+computer systems. We demonstrate it in the next sections of 
+the CK documentation.
