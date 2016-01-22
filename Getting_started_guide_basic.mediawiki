@@ -670,9 +670,7 @@ hardware and data while gradually unifying information flow between them.
 This helps us convert existing, ad-hoc, messy and unportable projects 
 into some common and gradually evolving format while making
 all artifacts searchable, referable, movable, human readable, 
-reusable and customizable as shown in a scary picture below ;) .
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
+reusable and customizable.
 
 Moreover, we do not lock users on our or any other technology since
 all the used formats are totally open and already have considerable 
@@ -685,5 +683,10 @@ as crowdsourcing multi-objective software and hardware optimization
 of performance, energy, accuracy, resilience, size and costs 
 across multiple users, unify and apply statistical analysis and 
 predictive analytics, and even enable adaptive self-tuning 
-computer systems. We demonstrate it in the next sections of 
+computer systems as shown in a scary picture below ;) .
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
+
+We demonstrate these and other practical academic and industrial 
+research scnearios implemented in CK in the next sections of 
 the CK documentation.
