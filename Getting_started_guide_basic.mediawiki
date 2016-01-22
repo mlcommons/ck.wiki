@@ -597,7 +597,11 @@ will be generated instead. If you use ''add'' instead of
 ''update'' and entry already exists, CK will quit with an error.
 
 These are all major conventions that should hopefully be 
-enough to give you an idea about how CK works.
+enough to give you an idea about how CK works. The rest
+can be gradually learned by example during agile CK-based 
+research and experimentation. If you have questions, you
+can always contact the community via CK mailing list:
+* https://groups.google.com/forum/#!forum/collective-knowledge
 
 == Reusing shared components ==
 
@@ -683,12 +687,12 @@ as crowdsourcing multi-objective software and hardware optimization
 of performance, energy, accuracy, resilience, size and costs 
 across multiple users, unify and apply statistical analysis and 
 predictive analytics, and even enable adaptive self-tuning 
-computer systems as shown in a scary picture below ;) .
+computer systems as shown in the scary picture below ;) .
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
 
 We demonstrate these and other practical academic and industrial 
-research scnearios implemented in CK in the next sections of 
+research scenarios implemented in CK in the next sections of 
 the [[Home|CK documentation]].
 
 You may also check out (and reference if useful) our related publications 
