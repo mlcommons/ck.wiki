@@ -670,7 +670,9 @@ hardware and data while gradually unifying information flow between them.
 This helps us convert existing, ad-hoc, messy and unportable projects 
 into some common and gradually evolving format while making
 all artifacts searchable, referable, movable, human readable, 
-reusable and customizable.
+reusable and customizable as shown in a scary picture below ;) .
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
 
 Moreover, we do not lock users on our or any other technology since
 all the used formats are totally open and already have considerable 
