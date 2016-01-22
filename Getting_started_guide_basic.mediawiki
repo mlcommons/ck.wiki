@@ -694,6 +694,5 @@ computer systems as shown in the scary picture below ;) .
 We demonstrate these and other practical academic and industrial 
 research scenarios implemented in CK in the next sections of 
 the [[Home|CK documentation]].
-
 You may also check out (and reference if useful) our related publications 
 with long term vision [[Publications|here]].
