@@ -68,5 +68,4 @@
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-in-one-slide.png]]
-
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
