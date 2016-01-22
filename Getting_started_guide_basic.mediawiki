@@ -575,7 +575,29 @@ You can run it as following
 and you should get only one entry ''my_dataset3'' 
 (which we prepared before with the text1.txt file).  
 
-These are all major conventions that you need to know when using CK.
+Note, that it is also very easy to record above results 
+inside your repository. Let's say you have a module
+''results'' that you would like to use to record 
+the output (or update it if entry already exists). 
+Then you just add the following code
+to record results to entry ''my_result'':
+
+<pre>
+    r=ck.access({'action':'update',
+                 'module_uoa':'result',
+                 'repo_uoa':'my_cool_project',
+                 'data_uoa':'my_result',
+                 'dict':{'list_of_entries_with_pattern':e}})
+    if r['return']>0: return r
+</pre>
+
+Here, if you omit 'repo_uoa', the results will be recorded 
+in ''local'' repository. If you omit ''data_uoa'', a UID
+will be generated instead. If you use ''add'' instead of 
+''update'' and entry already exists, CK will quit with an error.
+
+These are all major conventions that should hopefully be 
+enough to give you an idea about how CK works.
 
 == Reusing shared components ==
 
@@ -632,6 +654,7 @@ optimization across voluntarily contributed computing devices such as mobile pho
 
 
 
+zip
 
 
 == Conclusions ==
