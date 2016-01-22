@@ -567,6 +567,14 @@ def find(i):
 
 </pre>
 
+You can run it as following
+<pre>
+ $ ck find patterns --string="is my"
+</pre>
+
+and you should get only one entry ''my_dataset3'' 
+(which we prepared before with the text1.txt file).  
+
 These are all major conventions that you need to know when using CK.
 
 == Reusing shared components ==
