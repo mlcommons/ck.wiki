@@ -1,10 +1,9 @@
-''We are currently rewrting the whole documentation based on your feedback - please stay tuned and thank you very much for your suggestions!''
-
 == CK full documentation ==
 
 * [[Getting_started_guide_basic|Getting Started Guide]]
 
 
+''We are currently rewrting the whole documentation based on your feedback - please stay tuned and thank you very much for your suggestions!''
 
 '''Documentation under revision:'''
 
@@ -58,14 +57,6 @@
 
 * [[Glossary|Glossary and abbreviations]]
 
+* [[Publications|Related papers (including BibTex)]]
+
 * [[Contacts|Contacts]]
-
-----
-
-* ''Concepts described in the following publications: [http://bit.ly/ck-date16 2016], [http://arxiv.org/abs/1506.06256 2015], [https://hal.inria.fr/hal-01054763 2014], [https://hal.inria.fr/inria-00436029 2009].''
-* ''CK-powered live demo repository with interactive reports and reproducible experiments is available at [http://cknowledge.org/repo cknowledge.org/repo].
-* ''CK-powered [http://cTuning.org/ae Artifact Evaluation] for CGO and PPoPP''.
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]

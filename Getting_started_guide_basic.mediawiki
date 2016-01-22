@@ -674,7 +674,9 @@ hardware and data while gradually unifying information flow between them.
 This helps us convert existing, ad-hoc, messy and unportable projects 
 into some common and gradually evolving format while making
 all artifacts searchable, referable, movable, human readable, 
-reusable and customizable.
+reusable and customizable as shown below:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
 Moreover, we do not lock users on our or any other technology since
 all the used formats are totally open and already have considerable 
@@ -687,12 +689,15 @@ as crowdsourcing multi-objective software and hardware optimization
 of performance, energy, accuracy, resilience, size and costs 
 across multiple users, unify and apply statistical analysis and 
 predictive analytics, and even enable adaptive self-tuning 
-computer systems as shown in the scary picture below ;) .
+computer systems as shown in two scary pictures below ;) .
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
 
 We demonstrate these and other practical academic and industrial 
 research scenarios implemented in CK in the next sections of 
-the [[Home|CK documentation]].
-You may also check out (and reference if useful) our related publications 
-with long term vision [[Publications|here]].
+the [[Home|CK documentation]]. 
+
+You may also check out (and reference if useful) our [[Publications|related publications]]
+with long term vision, [http://cTuning.org/ae Artifact Evaluation initiave] for major ACM 
+computer systems' conferences, [http://cknowledge.org/interactive-report interactive and
+reproducible article] about OpenCL autotuning and machine learning based run-time adaptation.
