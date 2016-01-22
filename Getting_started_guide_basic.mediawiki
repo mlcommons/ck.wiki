@@ -689,4 +689,4 @@ computer systems as shown in a scary picture below ;) .
 
 We demonstrate these and other practical academic and industrial 
 research scnearios implemented in CK in the next sections of 
-the CK documentation.
+the [[Home|CK documentation]].
