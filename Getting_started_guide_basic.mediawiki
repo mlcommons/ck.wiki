@@ -711,10 +711,52 @@ to improve this functionality in the future.
 
 == Using CK as a web service ==
 
+Unified JSON API also made it relatively simple to use CK 
+as a web service. You can then use CK as a remote repository,
+for example to aggegate results when crowdsourcing experiments.
 
+You just need to start CK web service on a given machine
+with a given ''hostname'' via:
+<pre>
+ $ ck start web
+</pre>
 
-web service
-interactive articles
+Then you just need to add a new repository on your machine
+while configuring it to access above remote repository via:
+<pre>
+ $ ck add repo:remote-experiments --remote --url=http://{hostname}:3344/ck? --quiet
+</pre>
+
+Now you can perform any operations presented in this section using this repository
+(apart from moving files between servers which requires some advanced functionality 
+described  in full documentation) while CK will automatically tunnel all requests
+to the remote machine. For example, you can add a text entry on such remove machine
+via:
+
+<pre>
+ $ ck add remote-experiments:text:my_remote_dataset
+</pre>
+
+By default, CK web services returns JSON. However, we provided convention
+to return HTML pages and hence enabled possibility to browse repositories,
+enable interactive tables, graphs and papers, and even create full-fledged web sites.
+
+For example, you can install support for CK-powered websites
+and start CK web-service on your local machine via
+<pre>
+ $ ck pull repo:ck-web
+ $ ck start web
+</pre>
+
+You can then start browsing local CK repositories by opening ''http://localhost:3344''
+page in the browser of your choice.
+
+You can see examples of CK-powered website and interactive articles here:
+* [http://cTuning.org/ae Artifact Evaluation website for PPoPP and CGO]
+* [http://adapt-workshop.org ADAPT workshop with Reddit-based discussions]
+* [http://fursin.net/cv.html Grigori Fursin's interactive CV]
+* [http://cknowledge.org/repo cKnowledge.org public repository to crowdsource Sw/HW autotuning]
+* [http://cknowledge.org/interactive-report Interactive report on OpenCL autotuning and machine learning based run-time adaptation]
 
 == Conclusions ==
 
