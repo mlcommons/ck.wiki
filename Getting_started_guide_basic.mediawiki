@@ -661,7 +661,7 @@ to exchange entries between users, workgroups or the community.
 You can easily share the whole repository by packing it via
 <pre>
  $ ck zip repo:my_cool_project
-<pre>
+</pre>
 
 and send created ''ckr-my_cool_project.zip'' to your colleagues.
 They can then add it to their system simply via
