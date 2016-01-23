@@ -652,17 +652,49 @@ and kernels from our past research on crowdsourcing experiments and program
 optimization across voluntarily contributed computing devices such as mobile phones
 ([http://arxiv.org/abs/1506.06256 CPC'2015 paper]).
 
-== Exchanging results between researchers ==
+== Exchanging artifacts and results between researchers ==
 
-Completely open CK formats together with human readable and
-editable file structure of a repository allows easy sharing
-of any set of entries between users, workgroups or the community.
+Completely open CK format together with human readable and
+editable file structure of a repository makes it straightforward
+to exchange entries between users, workgroups or the community.
+
+You can easily share the whole repository by packing it via
+<pre>
+ $ ck zip repo:my_cool_project
+<pre>
+
+and send created ''ckr-my_cool_project.zip'' to your colleagues.
+They can then add it to their system simply via
+<pre>
+ $ ck add repo:my_cool_project --zip=ckr-my_cool_project.zip --quiet
+</pre>
+
+Now your colleagues can immediately take advantage of all your
+modules and data for their experiments!
+
+You can also pack just a few entries from any repository
+using wildcards. The following example will create a ''ckr.zip''
+with all modules from ''my_cool_project'' which can be useful
+if you want to share API but not entries themselves:
+<pre>
+ $ ck zip repo --data=my_cool_project:module:*
+</pre>
+
+You can also archive all modules in CK via
+<pre>
+ $ ck zip repo --data=modu*:*
+</pre>
+
+These entries can also be easily extracted by your 
+colleagues to any of their CK repositories via
+<pre>
+ $ ck unzip repo:my_cool_project --zip=ckr.zip
+</pre>
 
 
 
 
 
-zip
 github
 web service
 interactive articles
