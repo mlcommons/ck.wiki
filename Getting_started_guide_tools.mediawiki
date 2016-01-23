@@ -2,6 +2,9 @@
 
 = Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices =
 
+''Based on user feedback, we are currently simplyfing and automating the procedure 
+to register software in CK, while updating both this documentation - please, stay tuned!''
+
 == Concept ==
 
 One of the main problems users face when sharing experimental setups (workflows) 

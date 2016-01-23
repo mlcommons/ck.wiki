@@ -713,9 +713,9 @@ to improve this functionality in the future.
 
 Unified JSON API also made it relatively simple to use CK 
 as a web service. You can then use CK as a remote repository,
-for example to aggegate results when crowdsourcing experiments.
+for example to aggregate results when crowdsourcing experiments.
 
-You just need to start CK web service on a given machine
+You need to start CK web service on a given machine
 with a given ''hostname'' via:
 <pre>
  $ ck start web
@@ -737,6 +737,11 @@ via:
  $ ck add remote-experiments:text:my_remote_dataset
 </pre>
 
+Note, that you already have one remote repository in CK by default: ''remote-ck''.
+It is connected with our public ''http://cKnowledge.org/repo'' repository to
+let you participate in our campaign to crowdsource software/hardware benchmarking
+and optimization.
+
 By default, CK web services returns JSON. However, we provided convention
 to return HTML pages and hence enabled possibility to browse repositories,
 enable interactive tables, graphs and papers, and even create full-fledged web sites.
@@ -752,11 +757,12 @@ You can then start browsing local CK repositories by opening ''http://localhost:
 page in the browser of your choice.
 
 You can see examples of CK-powered website and interactive articles here:
-* [http://cTuning.org/ae Artifact Evaluation website for PPoPP and CGO]
-* [http://adapt-workshop.org ADAPT workshop with Reddit-based discussions]
-* [http://fursin.net/cv.html Grigori Fursin's interactive CV]
-* [http://cknowledge.org/repo cKnowledge.org public repository to crowdsource Sw/HW autotuning]
-* [http://cknowledge.org/interactive-report Interactive report on OpenCL autotuning and machine learning based run-time adaptation]
+* Artifact Evaluation website for PPoPP and CGO: [http://cTuning.org/ae link], [https://github.com/ctuning/ck-web-artifact-evaluation CK repo at GitHub]
+* ADAPT workshop with Reddit-based discussions: [http://adapt-workshop.org link], [https://github.com/ctuning/ck-web-adapt-workshop CK repo at GitHub]
+* Grigori Fursin's interactive CV: [http://fursin.net/cv.html link]
+* Public repository to crowdsource experiments [http://cknowledge.org/repo cKnowledge.org/repo]
+* Latest results from GCC optimization heuristic crowdsourcing (on-going): [http://cknowledge.ddns.net/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=program.optimization link]
+* Interactive report on customizable OpenCL autotuning and machine learning based run-time adaptation: [http://cknowledge.org/interactive-report link], [https://github.com/ctuning/reproduce-pamela-project CK repo1 at GitHub], [https://github.com/ctuning/reproduce-carp-project CK repo2 at GitHub], [https://github.com/ctuning/reproduce-ck-paper CK repo3 at GitHub]
 
 == Conclusions ==
 
