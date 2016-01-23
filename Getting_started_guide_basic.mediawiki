@@ -115,7 +115,13 @@ Now you should be able to check that CK command line front-end is working via:
  $ ck version
 </pre>
 
-By now, we managed to run CK without problems
+''ck'' is just a batch file which calls CK kernel
+''ck-master/ck/kernel.py'' implemented as a small (and
+monolythic to be fast) Python module with a number
+of "helper" functions. All other CK functionality
+is implemented as plugins (CK modules). 
+
+So far we managed to run CK without problems
 on all major Linux, MacOS and Windows distributions.
 However, if you encounter any problems at this or any
 other stage, do not hesitate to contact the CK community 
@@ -146,8 +152,8 @@ For example, you can always list all registered CK repositories (projects) via
 </pre>
 
 Note, that after clean installation, you always have two repositories:
-* default - internal CK repository  
-* local - temporal (scratch pad) repository created during the first CK invocation
+* default - internal CK repository located in ''ck-master/ck/repo'';
+* local - temporal (scratch pad) repository created in a user space during the first CK invocation.
 
 === Converting ad-hoc script to a unified CK module ===
 
