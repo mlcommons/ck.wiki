@@ -654,6 +654,13 @@ optimization across voluntarily contributed computing devices such as mobile pho
 
 == Exchanging results between researchers ==
 
+Completely open CK formats together with human readable and
+editable file structure of a repository allows easy sharing
+of any set of entries between users, workgroups or the community.
+
+
+
+
 
 zip
 github

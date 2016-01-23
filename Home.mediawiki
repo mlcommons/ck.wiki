@@ -1,13 +1,13 @@
 == CK full documentation ==
 
-* [[Getting_started_guide_basic|Getting Started Guide]]
+''We are currently rewriting the whole documentation based on your feedback - please stay tuned or keep in touch via our public mailing list!''
 
-
-''We are currently rewrting the whole documentation based on your feedback - please stay tuned and thank you very much for your suggestions!''
-
-'''Documentation under revision:'''
-
-* [[Motivation|Motivation, concept and related publications]]
+* Introduction
+** [[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]
+** [[Shared_modules|All shared CK modules and their actions]]
+** [[Shared_repos|All shared CK repositories]]
+** [[Motivation|Longer term vision]]
+** [[Publications|Publications (including BibTex)]]
 
 * Tutorials
 ** '''''[[Tutorial_CGO2016|Upcoming tutorial at CGO 2016]]'''''
@@ -22,10 +22,8 @@
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 
-* [[Shared_repos|All shared CK repositories]]
-* [[Shared_modules|All shared CK modules and their actions]]
-
 * CK specification
+** [[Glossary|Glossary and abbreviations]]
 ** [[Installation|Full installation and customization]]
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
@@ -36,6 +34,7 @@
 ** [[Indexing|Speeding up CK queries using Hadoop-based ElasticSearch]]
 ** [[Extensions_openme|Instrumenting programs and tools using OpenME plugin interface]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
+** [[Development|Development conventions]]
 
 * CK high-level practical usage scenarios:
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
@@ -51,12 +50,15 @@
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 
-* [[Development|Development]]
-
-* [[Acknowledgments|Acknowledgments]]
-
-* [[Glossary|Glossary and abbreviations]]
-
-* [[Publications|Related papers (including BibTex)]]
-
 * [[Contacts|Contacts]]
+
+'''Acknowledgments:''' 
+''CK development is coordinated by the non-profit
+[http://cTuning.org cTuning foundation]. We would like
+to thank the [http://www.tetracom.eu EU TETRACOM 609491
+project] for initial funding and [http://dividiti.com
+dividiti] for continuing support. We are also extremely
+grateful to
+[https://groups.google.com/forum/#!forum/collective-knowledge
+all volunteers] for their valuable feedback and
+contributions.''
