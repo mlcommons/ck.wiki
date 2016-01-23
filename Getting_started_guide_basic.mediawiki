@@ -596,13 +596,6 @@ in ''local'' repository. If you omit ''data_uoa'', a UID
 will be generated instead. If you use ''add'' instead of 
 ''update'' and entry already exists, CK will quit with an error.
 
-These are all major conventions that should hopefully be 
-enough to give you an idea about how CK works. The rest
-can be gradually learned by example during agile CK-based 
-research and experimentation. If you have questions, you
-can always contact the community via CK mailing list:
-* https://groups.google.com/forum/#!forum/collective-knowledge
-
 == Reusing shared components ==
 
 One of the main ideas behind CK is to eventually enable open and collaborative research
@@ -663,6 +656,11 @@ interactive articles
 
 == Conclusions ==
 
+In this section, we presented all major CK conventions that should 
+hopefully be enough to give you an idea about how CK works. The rest
+can be gradually learned by example during agile CK-based 
+research and experimentation. 
+
 As you can see, CK allowed us to create a self-contained repository
 that is extremely similar to the original project, but just with some
 extra structure including modules and entries with Unique IDs, 
@@ -682,9 +680,9 @@ Moreover, we do not lock users on our or any other technology since
 all the used formats are totally open and already have considerable 
 support from the community. 
 
-Though seemingly simple, such approach already allowed us 
-to implement extremely complex and stable experimental workflows such
-as crowdsourcing multi-objective software and hardware optimization 
+Though seemingly simple, such approach proved to be powerful enough
+to implement very complex, stable and collaborative experimental workflows 
+such as crowdsourcing multi-objective software and hardware optimization 
 (OpenCL, CUDA, compiler passes, algorithmic parameters) in terms 
 of performance, energy, accuracy, resilience, size and costs 
 across multiple users, unify and apply statistical analysis and 
@@ -700,4 +698,6 @@ the [[Home|CK documentation]].
 You may also check out (and reference if useful) our [[Publications|related publications]]
 with long term vision, [http://cTuning.org/ae Artifact Evaluation initiate] for major ACM 
 computer systems' conferences, [http://cknowledge.org/interactive-report interactive and
-reproducible article] about OpenCL autotuning and machine learning based run-time adaptation.
+reproducible article] about OpenCL autotuning and machine learning based run-time adaptation,
+and ask questions or simply keep in touch with the community via 
+[https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
