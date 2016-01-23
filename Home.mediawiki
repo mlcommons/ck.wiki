@@ -1,6 +1,6 @@
 == CK full documentation ==
 
-''We are currently rewriting the whole documentation based on your feedback - please stay tuned or keep in touch via our public mailing list!''
+''We are currently rewriting the whole documentation based on your feedback - please stay tuned or keep in touch via our [https://groups.google.com/forum/#!forum/collective-knowledge public mailing list]!''
 
 * Introduction
 ** [[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]
@@ -53,10 +53,4 @@
 * [[Contacts|Contacts]]
 
 '''Acknowledgments:''' 
-''We would like to thank the [http://www.tetracom.eu
-EU TETRACOM 609491 project] for initial funding and
-[http://dividiti.com dividiti] for continuing support.
-We are also extremely grateful to
-[https://groups.google.com/forum/#!forum/collective-knowledge
-all volunteers] for their valuable feedback and
-contributions.''
+''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''
