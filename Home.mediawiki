@@ -4,10 +4,12 @@
 
 * Introduction
 ** '''[[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]'''
-** [[Shared_modules|All shared CK modules and their actions]]
-** [[Shared_repos|All shared CK repositories]]
 ** [[Motivation|Longer term vision]]
 ** [[Publications|Publications (including BibTex)]]
+
+* Artifacts (code and data) shared by the community in CK format
+** [[Shared_modules|All CK modules and their actions]]
+** [[Shared_repos|All CK repositories]]
 
 * Tutorials
 ** '''''[[Tutorial_CGO2016|Upcoming tutorial at CGO 2016]]'''''
