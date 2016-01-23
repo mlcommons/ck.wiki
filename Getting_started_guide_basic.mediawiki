@@ -12,9 +12,9 @@ community and the authors via [[Contacts|mailing lists, emails and IRC]].
 
 Let's imagine that we are working on some research project
 where we need to load some existing text data sets, 
-detect some patterns using R, record results and possibly 
+detect some patterns, record results and possibly 
 share them with our colleagues (internally in a workgroup
-or publicly) or receive a feedback from colleagues.
+or publicly) or receive a feedback from them.
 
 First, we would create a directory with the name of the project 
 ''my_cool_project''. Then we usually create a bash, batch or 
