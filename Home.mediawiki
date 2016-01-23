@@ -53,12 +53,10 @@
 * [[Contacts|Contacts]]
 
 '''Acknowledgments:''' 
-''CK development is coordinated by the non-profit
-[http://cTuning.org cTuning foundation]. We would like
-to thank the [http://www.tetracom.eu EU TETRACOM 609491
-project] for initial funding and [http://dividiti.com
-dividiti] for continuing support. We are also extremely
-grateful to
+''We would like to thank the [http://www.tetracom.eu
+EU TETRACOM 609491 project] for initial funding and
+[http://dividiti.com dividiti] for continuing support.
+We are also extremely grateful to
 [https://groups.google.com/forum/#!forum/collective-knowledge
 all volunteers] for their valuable feedback and
 contributions.''
