@@ -35,6 +35,7 @@ your modules manually at the end of this list.
 
 == Shared modules and their actions (automatically generated list) ==
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -59,6 +60,24 @@ Actions (functions):
 
 * ''transform'' - transform algorithm
 
+=== algorithm.scalability (ck-crowdtuning) ===
+
+Desc: TBD: checking program scalability and report back to author unexpected behavior<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show results
+
+=== algorithm.selection (ck-crowdtuning) ===
+
+Desc: crowdsource optimal algorithm selection<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show results
+
 === all (default) ===
 
 Desc: common operations for the whole CK<br>
@@ -78,6 +97,12 @@ CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemi
 
 Desc: announcements about jobs<br>
 CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== cfg (default) ===
+
+Desc: configuration entries<br>
+CK Repo URL: default
 
 
 === choice (ck-autotuning) ===
@@ -108,7 +133,30 @@ Actions (functions):
 * ''extract_to_pipeline'' - prepare compiler flag choices for universal tuning via program pipeline (experimental workflow)
 * ''html_viewer'' - viewing compiler description as HTML
 
-=== compiler.flags (ck-crowdtuning) ===
+=== compiler.cuda.ws.t (ck-crowdtuning) ===
+
+Desc: crowdsourcing CUDA compiler optimization<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show results
+
+=== compiler.flags.gcc.t (ck-crowdtuning) ===
+
+Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''add_solution'' - add new solution
+* ''crowdtune'' - 
+* ''process'' - process crowdtuning results
+* ''prune'' - prune compiler flags
+* ''rebuild_cmd'' - rebuild compiler cmd from choices
+* ''show'' - show results
+
+=== compiler.flags.t (ck-crowdtuning) ===
 
 Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)<br>
 CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
@@ -117,8 +165,18 @@ Actions (functions):
 
 * ''crowdtune'' - 
 * ''prune'' - prune compiler flags
+* ''show'' - show results
 
-=== compiler.opencl (ck-crowdtuning) ===
+=== compiler.opencl.bugs (ck-crowdtuning) ===
+
+Desc: crowdsourcing OpenCL compiler bugs<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show results
+
+=== compiler.opencl.lws.t (ck-crowdtuning) ===
 
 Desc: crowdtune OpenCL algorithms<br>
 CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
@@ -126,6 +184,7 @@ CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 Actions (functions):
 
 * ''crowdtune'' - crowdtune OpenCL algorithms
+* ''show'' - show results
 
 === dataset (ck-autotuning) ===
 
@@ -134,7 +193,9 @@ CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
+* ''generate'' - TBD: generate new data sets to cover unseen behavior
 * ''import_all_files'' - 
+* ''prune'' - prune data sets to find minimal representative data set covering behavior
 
 === dataset.features (ck-autotuning) ===
 
@@ -279,6 +340,7 @@ Actions (functions):
 
 * ''add'' - process and add experiment
 * ''convert_table_to_csv'' - Convert experiment table to CSV
+* ''crowdsource'' - crowdsource experiments
 * ''delete_points'' - delete multiple points from multiple entries
 * ''filter'' - filter / pre-process data
 * ''get'' - get points from multiple entries
@@ -440,6 +502,15 @@ Actions (functions):
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
 * ''setup'' - setup package (only register environment but do not install it)
 
+=== patterns (my_cool_project) ===
+
+Desc: <br>
+CK Repo URL: my_cool_project
+
+Actions (functions):
+
+* ''find'' - 
+
 === person (ck-dissemination-modules) ===
 
 Desc: dissemination: people<br>
@@ -488,6 +559,7 @@ Actions (functions):
 * ''exchange'' - exchange various information with a public server (for crowd-benchmarking/crow-tuning)
 * ''get_from_wmic'' - get information from WMIC tool on Windows
 * ''init_device'' - init remote device (useful when preparing shared computational device)
+* ''show'' - show entries in user-friendly html format
 
 === platform.accelerator (ck-env) ===
 
@@ -498,6 +570,7 @@ Actions (functions):
 
 * ''detect'' - detect various properties (features) of a given accelerator (GPU, FPGA, neural network accelerator, etc)
 * ''set_freq'' - set frequency of a given acelerator (if supported)
+* ''show'' - viewing entries as html
 
 === platform.cpu (ck-env) ===
 
@@ -508,6 +581,7 @@ Actions (functions):
 
 * ''detect'' - detect various properties (features) of a given CPU
 * ''set_freq'' - set frequency of a given CPU (if supported)
+* ''show'' - viewing entries as html
 
 === platform.init (ck-env) ===
 
@@ -523,6 +597,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 Actions (functions):
 
 * ''detect'' - detect various properties (features) of a host and target OS
+* ''show'' - viewing entries as html
 
 === program (ck-autotuning) ===
 
@@ -533,13 +608,24 @@ Actions (functions):
 
 * ''autotune'' - universal, multi-objective, multi-dimensional software/hardware autotuning
 * ''clean'' - clean temporal files and directories of a given program
+* ''clean_tmp'' - clean all tmp directories
 * ''compile'' - compile a given program
 * ''cp'' - copy program
+* ''crowdtune'' - crowdtune program
 * ''pipeline'' - universal program compilation and execution pipeline (workflow)
 * ''process_in_dir'' - process program in a given directory (clean, compile or run)
 * ''run'' - run a given program
 * ''select_uoa'' - select program UOA in console mode
 * ''substitute_some_ck_keys'' - substitute some CK reserved keys
+
+=== program.benchmarking (ck-crowdtuning) ===
+
+Desc: crowdsource program benchmarking<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show results
 
 === program.experiment.speedup (ck-autotuning) ===
 
@@ -550,6 +636,29 @@ Actions (functions):
 
 * ''describe'' - describe experiment
 * ''reproduce'' - reproduce experiment
+
+=== program.optimization (ck-crowdtuning) ===
+
+Desc: program optimization<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource program optimization
+* ''explore'' - explore program optimizations
+* ''generate_for_remote'' - generate experiment pack for crowdsourcing in remote hardware (mobile phones or tablets)
+* ''show'' - show results via web service
+* ''submit_from_remote'' - submit results from remote device (for example, mobile phone)
+* ''test'' - test remote access
+
+=== program.output (ck-autotuning) ===
+
+Desc: check program output<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''check'' - check program output
 
 === program.species (ck-autotuning) ===
 
@@ -629,6 +738,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 Actions (functions):
 
 * ''detect'' - detect version of a given software
+* ''search_tool'' - search tool in pre-defined paths
 * ''setup'' - setup CK environment for a given software
 
 === table (ck-analytics) ===
@@ -649,6 +759,12 @@ Actions (functions):
 
 * ''cmd'' - show cmd
 * ''test'' - test CK functionality (under development)
+
+=== text (my_cool_project) ===
+
+Desc: <br>
+CK Repo URL: my_cool_project
+
 
 === tmp (default) ===
 
