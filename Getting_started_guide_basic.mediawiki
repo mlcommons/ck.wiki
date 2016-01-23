@@ -652,6 +652,12 @@ and kernels from our past research on crowdsourcing experiments and program
 optimization across voluntarily contributed computing devices such as mobile phones
 ([http://arxiv.org/abs/1506.06256 CPC'2015 paper]).
 
+Also, note that for your convenience we provided a way to update all
+Git repositories including CK itself via
+<pre>
+ $ ck pull all --kernel
+</pre>
+
 == Exchanging artifacts and results between researchers ==
 
 Completely open CK format together with human readable and
