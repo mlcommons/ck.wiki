@@ -680,22 +680,39 @@ if you want to share API but not entries themselves:
  $ ck zip repo --data=my_cool_project:module:*
 </pre>
 
-You can also archive all modules in CK via
+Another example shows you how to archive all modules across all CK repositories via
 <pre>
  $ ck zip repo --data=modu*:*
 </pre>
 
-These entries can also be easily extracted by your 
+These entries can be later easily extracted by your 
 colleagues to any of their CK repositories via
 <pre>
  $ ck unzip repo:my_cool_project --zip=ckr.zip
 </pre>
 
+Naturally, you can use any public or private Git service
+to host CK repositories and collaboratively improve code
+and data. You just need to first create a dummy Git repository
+(for example, at GitHub or Bitbucket) and then add it to CK via:
+<pre>
+ $ ck pull repo:my_new_shared_repo --url={full url to your repository}
+</pre>
+
+Then, whenever you add, update or remove entries, just do not forget
+to add --share in CK command line to let CK commit changes. For example,
+<pre>
+ $ ck add my_new_shared_repo:text:xyz --share
+</pre>
+
+This is still an experimental mode and you may as well manually
+add, commit and push changes to the Git repository. We plan
+to improve this functionality in the future.
+
+== Using CK as a web service ==
 
 
 
-
-github
 web service
 interactive articles
 
