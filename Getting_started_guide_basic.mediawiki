@@ -670,7 +670,15 @@ They can then add it to their system simply via
 </pre>
 
 Now your colleagues can immediately take advantage of all your
-modules and data for their experiments!
+modules and data for their experiments or to rerun and customize
+your workflows! We hope this approach may solve various issues 
+we encountered during [http://cTuning.org/ae Artifact Evaluation] 
+for PPoPP, CGO and other major computer systems' conferences.
+
+For example, some researchers already started sharing their
+artifacts and workflows along with their publications in CK format:
+* '''CLSmith to collaboratively find bugs in compilers''': [https://github.com/ctuning/ck-clsmith CK repo at GitHub], [https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith docs], [http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html PLDI'15 paper], [http://arxiv.org/abs/1511.02725 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale Reddit discussion].
+* '''Gemmbench to share and crowd-benchmarks various GEMM implementations''': [https://github.com/dividiti/gemmbench CK repo at GitHub], [http://arxiv.org/abs/1511.03742 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for Reddit-based discussion].
 
 You can also pack just a few entries from any repository
 using wildcards. The following example will create a ''ckr.zip''
@@ -740,7 +748,7 @@ via:
 Note, that you already have one remote repository in CK by default: ''remote-ck''.
 It is connected with our public ''http://cKnowledge.org/repo'' repository to
 let you participate in our campaign to crowdsource software/hardware benchmarking
-and optimization.
+and optimization (''ck-crowdtuning'' repository).
 
 By default, CK web services returns JSON. However, we provided convention
 to return HTML pages and hence enabled possibility to browse repositories,
@@ -776,10 +784,10 @@ that is extremely similar to the original project, but just with some
 extra structure including modules and entries with Unique IDs, 
 unified JSON API and JSON meta description.
 
-Basically we just warp and glue together all existing software, 
-hardware and data while gradually unifying information flow between them.
+Basically CK is a low-level research SDK to let you simply warp and glue together 
+all existing software, hardware and data while gradually unifying information flow between them.
 
-This helps us convert existing, ad-hoc, messy and unportable projects 
+However, this already helps us convert existing, ad-hoc, messy and unportable projects 
 into some common and gradually evolving format while making
 all artifacts searchable, referable, movable, human readable, 
 reusable and customizable as shown below:
