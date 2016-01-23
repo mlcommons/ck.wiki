@@ -4,7 +4,9 @@
 
 You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks 
-(Collective Mind, cTuning) in the following recent publications:
+(Collective Mind, cTuning) in the following recent publications
+(you can download all above references in one '''BibTex''' file
+[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib here].
 
 * "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, to appear at DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [http://bit.ly/ck-date16 PDF] ]
 
@@ -16,4 +18,4 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
-''If you find CK useful, feel free to reference any of the above publications in your reports. You can download all above references in '''bibtex''' format [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib here].''
+''If you find CK useful, feel free to reference any of the above publications in your reports.''
