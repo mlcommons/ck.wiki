@@ -117,9 +117,9 @@ Now you should be able to check that CK command line front-end is working via:
 
 ''ck'' is just a batch file which calls CK kernel
 ''ck-master/ck/kernel.py'' implemented as a small (and
-monolithic to be fast) Python module with a number
-of main or productivity functions. All other CK 
-functionality is implemented as plugins (CK modules). 
+monolithic to be fast) Python module with a number of 
+[http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html internal or productivity functions]. 
+All other CK functionality is implemented as plugins (CK modules). 
 
 So far we managed to run CK without problems
 on all major Linux, MacOS and Windows distributions.
