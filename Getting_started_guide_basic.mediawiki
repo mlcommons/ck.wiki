@@ -811,15 +811,17 @@ discared, researchers can gradually and collaboratively
 unify information flow between all components and provide
 schema.
 
-Furthermore, we can continuously build upon others' components
-and implement very complex yet stable experimental workflows 
-such as crowdsourcing multi-objective software and hardware optimization 
-across multiple users, unify and apply statistical analysis and 
-predictive analytics, and even enable truly adaptive self-tuning 
-computer systems as shown in 2 scary pictures below ;) . We just 
-need to reserve several keys in information flow similar to physics
-and collaboratively model software and hardware behavior as a complex
-system:
+Furthermore, we can continuously build upon others'
+components and implement very complex yet stable
+experimental workflows such as crowdsourcing
+multi-objective software and hardware optimization across
+multiple users, unify and apply statistical analysis and
+predictive analytics, and even enable truly adaptive
+self-tuning computer systems. We just need to reserve
+several keys in information flow similar to physics and
+then collaboratively model software and hardware behavior
+as a complex system:
+
 * ''characteristics'' - vector of execution time, performance, energy, accuracy, resilience, size, contentions and costs;
 * ''choices'' - gradually exposed design and optimization choices (OpenCL, CUDA, compiler passes, polyhedral transformations, algorithmic parameters, CPU/GPU frequency, etc);
 * ''features'' - program, data set and system features (image size, Milepost static features, hardware counters, etc);
