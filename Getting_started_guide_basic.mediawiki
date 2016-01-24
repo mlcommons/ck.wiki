@@ -788,30 +788,47 @@ research and experimentation.
 As you can see, CK allowed us to create a self-contained repository
 that is extremely similar to the original project, but just with some
 extra structure including modules and entries with Unique IDs, 
-unified JSON API and JSON meta description.
+unified JSON API and schema-free meta description.
 
-Basically CK is a low-level research SDK to let you simply warp and glue together 
-all existing software, hardware and data while gradually unifying information flow between them.
-
-However, this already helps us convert existing, ad-hoc, messy and unportable projects 
-into some common and gradually evolving format while making
-all artifacts searchable, referable, movable, human readable, 
-reusable and customizable as shown below:
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
-
-Moreover, we do not lock users on our or any other technology since
-all the used formats are totally open and already have considerable 
+At the same time, we do not lock users on our or any other technology 
+since all the used formats are totally open and already have considerable 
 support from the community. 
 
-Though seemingly simple, such approach proved to be powerful enough
-to implement very complex, stable and collaborative experimental workflows 
+Basically CK is a low-level research SDK which lets you
+quickly warp and glue together all existing software,
+hardware and data while focusing on quick prototyping
+and crowdsourcing of research ideas.
+
+Though seemingly simple, such approach proved to be
+powerful enough to help us and our colleagues convert
+existing, ad-hoc, messy and unportable projects into some
+common and gradually evolving format while making all
+artifacts searchable, referable, movable, human readable,
+reusable and customizable.
+
+Only when research ideas are validated and wrong ones are 
+discared, researchers can gradually and collaboratively
+unify information flow between all components and provide
+schema.
+
+Furthermore, we can continuously build upon others' components
+and implement very complex yet stable experimental workflows 
 such as crowdsourcing multi-objective software and hardware optimization 
-(OpenCL, CUDA, compiler passes, algorithmic parameters) in terms 
-of performance, energy, accuracy, resilience, size and costs 
 across multiple users, unify and apply statistical analysis and 
-predictive analytics, and even enable adaptive self-tuning 
-computer systems as shown in two scary pictures below ;) .
+predictive analytics, and even enable truly adaptive self-tuning 
+computer systems as shown in 2 scary pictures below ;) . We just 
+need to reserve several keys in information flow similar to physics
+and collaboratively model software and hardware behavior as a complex
+system:
+* ''characteristics'' - vector of execution time, performance, energy, accuracy, resilience, size, contentions and costs;
+* ''choices'' - gradually exposed design and optimization choices (OpenCL, CUDA, compiler passes, polyhedral transformations, algorithmic parameters, CPU/GPU frequency, etc);
+* ''features'' - program, data set and system features (image size, Milepost static features, hardware counters, etc);
+* ''state'' - run-time state (cache state, network state, etc) 
+* ''host_os'' - host OS (compiling a program)
+* ''target_os'' - target OS (running a program)
+* ''device_id'' - target device (if running a program on a remote device such as Android mobile phone)
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-intro-20160120.png]]
 
