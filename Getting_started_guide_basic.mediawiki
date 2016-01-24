@@ -800,11 +800,11 @@ hardware and data while focusing on quick prototyping
 and crowdsourcing of research ideas.
 
 Though seemingly simple, such approach proved to be
-powerful enough to help us and our colleagues convert
-existing, ad-hoc, messy and unportable projects into some
-common and gradually evolving format while making all
-artifacts searchable, referable, movable, human readable,
-reusable and customizable.
+powerful enough to help us and our colleagues convert many
+existing, ad-hoc, messy and unportable projects into
+modular CK workflows while making all artifacts searchable,
+referable, movable, human readable, reusable and
+customizable.
 
 Only when research ideas are validated and wrong ones are 
 discared, researchers can gradually and collaboratively
