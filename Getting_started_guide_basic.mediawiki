@@ -679,7 +679,7 @@ They can then add it to their system simply via
 </pre>
 
 Now your colleagues can immediately take advantage of all your
-modules and data for their experiments or to rerun and customize
+modules and data for their experiments, replay and customize
 your workflows! We hope this approach may solve various issues 
 we encountered during [http://cTuning.org/ae Artifact Evaluation] 
 for PPoPP, CGO and other major computer systems' conferences.
