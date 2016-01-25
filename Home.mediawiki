@@ -2,6 +2,8 @@
 
 ''We are currently rewriting the whole documentation based on your feedback - please stay tuned or keep in touch via our [https://groups.google.com/forum/#!forum/collective-knowledge public mailing list]!''
 
+* [http://cknowledge.org Collective Knowledge website]
+
 * Introduction
 ** '''[[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]'''
 ** [[Motivation|Longer term vision]]
