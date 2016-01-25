@@ -604,10 +604,13 @@ will be generated instead. If you use ''add'' instead of
 
 == Reusing shared components ==
 
-One of the main ideas behind CK is to eventually enable open and collaborative research
-by collaboratively organizing and unifying all available code and data.
-Therefore, we already started sharing various repositories with common modules 
-via GitHub and Bitbucket to let users reuse them, improve them and build upon them.
+One of the main ideas behind CK is to eventually enable
+truly open  research similar to open source development
+by collaboratively organizing and unifying any research
+code and data. Therefore, we already started sharing
+various repositories with common modules via GitHub and
+Bitbucket to let users reuse them, improve them and build
+upon them.
 
 Below you may see a list of public repositories and modules (with their
 actions) shared by the [http://cTuning.org non-profit cTuning foundation] 
