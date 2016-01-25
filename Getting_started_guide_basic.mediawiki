@@ -57,8 +57,8 @@ to close this gap. It helps researchers convert their ad-hoc scripts,
 tools, data sets and results into reusable and customizable components 
 with a Python wrapper, Unique IDs, unified JSON API and JSON meta description. 
 It then makes it really easy to implement customizable experimental 
-workflows from such components including your our own ones or 
-shared by the community just as LEGO (TM), unify command line and information flow 
+workflows from such components (including your our own ones or 
+shared by the community) just as LEGO (TM), unify command line and information flow 
 between all components in the system using JSON and Python dictionaries, 
 save schema-free results in human readable format, 
 and exchange whole experimental setups and results with all dependencies 
