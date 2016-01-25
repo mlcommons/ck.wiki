@@ -621,7 +621,7 @@ and [http://dividiti.com dividiti]:
 
 For example, rather than inventing a module ''text'' to abstract data sets,
 we could reuse an existing module ''dataset'' from the public ''ck-autotuning'' 
-repository. To use this module you just need to ask CK pull these repository via
+repository. To use this module you just need to ask CK pull this repository via
 <pre>
  $ ck pull repo:ck-autotuning
 </pre>
