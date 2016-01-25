@@ -184,7 +184,8 @@ There, you should find Python source file ''module.py'' with a function ''find''
 where you can re-implement your script functionality as we will demonstrate later.
 
 Note, that such functions should always return a dictionary
-with an integer key ''return'' and text key ''error'' if ''return''>0.
+with at least an integer key ''return'' 
+and text key ''error'' if ''return''>0.
 
 This allows us to build hierarchy of modules on top of existing ones
 while easily propagating errors.
