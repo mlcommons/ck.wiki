@@ -21,8 +21,7 @@ First, we would create a directory with the name of the project
 Python script ''find_patterns'' where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
-iterate over files, prepare input to R, call R, collect output,
-process it and save results. 
+iterate over files, load them, sarch for pattern and save results. 
 
 Later, we may also provide extra functionality to customize
 this process via command line keys, record results in SQL 
