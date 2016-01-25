@@ -11,7 +11,7 @@
 ** [[Shared_modules|All CK modules and their actions]]
 ** [[Shared_repos|All CK repositories]]
 
-* Tutorials
+* Tutorials (''currently under revision based on your feedback'')
 ** '''''[[Tutorial_CGO2016|Upcoming tutorial at CGO 2016]]'''''
 ** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
 ** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
