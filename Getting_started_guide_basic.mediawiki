@@ -656,7 +656,7 @@ optimization across voluntarily contributed computing devices such as mobile pho
 ([http://arxiv.org/abs/1506.06256 CPC'2015 paper]).
 
 Also, note that for your convenience we provided a way to update all
-Git repositories including CK itself via
+Git repositories including CK itself (if it was also installed from Git) via
 <pre>
  $ ck pull all --kernel
 </pre>
