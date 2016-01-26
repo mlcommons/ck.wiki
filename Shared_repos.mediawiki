@@ -42,9 +42,9 @@ you can find its repository [[Shared_modules|here]].
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
-* '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules] - modules for artifact evaluation and knowledge dissemination
-* '''[https://github.com/gfursin/ck-crowdtuning ck-crowdtuning] - (on going) engine to crowdsource expeirments across various platforms (cloud, mobile phones, tablets, laptops, data centers, etc) such as multi-objective autotuning (OpenCL, compiler flags, etc)
-* '''[https://github.com/gfursin/ck-crowdtuning-platforms ck-crowdtuning-platforms] - descriptions of platforms participating in expeirment crowdsourcing (automatically and manually added features for predictive analytics)
+* '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' - modules for artifact evaluation and knowledge dissemination
+* '''[https://github.com/gfursin/ck-crowdtuning ck-crowdtuning]''' - (on going) engine to crowdsource expeirments across various platforms (cloud, mobile phones, tablets, laptops, data centers, etc) such as multi-objective autotuning (OpenCL, compiler flags, etc)
+* '''[https://github.com/gfursin/ck-crowdtuning-platforms ck-crowdtuning-platforms]''' - descriptions of platforms participating in expeirment crowdsourcing (automatically and manually added features for predictive analytics)
 
 '''Projects with whole experimental setups shared in CK format:'''
 
