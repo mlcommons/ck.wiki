@@ -5,7 +5,12 @@
 CK modules (sometimes also called wrappers or containers) are intended to unify 
 and abstract access to similar groups of files (code or data) via JSON API. 
 Whenever shared, such modules help gradually systematize current code and data 
-mess while adding JSON meta-description and reusing them as LEGO(TM) components:
+mess while adding JSON meta-description and reusing them as LEGO(TM) components
+(see our papers for more details - [http://bit.ly/ck-date16 DATE'16], 
+[http://arxiv.org/abs/1506.06256 CPC'15], 
+[http://hal.inria.fr/hal-01054763 JSC'14], 
+[http://arxiv.org/abs/1406.4020 TRUST'14 @ PLDI'14], 
+[https://hal.inria.fr/inria-00436029 GCC Summit'09]):
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
