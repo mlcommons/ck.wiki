@@ -21,7 +21,7 @@ First, we would create a directory with the name of the project
 Python script ''find_patterns'' where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
-iterate over files, load them, sarch for pattern and save results. 
+iterate over files, load them, search for pattern and save results. 
 
 Later, we may also provide extra functionality to customize
 this process via command line keys, record results in SQL 
@@ -83,6 +83,8 @@ Make sure that you have Python with version &gt; 2.6
 installed (3.x is natively supported):
 <pre>
  $ python --version
+    or
+ $ python3 --version
 </pre>
 
 If you do not have Python, we suggest you to install either
@@ -118,7 +120,18 @@ Now you should be able to check that CK command line front-end is working via:
 ''ck-master/ck/kernel.py'' implemented as a small (and
 monolithic to be fast) Python module with a number of 
 [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html internal or productivity functions]. 
-All other CK functionality is implemented as plugins (CK modules). 
+All other CK functionality is implemented as plugins/wrappers (CK modules). 
+
+By default, CK attempts to find and use the latest version of installed Python, 
+i.e. v3 and only then v2. You can force CK to use a specific Python version 
+by changing environment 
+variable "CK_PYTHON", i.e.:
+
+<pre>
+ $ export CK_PYTHON=python3
+      or
+ $ export CK_PYTHON=python
+</pre>
 
 So far we managed to run CK without problems
 on all major Linux, MacOS and Windows distributions.
@@ -810,7 +823,7 @@ referable, movable, human readable, reusable and
 customizable.
 
 Only when research ideas are validated and wrong ones are 
-discared, researchers can gradually and collaboratively
+discarded, researchers can gradually and collaboratively
 unify information flow between all components and provide
 schema.
 
