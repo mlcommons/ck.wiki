@@ -2,7 +2,7 @@
 
 == Collective Knowledge Tutorial: an open SDK for collaborative and reproducible computer systems' research ==
 
-''The purpose of this generic tutorial is to give 
+The purpose of this generic tutorial is to give 
 researchers a high-level overview of the open-source
 [http://github.com/ctuning/ck Collective Knowledge
 Framework (CK)] (see our recent [http://bit.ly/ck-date16
@@ -14,7 +14,7 @@ and customizable Python-based components with simple
 JSON-based API. We will demonstrate several CK-based
 experimental scenarios (multi-objective OpenCL autotuning,
 predictive scheduling, crowdsourced compiler bug detection)
-shared via GitHub for collaborative extension and reuse.''
+shared via GitHub for collaborative extension and reuse.
 
 * '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
 * '''Duration:''' 4 hours
@@ -22,9 +22,7 @@ shared via GitHub for collaborative extension and reuse.''
 
 For requesting this tutorial in your organization, 
 please contact organizers far in advance 
-(we are overbooked at the moment)!
-
-Thank you very much for your interest!
+(we are overbooked at the moment)! Thank you very much for your interest!
 
 === Abstract ===
 
