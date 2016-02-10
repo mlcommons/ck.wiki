@@ -15,7 +15,8 @@ and customizable Python-based components with a unified
 JSON-based API. We demonstrate several shared and customizable
 experimental scenarios for collaborative benchmarking, 
 multi-objective autotuning, machine-learning based 
-run-time adaptation and predictive scheduling.
+run-time adaptation and predictive scheduling which you
+can easily build upon!
 
 * '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
 * '''Duration:''' 4 hours
