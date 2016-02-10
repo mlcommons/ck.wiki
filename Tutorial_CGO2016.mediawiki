@@ -1,67 +1,11 @@
 ''[[Home|Home]]''
 
-''The purpose of this tutorial is to give researchers a high-level overview of the open-source [http://github.com/ctuning/ck Collective Knowledge Framework (CK)] (see our recent [http://bit.ly/ck-date16 DATE'16] and [http://arxiv.org/abs/1506.06256 CPC'16] papers). CK was designed to solve various encountered problems during [http://cTuning.org/ae CGO/PPoPP Artifact Evaluation] and to simplify artifact sharing as reusable and customizable Python-based components with simple JSON-based API. We will demonstrate several CK-based experimental scenarios (multi-objective OpenCL autotuning, predictive scheduling, crowdsourced compiler bug detection) shared via GitHub for collaborative extension and reuse.''
-
-== Collective Knowledge Tutorial: an open SDK for artifact sharing, evaluation and reuse ==
-
-* '''Place:''' [http://cgo.org/cgo2016 CGO 2016], Barcelona, Spain
-* '''Date:''' 12 March 2016, morning session, 9:00 - 12:00 (Montjuic room)
-* '''CGO Program:''': [http://cgo.org/cgo2016/programme Final Schedule]
-* '''Organizers:''' [http://fursin.net/research.html Grigori Fursin] (cTuning foundation), [http://dividiti.com Anton Lokhmotov] (dividiti), [http://multicore.doc.ic.ac.uk Alastair Donaldson] (Imperial College London)
-* '''Related initiative:''' [http://cTuning.org/ae Artifact Evaluation at CGO'16]
-* '''Other co-located events''': [http://conf.researchr.org/home/PPoPP-2016 PPoPP 2016], [http://hpca22.site.ac.upc.edu HPCA 2016], [http://cc2016.eew.technion.ac.il CC 2016], EuroLLVM 2016
-
-Do not hesitate to contact us if you have any questions, suggestions and feedback! Also, please do not forget to tick our tutorial when you register at [http://cgo.org/cgo2016 CGO 2016]! 
-<br>
-<br>
-''Looking forward to see you in sunny Barcelona!''
-
-=== Abstract ===
-
-Sharing research artifacts along with publications or at the end of research projects is gradually becoming a must. At the same time, the lack of a common methodology and robust tools to validate such artifacts and reproduce experimental results places a huge burden on both authors and reviewers. [https://www.virtualbox.org Virtual Machines] and [https://www.docker.com Docker] can help make a snapshot of research software, but do not yet help with automating and customizing experimentation, enabling reuse of artifacts, or reproducing results, particularly on ever changing hardware and associated software environments.
-<br>
-<br>
-After experiencing all these problems during [http://cTuning.org/ae Artifact Evaluation] for [http://cTuning.org/event/ae-cgo2015 CGO’15], [http://cTuning.org/event/ae-ppopp2015 PPoPP’15] and [http://adapt-workshop.org/2014 ADAPT'14], we decided to create a small, portable and open framework ([http://github.com/ctuning/ck Collective Knowledge, or CK for short]) to simplify artifact sharing through reusable Python-based components interacting via a simple JSON-based API and meta-description. Researchers can now assemble experimental workflows (pipelines) from common components, in the spirit of LEGO™, share them together with all related artifacts (benchmarks, data sets, tools), connect them to plugins with statistical analysis, universal autotuning and predictive analytics, crowdsource experiments, report unexpected behavior and implement [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 interactive articles with experiment replay mode]. 
-<br>
-<br>
-With the help of the community, we started converting various existing research artifacts from past articles (including selected papers from [http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html PLDI’15], [https://hal.inria.fr/hal-01054763 JSP’14], [http://arxiv.org/abs/1506.06256 CPC’15]) and several recent EU FP7 and UK projects to CK while making them publicly available via [http://github.com GitHub] or [http://bitbucket.org BitBucket]. 
-<br>
-<br>
-The purpose of this tutorial is to give researchers a high-level overview of CK capabilities including how to organize, share and reuse artifacts and experimental workflows. We will also demonstrate various real CK-based experimental scenarios (performance autotuning, machine learning based run-time adaptation, collaborative compiler bug detection, etc.) used by our colleagues. Considering our continuing Artifact Evaluation effort for [http://ctuning.org/ae/cgo2016.html CGO'16] and [http://ctuning.org/ae/ppopp2016.html PPoPP’16], we expect that this tutorial will help the community reuse and extend common experimental scenarios and quickly prototype research ideas rather than wasting time on developing from scratch their own ad-hoc experimental setups. 
-
-=== Keywords ===
-''artifact evaluation, reproducible research, experiment crowdsourcing, OpenCL, benchmarking, performance autotuning, CPU/GPU predictive scheduling''
-
-=== An outline of tutorial content and objectives ===
-
-The main objective of this tutorial is to demonstrate how to use the Collective Knowledge Framework to share research artifacts and reproduce experiments.
-
-* Motivation and problems with reproducibility of experiments
-* Collective Knowledge approach:
-** installing CK (Linux, MacOS, Windows)
-** understanding the CK concept
-** getting started with basic functions (managing repositories and artifacts)
-** converting user artifacts to CK ([http://github.com/ctuning/ctuning-programs benchmarks], [http://github.com/ctuning/ctuning-dataset-min data sets], tools, models)
-** assembling basic experimental workflows
-** validating experiments by the community
-** crowdsourcing and improving experimental setups
-** creating interactive reports with experiment replay ([http://cknowledge.org/repo live example])
-* Demos: reproducing CK-based and publicly shared experiments:
-** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs ([https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith link])
-** Machine learning based adaptive CPU/GPU scheduling via CK (EU FP7 CARP project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
-** Crowdsourced compiler flag autotuning across multiple platforms including mobile phones (JSP’14, [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en link])
-** Universal OpenCL algorithm space exploration balancing execution time, accuracy and energy (UK PAMELA project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
-* On-going CK extensions for [http://cTuning.org/ae Artifact Evaluation] at ACM and ACM-sponsored conferences
-* Conclusions and open discussions
-
-=== Prerequisite knowledge ===
-
-Minimal knowledge required:
-
-* Python (basics)
-* JSON format (basics)
-* C/C++ compilers (basics)
-
-=== Feedback ===
-
-If you have any questions, suggestions and feedback, do not hesitate to get in touch with organizers!
+We have received many requests to move our CGO tutorial 
+from Saturday morning to a more convenient time, 
+but sadly could not do that due to an already 
+fixed program. Therefore, we decided to cancel it
+and show several informal demos during CGO.
+You are also very welcome to join us at the related
+[http://cTuning.org/ae open PPoPP-CGO Artifact Evaluation discussion session on the 14th of March at 18:00].
+We also contiue our industrial tutorials 
+this year - more info is available [[Generic_Tutorial|here]].
