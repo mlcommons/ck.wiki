@@ -2,10 +2,10 @@
 
 Here we list possible CK extension ideas for student internships, Google Summer of Code, EU short-term collaborative grants, etc:
 
-== Improving existing collaborative experiment scenarios ==
+=== Improving existing collaborative experiment scenarios ===
 
-== Adding new collaborative experiment scenarios ==
+=== Adding new collaborative experiment scenarios ===
 
-== Improving CK usability ==
+=== Improving CK usability ===
 
-== Adding new realistic workloads and tools ==
+=== Adding new realistic workloads and tools ===
