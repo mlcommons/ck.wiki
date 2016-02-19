@@ -6,6 +6,8 @@ Here we list possible CK extension ideas for student internships, Google Summer 
 
 === Adding new collaborative experiment scenarios ===
 
+=== Enabling self-tuning computing systems ===
+
 === Improving CK usability ===
 
 === Adding new realistic workloads and tools ===
