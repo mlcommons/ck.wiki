@@ -9,3 +9,7 @@ Here we list possible CK extension ideas for student internships, Google Summer 
 === Improving CK usability ===
 
 === Adding new realistic workloads and tools ===
+* Adding to CK various implementations of popular algorithms implemented using OpenCL, CUDA, OpenMP, MPI, etc together with realistic data sets. We plan to add and crowd-tune various implementations of Deep Neural Network algorithms, vision applications (such as SLAM and HOG), BLAS, etc. See following shared algorithms in CK format: [http://github.com/dividiti/gemmbench CK-based GEMM], [http://github.com/ctuning/reproduce-pamela-project SLAM], [http://github.com/ctuning/reproduce-carp-project HOG], [http://github.com/ctuning/ctuning-programs misc kernels], [http://github.com/ctuning/ctuning-datasets-min misc data sets].
+
+=== Misc ===
+* Adding DOI support to reference CK entries (see GitHub issue #47).
