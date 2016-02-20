@@ -207,7 +207,9 @@ crowdsourcing where we would like to continue running workflow if some
 minor errors occur (CPU/GPU frequency is not available or 
 one progam out of many failed to compile during a given optimization). 
 Furthermore, it allows us to create stable web services
-and properly finish HTML pages when errors occur.  
+and properly finish HTML pages when errors occur. That's why 
+we use internal Python exceptions only in the last resort 
+when there is a critical mistake that has to be immediately fixed!
 
 You can now probably notice the CK command line standard:
 <pre>
