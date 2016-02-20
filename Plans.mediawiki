@@ -2,13 +2,24 @@
 
 Here we list possible CK extension ideas for student internships, Google Summer of Code, EU short-term collaborative grants, etc:
 
+=== Assorted issues ===
+We list many extension ideas as issues in various CK GitHub repositories:
+
+* Universal multi-objective autotuning (program optimization): https://github.com/ctuning/ck-autotuning/issues
+* Experiments, graphs, statistical analysis and predictive analytics: https://github.com/ctuning/ck-analytics/issues/
+* Packages and environment: https://github.com/ctuning/ck-env/issues
+* Interactive/reproducible articles and graphs: https://github.com/ctuning/ck-dissemination-modules/issues/
+* Crowdsourcing program optimization and benchmarking: https://github.com/ctuning/ck-crowdtuning/issues
+* CK core: https://github.com/ctuning/ck/issues
+
 === Improving existing collaborative experiment scenarios ===
 
 === Adding new collaborative experiment scenarios ===
 
-=== Enabling self-tuning computing systems ===
+=== Enabling self-tuning computer systems ===
 
 === Improving CK usability ===
+* 
 
 === Adding new realistic workloads and tools ===
 * Adding various implementations of popular algorithms implemented using OpenCL, CUDA, OpenMP, MPI, etc together with realistic data sets in CK-format while exposing tuning parameters and measured characteristics. We plan to add and crowd-tune various implementations of Deep Neural Network algorithms, vision applications (such as SLAM and HOG), BLAS, etc. See following shared algorithms in CK format: [http://github.com/dividiti/gemmbench CK-based GEMM], [http://github.com/ctuning/reproduce-pamela-project SLAM], [http://github.com/ctuning/reproduce-carp-project HOG], [http://github.com/ctuning/ctuning-programs misc kernels], [http://github.com/ctuning/ctuning-datasets-min misc data sets].
