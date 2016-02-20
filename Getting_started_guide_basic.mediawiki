@@ -200,8 +200,14 @@ Note, that such functions should always return a dictionary
 with at least an integer key ''return'' 
 and text key ''error'' if ''return''>0.
 
-This allows us to build hierarchy of modules on top of existing ones
-while easily propagating errors.
+This allows us to build a hierarchy of modules on top of existing ones
+while easily propagating and handling errors rather than failing the
+whole workflow. It is particularly important during autonomous experiment
+crowdsourcing where we would like to continue running workflow if some
+minor errors occur (CPU/GPU frequency is not available or 
+one progam out of many failed to compile during a given optimization). 
+Furthermore, it allows us to create stable web services
+and properly finish HTML pages when errors occur.  
 
 You can now probably notice the CK command line standard:
 <pre>
