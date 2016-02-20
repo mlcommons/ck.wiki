@@ -18,8 +18,9 @@ We list many extension ideas as issues in various CK GitHub repositories:
 
 === Adding new collaborative experiment scenarios ===
 * Add automatic statistical compiler bug detection (see [https://github.com/ctuning/ck-clsmith CK CLSmith repo]).
-* Add automatic program behavior modeling (see [https://hal.inria.fr/hal-01054763 paper]).
+* Add automatic program behavior modeling (performance/energy/scalability) (see [https://hal.inria.fr/hal-01054763 paper], GitHub issue [https://github.com/ctuning/ck-autotuning/issues/6 #6]).
 * Add LLVM LNT and GCC benchmarks to CK (see GitHub issue [https://github.com/ctuning/ck-autotuning/issues/1 #1]).
+* Add support for automatic pass selection and reordering in LLVM (see GitHub issue [https://github.com/ctuning/ck-autotuning/issues/5 #5]).
 * Add OpenCL benchmarks to collaborative optimization using mobile phones (see GitHub issue [https://github.com/ctuning/ck-autotuning/issues/2 #2]). 
 
 === Improving analysis of experimental results ===
@@ -27,7 +28,7 @@ We list many extension ideas as issues in various CK GitHub repositories:
 * Improve statistical analysis of experimental results and speedups (improvements) in math.variation module (see GitHub issue [https://github.com/ctuning/ck-analytics/issues/1 #1]).
 
 === Enabling self-tuning computer systems using collective knowledge ===
-* Add interactive compilation interface to LLVM to be able to tune/predict fine-grain optimization decisions (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC IJPP'11]) 
+* Add interactive compilation interface to LLVM to be able to tune/predict fine-grain optimization decisions (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC IJPP'11], GitHub issue [https://github.com/ctuning/ck-autotuning/issues/6 #6]) 
 * Add function cloning to LLVM (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC paper])
 * Add run-time adaptation with function cloning based on collected optimization statistics and decision trees (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC HiPEAC'05] and [http://arxiv.org/abs/1506.06256 CPC'15])
 
