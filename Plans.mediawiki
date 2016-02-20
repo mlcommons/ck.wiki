@@ -14,13 +14,16 @@ We list many extension ideas as issues in various CK GitHub repositories:
 
 === Improving existing collaborative experiment scenarios ===
 * Improve OpenCL/CUDA/GCC/LLVM crowd-tuning (see [https://github.com/ctuning/ck-crowdtuning CK crowdtuning repo] and [http://cTuning.org/crowd-results crowdtuning results]) - add finer-grain tuning; automatic kernel extraction from realistic workloads such as DNN; online clustering of optimizations and optimization prediction using collaborative machine learning (find correct software/hardware/data set features - see [http://arxiv.org/abs/1506.06256 CPC'15 paper]).
-* Add wrappers around GCC/LLVM to predict optimizations on the fly 
+* Add wrappers around GCC/LLVM to predict optimizations on the fly similar to our original MILEPOST GCC
 
 === Adding new collaborative experiment scenarios ===
 * Add automatic statistical compiler bug detection (see [https://github.com/ctuning/ck-clsmith CK CLSmith repo]).
 * Add automatic program behavior modeling (see [https://hal.inria.fr/hal-01054763 paper]).
 
 === Enabling self-tuning computer systems ===
+* Add interactive compilation interface to LLVM
+* Add function cloning to LLVM (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC paper])
+* Add run-time adaptation with function cloning based on collected optimization statistics and decision trees (see [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC HiPEAC'05] and [http://arxiv.org/abs/1506.06256 CPC'15])
 
 === Improving CK usability ===
 * Enable reproducibility of experimental workflows for Artifact Evaluation by pulling all dependent Git repos with a revision number (see GitHub issue [https://github.com/ctuning/ck/issues/11 #11]).
