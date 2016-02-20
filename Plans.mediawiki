@@ -2,7 +2,7 @@
 
 Here we list possible CK extension ideas for student internships, Google Summer of Code, EU short-term collaborative grants, etc:
 
-=== Assorted issues ===
+=== Assorted ideas ===
 We list many extension ideas as issues in various CK GitHub repositories:
 
 * Universal multi-objective autotuning (program optimization): https://github.com/ctuning/ck-autotuning/issues
