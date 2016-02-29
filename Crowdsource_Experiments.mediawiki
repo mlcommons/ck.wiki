@@ -48,6 +48,8 @@ You can find current results [http://cTuning.org/crowd-results here]. Note that 
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpgpu GPGPUs]
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.nn NNs]
 
+You may easily reuse/extend meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
+
 == Prizes ==
 
 This is a community effort based on voluntary participation to help researchers collaboratively solve complex problems. 
