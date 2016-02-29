@@ -12,7 +12,8 @@ If you are interested to join our effort, share your public workloads
 for collaborative optimization and machine learning, get help
 to optimize your software and hardware, sponsor our non-profit activities,
 provide feedback and comments, do not hesitate to get in touch
-with Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]) - CK coordinator.
+with Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]) - CK 
+author and coordinator.
 
 Fell free to participate in discussions via our open mailing lists:
 
