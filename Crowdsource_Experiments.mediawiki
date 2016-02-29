@@ -50,6 +50,15 @@ workloads that may be several megabytes of size. Finally, we suggest you to sele
 
 === Using Laptops, Desktops, Servers and Data Centers ===
 
+If you use Linux or Windows, you can participate in experiment crowdsourcing from CMD using several simple steps:
+# Check that you have Python >= 2.7 and Git installed
+# Download CK from [http://github.com/ctuning/ck GitHub]: $ git clone http://github.com/ctuning/ck ck-master
+# Point PATH variable to ck-master/bin: $ export PATH=$PWD/ck-master/bin:$PATH
+# Pull all repos for crowd-tuning (one of the examples of collaborative program optimization and machine learning): $ ck pull repo:ck-crowdtuning
+# Start interactive experiment crowdsourcing: ck crowdsource experiments
+# Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm
+
+Don't hesitate to provide feedback or ask questions using our [https://groups.google.com/forum/#!forum/collective-knowledge public CK mailing list]!
 
 == Crowd results ==
 
