@@ -45,7 +45,7 @@ Though this
 [http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] regularly provides some prizes such as Google Play vouchers for the most actively participating users (see [http://adapt-workshop.org ADAPT'16] for example). We currently discuss new arrangements, so please follow our news or get in touch!
 
 == Related publications (long-term vision) ==
-* ''[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib All in BibTex]''
+* '''[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib All in BibTex]'''
 * [http://arxiv.org/abs/1506.06256 CPC'15]
 * [http://bit.ly/ck-date16 DATE'16]
 * [http://cknowledge.org/interactive-report CK-based interactive and reproducible report]
