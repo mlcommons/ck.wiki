@@ -1,13 +1,14 @@
 ''[[Home|Home]]''
 
 Our long-term dream is to involve the interdisciplinary
-community to enable truly open, collaborative, rigorous and
-reproducible computer systems' research and experimentation
-similar to physics, open-source software movement and
-Wikipedia. Hence, we are open to collaborations and
-interested in your feedback! If you have any questions,
-comments and suggestions, do not hesitate to get in touch
-with Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]).
+community to solve complex research problems and enable
+truly open, collaborative, rigorous and reproducible
+computer systems' research and experimentation similar
+to physics, open-source software movement and Wikipedia.
+Hence, we are interested in collaborative projects and your
+feedback! If you have any questions, comments and
+suggestions, do not hesitate to contact Grigori Fursin
+([mailto:Grigori.Fursin@cTuning.org]).
 
 You can also participate in discussions via our open mailing lists:
 
