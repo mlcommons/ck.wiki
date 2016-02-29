@@ -44,8 +44,7 @@ boost innovation in science and technology, and eventually make our planet green
 === Using Android-based mobile devices ===
 
 If you have an Android-based mobile device (mobile phone, tablet, etc), you can participate
-in collaborative optimization and machine learning by simply installing [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments this app] and pressing Start button. Though not obligatory,
-we suggest you to connect your device to power supply to avoid frequency changes. We also strongly suggest
+in collaborative optimization and machine learning by simply installing [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments this app] from Google Play and pressing Start button - that's all! Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. We also strongly suggest
 you to use unlimited Internet since this app will be downloading various randomly optimized 
 workloads that may be several megabytes of size. Finally, we suggest you to select mode "run crowd-tuning continuously" and leave this app running for several hours or for the whole night!
 
@@ -66,6 +65,10 @@ You can find current results [http://cTuning.org/crowd-results here]. Note that 
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.nn NNs]
 
 You may easily reuse/extend meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
+
+== Plans ==
+Our collaborative approach opens up many interesting R&D opportunities. Our current shared experimental scenarios including GCC and LLVM compiler flag tuning, and we plan to add automatic OpenCL/CUDA tuning, scalability testing, compiler bug detection and numerical stability analysis (see CK-based interactive report: http://cknowledge.org/interactive-report )! If you are interested to join and/or sponsor this R&D,
+do not hesitate to [http://github.com/ctuning/ck/Contacts get in touch]!
 
 == Prizes ==
 
