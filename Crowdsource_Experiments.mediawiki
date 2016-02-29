@@ -68,7 +68,7 @@ You may easily reuse/extend meta of the participating platforms via this [http:/
 
 == Plans ==
 Our collaborative approach opens up many interesting R&D opportunities. Our current shared experimental scenarios including GCC and LLVM compiler flag tuning, and we plan to add automatic OpenCL/CUDA tuning, scalability testing, compiler bug detection and numerical stability analysis (see CK-based interactive report: http://cknowledge.org/interactive-report )! If you are interested to join and/or sponsor this R&D,
-do not hesitate to [http://github.com/ctuning/ck/Contacts get in touch]!
+do not hesitate to [http://github.com/ctuning/ck/wiki/Contacts get in touch]!
 
 == Prizes ==
 
