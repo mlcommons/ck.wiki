@@ -16,8 +16,8 @@ and cost, and lack of universal knowledge exchange.
 
 It is now uncommon to get 10x speedups, 2x size reduction 
 and 40% energy reductions for popular algorithms (DNN, vision, BLAS) 
-after manual and auto-tuning on newest hardware 
-(see [cknowledge.org/interactive-report CK-based interactive report],
+after manual or automatic multi-objective optimization on newest hardware 
+(see [http://cknowledge.org/interactive-report CK-based interactive report],
 [http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
 [http://arxiv.org/abs/1506.06256 CPC'15 ])!
 
@@ -29,9 +29,9 @@ process results using machine learning, and
 use continuously growing collective knowledge
 to predict optimal program optimizations and hardware designs.
 
-Unified API and web services of CK considerably simplifies
+Unified API and web services of CK helped us to considerably simplify
 this task. It is now possible to crowdsource various experimentation 
-(compiler/OpenCL multi-objective auto-tuning, bug detection, benchmarking)
+(compiler/OpenCL multi-objective autotuning, bug detection, benchmarking)
 across spare mobile phones, tablets, PCs, HPC servers, data centers, 
 cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@home].
 
