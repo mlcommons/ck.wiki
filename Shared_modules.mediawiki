@@ -41,6 +41,7 @@ your modules manually at the end of this list.
 == Shared modules and their actions (automatically generated list) ==
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -64,24 +65,6 @@ CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 Actions (functions):
 
 * ''transform'' - transform algorithm
-
-=== algorithm.scalability (ck-crowdtuning) ===
-
-Desc: TBD: checking program scalability and report back to author unexpected behavior<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''show'' - show results
-
-=== algorithm.selection (ck-crowdtuning) ===
-
-Desc: crowdsource optimal algorithm selection<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''show'' - show results
 
 === all (default) ===
 
@@ -137,59 +120,6 @@ Actions (functions):
 * ''extract_opts_new'' - extract optimization flags and parameters from a compiler for autotuning (currently from GCC --help:optimizers and sources)
 * ''extract_to_pipeline'' - prepare compiler flag choices for universal tuning via program pipeline (experimental workflow)
 * ''html_viewer'' - viewing compiler description as HTML
-
-=== compiler.cuda.ws.t (ck-crowdtuning) ===
-
-Desc: crowdsourcing CUDA compiler optimization<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''show'' - show results
-
-=== compiler.flags.gcc.t (ck-crowdtuning) ===
-
-Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''add_solution'' - add new solution
-* ''crowdtune'' - 
-* ''process'' - process crowdtuning results
-* ''prune'' - prune compiler flags
-* ''rebuild_cmd'' - rebuild compiler cmd from choices
-* ''show'' - show results
-
-=== compiler.flags.t (ck-crowdtuning) ===
-
-Desc: compiler flags crowdtuning (crowdsource autotuning via spare computers such as mobile devices)<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''crowdtune'' - 
-* ''prune'' - prune compiler flags
-* ''show'' - show results
-
-=== compiler.opencl.bugs (ck-crowdtuning) ===
-
-Desc: crowdsourcing OpenCL compiler bugs<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''show'' - show results
-
-=== compiler.opencl.lws.t (ck-crowdtuning) ===
-
-Desc: crowdtune OpenCL algorithms<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''crowdtune'' - crowdtune OpenCL algorithms
-* ''show'' - show results
 
 === dataset (ck-autotuning) ===
 
@@ -350,16 +280,233 @@ Actions (functions):
 * ''filter'' - filter / pre-process data
 * ''get'' - get points from multiple entries
 * ''get_all_meta'' - get all meta information from all entries
+* ''get_log_path'' - get log path
 * ''html_viewer'' - view experiment as html
 * ''list_points'' - list all points in a given entry
 * ''load_point'' - load all info about a given point (and subpoint)
+* ''log'' - log experiments
 * ''multi_stat_analysis'' - perform statistical analysis (with multiple points at the same time)
+* ''pack'' - pack experiments
 * ''replay'' - replay experiment == the same as reproduce
 * ''reproduce'' - reproduce/replay/rerun a given experiment
 * ''rerun'' - rerun experiment == the same as reproduce
 * ''sort_table'' - sort table, substitute index with a sequence (html)
 * ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
 * ''substitute_x_with_loop'' - substitute x axis in table with a sequence
+
+=== experiment.check.algorithm.scalability (ck-crowdtuning) ===
+
+Desc: crowdsource program scalability<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.check.numerical.stability (ck-crowdtuning) ===
+
+Desc: crowdsource program numerical stability<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.detect.opencl.bugs (ck-crowdtuning) ===
+
+Desc: crowdsource OpenCL bug detection<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.model.program.behavior (ck-crowdtuning) ===
+
+Desc: crowdsource modeling of program behavior<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags (ck-crowdtuning) ===
+
+Desc: crowdtune compiler flags (exploration)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+
+=== experiment.tune.compiler.flags.gcc (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (exploration)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.gcc.e (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (minimize execution time)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.gcc.e.x (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (minimize execution time, do not degrade code size)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.gcc.es (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (minimize execution time and code size)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.gcc.s (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (minimize code size, do not degrade execution time)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.gcc.x (ck-crowdtuning) ===
+
+Desc: crowdtune GCC compiler flags (do not degrade execution time, do not degrade code size)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.llvm (ck-crowdtuning) ===
+
+Desc: crowdtune LLVM compiler flags (exploration)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.llvm.e (ck-crowdtuning) ===
+
+Desc: crowdtune LLVM compiler flags (minimize execution time)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.llvm.e.x (ck-crowdtuning) ===
+
+Desc: crowdtune LLVM compiler flags (minimize execution time, do not degrade code size)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.compiler.flags.llvm.x (ck-crowdtuning) ===
+
+Desc: crowdtune LLVM compiler flags (do not degrade execution time, do not degrade code size)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.cuda.ws.e (ck-crowdtuning) ===
+
+Desc: crowdtune CUDA work size (execution time)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.opencl.lws.e (ck-crowdtuning) ===
+
+Desc: crowdtune OpenCL local work size (execution time)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.opencl.lws.ep (ck-crowdtuning) ===
+
+Desc: crowdtune OpenCL local work size (execution time/FPS vs energy)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
 
 === experiment.view (ck-analytics) ===
 
@@ -374,6 +521,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''merge_dicts'' - merge dictionaries in 2 files
 * ''process_all_files_recursively'' - process all files recursively using some action
 * ''refresh_json'' - update json file
 * ''replace_string_in_file'' - replace string in a file
@@ -420,6 +568,15 @@ CK Repo URL: default
 Actions (functions):
 
 * ''setup'' - setup CK (user, license, indexing, web service, etc)
+
+=== math.conditions (ck-analytics) ===
+
+Desc: check conditions<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''check'' - check conditions
 
 === math.frontier (ck-analytics) ===
 
@@ -507,15 +664,6 @@ Actions (functions):
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
 * ''setup'' - setup package (only register environment but do not install it)
 
-=== patterns (my_cool_project) ===
-
-Desc: <br>
-CK Repo URL: my_cool_project
-
-Actions (functions):
-
-* ''find'' - 
-
 === person (ck-dissemination-modules) ===
 
 Desc: dissemination: people<br>
@@ -566,17 +714,6 @@ Actions (functions):
 * ''init_device'' - init remote device (useful when preparing shared computational device)
 * ''show'' - show entries in user-friendly html format
 
-=== platform.accelerator (ck-env) ===
-
-Desc: describing and detecting platform's accelerators<br>
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-
-Actions (functions):
-
-* ''detect'' - detect various properties (features) of a given accelerator (GPU, FPGA, neural network accelerator, etc)
-* ''set_freq'' - set frequency of a given acelerator (if supported)
-* ''show'' - viewing entries as html
-
 === platform.cpu (ck-env) ===
 
 Desc: describing and detecting platform's CPUs<br>
@@ -588,11 +725,44 @@ Actions (functions):
 * ''set_freq'' - set frequency of a given CPU (if supported)
 * ''show'' - viewing entries as html
 
+=== platform.gpgpu (ck-env) ===
+
+Desc: describing and detecting platform's GPU<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given GPGPU
+* ''set_freq'' - set frequency of a given GPGPU (if supported)
+* ''show'' - viewing entries as html
+
+=== platform.gpu (ck-env) ===
+
+Desc: describing and detecting platform's GPU<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given GPU
+* ''set_freq'' - set frequency of a given GPU (if supported)
+* ''show'' - viewing entries as html
+
 === platform.init (ck-env) ===
 
 Desc: scripts and tools to initialize a given platform<br>
 CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
+
+=== platform.nn (ck-env) ===
+
+Desc: describing and detecting platform's GPU<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given neural network accelerator
+* ''set_freq'' - set frequency of a given neural network accelerator (if supported)
+* ''show'' - viewing entries as html
 
 === platform.os (ck-env) ===
 
@@ -622,15 +792,7 @@ Actions (functions):
 * ''run'' - run a given program
 * ''select_uoa'' - select program UOA in console mode
 * ''substitute_some_ck_keys'' - substitute some CK reserved keys
-
-=== program.benchmarking (ck-crowdtuning) ===
-
-Desc: crowdsource program benchmarking<br>
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-
-Actions (functions):
-
-* ''show'' - show results
+* ''xcrowdtune'' - crowdtune programs via list
 
 === program.experiment.speedup (ck-autotuning) ===
 
@@ -649,12 +811,29 @@ CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 
 Actions (functions):
 
+* ''add_solution'' - add new solution
+* ''classify'' - classify solutions
+* ''compare_results'' - compare results (if similar or not)
 * ''crowdsource'' - crowdsource program optimization
 * ''explore'' - explore program optimizations
-* ''generate_for_remote'' - generate experiment pack for crowdsourcing in remote hardware (mobile phones or tablets)
+* ''get'' - get solutions
+* ''get_workloads'' - get workloads for a given solution
+* ''initialize'' - initialize experiment
+* ''links'' - prepare links
+* ''prune'' - prune solutions
+* ''replay'' - replay solution
+* ''run'' - perform program optimization
 * ''show'' - show results via web service
-* ''submit_from_remote'' - submit results from remote device (for example, mobile phone)
 * ''test'' - test remote access
+
+=== program.optimization.mobile (ck-crowdtuning) ===
+
+Desc: collaborative program optimization using mobile devices (such as Android mobile phones and tables)<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''crowdsource'' - prepare experiments for crowdsourcing using mobile phones
 
 === program.output (ck-autotuning) ===
 
@@ -705,6 +884,7 @@ Actions (functions):
 * ''push'' - if a given repository is shared shared, push and commit it to GIT
 * ''recache'' - recache all local repositories (to speed up search)
 * ''remove'' - remove repository from CK
+* ''renew'' - renew repository (remove fully and pull again)
 * ''rm'' - remove repository from CK
 * ''unzip'' - unzip entries from an archive to a given CK repository
 * ''update'' - update repository description
@@ -764,12 +944,6 @@ Actions (functions):
 
 * ''cmd'' - show cmd
 * ''test'' - test CK functionality (under development)
-
-=== text (my_cool_project) ===
-
-Desc: <br>
-CK Repo URL: my_cool_project
-
 
 === tmp (default) ===
 
