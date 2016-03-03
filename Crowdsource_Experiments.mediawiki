@@ -14,14 +14,14 @@ between all software and hardware components, multiple strict
 requirements placed on performance, power consumption, size, reliability
 and cost, and lack of universal knowledge exchange.
 
-It is now uncommon to get 10x speedups, 2x size reduction 
+It is not uncommon to get 10x speedups, 2x size reduction 
 and 40% energy reductions for popular algorithms (DNN, vision, BLAS) 
 after manual or automatic multi-objective optimization on newest hardware 
 (see [http://cknowledge.org/interactive-report CK-based interactive report],
 [http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
 [http://arxiv.org/abs/1506.06256 CPC'15 ])!
 
-During past 10 years, we have been developing collaborative 
+Eventually, we decided to develop collaborative 
 [http://cTuning.org methodology and tools] to crowdsource 
 optimization and testing (compilers, OpenCL, CUDA, etc) 
 across numerous and diverse computer systems, 
@@ -29,9 +29,10 @@ process results using machine learning, and
 use continuously growing collective knowledge
 to predict optimal program optimizations and hardware designs.
 
-Unified API and web services of CK helped us to considerably simplify
-this task. It is now possible to crowdsource various experimentation 
-(compiler/OpenCL multi-objective autotuning, bug detection, benchmarking)
+Unified JSON API and web services of [http://cknowledge.org Collective Knowledge Framework and repository] 
+helped us to considerably simplify this task. It is now possible 
+to crowdsource various experimentation (compiler/OpenCL multi-objective autotuning, 
+bug detection, benchmarking)
 across spare mobile phones, tablets, PCs, HPC servers, data centers, 
 cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@home].
 
@@ -55,8 +56,13 @@ If you use Linux or Windows, you can participate in experiment crowdsourcing fro
 # Download CK from [http://github.com/ctuning/ck GitHub]: $ git clone http://github.com/ctuning/ck ck-master
 # Point PATH variable to ck-master/bin: $ export PATH=$PWD/ck-master/bin:$PATH
 # Pull all repos for crowd-tuning (one of the examples of collaborative program optimization and machine learning): $ ck pull repo:ck-crowdtuning
-# Start interactive experiment crowdsourcing: ck crowdsource experiments
+# Start interactive experiment crowdsourcing: $ ck crowdsource experiments
 # Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm
+
+By the way, it is possible to autotune any shared program locally, reproduce results, plot graphs, etc simply via
+
+$ ck list program
+$ ck autotune program:{above program name}
 
 Don't hesitate to provide feedback or ask questions using our [https://groups.google.com/forum/#!forum/collective-knowledge public CK mailing list]!
 
@@ -87,8 +93,8 @@ We would like to thank [http://dividiti.com dividiti (UK)] and [http://cTuning.o
 
 == Related publications (long-term vision) ==
 * '''[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib All in BibTex]'''
-* [http://arxiv.org/abs/1506.06256 CPC'15]
 * [http://bit.ly/ck-date16 DATE'16]
+* [http://arxiv.org/abs/1506.06256 CPC'15]
 * [http://cknowledge.org/interactive-report CK-based interactive and reproducible report]
 * [http://hal.inria.fr/hal-01054763 JSP'14]
 * [http://arxiv.org/abs/1406.4020 TRUST@PLDI'14]
@@ -96,6 +102,7 @@ We would like to thank [http://dividiti.com dividiti (UK)] and [http://cTuning.o
 * [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:UebtZRa9Y70C PLDI'10]
 * [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC HiPEAC'09]
 * [https://hal.inria.fr/inria-00436029 GCC Summit'09]
+* [https://www.youtube.com/watch?v=Q94yWxXUMP0 YouTube video about CK at PyData'15]
 
 == Previous work ==
 === Collective Mind (2012-2014) === 
