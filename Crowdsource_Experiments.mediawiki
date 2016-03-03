@@ -3,9 +3,9 @@
 == Motivation ==
 
 We have been struggling with a lack of computational resources 
-and diverse workloads/data sets/hardware for our own research to 
-make faster, smaller, more power efficient reliable self-tuning software 
-and hardware for more than a decade! 
+and diverse workloads (benchmarks and data sets) and hardware 
+for our own research to enable faster, smaller, more power efficient 
+reliable self-tuning software and hardware for more than a decade! 
 
 Indeed, co-designing, testing and optimizing software and hardware 
 has become intolerably complex, ad-hoc, time consuming and error prone 
@@ -29,7 +29,8 @@ process results using machine learning, and
 use continuously growing collective knowledge
 to predict optimal program optimizations and hardware designs.
 
-Unified JSON API and web services of [http://cknowledge.org Collective Knowledge Framework and repository] 
+Unified JSON API and web services of the 4th version of the cTuning infrastructure 
+aka [http://cknowledge.org Collective Knowledge] 
 helped us to considerably simplify this task. It is now possible 
 to crowdsource various experimentation (compiler/OpenCL multi-objective autotuning, 
 bug detection, benchmarking)
@@ -80,6 +81,10 @@ You can find current results [http://cTuning.org/crowd-results here]. Note that 
 * [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.nn NNs]
 
 You may easily reuse/extend meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
+
+== Adding your own workloads ==
+It's not yet very user friendly, but you can already do it following [[Getting_started_guide_new_artifacts_crowdtuning|this guide]]. 
+We plan to gradually improve and simplify this process!
 
 == Plans ==
 Our collaborative approach opens up many interesting R&D opportunities. Our current shared experimental scenarios including GCC and LLVM compiler flag tuning, and we plan to add automatic GCC/LLVM comparison, creation of small and representative benchmarks, OpenCL/CUDA tuning, scalability testing, compiler bug detection and numerical stability analysis (see CK-based interactive report: http://cknowledge.org/interactive-report )! We also encourage the community to share more realistic workloads 
