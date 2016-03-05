@@ -1,32 +1,17 @@
 ''[[Home|Home]]''
 
-Our long-term dream is to involve the interdisciplinary
-community to collaboratively solve complex research problems.
-We also hope that our Collective Knowledge technology will 
-eventually enable truly open, collaborative, rigorous and 
-reproducible computer systems' research and experimentation 
-similar to physics, open-source software movement and Wikipedia.
+We are developing an open-source technology to let the interdisciplinary community collaboratively solve complex computer engineering problems. We hope that our open-source Collective Knowledge framework will eventually enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia.
 
-We have many ideas and on-going academic and industrial projects.
-If you are interested to join our effort, share your public workloads
-for collaborative optimization and machine learning, get help
-to optimize your software and hardware, sponsor our non-profit activities,
-provide feedback and comments, do not hesitate to get in touch
-with Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]) - CK 
-author and coordinator.
+We have many ideas and on-going academic and industrial projects. If you are interested to join our effort, share your public workloads for collaborative optimization and machine learning, get help to optimize your software and hardware, sponsor our non-profit activities, provide feedback and comments, please feel free to contact Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]) - CK author and coordinator.
 
-Fell free to participate in discussions via our open mailing lists:
+Please, do not hesitate to ask questions or participate in discussions via our open mailing lists:
 
-* [http://groups.google.com/group/collective-knowledge collective-knowledge Google group] to ask questions about CK, suggest improvements, and have general discussions related to open research; 
-* [http://groups.google.com/group/ctuning-discussions ctuning-discussions Google group] to discuss how to systematize and accelerate computer systems's research including benchmarking, multi-objective optimization, run-time adaptation and HW/SW co-design of faster, smaller, more power efficient and reliable computer systems (from mobile and IoT devices to data centers and Exascale super computers].
+* [http://groups.google.com/group/collective-knowledge collective-knowledge Google group] to discuss Collective Knowledge technology including open research, artifact sharing and experiment crowdsourcing; 
+* [http://groups.google.com/group/ctuning-discussions ctuning-discussions Google group] to discuss how to enable faster, smaller, more power efficient and reliable self-tuning computer systems's (from mobile and IoT devices to data centers and Exascale super computers].
 
-We are sometimes available via IRC channel #ctuning
-at freenode.net. To join our channel, please click
-[irc://irc.freenode.com:6667/ctuning here] (you may just
-need to ping us in advance). We occasionally demonstrate
-there how to use CK (for example, to convert your ad-hoc
-research objects to reusable components with unified JSON
-API, to demo program/hardware autotuning, to crowdsource
-autotuning across mobile devices, to show how to use
-machine learning to build adaptive, self-tuning
-applications, etc.) or answer questions.
+We are sometimes available via IRC channel #ctuning at freenode.net. To join our channel, please click [irc://irc.freenode.com:6667/ctuning here] (you may just need to ping us in advance). We occasionally demonstrate
+there how to use CK (for example, to convert your ad-hoc research objects to reusable components with unified JSON
+API, to demo program/hardware autotuning, to crowdsource autotuning across mobile devices, to show how to use
+machine learning to build adaptive, self-tuning applications, etc.) or answer questions.
+
+Thank you for your interest!
