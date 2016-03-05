@@ -57,7 +57,7 @@ If you use Linux or Windows, you can participate in experiment crowdsourcing fro
 # Download CK from [http://github.com/ctuning/ck GitHub]: $ git clone http://github.com/ctuning/ck ck-master
 # Point PATH variable to ck-master/bin: $ export PATH=$PWD/ck-master/bin:$PATH
 # Pull all repos for crowd-tuning (one of the examples of collaborative program optimization and machine learning): $ ck pull repo:ck-crowdtuning
-# Start interactive experiment crowdsourcing: $ ck crowdsource experiments
+# Start interactive experiment crowdsourcing: $ ck crowdsource experiment
 # Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm
 
 By the way, it is possible to autotune any shared program locally, reproduce results, plot graphs, etc simply via
