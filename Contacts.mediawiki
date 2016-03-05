@@ -1,8 +1,10 @@
 ''[[Home|Home]]''
 
+Main contact: [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] (CK author and coordinator)
+
 We are developing an open-source technology to let the interdisciplinary community collaboratively solve complex computer engineering problems. We hope that our open-source Collective Knowledge framework will eventually enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia.
 
-We have many ideas and on-going academic and industrial projects. If you are interested to join our effort, share your public workloads for collaborative optimization and machine learning, get help to optimize your software and hardware, sponsor our non-profit activities, provide feedback and comments, please feel free to contact Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org]) - CK author and coordinator.
+We have many ideas and on-going academic and industrial projects. If you are interested to join our effort, share your public workloads for collaborative optimization and machine learning, get help to optimize your software and hardware, sponsor our non-profit activities, provide feedback and comments, please feel free to contact Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org])!
 
 Please, do not hesitate to ask questions or participate in discussions via our open mailing lists:
 
