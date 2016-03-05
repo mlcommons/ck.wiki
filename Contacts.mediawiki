@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-Main contact: Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org] or [mailto:grigori@dividiti.com]) - CK author and R&D coordinator
+Main contact: Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org] or [mailto:grigori@dividiti.com]) - CK author and R&D coordinator.
 
 We are developing an open-source technology to let the interdisciplinary community collaboratively solve complex computer engineering problems. We hope that our open-source Collective Knowledge framework will eventually enable truly open, collaborative, rigorous and reproducible computer systems' research and experimentation similar to physics, open-source software movement and Wikipedia.
 
