@@ -22,8 +22,11 @@ after manual or automatic multi-objective optimization on newest hardware
 [http://arxiv.org/abs/1506.06256 CPC'15 ])!
 
 Eventually, we decided to develop collaborative 
-[http://cTuning.org methodology and tools] to crowdsource 
-optimization and testing (compilers, OpenCL, CUDA, etc) 
+[http://cTuning.org methodology, repository and tools] to 
+let the community share various workloads via GitHub (realistic
+programs, benchmarks, kernels, codelets, data sets), gradually
+expose all design and optimization choices, 
+crowdsource optimization and testing (compilers, OpenCL, CUDA, etc) 
 across numerous and diverse computer systems, 
 process results using machine learning, and 
 use continuously growing collective knowledge
