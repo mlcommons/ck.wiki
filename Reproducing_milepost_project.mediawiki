@@ -15,17 +15,17 @@ data set and hardware features. See:
 
 === Obtaining the workflow with all dependencies ===
 
-$ ck pull all --kernel
-$ ck pull repo:reproduce-milepost-project
+ $ ck pull all --kernel
+ $ ck pull repo:reproduce-milepost-project
 
 You may need to install the following dependencies for Linux 
 to compile MILEPOST GCC via CK:
 
-$ apt-get install g++-multilib libc6-dev-i386
+ $ apt-get install g++-multilib libc6-dev-i386
 
 Then you can try to install all tools via:
 
-$ ck install package:compiler-ctuning-cc-2.5-plugins-src-linux
+ $ ck install package:compiler-ctuning-cc-2.5-plugins-src-linux
 
 Note, that above command should normally install
 all dependencies needed for MILEPOST GCC (including GMP, MPFR, MPC, etc)
@@ -36,7 +36,7 @@ and normally just press Enter (answering Yes to all questions).
 You can find a demo entry with several scripts demonstrating 
 how to extract semantic program features:
 
-$ ck find demo:ctuning-cc
+ $ ck find demo:ctuning-cc
 
 This directory you have a demo script ''_use_ctuning_cc_directly_extract_features.sh''
 as well as ''susan corners'' program written in C. When you run this script, it should 
@@ -54,11 +54,11 @@ We extracted and saved semantic MILEPOST features in CK format for
 all shared workloads (such as from the [http://github.com/ctuning/ctuning-programs ctuning-programs repo]).
 You can find them via:
 
-$ ck list program.static.features
+ $ ck list program.static.features
 
 For example, you can use features per function for susan program via CMD:
 
-$ ck load program.static.features:cbench-automotive-susan
+ $ ck load program.static.features:cbench-automotive-susan
 
 You can load above features using CK:
 
