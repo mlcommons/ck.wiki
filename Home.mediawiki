@@ -24,6 +24,7 @@
 ** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
+** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
 ** [[Generic_Tutorial|Requesting CK tutorial]]'''''
 
 * CK specification
