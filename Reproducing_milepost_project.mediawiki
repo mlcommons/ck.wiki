@@ -1,0 +1,49 @@
+''[[Home|Home]]''
+
+Here we describe how to install [http://ctuning.org/milepost-gcc MILEPOST GCC] 
+and [http://cTuning.org/ctuning-cc cTuning CC] via CK
+to be able to extract semantic program features and enable
+research on self-tuning compilers. However, note that 
+MILEPOST GCC is now quite outdated, and we now use another 
+approach where we first find unexpected behavior and optimizations,
+cluster benchmarks, and only then find related program,
+data set and hardware features. See:
+
+* http://cknowledge.org/repo
+* http://arxiv.org/abs/1506.06256
+* http://hal.inria.fr/hal-01054763
+
+=== Obtaining the workflow with all dependencies ===
+
+$ ck pull all --kernel
+$ ck pull repo:reproduce-milepost-project
+
+You may need to install the following dependencies for Linux 
+to compile MILEPOST GCC via CK:
+
+$ apt-get install g++-multilib libc6-dev-i386
+
+Then you can try to install all tools via:
+
+$ ck install package:compiler-ctuning-cc-2.5-plugins-src-linux
+
+Note, that above command should normally install
+all dependencies needed for MILEPOST GCC (including GMP, MPFR, MPC, etc)
+as well as cTuning CC and GCC plugins. You can follow questions
+and normally just press Enter (answering Yes to all questions).
+
+=== Checking feature extraction ===
+You can find a demo entry with several scripts demonstrating 
+how to extract semantic program features:
+
+$ ck find demo:ctuning-cc
+
+This directory you have a demo script ''_use_ctuning_cc_directly_extract_features.sh''
+as well as ''susan corners'' program written in C. When you run this script, it should 
+normally extract features of this program into tmp directory.
+
+Then you can similarly extract features for your C, C++ and Fortran applications ...
+
+Script ''_use_ctuning_cc_via_ck_pipeline.sh'' shows you how to automatically extract
+semantic MILEPOST program features from programs in CK format (via CK universal
+autotuning workflow).
