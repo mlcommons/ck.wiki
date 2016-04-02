@@ -47,3 +47,25 @@ Then you can similarly extract features for your C, C++ and Fortran applications
 Script ''_use_ctuning_cc_via_ck_pipeline.sh'' shows you how to automatically extract
 semantic MILEPOST program features from programs in CK format (via CK universal
 autotuning workflow).
+
+=== Using already extracted features from CK workloads ===
+
+We extracted and saved semantic MILEPOST features in CK format for
+all shared workloads (such as from the [http://github.com/ctuning/ctuning-programs ctuning-programs repo]).
+You can find them via:
+
+$ ck list program.static.features
+
+For example, you can use features per function for susan program via CMD:
+
+$ ck load program.static.features:cbench-automotive-susan
+
+You can load above features using CK:
+
+ import ck.kernel as ck
+ r=ck.access({'action':'load', 'module_uoa':'program.static.features', 'data_uoa':'cbench-automotive-susan'})
+ if r['return']>0: return r
+ static_features=r['dict'].get('features',{}).get('program_static_milepost_features',{})
+
+
+
