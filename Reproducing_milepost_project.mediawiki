@@ -63,9 +63,8 @@ $ ck load program.static.features:cbench-automotive-susan
 You can load above features using CK:
 
  import ck.kernel as ck
- r=ck.access({'action':'load', 'module_uoa':'program.static.features', 'data_uoa':'cbench-automotive-susan'})
+ r=ck.access({'action':'load', 
+              'module_uoa':'program.static.features', 
+              'data_uoa':'cbench-automotive-susan'})
  if r['return']>0: return r
  static_features=r['dict'].get('features',{}).get('program_static_milepost_features',{})
-
-
-
