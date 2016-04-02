@@ -67,4 +67,4 @@ You can load above features using CK:
               'module_uoa':'program.static.features', 
               'data_uoa':'cbench-automotive-susan'})
  if r['return']>0: return r
- static_features=r['dict'].get('features',{}).get('program_static_milepost_features',{})
+ sfeatures=r['dict'].get('features',{}).get('program_static_milepost_features',{})
