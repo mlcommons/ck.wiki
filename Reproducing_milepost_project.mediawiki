@@ -68,3 +68,6 @@ You can load above features using CK:
               'data_uoa':'cbench-automotive-susan'})
  if r['return']>0: return r
  sfeatures=r['dict'].get('features',{}).get('program_static_milepost_features',{})
+
+=== Implementing optimization prediction service in CK ===
+cTuning CC is still connected to the deprecated Collective Mind JSON service (http://cknowledge.ddns.net/cm/repo/?cm_menu=scenarios&cm_submenu=ctuning_pipeline_build_and_run_program_predict_opt). We plan to implement it in CK (see ck-autotuning ticket https://github.com/ctuning/ck-autotuning/issues/10).
