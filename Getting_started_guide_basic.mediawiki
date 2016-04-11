@@ -18,7 +18,7 @@ or publicly) or receive a feedback from them.
 
 First, we would create a directory with the name of the project 
 ''my_cool_project''. Then we usually create a bash, batch or 
-Python script ''find_patterns'' where we will most likely hardwire
+Python script ''detect_patterns'' where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
 iterate over files, load them, search for pattern and save results. 
@@ -170,30 +170,29 @@ Note, that after clean installation, you always have two repositories:
 === Converting ad-hoc script to a unified CK module ===
 
 Next, we create a new CK module inside this repository 
-with a unified invocation instead of "find_patterns" 
+with a unified invocation instead of "detect_patterns" 
 simply as following:
 
 <pre>
- $ ck add my_cool_project:module:patterns --func=find --quiet
+ $ ck add my_cool_project:module:patterns --func=detect --quiet
 </pre>
 
-Now you have a working dummy module ''patterns'' with an action ''find''
+Now you have a working dummy module ''patterns'' with an action ''detect''
 inside your project repository ''my_cool_project''. You can invoke it
 from command line as following:
 
 <pre>
- $ ck find patterns
+ $ ck detect patterns
 </pre>
 
 It simply prints command line options converted into Python dictionary (JSON).
-
 
 This dummy module is implemented in Python and you can find it via:
 <pre>
  $ ck find module:patterns
 </pre>
 
-There, you should find Python source file ''module.py'' with a function ''find''
+There, you should find Python source file ''module.py'' with the dummy function ''detect''
 where you can re-implement your script functionality as we will demonstrate later.
 
 Note, that such functions should always return a dictionary
