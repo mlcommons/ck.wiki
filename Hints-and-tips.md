@@ -2,7 +2,7 @@
 
 ## Changing Git protocol from HTTPS to SSH
 
-The default protocol for pulling CK repositories is HTTPS. For example, the ["Getting Started Guide"](https://github.com/ctuning/ck/wiki/Getting_started_guide) pulls the <code>ck-programs</code> repository as follows:
+The default protocol for pulling CK repositories is HTTPS. For example, the ["Getting Started Guide"](https://github.com/ctuning/ck/wiki/Getting_started_guide) pulls the <code>ctuning-programs</code> repository as follows:
 
 <pre>
  $ ck pull repo:ctuning-programs

@@ -159,8 +159,8 @@ Linux:
 ** ''ck pull repo:ck-env''
 ** ''ck pull repo:ck-analytics''
 ** ''ck pull repo:ck-autotuning''
-** ''ck pull repo:ck-programs''
-** ''ck pull repo:ck-datasets-min''
+** ''ck pull repo:ctuning-programs''
+** ''ck pull repo:ctuning-datasets-min''
 
 * Use internal web-based repository browser (from ck-web repository)
 ** http://localhost:3344
