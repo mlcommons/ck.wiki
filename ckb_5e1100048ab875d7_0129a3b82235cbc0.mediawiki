@@ -1,3 +1,5 @@
+''[[Home|Home]]''
+
 = soft:compiler.java =
 
 You can install latest (or required) Java SDK (JDK) as following:
