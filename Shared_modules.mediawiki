@@ -41,7 +41,6 @@ your modules manually at the end of this list.
 == Shared modules and their actions (automatically generated list) ==
 
 
-
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -128,6 +127,7 @@ CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
+* ''check_size'' - check size of all data sets and if less than threshold, add tag "small"
 * ''generate'' - TBD: generate new data sets to cover unseen behavior
 * ''import_all_files'' - 
 * ''prune'' - prune data sets to find minimal representative data set covering behavior
@@ -213,6 +213,9 @@ CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemi
 Desc: dissemination: presentations<br>
 CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
+Actions (functions):
+
+* ''add'' - add presentation
 
 === dissemination.press-release (ck-dissemination-modules) ===
 
@@ -508,6 +511,15 @@ Actions (functions):
 * ''prune'' - prune compiler flags to find minimal set of choices
 * ''replay'' - replay optimization
 
+=== experiment.user (ck-crowdtuning) ===
+
+Desc: experiment participants and their stats<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''show'' - show users
+
 === experiment.view (ck-analytics) ===
 
 Desc: customizable views for experiments<br>
@@ -525,6 +537,33 @@ Actions (functions):
 * ''process_all_files_recursively'' - process all files recursively using some action
 * ''refresh_json'' - update json file
 * ''replace_string_in_file'' - replace string in a file
+
+=== gemmbench.crowdtuning (gemmbench) ===
+
+Desc: basic gemmbench crowdtuning<br>
+CK Repo URL: [https://github.com/dividiti/gemmbench gemmbench]
+
+Actions (functions):
+
+* ''clean'' - clean results
+* ''show'' - show interactive results
+* ''start'' - start gemmbench crowdtuning
+
+=== glsl_shader (ck-ogl-testing) ===
+
+Desc: GLSL shader<br>
+CK Repo URL: [https://github.com/paulthomson/ck-ogl-testing.git ck-ogl-testing]
+
+Actions (functions):
+
+* ''check_diff'' - check diff
+* ''get_image'' - get image using a given shader
+
+=== glsl_shader.transformed (ck-ogl-testing) ===
+
+Desc: Transformed GLSL shader<br>
+CK Repo URL: [https://github.com/paulthomson/ck-ogl-testing.git ck-ogl-testing]
+
 
 === graph (ck-analytics) ===
 
@@ -794,6 +833,12 @@ Actions (functions):
 * ''substitute_some_ck_keys'' - substitute some CK reserved keys
 * ''xcrowdtune'' - crowdtune programs via list
 
+=== program.dynamic.features (ck-autotuning) ===
+
+Desc: program semantic features<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+
 === program.experiment.speedup (ck-autotuning) ===
 
 Desc: example of a script to reproduce and crowdsource experiments: checking program speedups vs a set of compiler flags vs a few data sets<br>
@@ -820,6 +865,7 @@ Actions (functions):
 * ''get_workloads'' - get workloads for a given solution
 * ''initialize'' - initialize experiment
 * ''links'' - prepare links
+* ''problem'' - record problems (for example, when impossible to detect CPU during mobile device crowdtuning)
 * ''prune'' - prune solutions
 * ''replay'' - replay solution
 * ''run'' - perform program optimization
@@ -855,6 +901,9 @@ CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 Desc: program semantic features<br>
 CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
+Actions (functions):
+
+* ''extract'' - extract program static milepost features
 
 === qr-code (ck-web) ===
 
@@ -886,6 +935,7 @@ Actions (functions):
 * ''remove'' - remove repository from CK
 * ''renew'' - renew repository (remove fully and pull again)
 * ''rm'' - remove repository from CK
+* ''show'' - show remote repo in a browser
 * ''unzip'' - unzip entries from an archive to a given CK repository
 * ''update'' - update repository description
 * ''where'' - find local path to a given repository
@@ -922,9 +972,14 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''check'' - check if software is installed
+* ''check_target'' - check that host and target OS is supported
 * ''detect'' - detect version of a given software
+* ''get_version'' - low-level function to get version (will be substituted)
+* ''print_help'' - print help for this software entry
 * ''search_tool'' - search tool in pre-defined paths
 * ''setup'' - setup CK environment for a given software
+* ''split_version'' - split version
 
 === table (ck-analytics) ===
 
