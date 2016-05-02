@@ -134,7 +134,7 @@ variable "CK_PYTHON", i.e.:
 <pre>
  $ export CK_PYTHON=python3
 </pre> 
- or
+or
 <pre>
  $ export CK_PYTHON=python
 </pre>
