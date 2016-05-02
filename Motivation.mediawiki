@@ -74,8 +74,7 @@ to be powerful enough to help scientists and research engineers:
 
 * obtain help from an interdisciplinary community to explain unexpected behavior when reproducing experiments, solve it by improving related CK modules and entries, and immediately push changes back to the community (similar to Wikipedia);
 
-* simplify the use of statistical analysis and predictive analytics techniques for non-specialists via CK modules and help you process large amount of experimental results (possibly on the fly via active learning), share and
-improve predictive models and features (knowledge), and effectively compact "big data".
+* simplify the use of statistical analysis and predictive analytics techniques for non-specialists via CK modules and help you process large amount of experimental results (possibly on the fly via active learning), share and improve predictive models and features (knowledge), and effectively compact "big data".
 
 For example, our colleagues successfully use CK to
 accelerate computer systems' research and tackle issues
