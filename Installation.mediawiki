@@ -131,11 +131,13 @@ installation. If you get an error "no module named ck.kernel", you can
 force CK to use a specific Python version by changing environment 
 variable "CK_PYTHON", i.e.:
 
+<pre>
  $ export CK_PYTHON=python3
- 
+</pre> 
  or
-
+<pre>
  $ export CK_PYTHON=python
+</pre>
 
 == Test CK installation == 
 
