@@ -6,7 +6,8 @@
 
 * Introduction
 ** '''[[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]'''
-** [[Motivation|Longer term vision]]
+** [[Motivation|Motivation and history]]
+** [[Vision|Longer term vision]]
 ** [[Publications|Publications (including BibTex)]]
 
 * Artifacts (code and data) shared by the community in CK format
