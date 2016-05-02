@@ -47,7 +47,7 @@ experimental workflows from shared artifacts,
 apply predictive analytics and enable interactive articles.
 
 CK is an open-source (under permissive license),
-lightweight (< 1 MB) and very portable research SDK. It has
+lightweight (less than 1 MB) and very portable research SDK. It has
 minimal dependencies and simple interfaces with software
 written in C, C++, Fortran, Java, PHP and other languages.
 Please, check out CK documentation and Getting Started
