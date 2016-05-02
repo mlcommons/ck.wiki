@@ -25,8 +25,7 @@ more of the following problems:
 
 * you want to extract knowledge from raw data in form of models but never find time to master powerful predictive analytics techniques;
 
-* your organization pays dearly for its computational needs (in particular, for hardware and energy used in data
-centers and supercomputers) while you suspect they could be met at a fraction of the cost (if, for example, your
+* your organization pays dearly for its computational needs (in particular, for hardware and energy used in data centers and supercomputers) while you suspect they could be met at a fraction of the cost (if, for example, your
 deep learning algorithms could run 10 times faster).
 
 Over the past 15 years, we have suffered from all the above
