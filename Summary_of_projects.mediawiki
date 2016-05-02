@@ -16,5 +16,6 @@ We currently use and improve CK is the following computer systems' research proj
 
 * serving as a personal knowledge manager to organize, interconnect and preserve all personal coda and data via simple JSON meta with UIDs and semantic tags.
 
+<br>
 
 You are welcome to add your own CK-powered project here!
