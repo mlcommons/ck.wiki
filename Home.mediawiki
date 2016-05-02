@@ -43,6 +43,7 @@
 ** [[Development|Development conventions]]
 
 * CK high-level practical usage scenarios:
+** [[Summary_of_projects|Summary of CK-based projects]]
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
 *** [[Advanced_usage_productivity|Reusing CK kernel common productivity functions]]
