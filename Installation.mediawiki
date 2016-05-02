@@ -125,6 +125,18 @@ Linux:
  $ sudo python setup.py install
 </pre>
 
+By default, CK attempts to find and use the latest version of installed Python, 
+i.e. v3 and only then v2. However, this may cause ambiguities with above 
+installation. If you get an error "no module named ck.kernel", you can
+force CK to use a specific Python version by changing environment 
+variable "CK_PYTHON", i.e.:
+
+ $ export CK_PYTHON=python3
+ 
+ or
+
+ $ export CK_PYTHON=python
+
 == Test CK installation == 
 
 * ''ck'' or ''ck help'' - should print internal CK commands
