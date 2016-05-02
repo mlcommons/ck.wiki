@@ -9,8 +9,7 @@ more of the following problems:
 
 * instead of innovating, you spend weeks and months preparing ad-hoc experimental workflows, which you either throw away when your ideas are not validated or need to maintain (adapting to ever changing software, hardware, interfaces and data formats);
 
-* you have trouble sharing whole experimental workflows and results with your colleagues since they use different
-operating systems, tools, libraries and hardware (and they do need to use their latest environment rather than possibly outdated Docker or VM images);
+* you have trouble sharing whole experimental workflows and results with your colleagues since they use different operating systems, tools, libraries and hardware (and they do need to use their latest environment rather than possibly outdated Docker or VM images);
 
 * you have trouble managing and reusing your own scripts, tools, data sets and reproducing your own results from past projects; 
 
