@@ -56,8 +56,7 @@ Guide for more details: http://github.com/ctuning/ck/wiki
 Though seemingly simple, such agile approach already proved
 to be powerful enough to help scientists and research engineers:
 
-* abstract and unify access to their software, hardware and data via CK modules (wrappers) with a simple JSON API 
-while protecting users from continuous low-level changes and exposing only minimal information needed for research and experimentation (this, in turn, enables simple co-existence of multiple tools and libraries such as different versions of compilers including LLVM, GCC and ICC);
+* abstract and unify access to their software, hardware and data via CK modules (wrappers) with a simple JSON API while protecting users from continuous low-level changes and exposing only minimal information needed for research and experimentation (this, in turn, enables simple co-existence of multiple tools and libraries such as different versions of compilers including LLVM, GCC and ICC);
 
 * provide a simple and user-friendly directory structure (CK repositories) to gradually convert all local artifacts  (scripts, benchmarks, data sets, tools, results, predictive models, graphs, articles) into searchable, reusable and interconnected CK entries (components) with unique IDs and open JSON-based meta information while getting rid of all hardwired paths;
 
