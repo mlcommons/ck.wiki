@@ -2,81 +2,189 @@
 
 === Brief motivation ===
 
-[https://github.com/ctuning/ck/blob/master/README.md CK readme] (brief introduction, target audience and our solution).
+Motivation
+==========
+Are you an individual researcher or organization performing
+many experiments on a regular basis? You may find the Collective 
+Knowledge framework (CK) useful if you suffer from one or
+more of the following problems:
 
+* instead of innovating, you spend weeks and months preparing 
+ad-hoc experimental workflows, which you either throw away 
+when your ideas are not validated or need to maintain
+(adapting to ever changing software, hardware, interfaces and
+data formats);
 
+* you have trouble sharing whole experimental workflows 
+and results with your colleagues since they use different
+operating systems, tools, libraries and hardware
+(and they do need to use their latest environment rather 
+than possibly outdated Docker or VM images);
 
+* you have trouble managing and reusing your own scripts, tools, 
+data sets and reproducing your own results from past projects;
 
+* you have trouble retrieving data from your own or someone else's
+"black-box" database (particularly if you do not know the schema);
 
+* you spend lots of time updating your reports and papers whenever
+you obtain new results;
 
+* you do not have enough realistic workloads, benchmarks and data sets
+for your research;
 
+* you face the ever increasing number of experimental choices
+to explore in complex design and optimization spaces;
 
+* you accumulate vast amounts of raw experimental data but do not
+know what the data is telling you ("big data" problem);
 
-=== Collective Knowledge concept ===
+* you want to extract knowledge from raw data in form of models
+but never find time to master powerful predictive analytics techniques;
 
-The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 
+* your organization pays dearly for its computational needs
+(in particular, for hardware and energy used in data
+centers and supercomputers) while you suspect they could
+be met at a fraction of the cost (if, for example, your
+deep learning algorithms could run 10 times faster).
 
-Modules and related data entries are always assigned a unique identifier (UID) and may also have a user-friendly alias (referenced by UOA - UID Or Alias) and a brief description. Any data entry in the system can be found and cross-linked using ''CID=module_uoa:data_uoa''. 
+Over the past 15 years, we have suffered from all the above
+problems, which intolerably slowed down our own research
+(on developing faster, smaller, more energy efficient and
+reliable computer systems via multi-objective autotuning,
+machine learning and run-time adaptation). 
+Eventually, we have realized that the above problems 
+can only be tackled collaboratively by bringing together
+an interdisciplinary community.
 
-All data entries are kept on a native file system thus ensuring platform portability. Users can add or gradually update meta-description of any data entry in a popular and human readable JSON format that can be modified using any available editor. This meta-description can be transparently indexed by third-party Hadoop-based ElasticSearch tool to enable fast and powerful search capabilities. Furthermore, data entries in our format can be now easily archived, shared via GIT and moved between different local repositories and user machines.
+Hence, we designed Collective Knowledge (CK) as 
+just a small and highly customizable Python wrapper
+framework with a unified JSON API, command line, web
+services and meta-descriptions. This allows researchers 
+gradually warp and glue together any existing software, 
+hardware and data, share and reuse wrappers via Git, 
+unify information flow between them, quickly prototype 
+experimental workflows from shared artifacts, 
+apply predictive analytics and enable interactive articles.
 
-Such relatively simple approach already allowed us to gradually abstract, organize and share all our past knowledge (not only results and data but also code) along with publications, protect it from continuous changes in the system, make it searchable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
+CK is an open-source (under permissive license),
+lightweight (< 1 MB) and very portable research SDK. It has
+minimal dependencies and simple interfaces with software
+written in C, C++, Fortran, Java, PHP and other languages.
+Please, check out CK documentation and Getting Started
+Guide for more details: http://github.com/ctuning/ck/wiki
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+Though seemingly simple, such agile approach already proved
+to be powerful enough to help scientists and research engineers:
 
-At the end, CK is just a small python module with JSON API that glues together 
-user's code and data in local directories registered as CK repositories 
-(to be able to always find any code and data by CID). 
+* abstract and unify access to their software, hardware and data 
+via CK modules (wrappers) with a simple JSON API 
+while protecting users from continuous low-level changes
+and exposing only minimal information needed for research
+and experimentation (this, in turn, enables simple 
+co-existence of multiple tools and libraries such as 
+different versions of compilers including LLVM, GCC and ICC);
 
-Furthermore, CK can help deal with ever changing and possibly proprietary
-software and hardware by abstracting access to them via CK tool wrappers
-as conceptually shown below:
+* provide a simple and user-friendly directory structure 
+(CK repositories) to gradually convert all local artifacts 
+(scripts, benchmarks, data sets, tools, results, predictive models, 
+graphs, articles) into searchable, reusable and interconnected 
+CK entries (components) with unique IDs and open JSON-based meta 
+information while getting rid of all hardwired paths;
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-wrappers.png]]
+* quickly prototype research ideas from shared components
+as LEGO(TM), unify exchange of results in schema-free JSON
+format and focus on knowledge discovery (only when idea
+is validated you should spend extra time on adding proper
+types, descriptions and tests, and not vice versa);
 
-For example, users just need to set up CK environment for a given version
-of already pre-installed software (such as Intel compilers or SPEC benchmarks)
-and then use CK modules with JSON API to access such software as described
-in detail in this [[Getting_started_guide_tools|section]]. This allows
-researchers share their experimental setups while excluding proprietary 
-software and providing simple recipe how to install it and set up CK environment
-for unified communication. It also allows easy co-existence of multiple
-versions of related tools such as different version of LLVM and GCC compilers.
+* easily share CK repositories with whole experimental
+setups and templates with the community via popular public
+services including GitHub and BitBucket while keeping track
+of all development history;
 
-Such organization allows users to gradually convert any ad-hoc and hardwired analysis and experimental setups into unified pipelines (or workflows) assembled as LEGO (R) from interconnected CK modules and data entries. Furthermore, simple CK API with unified input and output allows to expose information flow to existing and powerful statistical analysis, classification and predictive modeling tools including R and SciPy. For example, CK helped us to convert and share all hardwired and script-based experimental setups from our past and current R&D on program auto-tuning and machine learning into the shareable CK pipelines conceptually presented in the following figure:
+* speed up search across all your local artifacts by JSON
+meta information using popular ElasticSearch (optional);
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
+* involve the community or workgroups to share realistic
+workloads, benchmarks, data sets, tools, predictive models 
+and features in a unified and customizable format;
 
-Furthermore, such pipelines can be replayed (repeated) anytime later provided a given ''JSON input'', ''module_uoa'' and ''action'' thus supporting our initiative on collaborative and reproducible R&D. At the same time, whenever any unexpected behavior is detected, community can help improve modules and provide missing descriptions or add more tools, modules and data to the pipelines to gradually and collaboratively explain unexpected behavior, ensure reproducibility and improve collective knowledge. 
+* reproduce empirical experimental results in a different environment 
+and under different conditions, and apply statistical analysis 
+(similar to physics) rather than just replicating them 
+- useful to analyze and validate varying results
+(such as performance and energy);
 
-Internally, modules and data should always be referenced by UID and not by alias to ensure compatibility between various modules, i.e. whenever API or data format of a given module becomes backward incompatible, we may keep the same alias (or add version), but we should change its UID. Thus, new and old modules will co-exist without breaking shared experimental workflows.
+* use built-in CK web server to view interactive graphs
+and articles while easily crowdsourcing experiments 
+using spare computational resources (mobile devices, data centers,
+supercomputers) and reporting back unexpected behavior; 
 
-Finally, CK implementation as a simple and open knowledge management SDK makes it easy to integrate it with other third-party technology such as iPython, web services, file managers, GUI frameworks, MediaWiki, Drupal, Visual Studio, Android Studio, Eclipse, etc. It can also be extended through higher-level and user-friendly tools similar to TortoiseGIT, iPython, phpmyadmin, etc. We expect that if our community will find CK useful, it will help us improve CK and and develop extensions for various practical research and experimentation scenarios.
+* obtain help from an interdisciplinary community to explain 
+unexpected behavior when reproducing experiments, solve it 
+by improving related CK modules and entries, and immediately 
+push changes back to the community (similar to Wikipedia);
 
-We hope that our approach will let industry, academia and volunteers work together
-to gradually improve research techniques and continuously share realistic benchmarks 
-and data sets. We believe that this can eventually enable truly open, collaborative, 
-interdisciplinary and reproducible research to some extent similar to physics, other 
-natural sciences, Wikipedia, literate programming and open-source movement. It may also help computer engineers 
-and researchers become data scientists and focus on innovation while liberating them 
-from ad-hoc, repetitive, boring and time consuming tasks. It should also help solve some 
-of big data problems we faced since 1993 by preserving predictive models (knowledge)
-and finding missing features rather than keeping large and possible useless amounts of 
-raw data.
+* simplify the use of statistical analysis and predictive
+analytics techniques for non-specialists via CK modules
+and help you process large amount of experimental results
+(possibly on the fly via active learning), share and
+improve predictive models and features (knowledge), and
+effectively compact "big data".
 
-=== Shared artifacts ===
+For example, our colleagues successfully use CK to
+accelerate computer systems' research and tackle issues
+known and unsolved for more than 15 years. They started
+practically enabling customizable, extensible and
+multi-objective software/hardware optimization, run-time
+adaptation and co-design as a CK experimental workflow
+shared via GitHub. The community can now gradually expose
+various tuning choices (algorithm and OpenCL/CUDA/MPI
+parameters, compiler flags, polyhedral transformations,
+CPU/GPU frequency, etc) and objectives (execution time,
+code size, compilation time, energy, processors size,
+accuracy, reliability) . The community can also reuse
+shared autotuning and machine learning plugins to speed
+up exploration of large and non-linear optimization spaces
+and even enable run-time adaptation (self-tuning computer
+systems).
 
-List of public repositories, data, modules and actions
-(customizable and multi-objective autotuning, realistic
-benchmarks and workloads, experiment crowdsourcing,
-predictive analytics, co-existance of multiple tools,
-interactive graphs and articles, etc):
+For example, check out public GCC/LLVM optimization results 
+of various shared workloads across  diverse hardware including
+mobile devices provided by volunteers:
+* http://cTuning.org/crowd-results
+* https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments
 
-* [[Shared_repos|Shared repositories]]
-* [[Shared_modules|Shared modules and their actions]]
+Furthermore, our colleagues have managed to speed up their real-world
+applications across latest platforms
+(from mobile phones to cloud servers) by 10x with the same
+numerical accuracy, reduce energy by 30% and code size
+by 50%. Furthermore, such CK templates can be easily reused
+in other research scenarios while allowing students and
+researchers start new experiments or reproduce others' results
+in minutes rather than days and weeks, as described here:
+* http://cknowledge.org/interactive-report
+* http://github.com/ctuning/ck/wiki/Getting_started_guide_example_slambench
+* https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith
+* http:/github.com/ctuning/ck-autotuning
+* http:/github.com/ctuning/reproduce-pamela-project
+* http:/github.com/ctuning/reproduce-carp-project
+* https://github.com/dividiti/gemmbench
 
-We gradually convert and share all artifacts and
-experimental workflows from
-[https://scholar.google.com/citations?user=IwcnpkwAAAAJ our
-past publications] as reusable and customizable
-CK components.
+Our long-term mission is to help the research community
+dramatically accelerate knowledge discovery via open,
+agile, collaborative and reproducible research,
+experimentation and knowledge sharing while keeping it as
+simple as GitHub and Wikipedia - do join us!
+
+For more details, please see our recent vision paper at DATE'16, 
+ADAPT workshop, artifact sharing and evaluation initiative for 
+computer systems' conferences, live demo with the CK-based
+reproducible and interactive articles, and ARM's testimonials 
+about CK:
+* http://bit.ly/ck-date16
+* http://cTuning.org/ae
+* http://adapt-workshop.org
+* http://cknowledge.org/repo
+* http://es.iet.unipi.it/tetracom/content/index.php/impacts
