@@ -60,8 +60,7 @@ to be powerful enough to help scientists and research engineers:
 
 * provide a simple and user-friendly directory structure (CK repositories) to gradually convert all local artifacts  (scripts, benchmarks, data sets, tools, results, predictive models, graphs, articles) into searchable, reusable and interconnected CK entries (components) with unique IDs and open JSON-based meta information while getting rid of all hardwired paths;
 
-* quickly prototype research ideas from shared components as LEGO(TM), unify exchange of results in schema-free JSON
-format and focus on knowledge discovery (only when idea is validated you should spend extra time on adding proper types, descriptions and tests, and not vice versa);
+* quickly prototype research ideas from shared components as LEGO(TM), unify exchange of results in schema-free JSON format and focus on knowledge discovery (only when idea is validated you should spend extra time on adding proper types, descriptions and tests, and not vice versa);
 
 * easily share CK repositories with whole experimental setups and templates with the community via popular public services including GitHub and BitBucket while keeping track of all development history;
 
