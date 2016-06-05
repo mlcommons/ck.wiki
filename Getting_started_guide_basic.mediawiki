@@ -714,9 +714,11 @@ artifacts and workflows along with their publications in CK format:
 
 Note, that as a part of an ACM taskforce on reproducible
 research, we currently discuss with the community how to 
-unify sharing, description and discovery of shared artifacts. 
-Therefeore, we provided an extra option in the CK to describe 
-your repository before zipping it and preserving in any Ditial Library:
+unify sharing, description and discovery of artifacts
+which passed evaluation. Therefeore, we provided an extra option 
+in the CK to describe your repository before zipping it 
+and sending it for Artifact Evaluation or preserving it 
+in any Ditial Library:
 <pre>
  $ ck describe repo:my_cool_project
 </pre>
