@@ -683,11 +683,13 @@ Git repositories including CK itself (if it was also installed from Git) via
 
 == Exchanging artifacts and results between researchers ==
 
-Completely open CK format together with human readable and
-editable file structure of a repository makes it straightforward
-to exchange entries between users, workgroups or the community.
+Open and customizable CK format together with human readable and
+easily editable file structure of a repository makes it straightforward
+to exchange various artifacts and experimental workflows 
+between users, workgroups or the community.
 
-You can easily share the whole repository by packing it via
+You can easily share the whole repository with modules and data 
+by packing it via
 <pre>
  $ ck zip repo:my_cool_project
 </pre>
@@ -700,7 +702,8 @@ They can then add it to their system simply via
 
 Now your colleagues can immediately take advantage of all your
 modules and data for their experiments, replay and customize
-your workflows! We hope this approach may solve various issues 
+your workflows, and even crowdsource experiments! 
+We hope this approach may solve various issues 
 we encountered during [http://cTuning.org/ae Artifact Evaluation] 
 for PPoPP, CGO and other major computer systems' conferences.
 
@@ -708,6 +711,15 @@ For example, some researchers already started sharing their
 artifacts and workflows along with their publications in CK format:
 * '''CLSmith to collaboratively find bugs in compilers''': [https://github.com/ctuning/ck-clsmith CK repo at GitHub], [https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith docs], [http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html PLDI'15 paper], [http://arxiv.org/abs/1511.02725 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale Reddit discussion].
 * '''Gemmbench to share and crowd-benchmarks various GEMM implementations''': [https://github.com/dividiti/gemmbench CK repo at GitHub], [http://arxiv.org/abs/1511.03742 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for Reddit discussion].
+
+Note, that as a part of an ACM taskforce on reproducible
+research, we currently discuss with the community how to 
+unify sharing, description and discovery of shared artifacts. 
+Therefeore, we provided an extra option in the CK to describe 
+your repository before zipping it and preserving in any Ditial Library:
+<pre>
+ $ ck describe repo:my_cool_project
+</pre>
 
 You can also pack just a few entries from any repository
 using wildcards. The following example will create a ''ckr.zip''
