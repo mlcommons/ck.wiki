@@ -70,7 +70,10 @@ CK components and workflows.
 
 == Trying CK using Docker ==
 
-You can try CK without installing it using the following Docker image:
+You can try CK without installing it using the following Docker image
+(if you need to install Docker on Linux or Windows, please check our
+guide here: http://github.com/ctuning/ck-docker):
+
 ```
  $ docker run -it ctuning/ck
 ```
