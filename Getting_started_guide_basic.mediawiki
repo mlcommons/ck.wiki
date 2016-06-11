@@ -68,6 +68,17 @@ Next, we will demonstrate how to convert above ad-hoc
 research scenario into customizable and reusable
 CK components and workflows.
 
+== Trying CK using Docker ==
+
+You can try CK without installing it using the following Docker image:
+```
+ $ docker run -it ctuning/ck
+```
+
+However note that the idea of CK is to be able to rebuild and share
+experimental workflows natively to take advantage of the latest 
+software environment!
+
 == Quick CK installation ==
 
 First, you should check whether CK is already 

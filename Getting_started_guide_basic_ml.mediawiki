@@ -1,6 +1,6 @@
 ''[[Home|Home]]''
 
-''Under development - please check out later''
+''Being continuously updated - please stay tuned!''
 
 = Example: using basic predictive modeling capabilities in CK =
 
