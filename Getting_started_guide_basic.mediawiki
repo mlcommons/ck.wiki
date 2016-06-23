@@ -91,9 +91,7 @@ command from your terminal window:
  $ ck version
 </pre>
 
-If CK is not found, you can quickly install it as following.
-
-Make sure that you have Python with version &gt; 2.6 
+If CK is not found, quickly install it as follows Ensure that you have Python with version &gt; 2.6 
 installed (3.x is natively supported):
 <pre>
  $ python --version
@@ -185,7 +183,7 @@ Note, that after clean installation, you always have two repositories:
 
 Next, we create a new CK module inside this repository 
 with a unified invocation instead of "detect_patterns" 
-simply as following:
+simply as follows:
 
 <pre>
  $ ck add my_cool_project:module:patterns --func=detect --quiet
@@ -193,7 +191,7 @@ simply as following:
 
 Now you have a working dummy module ''patterns'' with an action ''detect''
 inside your project repository ''my_cool_project''. You can invoke it
-from command line as following:
+from command line as follows:
 
 <pre>
  $ ck detect patterns
@@ -257,7 +255,7 @@ standard for any repository and similar to a natural language:
 * help - list module's actions (if description exists)
 
 Now, we can add ''text'' entries inside our project repository
-simply as following:
+simply as follows:
 
 <pre>
  $ ck add my_cool_project:text:my_dataset1
@@ -300,12 +298,12 @@ You can rename a given entry:
  $ ck list text
 </pre>
 
-You can update meta-description of a given entry (besides tags) from command line as following:
+You can update meta-description of a given entry (besides tags) from command line as follows:
 <pre>
  $ ck update text:my_dataset3 @@dict
-<pre>
+</pre>
 
-You will then need to enter JSON, for example to describe that a given entry may have a given data set file:
+You will then need to enter JSON, for example, to describe that a given entry may have a given data set file:
 <pre>
  {
   "dataset_files": [
@@ -313,13 +311,14 @@ You will then need to enter JSON, for example to describe that a given entry may
   ]
  }
 </pre>
+(Press Enter twice to finish.)
 
-You can then check that meta-description was updated as following:
+You can then check that meta-description was updated as follows:
 <pre>
  $ ck load text:my_dataset3 --min
 </pre>
 
-Now, you can create a text file text1.txt, for example with the following text
+Now, you can create a text file `text1.txt`, for example, with the following text
 <pre>
  This is my test
 </pre>
@@ -486,7 +485,7 @@ Note, that CK command line
 <pre>
  $ ck find patterns param1=value1 -param2=value2 --param3=value3 --param4 @input.json @@param5
 </pre>
-is converted to function input dictionary ''i'' as following:
+is converted to function input dictionary ''i'' as follows:
 <pre>
  {
   'action':'find',
@@ -503,7 +502,7 @@ and CK will also ask user to enter a dictionary from the command line
 that will be added to ''i'' under ''param5'' key.
 
 Also note that when you specify repository alias and data alias in CK command line
-as following:
+as follows:
 <pre>
  $ ck find my_cool_project:patterns:xyz -- anything else here
 </pre>
@@ -549,7 +548,7 @@ def find(i):
     import os
 
     # Get string to search from the command line, i.e. 
-    # when invoking this module as following 'ck find patterns --string=test'
+    # when invoking this module as 'ck find patterns --string=test'
     s=i.get('string','')
 
     # Call CK kernel to invoke a given module with a given action and an input
@@ -607,7 +606,7 @@ def find(i):
 
 </pre>
 
-You can run it as following
+You can run it as follows:
 <pre>
  $ ck find patterns --string="is my"
 </pre>
