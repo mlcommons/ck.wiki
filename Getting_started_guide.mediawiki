@@ -60,7 +60,7 @@ For example, in ''ctuning-programs/program'', you can find sub-directories (so-c
 Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
 sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
 
-Note that all modules and entries always have an assigned unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, the module with UID ''ffbf51c23a91343c'' has alias ''cbench-automotive-susan'', while the module with UID ''b2130844c38e4a56'' has alias ''image-pgm-0001''.
+Note that all modules and entries always have an assigned unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, CK data entry with UID ''ffbf51c23a91343c'' has alias ''cbench-automotive-susan'', while CK data entry with UID ''b2130844c38e4a56'' has alias ''image-pgm-0001''.
 
 Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory is created at the same level the entries' directory with two text files per entry:
 * ''.cm/alias-a-${alias}'', containing UID.
