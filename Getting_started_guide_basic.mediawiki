@@ -857,7 +857,9 @@ import ck.kernel as ck
 r=ck.access({'action':'list','module_uoa':'module'})
 if r['return']>0: ck.err(r['error'])
 
-list=r['lst']
+l=r['lst']
+print (l)
+
 </pre>
 
 == Conclusions ==
