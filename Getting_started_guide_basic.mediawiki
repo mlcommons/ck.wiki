@@ -216,7 +216,7 @@ while easily propagating and handling errors rather than failing the
 whole workflow. It is particularly important during autonomous experiment
 crowdsourcing where we would like to continue running workflow if some
 minor errors occur (CPU/GPU frequency is not available or 
-one progam out of many failed to compile during a given optimization). 
+one program out of many failed to compile during a given optimization). 
 Furthermore, it allows us to create stable web services
 and properly finish HTML pages when errors occur. That's why 
 we use internal Python exceptions only in the last resort 
@@ -728,10 +728,10 @@ artifacts and workflows along with their publications in CK format:
 Note, that as a part of an ACM taskforce on reproducible
 research, we currently discuss with the community how to 
 unify sharing, description and discovery of artifacts
-which passed evaluation. Therefeore, we provided an extra option 
+which passed evaluation. Therefore, we provided an extra option 
 in the CK to describe your repository before zipping it 
 and sending it for Artifact Evaluation or preserving it 
-in any Ditial Library:
+in any Digital Library:
 <pre>
  $ ck describe repo:my_cool_project
 </pre>
@@ -776,10 +776,13 @@ to improve this functionality in the future.
 == Using CK as a web service ==
 
 Unified JSON API also made it relatively simple to use CK 
-as a web service. You can then use CK as a remote repository,
-for example to aggregate results when crowdsourcing experiments.
+as a web service, i.e. when you want to access CK repositories
+remotely or quickly prototype client/server architecture
+with basic web dashboards (see example at http://cknowledge.org/repo).
+This can be especially useful when crowdsourcing various experiments
+such as performance autotuning or collaborative bug detection.
 
-You need to start CK web service on a given machine
+All you need is to start CK web service on a given machine
 with a given ''hostname'' via:
 <pre>
  $ ck start web
@@ -827,6 +830,35 @@ You can see examples of CK-powered website and interactive articles here:
 * Public repository to crowdsource experiments [http://cknowledge.org/repo cKnowledge.org/repo]
 * Latest results from GCC optimization heuristic crowdsourcing (on-going): [http://cknowledge.ddns.net/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=program.optimization link]
 * Interactive report on customizable OpenCL autotuning and machine learning based run-time adaptation: [http://cknowledge.org/interactive-report link], [https://github.com/ctuning/reproduce-pamela-project CK repo1 at GitHub], [https://github.com/ctuning/reproduce-carp-project CK repo2 at GitHub], [https://github.com/ctuning/reproduce-ck-paper CK repo3 at GitHub]
+
+== Using CK from python scripts or Jupyter notebooks ==
+
+It is also possible to access CK directly from python or ipython notebooks.
+You just need to install CK as a standard module as following:
+<pre>
+ For Linux:
+
+ $ cd $CK_ROOT
+ $ sudo python setup.py install
+
+ For Windows:
+
+ $ cd %CK_ROOT%
+ $ python setup.py install
+</pre>
+
+Then you need to import ck.kernel as ck and use ck.access function
+as was already shown in above sections.
+For example, you can list all available modules as following:
+
+<pre>
+import ck.kernel as ck
+
+r=ck.access({'action':'list','module_uoa':'module'})
+if r['return']>0: ck.err(r['error'])
+
+list=r['lst']
+</pre>
 
 == Conclusions ==
 
