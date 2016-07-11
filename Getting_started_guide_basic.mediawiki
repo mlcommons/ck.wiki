@@ -845,6 +845,9 @@ You just need to install CK as a standard module as following:
 
  $ cd %CK_ROOT%
  $ python setup.py install
+
+ For Linux or Windows using pip (if available):
+ $ (sudo) pip install ck
 </pre>
 
 Then you need to import ck.kernel as ck and use ck.access function
@@ -861,6 +864,20 @@ l=r['lst']
 print (l)
 
 </pre>
+
+== Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
+
+== Brief reminder how to find entries ==
+
+We noticed that some users were confused with several CK commands to find entries.
+Here is a summary of commands (note that examples use ck-autotuning package, so if you
+use them, please install this repo using "ck pull repo:ck-autotuning"):
+
+* 'find' - returns path to a given entry. For example, "ck find test:unicode" will return path to an entry 'test:unicode'. Note that when applied to repositories, CK will return path to a repository description in the CK format and not to a repository itself. For example, 'ck find repo:ck-autotuning' will return path to a ck-autotuning repository description. Use 'where' command to find path to a repository.
+* 'where' - returns path to a given repository. For example, "ck where repo:ck-autotuning" will return path to a repository 'ck-autotuning'
+* 'list' - returns list of all entries (possibly with wild-cards). It's a very fast method without any data search. For example, "ck list module" will return all available modules, and "ck list dataset:image-*" returns datasets entries which names start with 'image-'.
+* 'search' - similar to list, however can prune list further by 'tags' or specific JSON 'meta', and hence much slower. For example, "ck search dataset --tags=jpeg" will return only jpeg datasets.
+* 'show' - show registered software environment in a user-friendly way and can be pruned by tags. For example, "ck show env --tags=compiler" shows all registered compilers. In contrast, "ck list env" will just show UIDs of all environment entries.
 
 == Conclusions ==
 

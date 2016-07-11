@@ -204,8 +204,8 @@ For example, check out usage examples for the kernel via
  $ ck webhelp kernel
 </pre>
 
-Importantly, CK kernel implements some auxiliary (productivity) functions
-or common across all modules. It is possible to list them all via:
+Importantly, CK kernel implements a set of common functions across all modules. 
+It is possible to list them all via:
 <pre>
  $ ck
 </pre>
