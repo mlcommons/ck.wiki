@@ -872,7 +872,7 @@ It is possible to get API of any such function via
  ck get_api --func=load_json_file
 </pre>
 
-== Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
+== Using productivity functions from the CK kernel (unified across Python 2 and 3) ==
 
 Developers have very little time porting their Python scripts from Python 2 to 3
 or even make them compatible between two versions. At the same time, they often duplicate
