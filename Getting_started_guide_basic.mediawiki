@@ -886,7 +886,7 @@ loading JSON file from CK module can be done as following:
  r=ck.load_json_file({'json_file':'my_json_file.json'})
  if r['return']>0: return r
  d=r['dict']
-<.pre>
+</pre>
 
 This function can also be called from standalone Python scripts as following:
 <pre>
