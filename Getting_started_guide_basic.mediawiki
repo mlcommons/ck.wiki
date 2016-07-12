@@ -862,7 +862,32 @@ if r['return']>0:
    ck.err(r)
 
 d=r['dict']
+</pre>
 
+== Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
+
+Developers have very little time porting their Python scripts from Python 2 to 3
+or even make them compatible between two versions. At the same time, they often duplicate
+various functionality such as loading, processing and saving files. Eventually, we added
+all such functions to the CK kernel while hiding all the logic to support 
+2nd and 3rd version of Python from the users. We also unified API and it is possible
+to call any productivity function with dictionary as input and output. For example,
+loading JSON file from CK module can be done as following:
+
+<pre>
+ r=ck.load_json_file({'json_file':'my_json_file.json'})
+ if r['return']>0: return r
+ d=r['dict']
+<.pre>
+
+This function can also be called from standalone Python scripts as following:
+<pre>
+ import ck.kernel as ck
+
+ r=ck.load_json_file({'json_file':'my_json_file.json'})
+ if r['return']>0:
+    ck.err(r)
+ d=r['dict']
 </pre>
 
 It is possible to get API of any such function via
@@ -899,31 +924,11 @@ Here is the list of some of the available productivity functions:
 * '''convert_iso_time'''
 * '''find_string_in_dict_or_list''
 * '''unzip_file'''
-* '''flatten_dict''' - convert dict to flat vector (see https://hal.inria.fr/hal-01054763 and http://arxiv.org/abs/1506.06256 for brief intro of flat vectors useful for CK-based machine learning)
+* '''flatten_dict''' - convert dict to flat vector (see https://hal.inria.fr/hal-01054763 and http://arxiv.org/abs/1506.06256 for a brief intro of our flat vectors useful for CK-based statistical analysis and machine learning)
 * '''get_by_flat_key''' - get value in dict using flat key
 * '''set_by_flat_key''' - set value in dict using flat key
 * '''restore_flattened_dict''' - convert flat vector to dictionary
 
-== Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
-
-Developers have very little time porting their Python scripts from Python 2 to 3
-or even make them compatible between two versions. At the same time, they often duplicate
-various functionality such as loading, processing and saving files. Eventually, we added
-all such functions to the CK kernel while hiding all the logic to support 
-2nd and 3rd version of Python from the users. We also unified API and it is possible
-to call any productivity function with dictionary as input and output. For example,
-loading JSON file from CK module can be done as following:
-
-<pre>
- r=ck.load_json_file({'json_file':'my_json_file.json'})
- if r['return']>0: return r
-<pre>
-
-This function can also be called from standalone Python scripts as following:
-<pre>
- import ck.kernel as ck
-
- r=ck.load_json_file({'json_file'
 == Brief reminder how to find entries ==
 
 We noticed that some users were confused with several CK commands to find entries.
