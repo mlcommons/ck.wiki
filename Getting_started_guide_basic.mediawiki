@@ -858,15 +858,72 @@ For example, you can list all available modules as following:
 import ck.kernel as ck
 
 r=ck.access({'action':'list','module_uoa':'module'})
-if r['return']>0: ck.err(r['error'])
+if r['return']>0: 
+   ck.err(r)
 
-l=r['lst']
-print (l)
+d=r['dict']
 
 </pre>
 
+It is possible to get API of any such function via
+<pre>
+ ck get_api --func=load_json_file
+</pre>
+
+Here is the list of some of the available productivity functions:
+
+* '''out''' - used instead of print while unifying Python 2 and 3 syntax as well as support for unicoded strings
+* '''inp''' - used instead of input/raw_input
+* '''gen_uid''' - generates CK UID
+* '''is_uid''' - checks if string is a CK UID
+* '''gen_tmp_file''' - generates tmp files
+* '''convert_json_str_to_dict'''
+* '''load_json_file'''
+* '''load_yaml_file'''
+* '''load_text_file'''
+* '''save_json_to_file'''
+* '''save_yaml_to_file'''
+* '''save_text_file'''
+* '''merge_dicts''' - intelligently merge dictionaries (per key while handling lists and sub-dicts)
+* '''compare_dicts''' - intelligently compare dictionaries
+* '''compare_flat_dicts'''
+* '''substitute_str_in_file'''
+* '''dumps_json'''
+* '''input_json''' - input json from console and convert to dict
+* '''copy_to_clipboard'''
+* '''copy_path_to_clipboard'''
+* '''convert_file_to_upload_string''' - useful for web services
+* '''convert_upload_string_to_file''' - useful for web services
+* '''list_all_files''' - list all files in a given directory recursively with some statistics and wild-cards
+* '''get_current_date_time'''
+* '''convert_iso_time'''
+* '''find_string_in_dict_or_list''
+* '''unzip_file'''
+* '''flatten_dict''' - convert dict to flat vector (see https://hal.inria.fr/hal-01054763 and http://arxiv.org/abs/1506.06256 for brief intro of flat vectors useful for CK-based machine learning)
+* '''get_by_flat_key''' - get value in dict using flat key
+* '''set_by_flat_key''' - set value in dict using flat key
+* '''restore_flattened_dict''' - convert flat vector to dictionary
+
 == Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
 
+Developers have very little time porting their Python scripts from Python 2 to 3
+or even make them compatible between two versions. At the same time, they often duplicate
+various functionality such as loading, processing and saving files. Eventually, we added
+all such functions to the CK kernel while hiding all the logic to support 
+2nd and 3rd version of Python from the users. We also unified API and it is possible
+to call any productivity function with dictionary as input and output. For example,
+loading JSON file from CK module can be done as following:
+
+<pre>
+ r=ck.load_json_file({'json_file':'my_json_file.json'})
+ if r['return']>0: return r
+<pre>
+
+This function can also be called from standalone Python scripts as following:
+<pre>
+ import ck.kernel as ck
+
+ r=ck.load_json_file({'json_file'
 == Brief reminder how to find entries ==
 
 We noticed that some users were confused with several CK commands to find entries.
