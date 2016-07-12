@@ -861,7 +861,15 @@ r=ck.access({'action':'list','module_uoa':'module'})
 if r['return']>0: 
    ck.err(r)
 
-d=r['dict']
+lst=r['lst']
+
+for q in lst:
+    ck.out('Data UOA: '+q['data_uoa'])
+</pre>
+
+It is possible to get API of any such function via
+<pre>
+ ck get_api --func=load_json_file
 </pre>
 
 == Using productivity functions from the CK kernel (unified across Python 2 and 3!) ==
