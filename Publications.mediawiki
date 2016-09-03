@@ -10,11 +10,11 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [http://bit.ly/ck-date16 PDF] ]
 
+* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", Anton Lokhmotov and Grigori Fursin, IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference] ]
+
 * "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015 [ [http://arxiv.org/abs/1506.06256 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article with BibTex] ]
 
 * "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014 [ [https://hal.inria.fr/hal-01054763 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article with BibTex] ]
-
-* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference] ]
 
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014 [ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
