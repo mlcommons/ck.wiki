@@ -14,7 +14,7 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014 [ [https://hal.inria.fr/hal-01054763 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article with BibTex] ]
 
-* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-CNN PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference] ]
+* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference] ]
 
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014 [ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
