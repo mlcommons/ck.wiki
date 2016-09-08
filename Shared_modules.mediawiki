@@ -41,7 +41,6 @@ your modules manually at the end of this list.
 == Shared modules and their actions (automatically generated list) ==
 
 
-
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -84,6 +83,12 @@ CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemi
 === announcements.job (ck-dissemination-modules) ===
 
 Desc: announcements about jobs<br>
+CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+
+
+=== award (ck-dissemination-modules) ===
+
+Desc: awards<br>
 CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
@@ -589,6 +594,23 @@ CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 Actions (functions):
 
 * ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
+
+=== hartree-bench (ck-hartree) ===
+
+Desc: hartree benchmarking infrastructure<br>
+CK Repo URL: [ssh://fursin@ccpforge.cse.rl.ac.uk/gitroot/ck-hartree ck-hartree]
+
+Actions (functions):
+
+* ''dashboard'' - show hartree bench dashboard
+* ''run'' - run bench
+* ''show'' - show results
+
+=== hartree-device (ck-hartree) ===
+
+Desc: remote device description<br>
+CK Repo URL: [ssh://fursin@ccpforge.cse.rl.ac.uk/gitroot/ck-hartree ck-hartree]
+
 
 === index (default) ===
 
