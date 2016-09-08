@@ -41,6 +41,7 @@ your modules manually at the end of this list.
 == Shared modules and their actions (automatically generated list) ==
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -127,6 +128,7 @@ CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
+* ''add_file_to'' - add file to a given dataset
 * ''check_size'' - check size of all data sets and if less than threshold, add tag "small"
 * ''generate'' - TBD: generate new data sets to cover unseen behavior
 * ''import_all_files'' - 
@@ -257,6 +259,18 @@ Desc: dissemination: workhsop titles<br>
 CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
+=== docker (ck-docker) ===
+
+Desc: abstracting docker<br>
+CK Repo URL: [https://github.com/ctuning/ck-docker ck-docker]
+
+Actions (functions):
+
+* ''build'' - build Docker image
+* ''login'' - login to Docker Hub
+* ''push'' - push a given image to the Docker Hub
+* ''run'' - run Docker image
+
 === env (ck-env) ===
 
 Desc: software environments (to abstract multiple tools and their versions)<br>
@@ -344,6 +358,12 @@ Actions (functions):
 * ''html_viewer'' - view solutions in html
 * ''prune'' - prune compiler flags to find minimal set of choices
 * ''replay'' - replay optimization
+
+=== experiment.raw (ck-analytics) ===
+
+Desc: raw experiment container<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
 
 === experiment.tune.compiler.flags (ck-crowdtuning) ===
 
@@ -549,22 +569,6 @@ Actions (functions):
 * ''show'' - show interactive results
 * ''start'' - start gemmbench crowdtuning
 
-=== glsl_shader (ck-ogl-testing) ===
-
-Desc: GLSL shader<br>
-CK Repo URL: [https://github.com/paulthomson/ck-ogl-testing.git ck-ogl-testing]
-
-Actions (functions):
-
-* ''check_diff'' - check diff
-* ''get_image'' - get image using a given shader
-
-=== glsl_shader.transformed (ck-ogl-testing) ===
-
-Desc: Transformed GLSL shader<br>
-CK Repo URL: [https://github.com/paulthomson/ck-ogl-testing.git ck-ogl-testing]
-
-
 === graph (ck-analytics) ===
 
 Desc: universal graphs for experiments<br>
@@ -598,6 +602,16 @@ Actions (functions):
 * ''on'' - turn transparent indexing on
 * ''show'' - show transparent indexing status (ON or OFF)
 * ''test'' - test ElasticSearch indexing server
+
+=== jnotebook (ck-analytics) ===
+
+Desc: Jupyter Notebook<br>
+CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+
+Actions (functions):
+
+* ''clean'' - remote output from Jupyter Notebook
+* ''run'' - run Jupyter Notebook from a CK entry
 
 === kernel (default) ===
 
@@ -634,6 +648,8 @@ CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 Actions (functions):
 
 * ''analyze'' - analyze variation of experimental results including multiple expected values
+* ''geometric_mean'' - calculating geometric mean
+* ''speedup'' - analyze speedup
 
 === model (ck-analytics) ===
 
@@ -764,10 +780,10 @@ Actions (functions):
 * ''set_freq'' - set frequency of a given CPU (if supported)
 * ''show'' - viewing entries as html
 
-=== platform.gpgpu (ck-env) ===
+=== platform.gpgpu (ck-autotuning) ===
 
 Desc: describing and detecting platform's GPU<br>
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 
 Actions (functions):
 
@@ -833,6 +849,15 @@ Actions (functions):
 * ''substitute_some_ck_keys'' - substitute some CK reserved keys
 * ''xcrowdtune'' - crowdtune programs via list
 
+=== program.behavior (ck-autotuning) ===
+
+Desc: program behavior<br>
+CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+
+Actions (functions):
+
+* ''show'' - dashboard
+
 === program.dynamic.features (ck-autotuning) ===
 
 Desc: program semantic features<br>
@@ -879,7 +904,10 @@ CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 
 Actions (functions):
 
+* ''check'' - check if crowd-pack is ready
 * ''crowdsource'' - prepare experiments for crowdsourcing using mobile phones
+* ''request'' - request experiment pack for mobile device
+* ''server'' - start server to process tasks
 
 === program.output (ck-autotuning) ===
 
@@ -908,7 +936,7 @@ Actions (functions):
 === qr-code (ck-web) ===
 
 Desc: generating QR codes<br>
-CK Repo URL: [https://github.com/ctuning/ck-web.git ck-web]
+CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
 
 Actions (functions):
 
@@ -972,10 +1000,11 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
-* ''check'' - check if software is installed
+* ''check'' - check is given software is already installed and register it in the CK or install it if package exists (the same as 'detect')
 * ''check_target'' - check that host and target OS is supported
-* ''detect'' - detect version of a given software
+* ''detect'' - detect is given software is already installed and register it in the CK or install it if package exists (the same as 'check')
 * ''get_version'' - low-level function to get version (will be substituted)
+* ''internal_detect'' - detect version of a given software (internal)
 * ''print_help'' - print help for this software entry
 * ''search_tool'' - search tool in pre-defined paths
 * ''setup'' - setup CK environment for a given software
@@ -1012,6 +1041,48 @@ Desc: videos (can be used as data sets)<br>
 CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
 
 
+=== wa (ck-wa) ===
+
+Desc: ARM workload automation wrapper<br>
+CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''dashboard'' - ARM workload automation dashboard
+* ''import'' - import workloads from original WA
+* ''list'' - list workloads
+* ''replay'' - replay a given experiment
+* ''run'' - run workload(s)
+* ''runx'' - run workload via CK pipeline
+* ''show'' - WA dashboard
+
+=== wa-agenda (ck-wa) ===
+
+Desc: WA agenda<br>
+CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''read'' - read WA agenda from .yaml, .json or entry
+
+=== wa-device (ck-wa) ===
+
+Desc: configure device<br>
+CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''add'' - add connected device
+
+=== wa-result (ck-wa) ===
+
+Desc: WA results<br>
+CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''show'' - show results
+
 === web (default) ===
 
 Desc: CK web service<br>
@@ -1025,7 +1096,7 @@ Actions (functions):
 === wfe (ck-web) ===
 
 Desc: CK web front-end (browsing repository and entries, visualizing experiments, viewing interactive graphs and articles, etc)<br>
-CK Repo URL: [https://github.com/ctuning/ck-web.git ck-web]
+CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
 
 Actions (functions):
 
@@ -1034,6 +1105,7 @@ Actions (functions):
 * ''create_button'' - create html button
 * ''create_input'' - create html search
 * ''create_selector'' - create html universal selector
+* ''form_url_prefix'' - form URL prefix (if used via CK web server or via third-party web server and PHP)
 * ''index'' - browse CK repositories
 * ''parse_txt'' - parse text or json files to process, high-light and cross-link special CK words including $#cm_, $#ck_, http ...
 * ''process_all_pages'' - process all pages and convert them into static ones (to create static websites)
