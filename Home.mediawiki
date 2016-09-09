@@ -58,9 +58,9 @@
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 
-* [[Plans|CK longer-term plans]]
+* '''[[Plans|CK longer-term plans]]'''
 
-* [[Contacts|Contacts]]
+* '''[[Contacts|Contacts]]'''
 
 '''Acknowledgments:''' 
 ''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''

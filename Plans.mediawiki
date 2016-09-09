@@ -40,12 +40,12 @@ We list many extension ideas as issues in various CK GitHub repositories:
 * Improve experiment table visualization and customization via web using Ajax and JavaScript (see GitHub issue [https://github.com/ctuning/ck-analytics/issues/5 #5]).
 * Enable reproducibility of experimental workflows for Artifact Evaluation by pulling all dependent Git repos with a revision number (see GitHub issue [https://github.com/ctuning/ck/issues/11 #11]).
 * Add support for MediaWiki/Drupal for interactive articles (see GitHub issue [https://github.com/ctuning/ck-dissemination-modules/issues/1 #1])
-* '''* done * ''' Re-design package manager and add automatic detection of installed tools and libs with their versions (see GitHub issue [https://github.com/ctuning/ck-env/issues/1 #1]) 
+* '''/done/''' Re-design package manager and add automatic detection of installed tools and libs with their versions (see GitHub issue [https://github.com/ctuning/ck-env/issues/1 #1]) 
 
 === Adding new realistic workloads and tools ===
 * Add various implementations of popular algorithms implemented using OpenCL, CUDA, OpenMP, MPI, etc together with realistic data sets in CK-format while exposing tuning parameters and measured characteristics. We plan to add and crowd-tune various implementations of Deep Neural Network algorithms, vision applications (such as SLAM and HOG), BLAS, etc. See following shared algorithms in CK format: [http://github.com/dividiti/gemmbench CK-based GEMM], [http://github.com/ctuning/reproduce-pamela-project SLAM], [http://github.com/ctuning/reproduce-carp-project HOG], [http://github.com/ctuning/ctuning-programs misc kernels], [http://github.com/ctuning/ctuning-datasets-min misc data sets].
 
 === Misc ===
 * Add DOI support to index all research artifacts shared in CK format (see GitHub issue [https://github.com/ctuning/ck/issues/47 #47]).
-* '''* mostly done *'''Add/improve CK internal testing (see GitHub issue [https://github.com/ctuning/ck/issues/4 #4]).
-* '''* mostly done *''' Add CK to Debian (see GitHub issue [https://github.com/ctuning/ck/issues/20 #20]).
+* '''/mostly done/'''Add/improve CK internal testing (see GitHub issue [https://github.com/ctuning/ck/issues/4 #4]).
+* '''/mostly done/''' Add CK to Debian (see GitHub issue [https://github.com/ctuning/ck/issues/20 #20]).
