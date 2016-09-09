@@ -59,8 +59,10 @@ with a Python wrapper, Unique IDs, unified JSON API and JSON meta description.
 It then makes it really easy to implement customizable experimental 
 workflows from such components (including your our own ones or 
 shared by the community) just as LEGO (TM), unify command line and information flow 
-between all components in the system using JSON and Python dictionaries, 
-save schema-free results in human readable format, 
+between all components in the system via simple JSON API, 
+detect or install all software dependencies (allowing multiple
+versions of tools and libraries easily co-exist on a user platform),
+save results in a human readable and easily extensible schema-free JSON format, 
 and exchange whole experimental setups and results with all dependencies 
 between workgroups using GIT or JSON-based web services.
 
@@ -91,8 +93,8 @@ command from your terminal window:
  $ ck version
 </pre>
 
-If CK is not found, quickly install it as follows Ensure that you have Python with version &gt; 2.6 
-installed (3.x is natively supported):
+If CK is not found, quickly install it as follows. Ensure that you have Python with version &gt; 2.7
+or &gt; 3.2 installed:
 <pre>
  $ python --version
     or
@@ -114,12 +116,18 @@ if it is installed simply via
  $ git --version
 </pre>
 
-Now, you are ready to download the latest CK version from GitHub:
+Now, you are ready to install CK. You can set up stable version
+simply using PIP:
+<pre>
+ $ sudo pip install ck
+</pre>
+
+Alternatively, you can install a development CK version from GitHub:
 <pre>
  $ git clone https://github.com/ctuning/ck.git ck-master
 </pre>
 
-To finalize installation of CK, just add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
+In this cas, you need add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
 * On Linux/MacOS: export PATH=$PWD/ck-master/bin:$PATH
 * On Windows: set PATH={Your current path}\ck-master\bin:%PATH%
 
