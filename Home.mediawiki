@@ -11,7 +11,7 @@
 ** [[Vision|Longer term vision]]
 ** [[Publications|Publications (including BibTex)]]
 
-* Artifacts (code and data) shared by the community in CK format
+* Artifacts (code and data) shared by the community in the CK format
 ** [[Shared_modules|All CK modules and their actions]]
 ** [[Shared_repos|All CK repositories]]
 
