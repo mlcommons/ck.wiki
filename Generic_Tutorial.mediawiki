@@ -23,7 +23,7 @@ can easily build upon!
 * '''Prerequisite knowledge:''' Python (basics), JSON format (basics), C/C++ compilers (basics)
 
 For requesting this tutorial in your organization, 
-please contact organizers far in advance 
+please [[Contacts|contact us]] far in advance 
 (we are overbooked at the moment)! Thank you very much for your interest!
 
 === Abstract ===
