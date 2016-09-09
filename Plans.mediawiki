@@ -26,7 +26,7 @@ We list many extension ideas as issues in various CK GitHub repositories:
 * Add OpenCL benchmarks to collaborative optimization using mobile phones (see GitHub issue [https://github.com/ctuning/ck-autotuning/issues/2 #2]). 
 * Add numerical stability test crowdsourced across many different machines (see [https://github.com/dividiti/gemmbench CK-based GEMM bench]).
 
-=== Improve statitical analysis of experimental results ===
+=== Improve statistical analysis of experimental results ===
 * Improve Pareto frontier detection with a fixed minimal set of equally distributed points (see GitHub issue [https://github.com/ctuning/ck-analytics/issues/4 #4]).
 * Improve statistical analysis of experimental results and speedups (improvements) in math.variation module (see GitHub issue [https://github.com/ctuning/ck-analytics/issues/1 #1]).
 
