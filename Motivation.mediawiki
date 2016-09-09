@@ -108,12 +108,12 @@ in other research scenarios while allowing students and
 researchers start new experiments or reproduce others' results
 in minutes rather than days and weeks, as described here:
 * http://cknowledge.org/interactive-report
+* http://github.com/dividiti/ck-caffe
+* http://cknowledge.org/interactive-report
 * http://github.com/ctuning/ck/wiki/Getting_started_guide_example_slambench
 * https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith
-* http://github.com/ctuning/ck-autotuning
 * http://github.com/ctuning/reproduce-pamela-project
 * http://github.com/ctuning/reproduce-carp-project
-* https://github.com/dividiti/gemmbench
 
 Our long-term mission is to help the research community
 dramatically accelerate knowledge discovery via open,
@@ -121,13 +121,9 @@ agile, collaborative and reproducible research,
 experimentation and knowledge sharing while keeping it as
 simple as GitHub and Wikipedia - do join us!
 
-For more details, please see our recent vision paper at DATE'16, 
-ADAPT workshop, artifact sharing and evaluation initiative for 
-computer systems' conferences, live demo with the CK-based
-reproducible and interactive articles, and ARM's testimonials 
-about CK:
-* http://bit.ly/ck-date16
-* http://cTuning.org/ae
-* http://adapt-workshop.org
-* http://cknowledge.org/repo
-* http://es.iet.unipi.it/tetracom/content/index.php/impacts
+For more details, please check [[Publications|publications with our long-term vision]],
+[http://cknowledge.org/repo live cKnowledge.org repository with results from crowdsourced experiments],
+[http://adapt-workhop.org ADAPT workshop reviewed by the community], 
+[http://cTuning.org/ae artifact sharing and evaluation initiative for computer systems' conferences], 
+[http://cknowledge.org/interactive-report example of the CK-based reproducible and interactive article], 
+and [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM's testimonials about CK (page 17)].
