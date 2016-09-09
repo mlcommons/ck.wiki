@@ -9,6 +9,7 @@
 ** '''[[Rebuilding_environment|Getting Started Guide 2 (dealing with ever changing software and hardware)]]'''
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
+** [[Generic_Tutorial|CK live tutorials]]'''''
 ** [[Publications|Publications (including BibTex)]]
 
 * Artifacts (code and data) shared by the community in the CK format
@@ -27,7 +28,6 @@
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 ** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
-** [[Generic_Tutorial|Requesting CK tutorial]]'''''
 
 * CK specification
 ** [[Glossary|Glossary and abbreviations]]
