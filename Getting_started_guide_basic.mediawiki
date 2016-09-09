@@ -70,20 +70,6 @@ Next, we will demonstrate how to convert above ad-hoc
 research scenario into customizable and reusable
 CK components and workflows.
 
-== Trying CK using Docker ==
-
-You can try CK without installing it using the following Docker image
-(if you need to install Docker on Linux or Windows, please check our
-guide here: http://github.com/ctuning/ck-docker):
-
-```
- $ docker run -it ctuning/ck
-```
-
-However note that the idea of CK is to be able to rebuild and share
-experimental workflows natively to take advantage of the latest 
-software environment!
-
 == Quick CK installation ==
 
 First, you should check whether CK is already 
@@ -158,6 +144,21 @@ on all major Linux, MacOS and Windows distributions.
 However, if you encounter any problems at this or any
 other stage, do not hesitate to contact the CK community 
 via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
+
+== Trying CK using Docker ==
+
+You can also try CK without installing it using the following Docker 
+image (if you need to install Docker on Linux or Windows, 
+please check our guide here: http://github.com/ctuning/ck-docker):
+
+```
+ $ docker run -it ctuning/ck
+```
+
+However remember that the main purpose of CK is to help you
+clean up and systematize your local files while rebuilding and sharing
+native experimental workflows, and taking the advantage of the latest 
+software environment!
 
 == Converting ad-hoc scripts and data sets into CK components with JSON API ==
 
