@@ -127,7 +127,7 @@ Alternatively, you can install a development CK version from GitHub:
  $ git clone https://github.com/ctuning/ck.git ck-master
 </pre>
 
-In this cas, you need add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
+In this case, you need add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
 * On Linux/MacOS: export PATH=$PWD/ck-master/bin:$PATH
 * On Windows: set PATH={Your current path}\ck-master\bin:%PATH%
 
@@ -958,6 +958,13 @@ CK provides several commands for locating entities. (To run examples below, plea
 * '''search''' - similar to '''list''', but can prune the search results by 'tags' or specific JSON 'meta', and hence may be slower. For example, `ck search dataset --tags=jpeg` returns jpeg datasets only.
 
 * '''show''' - for environment entities, shows in a user-friendly way all registered environments matching a given pattern and tags. For example, `ck show env --tags=compiler` shows all registered compilers. In contrast, `ck list env` only shows UIDs of _all_ environment entities (compilers or not).
+
+== Evolving software and hardware ==
+
+Continuously evolving software and hardware dramatically complicates life of researchers
+(as we experienced during past 20 years), since they need to rebuild their ad-hoc experimental 
+scripts any time software or hardware API is changing. CK helps solve this problem as
+described in the [[Rebuilding_environment|second section]] of the Getting Started Guide.
 
 == Conclusions ==
 
