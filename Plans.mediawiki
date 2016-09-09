@@ -47,5 +47,5 @@ We list many extension ideas as issues in various CK GitHub repositories:
 
 === Misc ===
 * Add DOI support to index all research artifacts shared in CK format (see GitHub issue [https://github.com/ctuning/ck/issues/47 #47]).
-* '''/mostly done/'''Add/improve CK internal testing (see GitHub issue [https://github.com/ctuning/ck/issues/4 #4]).
+* '''/mostly done/''' Add/improve CK internal testing (see GitHub issue [https://github.com/ctuning/ck/issues/4 #4]).
 * '''/mostly done/''' Add CK to Debian (see GitHub issue [https://github.com/ctuning/ck/issues/20 #20]).
