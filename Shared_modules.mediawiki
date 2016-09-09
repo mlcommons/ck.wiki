@@ -41,6 +41,7 @@ your modules manually at the end of this list.
 == Shared modules and their actions (automatically generated list) ==
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -77,19 +78,19 @@ Actions (functions):
 === announcements.funding (ck-dissemination-modules) ===
 
 Desc: announcments about funding<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === announcements.job (ck-dissemination-modules) ===
 
 Desc: announcements about jobs<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === award (ck-dissemination-modules) ===
 
 Desc: awards<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === cfg (default) ===
@@ -111,7 +112,7 @@ Actions (functions):
 === class (ck-dissemination-modules) ===
 
 Desc: universal classifications<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === compiler (ck-autotuning) ===
@@ -158,67 +159,67 @@ CK Repo URL: default
 === dissemination.announcement (ck-dissemination-modules) ===
 
 Desc: dissemination: announcements<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.conference (ck-dissemination-modules) ===
 
 Desc: dissemination: conference titles<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.event (ck-dissemination-modules) ===
 
 Desc: dissemination: events<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.hardware (ck-dissemination-modules) ===
 
 Desc: dissemination: hardware<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.journal (ck-dissemination-modules) ===
 
 Desc: dissemination: journal titles<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.keynote (ck-dissemination-modules) ===
 
 Desc: dissemination: keynotes<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.lecture (ck-dissemination-modules) ===
 
 Desc: dissemination: lectures<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.patent (ck-dissemination-modules) ===
 
 Desc: dissemination: patents<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.pitfall (ck-dissemination-modules) ===
 
 Desc: dissemination: pitfalls<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.poster (ck-dissemination-modules) ===
 
 Desc: dissemination: posters<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.presentation (ck-dissemination-modules) ===
 
 Desc: dissemination: presentations<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 Actions (functions):
 
@@ -227,13 +228,13 @@ Actions (functions):
 === dissemination.press-release (ck-dissemination-modules) ===
 
 Desc: dissemination: press-releases<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.publication (ck-dissemination-modules) ===
 
 Desc: dissemination: publications (can be interactive)<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 Actions (functions):
 
@@ -243,25 +244,25 @@ Actions (functions):
 === dissemination.publication.artifact (ck-dissemination-modules) ===
 
 Desc: dissemination: artifacts along with publications<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.repo (ck-dissemination-modules) ===
 
 Desc: dissemination: public repositories of knowledge/artifacts<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.soft (ck-dissemination-modules) ===
 
 Desc: dissemination: software<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === dissemination.workshop (ck-dissemination-modules) ===
 
 Desc: dissemination: workhsop titles<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === docker (ck-docker) ===
@@ -719,7 +720,7 @@ Actions (functions):
 === organization (ck-dissemination-modules) ===
 
 Desc: dissemination: organizations<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === os (ck-env) ===
@@ -744,7 +745,7 @@ Actions (functions):
 === person (ck-dissemination-modules) ===
 
 Desc: dissemination: people<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 Actions (functions):
 
@@ -753,7 +754,7 @@ Actions (functions):
 === photo (ck-dissemination-modules) ===
 
 Desc: photos (can be used as data sets)<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === pipeline (ck-autotuning) ===
@@ -1003,7 +1004,7 @@ Actions (functions):
 === research.topic (ck-dissemination-modules) ===
 
 Desc: systematizing research topics<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === script (ck-env) ===
@@ -1060,7 +1061,7 @@ CK Repo URL: default
 === video (ck-dissemination-modules) ===
 
 Desc: videos (can be used as data sets)<br>
-CK Repo URL: [https://github.com/gfursin/ck-dissemination-modules.git ck-dissemination-modules]
+CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
 === wa (ck-wa) ===
