@@ -1,6 +1,6 @@
 == CK full documentation ==
 
-''We are currently rewriting the whole documentation based on your feedback - please stay tuned or keep in touch via our [https://groups.google.com/forum/#!forum/collective-knowledge public mailing list]!''
+''We are currently rewriting the whole documentation - please feel free to help improve it and/or provide feedback via [https://groups.google.com/forum/#!forum/collective-knowledge CK public mailing list]!''
 
 * [http://cknowledge.org Collective Knowledge website]
 
@@ -58,7 +58,7 @@
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 
-* '''[[Plans|CK longer-term plans]]'''
+* '''[[Plans|CK longer-term plans and ideas]]'''
 
 * '''[[Contacts|Contacts]]'''
 
