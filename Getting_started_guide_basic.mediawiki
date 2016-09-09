@@ -959,7 +959,7 @@ CK provides several commands for locating entities. (To run examples below, plea
 
 * '''show''' - for environment entities, shows in a user-friendly way all registered environments matching a given pattern and tags. For example, `ck show env --tags=compiler` shows all registered compilers. In contrast, `ck list env` only shows UIDs of _all_ environment entities (compilers or not).
 
-== Evolving software and hardware ==
+== Dealing with evolving software and hardware ==
 
 Continuously evolving software and hardware dramatically complicates life of researchers
 (as we experienced during past 20 years), since they need to rebuild their ad-hoc experimental 
