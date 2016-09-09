@@ -121,9 +121,10 @@ agile, collaborative and reproducible research,
 experimentation and knowledge sharing while keeping it as
 simple as GitHub and Wikipedia - do join us!
 
-For more details, please check [[Publications|publications with our long-term vision]],
-[http://cknowledge.org/repo live cKnowledge.org repository with results from crowdsourced experiments],
-[http://adapt-workhop.org ADAPT workshop reviewed by the community], 
-[http://cTuning.org/ae artifact sharing and evaluation initiative for computer systems' conferences], 
-[http://cknowledge.org/interactive-report example of the CK-based reproducible and interactive article], 
-and [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM's testimonials about CK (page 17)].
+For more details, please check our
+* [[Publications|publications with our long-term vision]];
+* [http://cknowledge.org/repo live cKnowledge.org repository with results from crowdsourced experiments];
+* [http://adapt-workhop.org ADAPT workshop reviewed by the community];
+* [http://cTuning.org/ae artifact sharing and evaluation initiative for computer systems' conferences];
+* [http://cknowledge.org/interactive-report example of the CK-based reproducible and interactive article;
+* [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM's testimonials about CK (page 17)].
