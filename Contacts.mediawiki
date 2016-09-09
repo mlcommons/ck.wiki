@@ -1,6 +1,8 @@
 ''[[Home|Home]]''
 
-* Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org] or [mailto:grigori@dividiti.com]) and Anton Lokhmotov ([mailto:anton@dividiti.com]).
+Main contacts:
+* Grigori Fursin ([mailto:Grigori.Fursin@cTuning.org] or [mailto:grigori@dividiti.com]) 
+* Anton Lokhmotov ([mailto:anton@dividiti.com])
 
 We are developing an open-source technology to let the
 interdisciplinary community collaboratively solve complex
@@ -10,10 +12,10 @@ open, collaborative, rigorous and reproducible computer
 systems' research and experimentation similar to physics,
 open-source software movement and Wikipedia.
 
-We have many ideas and on-going academic and industrial
+We have many on-going long-term academic and industrial
 projects. If you are interested to join our effort, share
-your public workloads for collaborative optimization and
-machine learning, get help to optimize your software and
+your public workloads and tools for collaborative optimization and
+machine learning, get our help to optimize your software and
 hardware, sponsor our non-profit activities, provide
 feedback and comments, please feel free to contact us!
 
