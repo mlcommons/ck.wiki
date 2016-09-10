@@ -6,11 +6,7 @@ CK modules (sometimes also called wrappers or containers) are intended to unify
 and abstract access to similar groups of files (code or data) via JSON API. 
 Whenever shared, such modules help gradually systematize current code and data 
 mess while adding JSON meta-description and reusing them as LEGO(TM) components
-(see our papers for more details - [http://bit.ly/ck-date16 DATE'16], 
-[http://arxiv.org/abs/1506.06256 CPC'15], 
-[http://hal.inria.fr/hal-01054763 JSC'14], 
-[http://arxiv.org/abs/1406.4020 TRUST'14 @ PLDI'14], 
-[https://hal.inria.fr/inria-00436029 GCC Summit'09]):
+(see our [[Publications|publications]] for more details):
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
@@ -35,8 +31,8 @@ This list is automatically generated via:
 
 You can also see it as HTML using our live cknowledge.org repository [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=module here]. In the future,
 we plan to develop an improved service similar to DOI to let users register 
-and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/47 #47]). In the mean time, you can add
-your modules manually at the end of this list.
+and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/47 #47]). 
+In the mean time, you can add your modules manually at the end of this list.
 
 == Shared modules and their actions (automatically generated list) ==
 

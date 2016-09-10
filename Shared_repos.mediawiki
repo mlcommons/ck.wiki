@@ -50,7 +50,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' - CK repository with a minimal set of shared data sets (for above programs)
 * '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' - modules for artifact evaluation and knowledge dissemination
 * '''[https://github.com/gfursin/ck-crowdtuning ck-crowdtuning]''' - (on going) engine to crowdsource experiments across various platforms (cloud, mobile phones, tablets, laptops, data centers, etc) such as multi-objective autotuning (OpenCL, compiler flags, etc)
-* '''[https://github.com/gfursin/ck-crowdtuning-platforms ck-crowdtuning-platforms]''' - descriptions of platforms participating in experiment crowdsourcing (automatically and manually added features for predictive analytics)
+* '''[https://github.com/gfursin/ck-crowdtuning-platforms ck-crowdtuning-platforms]''' - descriptions of platforms participated in [http://cknowledge.org/repo experiment crowdsourcing] (automatically and manually added features for predictive analytics)
 
 '''Projects with whole experimental setups shared in the CK format:'''
 
@@ -63,7 +63,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 
 * '''[https://github.com/dividiti/ck-caffe ck-caffe]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ] ]
 * '''[https://github.com/dividiti/gemmbench gemmbench]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - Crowd-benchmarking, autotuning and crowd-tuning of various implementations of GEMM with multiple workloads shared by the community [ see [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] for more details]
-* '''[https://github.com/gfursin/ck-dissemination ck-dissemination]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination'') - Grigori Fursin's R&D notes in the CK format
+* '''[https://github.com/gfursin/ck-dissemination ck-dissemination]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination'') - [http://fursin.net/research Grigori Fursin's] R&D notes in the CK format
 
 === List of repositories shared as zip archive ===
 
