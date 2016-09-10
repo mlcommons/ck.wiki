@@ -34,7 +34,7 @@ On Windows you will need to do the following:
 </pre>
 
 = Listing entries =
-It is possible to list all entries in the system as following (unlike [[Searching-entries|''search'']] function it works very fast) :
+It is possible to list all entries in the system as following (very fast unlike [[Searching-entries|''search'']] function) :
  ck list
 or as full CID (repo_alias:module_alias:data_alias)
  ck list --all
