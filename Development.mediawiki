@@ -49,13 +49,30 @@ data.
 In some cases, we also use our own ''flat key format'' to reference any key in the dictionary. 
 Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
 
-For example, ''FLAT_KEY'' for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
+For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
 
 === Python source code indentation ===
 
 Here is an abstract example of a Python source code with our indentation:
 
 <pre>
+def test(i):
+     """
+
+     Input:  {
+             }
+
+     Output: {
+               return       - return code =  0, if successful
+                                          >  0, if error
+               (error)      - error text if return > 0
+             }
+
+     """
+
+     j={'a':'b',
+        'c':'d'}
+
      if a==b:
         for x in y:
             try:
