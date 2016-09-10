@@ -1,11 +1,3 @@
 ''[[Home|Home]]''
 
-We have received many requests to move our CGO tutorial 
-from Saturday morning to a more convenient time, 
-but sadly could not do that due to an already 
-fixed program. Therefore, we decided to cancel it
-and show several informal demos during CGO.
-You are also very welcome to join us at the related
-[http://cTuning.org/ae open PPoPP-CGO Artifact Evaluation discussion session on the 14th of March at 18:00].
-We also contiue our industrial tutorials 
-this year - more info is available [[Generic_Tutorial|here]].
+See [[Generic_Tutorial|live CK tutorials]].
