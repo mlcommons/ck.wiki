@@ -1,6 +1,24 @@
 ''[[Home|Home]]''
 
-Here we list possible CK extension ideas for student internships, Google Summer of Code, collaborative grants, industrial projects, etc:
+Here we list possible CK extension ideas for student internships, Google Summer of Code, collaborative grants, industrial projects, etc. You are welcome to add your own CK-powered projects
+or ideas here!
+
+=== Current projects ===
+* Build public repository of realistic workloads, benchmarks, data sets, tools, predictive models and optimization knowledge in a unified format with the help of the computer engineering community (http://github.com/ctuning/ctuning-programs , http://github.com/ctuning/ctuning-datasets-min , https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing , http://github.com/ctuning/reproduce-pamela-project , http://github.com/ctuning/reproduce-carp-project , http://c-mind.org/repo , http://cknowledge.org/repo)
+
+* Implement universal multi-dimensional, multi-objective, plugin-based autotuning combined with crowdsourcing, predictive analytics and run-time adaptation (to enable self-optimizing computer systems). We support OpenCL, CUDA, OpenMP, MPI, compiler and any other tuning for performance, energy, accuracy, size, reliability, cost and any other metrics across small kernels/codelets and large applications (http://github.com/ctuning/ck-autotuning,  http://github.com/ctuning/ck-analytics ,  http://github.com/ctuning/ck-env , http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80).
+
+* Implement crowd-benchmarking and crowd-tuning (crowdsourcing workload characterization, optimization and compiler heuristic construction across diverse architectures using shared computational resources such as mobile phones, tablets, cloud services, etc. ( http://cknowledge.org/repo )
+
+* Crowdsource compiler/hardware bug detection (OpenCL, OpenGL, etc) - ( [https://github.com/ctuning/ck-clsmith CK-powered CLSmith example] )
+
+* Support artifact evaluation initiatives for major conferences and journals where all artifacts are shared as reusable components (and not just as black box virtual machine images) along with publications (http://cTuning.org/ae , http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 , http://arxiv.org/abs/1406.4020 , http://adapt-workshop.org)
+
+* Enable open, collaborative and reproducible research and experimentation with interactive publications focusing on computer engineering ( http://cTuning.org/reproducibility-wiki )
+
+* Enable interactive and reproducible articles for Digital Libraries ( http://cknowledge.org/interactive-article , http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 , http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 )
+
+* Use CK as a personal knowledge manager to organize, interconnect and preserve all personal coda and data via simple JSON meta with UIDs and semantic tags (see [http://fursin.net/cv.html CK-powered CV]).
 
 === Assorted ideas ===
 We list many extension ideas as issues in various CK GitHub repositories:

@@ -23,6 +23,9 @@ For example, you can pull CK repository for universal and multi-objective autotu
 By default, all pulled repositories are stored in a USER space in the ''CK'' directory.
 If required, this directory can be changed via ''CK_REPOS'' environment variable. 
 
+Note, that we use ''https'' protocol by default. However, if you would like to use
+''git'' protocol instead, just add ''--git'' flag to the above command line.
+
 It is possible to update any shared repository using the same ''pull'' command.
 It is also possible to automatically update all shared Git-based CK repositories via:
 <pre>
