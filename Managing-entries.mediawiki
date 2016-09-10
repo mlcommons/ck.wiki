@@ -1,75 +1,45 @@
 ''[[Home|Home]]''
 
-= Adding entries =
-It is possible to add an entry for a given module using the following command:
- ck add (repo_alias:)module_alias:data_alias
+You can read about basic CK functionality to add, delete, load and move entries
+in the [[Getting-started-guide|Getting Started Guide]]. Here we provide some
+extra tricks and tips.
 
-For example, 'ck add test:abc' will create the following directory in the default repository:
- ''DEFAULT_REPOSITORY_PATH''/test/abc
+= Detecting CK entry in a current directory =
+User can detect if a current directory belongs to some CK entry as following:
+<pre>
+ ck cid
+</pre>
 
-It is possible to find the path to this entry as following:
- ck find test:abc
+= Managing entries from OS shell =
 
-Note, that since 'abc' is an alias, CK will also assign a unique ID. This information will be stored in two files in ''DEFAULT_REPOSITORY_PATH''/.cm:
-* ''alias-a-abc'' - text file with UID
-* ''alias-u-UID'' - text file with alias (abc)
-Such organization allows CK to considerably speed up search for entries while using native file system.
+Note, that when you are in any OS shell and your current directory
+is inside CK repo, you can prefix CID with ''#'' on Windows or ''^'' 
+on Linux, and CK will try to auto-complete ''repo_uoa'', ''module_uoa'' and ''data_uoa''.
 
-Directory test/abc will contain another sub-directory '.cm' with files
-* info.json - description of the entry (including authorship, copyright, date/time of creation, etc)
-* meta.json - meta description of the entry (empty by default)
-* (updates.json) - date/time and authorship whenever entry is updated
+For example, if you are inside ''$HOME/CK/local/test'' directory, you can
+add a new test entry ''abc'' simply as following:
+<pre>
+ $ ck add ^abc
+</pre>
 
-It is possible to add meta description from some json file (say meta.json) as following:
- ck add test:abc @meta.json
+You can also rename this entry via
+<pre>
+ $ ck mv ^abc ^xyz
+</pre>
 
-It is also possible to sort keys in this meta description:
- ck add test:abc @meta.json --sort_keys
-
-It is possible to add an entry to another repository available in the system. Let's say we already added ''my-repo'' repository. Then we can add entry to this repository as following:
- ck add my-repo:test:abc @meta.json
-
-Note, that if you navigated to your repository directory , 
-you can add an entry to this repository using
-* Windows: ''ck add #test:abc''
-* Linux: ''ck add ^test:abc''
-
-Here ''#'' (on Windows) or ''^'' (on Linux) tells CK to substitute it with the repo, module
-and entry from the current directory. Hence if you navigate to my-repo-path/test, you can add abc 
-entry simply as following
-* Windows: ck add #abc
-* Linux: ck add ^abc
-
-If you skip alias, CK will create an directory with a UID.
-
-Note, that if CK indexing is turned on, the meta description will be automatically indexed by ElasticSearch.
-
-= Adding new module (container for new data) =
-
-You can easily create your own module and use it as container for your own 
-data via:
- ck add module:my_module
-
-It will create a dummy module in a ''local'' CK directory. 
-Then you can immediately start adding CK entries using this module:
- ck add my_module:my_data
-
-You can also add a new dummy function to your module via
- ck add_action my_module --func=my_func
-
-You can also use this function immediately via
- ck my_func my_module:my_data
-
-You can later find this module and edit this function via:
- ck find module:my_module
+On Windows you will need to do the following:
+<pre>
+ $ ck add #abc
+ $ ck mv #abc #xyz
+</pre>
 
 = Listing entries =
-It is possible to list all entries in the system as following:
+It is possible to list all entries in the system as following (unlike [[Searching-entries|''search'']] function it works very fast) :
  ck list
 or as full CID (repo_alias:module_alias:data_alias)
- ck list --print_full
-or with brief description
- ck list --print_full --print_name 
+ ck list --all
+or with brief description (if provided)
+ ck list --all --print_name 
 
 It is possible to prune list by fixing repo_alias, module_alias and data_alias or using wildcards * and ? as following:
  ck list my-repo::
@@ -78,80 +48,76 @@ It is possible to prune list by fixing repo_alias, module_alias and data_alias o
  ck list t*:
  ck list :uni*
 
-= Loading entries =
-It is possible to load meta-description of the any entry as following:
- ck load CID 
-For example:
- ck load my-repo:test:abc
-will print a json with meta description (meta) and various info. The full description of the output is available in CK API that can be accessed as following (see def [http://cknowledge.org/soft/docs/ck_kernel_api/html/namespaceck_1_1kernel.html#a33e323b3e1873b41815fe42aa2a0b8ff ck.kernel.load]):
- ck webapi
+= Loading entries from remote repo =
 
-If repo_alias is omitted, CK will automatically search through all available repositories to find an entry. It allows to easily move entries between various repositories (for example, for archiving purposes) while being able to find them by CID.
-
-An important feature of CK are remote repositories that are accessed just as local ones. For example, it is possible to load meta description of a test:unicode entry from remote-ck repository (points to cknowledge.org/repo) as following:
+An important feature of CK are remote repositories that are
+accessed just as local ones (via CK JSON API). For example, it is possible
+to load meta description of a test:unicode entry from
+''remote-ck'' repository (points to [cknowledge.org/repo])
+as following:
+<pre>
  ck load remote-ck:test:unicode
+</pre>
+
 In fact, it is possible to perform most of the actions on the remote repository as if it is the local one:
+<pre>
  ck list remote-ck:module:
-It allows to create distributed systems for experiment crowdsourcing and P2P communication on top of CK.
+</pre>
+
+This dramatically simplifies creation of experiment crowdsourcing such as [http://cknowledge.org/repo our software and hardware crowd-tuning scenario].
 
 = Moving files =
-A user can move any files and directories to a given entry using OS commands. However, when user would like to move files to a remote repository, CK should be used as following:
+A user can move any files and directories to a given entry
+using OS commands. However, when user would like to move
+files to a remote repository, CK should be used
+as following:
+<pre>
  ck push test:abc <filename>
-If file is a zip archive, it is possible to push and unzip the file as following
+</pre>
+
+Hence, it's a preferable way to push files to any repository including local ones.
+
+If a file is a zip archive, it is possible to push and unzip the file as following
+<pre>
  ck push test:abc <filename.zip> --archive
+</pre>
 
 It is possible to list available files in a given entry as following:
+<pre>
  ck list_files test:unicode
+</pre>
 
-It is possible to pull file from a given entry (even in a remote server) to a current directory as following:
+It is also possible to pull file from a given entry (even in a remote server) to a current directory as following:
+<pre>
  ck pull test:unicode ck_logo.png
  ck pull remote-ck:test:unicode ck_logo.png
+</pre>
 
 It is possible to pull all files as zip archive from a given entry:
+<pre>
  ck pull remote-ck:test:unicode --archive
+</pre>
 and even add meta description:
+<pre>
  ck pull remote-ck:test:unicode --archive --all
-
-= Updating meta-description =
-It is possible to edit meta-description of any entry directly using any editor. Just find path to the entry using:
- ck find CID
-and then edit [path_to_entry]/.cm/meta.json
-
-You can also use CK to invoke local editor as following:
- ck edit test:abc
-
-However, if CK indexing is on, you will need to manually update index in ElasticSearch as following:
- ck add_index CID
-
-Therefore, the most proper way (particularly in workflows or for remote repositories that will also automatically invoke indexing), is to use the following CK command:
- ck update test:abc @new_meta.json
-In such case, the meta description from new_meta file will be merged with the existing one in test:abc.
-It is possible to substitute meta-description as following:
- ck update test:abc @new_meta.json --substitute
+</pre>
 
 = Locking entries =
-When updating entries on remote repositories (for example, when aggregating experimental results), there may be natural concurrent accesses. We provided a simple and coarse-grain locking mechanism to allow concurrent read/writes.
+When updating entries on remote repositories (for example,
+when aggregating experimental results), there may be
+natural concurrent accesses. We provided a simple and
+coarse-grain locking mechanism to allow concurrent
+read/writes.
 
 A user can lock a given entry as following:
+<pre>
  ck load test:abc --get_lock
-This command will set a lock for this entry for some time (usually 30 sec.) while blocking other users from writing. This command will also return a ''lock_uid=X''.
+</pre>
+
+This command will set a lock for this entry for some time
+(usually 30 sec.) while blocking other users from writing.
+This command will also return a ''lock_uid=UID''.
 Now, user can update an entry and unlock it as following:
- ck update test:abc --unlock_uid=X
-
-= Renaming entries =
-It is possible to rename a given entry as following:
- ck ren test:abc test:abc1
-If user is already inside a current repository and module alias, it is possible to rename a given entry as following:
- ck ren #abc #abc1
-
-= Moving entries =
-Moving entries between repositories is performed using the following command:
- ck mv test:abc local:test:abc
-
-= Copying entries =
-It is possible to copy a given entry to be used as a template:
- ck copy test:abc test:abc1
-
-= Detecting CK entry in a current directory =
-User can detect if current directory belongs to some entry as following:
- ck cid
+<pre>
+ ck update test:abc --unlock_uid=UID
+</pre>

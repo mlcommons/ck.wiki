@@ -45,7 +45,7 @@ In case of disk damage or some other issues, it is possible to cache all reposit
  $ ck recache repo
 </pre>
 
-It is also possible to pull shared repositories from any Git serverice or as zip files from websites
+It is also possible to pull shared repositories from any Git service or as zip files from websites
 as described [[Shared-repos|here]].
 
 Now, it is possible to add new entries to any available repository. For example, it is possible
