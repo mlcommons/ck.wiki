@@ -29,7 +29,7 @@
 *** [[Crowdsource_Experiments|Crowdsourcing experiments; validating results by the community]]
 *** [[Getting_started_guide_example4|Crowdsourcing experiments and validating research ideas via CK]]
 *** [[Advanced_usage_experiments|Collaborative experimentation]]
-** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
+*** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 ** ''Interactive articles and graphs powered by CK''
 *** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
 *** [[Advanced_usage_websites|Creating websites powered by CK]]
