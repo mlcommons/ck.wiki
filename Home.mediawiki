@@ -14,7 +14,7 @@
 
 * Index of artifacts (code and data) shared by the community in the CK format
 ** [[Shared_modules|All CK modules and their actions]]
-** [[Shared_repos|All CK repositories]]
+** [[Shared_repos|All CK-powered repositories]]
 
 * Practical usage scenarios powered by CK:
 ** ''Artifact sharing and reuse''
