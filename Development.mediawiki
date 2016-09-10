@@ -1,10 +1,10 @@
 ''[[Home|Home]]''
 
-=== Directory structure ===
+=== CK directory structure ===
+
 * '''''/bin''''' - Unix and Windows scripts to invoke CK python kernel
 * '''''/ck/kernel.py''''' - CK main kernel in python 
 * '''''/ck/repo''''' - CK repository with main CK modules: ''index'', ''kernel'', ''module'', ''repo'', ''test'', ''web''
-* '''''/test''''' - some scripts to manually test CK functionality - we gradually move these scripts to CK ''test'' module
 
 === CK kernel updates ===
 * Open a ticket with issues or suggestions here: https://github.com/ctuning/ck/issues
@@ -37,11 +37,90 @@ This file is not loaded during standard search thus speeding up queries ...
 
 === Flat format to reference keys in dictionaries ===
 
-We specially use no-schema data representation in CK to allow researchers quickly prototype ideas rather than spending their time and effort on preparing strict typed data that can evolve over time. Instead, if prototype is successful and is planned to be shared with the community, only then users can provide description of the data. 
+We specially use easily extensible no-schema data representation in CK 
+to allow researchers quickly prototype ideas rather than
+spending their time and effort on preparing strict typed
+data that can evolve over time. Instead, if prototype
+is successful and is planned to be shared with the
+community, only then users can provide description of the
+data.
 
-CK uses our own ''flat key format'' to reference any key in the dictionary. Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
+In some cases, we also use our own ''flat key format'' to reference any key in the dictionary. 
+Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
 
 For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
+
+=== Python source code indentation ===
+
+Here is an abstract example of a Python source code with our indentation:
+
+<pre>
+
+def test(i):
+    """
+
+    Input:  {
+            }
+
+    Output: {
+              return       - return code =  0, if successful
+                                         >  0, if error
+              (error)      - error text if return > 0
+            }
+
+    """
+
+    j={'a':'b',
+       'c':'d'}
+
+    if a==b:
+       for x in y:
+           try:
+              print ('abc')
+           except Exception as e: 
+              print ('error')
+              pass
+
+
+       while p.poll() == None and t<xto:
+          time.sleep(0.1)
+          t=time.time()-t0
+    elif c==d:
+       print ('qqq')
+    else:
+       print ('xyz')
+
+    return {'return':0}
+
+</pre>          
+
+=== Obtaining API of shared functions ===
+
+It is possible to obtain an API of any function (action) of any module as following (if provided):
+<pre>
+ $ ck [action] [module UOA] --help
+</pre>
+
+If module UOA is omitted, an internal CK function is used instead. For example, here is an API of adding CK entry:
+<pre>
+ $ ck add --help
+</pre>
+
+We've made a considerable effort to provide API of all functions. However, if something is missing, please
+feel free to improve the documentation in a given Python module or contact the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!
+
+Also note that since we are trying to always keep backward compatibility in modules (by using different keys in input/output if needed),
+you can always dump the output of a given function and check its structure before using it further (in fact, we often do the same 
+during quick and agile development of research scenarios). For example, you can easily dump output in your code as following:
+
+<pre>
+ r=ck.access({'action':'list',
+              'module_uoa':'repo'})
+ if r['return']>0: return r
+
+ import json
+ print (json.dumps(r, indent=2))
+</pre>
 
 === Fun ===
 * Original CK GIT commits as a video: http://cknowledge.org/soft/commits/ck-visualization.mp4
