@@ -21,7 +21,7 @@
 ** '''[[Shared_repos|All CK-powered repositories]]'''
 
 
-* Practical use cases powered by Collective Knowledge (please, read [[Getting_started_guide|Getting Started Guides]] before)
+* Practical use cases powered by CK (check [[Getting_started_guide|Getting Started Guides]] before)
 ** ''Artifact sharing, reproducibility and reuse''
 *** [[Getting_started_guide_new_artifacts|Adding and sharing new user artifacts and workflows]]
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
