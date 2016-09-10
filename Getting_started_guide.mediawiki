@@ -1073,7 +1073,7 @@ predictive analytics, and even enable truly adaptive
 self-tuning computer systems. We just need to reserve
 several keys in information flow similar to physics and
 then collaboratively model software and hardware behavior
-as a complex system:
+as a complex system (see full list in the [[Development|CK development section]]:
 
 * ''characteristics'' - vector of execution time, performance, energy, accuracy, resilience, size, contentions and costs;
 * ''choices'' - gradually exposed design and optimization choices (OpenCL, CUDA, compiler passes, polyhedral transformations, algorithmic parameters, CPU/GPU frequency, etc);

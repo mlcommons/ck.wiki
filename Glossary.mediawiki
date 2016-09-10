@@ -7,6 +7,7 @@
 * '''CK module''' or '''CK plugin''' or '''CK container''' or '''CK code''' - Python wrapper with JSON API abstracting some data class in CKR
 * '''CK data''' or '''CK entry''' - data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
 * '''cm''' - Collective Meta (usually a directory with various meta info in JSON format inside a given entry in JSON format)
+* '''cm''' - Also outdated Collective Mind framework prequel to CK. Note, that the concepts did not change dramatically so if you can read our [[Publications|Collective Mind papers]] to understand CK concepts!
 * '''CK UID''' - 16 hexadecimal characters
 * '''CK UOA''' - CK UID or alias
 * '''CID''' - Collective ID to uniquely reference any CK data similar to DOI (CK repository UOA):CK module UOA:CK data UOA 

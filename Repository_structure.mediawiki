@@ -1,2 +1,28 @@
 ''[[Home|Home]]''
 
+When quickly prototyping research ideas during agile development, 
+we often have to change API and data formats until we find the optimal solution. 
+Using existing databases with pre-defined schemas or schema-free
+databases with proprietary formats make it very difficult and time consuming
+to update our code and data. 
+
+That is why in CK we decided to use an open scratch-pad like 
+repository where all data and code is stored in directories and JSON-based
+schema-free files. All these files can be directly edited, copied, shared,
+moved, deleted, thus preventing researchers from being locked on some
+proprietary formats or "black-box" databases. 
+
+CK repository always has 3 levels of directories related to ''module UOA'',''data UOA'' and ''JSON meta''
+as schematically shown in the following figure:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
+
+The minimal format of a CK repository is the following:
+* ''.ckr.json'' - repository meta including dependencies on other repositories, URL if shared, UID, user-friendly description, etc
+* ''LICENSE.txt'' - license of this repository
+* ''AUTHORS'' - text file with authors of this repository
+* ''COPYRIGHT.txt'' - copyright of the code/data in this repository
+* ''CONTRIBUTIONS'' - community contributors to this repository
+* ''CHANGES'' - list of changes to this repository
+
