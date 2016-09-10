@@ -22,3 +22,50 @@ It is possible to considerably speed up CK search by transparently using third-p
  "index_host":"http://localhost", # Change hostname if ElasticSearch is installed on remote host
  "index_port":"9200",             # Change port
  "index_use_curl":"no"            # if 'yes', use curl instead of internal python Internet routines
+
+
+
+
+
+= Speeding up search using ElasticSearch indexing =
+To considerably speed up above search we use third-party, 
+Hadoop based [http://elasticsearch.org ElasticSearch] indexing tool. 
+It requires Java and can be installed on a separate and specially 
+dedicated server. It is possible to turn on transparent using of ElasticSearch 
+in CK as following:
+<pre>
+ $ ck on index
+</pre>
+
+If there were periods of time, when indexing was not used, a user should reindex all entries as following:
+<pre>
+ $ ck add_index 
+</pre>
+
+Whenever indexing is on, CK will forward all search requests to the ElasticSearch engine thus speeding up queries sometimes by several orders of magnitude!
+
+It is possible to turn off indexing as following:
+<pre>
+ $ ck off index
+</pre>
+
+It is possible to test indexing server as following:
+<pre>
+ $ ck test index
+</pre>
+
+It is possible to see the status of CK indexing as following:
+<pre>
+ $ ck status index
+</pre>
+
+It is possible to clean the whole index (before reindexing for example), as following:
+<pre>
+ $ ck clean index
+</pre>
+
+Finally, it is possible to add or delete index of individual entries manually as following:
+<pre>
+ $ ck add_index CID
+ $ ck delete_index CID
+</pre>
