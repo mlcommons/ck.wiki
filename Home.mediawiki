@@ -63,7 +63,7 @@
 ** [[Indexing-entries|Speeding up CK search using Hadoop-based ElasticSearch]]
 ** [[Web-Service|Using CK web service with JSON API]]
 ** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
-** [[Extensions_file_managers|Using CK in standard file managers]]
+** [[File-managers|Using CK in standard file managers]]
 ** '''[[Customization|Customizing CK]]'''
 
 
