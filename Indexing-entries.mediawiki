@@ -1,10 +1,14 @@
 ''[[Home|Home]]''
 
-It is possible to considerably speed up CK search by transparently using third-party ElasticSearch (which index meta-description and information about all CK entries).
+It is possible to considerably speed up CK search
+by turning on third-party ElasticSearch. CK will then 
+index meta-description and information about all CK
+entries transparently to user. CK will also transparently
+tunnel search queries to the ElasticSearch!
 
 == Minimal requirements ==
-* Java RT or JAVA SDK (see [http://www.elasticsearch.org ElasticSearch] requirements)
-* [http://www.elasticsearch.org ElasticSearch] running as web-service in background
+* Java RT or JAVA SDK (see [ https://www.elastic.co ElasticSearch] requirements)
+* [https://www.elastic.co/ ElasticSearch] running as web-service in background
 
 == Usage ==
 
@@ -12,60 +16,18 @@ It is possible to considerably speed up CK search by transparently using third-p
 * Start using indexing: ''ck on index''
 * Stop using indexing: ''ck off index''
 * See status of indexing: ''ck show index''
+* Add index for a given CK entry: ''ck add_index CID''
+* Delete index of a given CK entry: ''ck delete_index CID''
 * Delete all indexes: ''ck clean index''
-* (Re)index all entries: ''ck add_index''
+* (Re)index all CK entries: ''ck add_index''
 
 == Configuration ==
-* It is possible to change indexing parameters by editing local kernel configuration as following:
-** ''ck edit local:kernel:default''
-*** Add/update the following variables:
- "index_host":"http://localhost", # Change hostname if ElasticSearch is installed on remote host
- "index_port":"9200",             # Change port
- "index_use_curl":"no"            # if 'yes', use curl instead of internal python Internet routines
-
-
-
-
-
-= Speeding up search using ElasticSearch indexing =
-To considerably speed up above search we use third-party, 
-Hadoop based [http://elasticsearch.org ElasticSearch] indexing tool. 
-It requires Java and can be installed on a separate and specially 
-dedicated server. It is possible to turn on transparent using of ElasticSearch 
-in CK as following:
+It is possible to change indexing parameters by editing local kernel configuration as following:
 <pre>
- $ ck on index
+ $ ck edit local:kernel:default
 </pre>
 
-If there were periods of time, when indexing was not used, a user should reindex all entries as following:
-<pre>
- $ ck add_index 
-</pre>
-
-Whenever indexing is on, CK will forward all search requests to the ElasticSearch engine thus speeding up queries sometimes by several orders of magnitude!
-
-It is possible to turn off indexing as following:
-<pre>
- $ ck off index
-</pre>
-
-It is possible to test indexing server as following:
-<pre>
- $ ck test index
-</pre>
-
-It is possible to see the status of CK indexing as following:
-<pre>
- $ ck status index
-</pre>
-
-It is possible to clean the whole index (before reindexing for example), as following:
-<pre>
- $ ck clean index
-</pre>
-
-Finally, it is possible to add or delete index of individual entries manually as following:
-<pre>
- $ ck add_index CID
- $ ck delete_index CID
-</pre>
+Then add or update the following variables:
+* "index_host":"http://localhost", # Change hostname if ElasticSearch is installed on remote host
+* "index_port":"9200",             # Change port
+* "index_use_curl":"no"            # if 'yes', use curl instead of internal python Internet routines
