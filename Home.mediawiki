@@ -2,19 +2,22 @@
 
 ''We are currently rewriting the whole documentation - please feel free to help improve it and/or provide feedback via [https://groups.google.com/forum/#!forum/collective-knowledge CK public mailing list]!''
 
-* [http://cknowledge.org Collective Knowledge website]
+* [http://cknowledge.org Collective Knowledge website (with latest news)]
 
 * Introduction
-** '''[[Getting_started_guide_basic|Getting Started Guide (quick installation, basic usage, concepts)]]'''
+** '''[[Getting_started_guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
 ** '''[[Rebuilding_environment|Getting Started Guide 2 (dealing with ever changing software and hardware)]]'''
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
 ** [[Generic_Tutorial|CK live tutorials]]'''''
 ** [[Publications|Publications (including BibTex)]]
 
-* Artifacts (code and data) shared by the community in the CK format
+* Index of artifacts (code and data) shared by the community in the CK format
 ** [[Shared_modules|All CK modules and their actions]]
 ** [[Shared_repos|All CK repositories]]
+
+* Practical usage scenarios:
+''We strongly suggest to read [[Getting_started_guide_basic|Getting Started Guide before]]!''
 
 * Tutorials (''currently under revision based on your feedback'')
 ** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]

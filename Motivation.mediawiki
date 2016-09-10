@@ -109,7 +109,6 @@ researchers start new experiments or reproduce others' results
 in minutes rather than days and weeks, as described here:
 * http://cknowledge.org/interactive-report
 * http://github.com/dividiti/ck-caffe
-* http://cknowledge.org/interactive-report
 * http://github.com/ctuning/ck/wiki/Getting_started_guide_example_slambench
 * https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith
 * http://github.com/ctuning/reproduce-pamela-project
