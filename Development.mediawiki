@@ -93,7 +93,7 @@ def test(i):
      return {'return':0}
 </pre>          
 
-=== Obtaining API of shared functions ===
+=== Function API ===
 
 It is possible to obtain an API of any function (action) of any module as following (if provided):
 <pre>
@@ -120,6 +120,50 @@ during quick and agile development of research scenarios). For example, you can 
     import json
     print (json.dumps(r, indent=2))
 </pre>
+
+=== Special keys in API ===
+
+One of the CK ideas is to chain various CK modules to implement experimental pipelines.
+We also use schema-free dictionary as input and output to be able to easily extend it,
+keep backward compatibility, and gradually unify keys (such as 'characteristics',
+'choices', 'features', 'state', etc) as described in these publications ([http://arxiv.org/abs/1506.06256 1],[https://hal.inria.fr/hal-01054763 2]).
+
+Here we list unified keys in the CK JSON API:
+
+'''Input:'''
+* ''action''
+* ''module_uoa''
+* ''data_uoa''
+* ''repo_uoa''
+
+* ''out''
+* ''out_file''
+
+* ''unparsed_cmd''
+
+* ''cid''
+* ''cids''
+* ''xcids''
+
+* ''host_os*''
+* ''target_os*''
+* ''target_device_id*''
+
+* ''characteristics''
+* ''choices''
+* ''features''
+* ''state''
+* ''deps''
+
+'''Output:'''
+* ''return''
+* ''error'' - error test if ''return''&gt;0
+
+=== Test ===
+
+CK is using [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality.
+
+'''TBD'''
 
 === Fun ===
 * Original CK GIT commits as a video: http://cknowledge.org/soft/commits/ck-visualization.mp4
