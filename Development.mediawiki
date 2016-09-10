@@ -14,6 +14,7 @@
 
 Information about any CK entry is stored in ''{entry_path}/.cm/info.json'' with the following format:
 
+<pre>
  {
   "control": {
     "engine": "CK", 
@@ -55,43 +56,41 @@ For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''#
 Here is an abstract example of a Python source code with our indentation:
 
 <pre>
+ def test(i):
+     """
 
-def test(i):
-    """
+     Input:  {
+             }
 
-    Input:  {
-            }
+     Output: {
+               return       - return code =  0, if successful
+                                          >  0, if error
+               (error)      - error text if return > 0
+             }
 
-    Output: {
-              return       - return code =  0, if successful
-                                         >  0, if error
-              (error)      - error text if return > 0
-            }
+     """
 
-    """
+     j={'a':'b',
+        'c':'d'}
 
-    j={'a':'b',
-       'c':'d'}
-
-    if a==b:
-       for x in y:
-           try:
-              print ('abc')
-           except Exception as e: 
-              print ('error')
-              pass
+     if a==b:
+        for x in y:
+            try:
+               print ('abc')
+            except Exception as e: 
+               print ('error')
+               pass
 
 
-       while p.poll() == None and t<xto:
-          time.sleep(0.1)
-          t=time.time()-t0
-    elif c==d:
-       print ('qqq')
-    else:
-       print ('xyz')
+        while p.poll() == None and t<xto:
+           time.sleep(0.1)
+           t=time.time()-t0
+     elif c==d:
+        print ('qqq')
+     else:
+        print ('xyz')
 
-    return {'return':0}
-
+     return {'return':0}
 </pre>          
 
 === Obtaining API of shared functions ===
@@ -114,12 +113,12 @@ you can always dump the output of a given function and check its structure befor
 during quick and agile development of research scenarios). For example, you can easily dump output in your code as following:
 
 <pre>
- r=ck.access({'action':'list',
-              'module_uoa':'repo'})
- if r['return']>0: return r
+    r=ck.access({'action':'list',
+                 'module_uoa':'repo'})
+    if r['return']>0: return r
 
- import json
- print (json.dumps(r, indent=2))
+    import json
+    print (json.dumps(r, indent=2))
 </pre>
 
 === Fun ===
