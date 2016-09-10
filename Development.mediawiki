@@ -56,19 +56,6 @@ For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''#
 Here is an abstract example of a Python source code with our indentation:
 
 <pre>
-     Input:  {
-             }
-
-     Output: {
-               return       - return code =  0, if successful
-                                          >  0, if error
-               (error)      - error text if return > 0
-             }
-
-
-     j={'a':'b',
-        'c':'d'}
-
      if a==b:
         for x in y:
             try:
