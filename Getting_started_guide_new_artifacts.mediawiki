@@ -365,11 +365,6 @@ our mailing lists:
 * http://groups.google.com/group/collective-knowledge - for general topic about CK, APIs, knowledge sharing and reproducibility
 * http://groups.google.com/group/ctuning-discussions - related to collaborative SW/HW performance (energy, reliability, accuracy) analysis, optimization and adaptation.
   
-You can find further details on CK API, various productivity functions
-(such as loading or storing json, smart merging of dictionaries, 
-unicode input and output supporting both Python 2.x and 3.x, etc) 
-and module extensions [[Basic_usage_modules|here]].
-
 === Prototyping research techniques as workflows from shared components ===
 
 Above simple organization of code and data in CK with unified API

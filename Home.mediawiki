@@ -16,10 +16,16 @@
 ** [[Shared_modules|All CK modules and their actions]]
 ** [[Shared_repos|All CK repositories]]
 
-* Practical usage scenarios:
-''We strongly suggest to read [[Getting_started_guide_basic|Getting Started Guide before]]!''
+* Practical usage scenarios powered by CK:
+** ''Artifact sharing and reuse''
 
-* Tutorials (''currently under revision based on your feedback'')
+We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] before!
+** 
+
+
+
+
+
 ** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
 ** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 ** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
@@ -34,17 +40,16 @@
 
 * CK specification
 ** [[Glossary|Glossary and abbreviations]]
-** [[Installation|Full installation and customization]]
+** '''[[Development|Development conventions]]'''
+
+
 ** [[Managing_repositories|Managing repositories]]
 ** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
-** [[Basic_usage_modules|Adding and calling modules via universal JSON API]]
 ** [[Basic_usage_search|Searching entries]]
 ** [[ck_as_web_service_with_json_api|Accessing CK as a web service with JSON API (including remote repositories)]]
-** [[Basic_usage_misc|Using some productivity functions in CK kernel]]
 ** [[Indexing|Speeding up CK queries using Hadoop-based ElasticSearch]]
 ** [[Extensions_openme|Instrumenting programs and tools using OpenME plugin interface]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
-** [[Development|Development conventions]]
 
 * CK high-level practical usage scenarios:
 ** [[Summary_of_projects|Summary of CK-based projects]]

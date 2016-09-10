@@ -70,6 +70,12 @@ Next, we will demonstrate how to convert above ad-hoc
 research scenario into customizable and reusable
 CK components and workflows.
 
+Note, that CK has been successfully tested and used by volunteers 
+on various platforms including Ubuntu, OpenSUSE, CentOS, MacOS X, Windows
+and partially on Android (via CK web services and OpenME).
+However, if you encounter any problems, please do not hesitate
+to get in touch with [https://groups.google.com/forum/#!forum/collective-knowledge the CK community].
+
 == Quick CK installation ==
 
 First, you should check whether CK is already 
@@ -103,12 +109,13 @@ if it is installed simply via
 </pre>
 
 Now, you are ready to install CK. You can set up stable version
-simply using PIP:
+simply using PIP (you should skip ''sudo'' on Windows and you
+should use pip3 if you want to install CK for Python 3.x):
 <pre>
  $ sudo pip install ck
 </pre>
 
-Alternatively, you can install a development CK version from GitHub:
+Alternatively, you can install a development CK version from GitHub in a user space:
 <pre>
  $ git clone https://github.com/ctuning/ck.git ck-master
 </pre>
@@ -117,14 +124,35 @@ In this case, you need add the full path to <tt>ck-master/bin</tt> to your PATH 
 * On Linux/MacOS: export PATH=$PWD/ck-master/bin:$PATH
 * On Windows: set PATH={Your current path}\ck-master\bin:%PATH%
 
+However, if you want to use CK from IPython (Jupiter) Notebooks or other python scripts,
+you should go to the CK root directory and install CK python module via
+<pre>
+ $ sudo python setup.py install
+</pre>
+You can skip ''sudo'' on Windows, and you can use python3 for Python 3.x installation.
+
 Now you should be able to check that CK command line front-end is working via:
 <pre>
  $ ck version
 </pre>
+or you can check that your CK version is up to date via:
+<pre>
+ $ ck status
+</pre>
 
-''ck'' is just a batch file which calls CK kernel
-''ck-master/ck/kernel.py'' implemented as a small (and
-monolithic to be fast) Python module with a number of 
+You can also list all internal CK actions via
+<pre>
+ $ ck help
+</pre>
+
+Finally, you can open this Wiki simple via
+<pre>
+ $ ck guide
+</pre>
+
+Note that ''ck'' is just a batch file which calls CK kernel
+''ck-master/ck/kernel.py'' implemented as a small 
+(and monolithic to be fast) Python module with a number of 
 [http://cknowledge.org/soft/docs/ck_kernel_api/html/kernel_8py.html internal or productivity functions]. 
 All other CK functionality is implemented as plugins/wrappers (CK modules). 
 
@@ -138,12 +166,6 @@ variable "CK_PYTHON", i.e.:
       or
  $ export CK_PYTHON=python
 </pre>
-
-So far we managed to run CK without problems
-on all major Linux, MacOS and Windows distributions.
-However, if you encounter any problems at this or any
-other stage, do not hesitate to contact the CK community 
-via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
 
 == Trying CK using Docker ==
 
@@ -231,9 +253,21 @@ and properly finish HTML pages when errors occur. That's why
 we use internal Python exceptions only in the last resort 
 when there is a critical mistake that has to be immediately fixed!
 
-You can now probably notice the CK command line standard:
+You can now hopefully notice the CK command line standard:
 <pre>
  $ ck [action] [module alias] options
+</pre>
+
+Also note, that you can list all available actions of any given module via:
+<pre>
+ $ ck help <module_uoa>
+</pre>
+
+For example, ''ck help patterns'' should list ''detect'' function.
+
+You may also write notes about this module and its actions on the GitHub wiki via 
+<pre>
+ $ ck webhelp patterns
 </pre>
 
 === Converting data sets to CK format ===
@@ -421,7 +455,7 @@ For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following
 == Implementing simple experimental workflow ==
 
 Let's now re-implement our original and ad-hoc ''find_patterns''
-script as a CK-based experimental workflow
+script as a CK-based experimental workflow with unified JSON API
 to obtain all data sets which have text files, 
 find some pattern there and return Unique IDs 
 and aliases of those entries where this pattern is found.
@@ -431,11 +465,10 @@ We need to find our module ''patterns''
  $ ck find module:patterns
 </pre>
 
-and add the following to the function ''find''
-(you can remove the dummy functionality).
+and substitute dummy function ''detect'' with the following code:
 
 <pre>
-def find(i):
+def detect(i):
     """
     Input:  {
             }
@@ -485,19 +518,19 @@ def find(i):
 
 Now you can run it simply via
 <pre>
- $ ck find patterns
+ $ ck detect patterns
 </pre>
 
 Normally, you should see information about all ''text'' entries.
 
 Note, that CK command line 
 <pre>
- $ ck find patterns param1=value1 -param2=value2 --param3=value3 --param4 @input.json @@param5
+ $ ck detect patterns param1=value1 -param2=value2 --param3=value3 --param4 @input.json @@param5
 </pre>
 is converted to function input dictionary ''i'' as follows:
 <pre>
  {
-  'action':'find',
+  'action':'detect',
   'module_uoa':'patterns',
   'param1':'value1',
   'param2':'value2',
@@ -513,12 +546,12 @@ that will be added to ''i'' under ''param5'' key.
 Also note that when you specify repository alias and data alias in CK command line
 as follows:
 <pre>
- $ ck find my_cool_project:patterns:xyz -- anything else here
+ $ ck detect my_cool_project:patterns:xyz -- anything else here
 </pre>
 it will be translated into the following input ''i'':
 <pre>
  {
-  'action':'find',
+  'action':'detect',
   'module_uoa':'patterns',
   'repo_uoa':'my_cool_project',
   'data_uoa':'xyz',
@@ -539,7 +572,7 @@ You need to substitute above function with the following:
 
 <pre>
 
-def find(i):
+def detect(i):
     """
     Input:  {
               (string)     - string to find in text files
@@ -617,13 +650,28 @@ def find(i):
 
 You can run it as follows:
 <pre>
- $ ck find patterns --string="is my"
+ $ ck detect patterns --string="is my"
 </pre>
 
 and you should get only one entry ''my_dataset3'' 
 (which we prepared before with the text1.txt file).  
 
-Note, that it is also very easy to record above results 
+You can also add another action to this module via
+<pre>
+ $ ck add_action module:patterns
+</pre>
+
+Remember, that you can list all actions (functions) of this module via
+<pre>
+ $ ck help patterns
+</pre>
+
+Note, that you can now obtain API of any given function such as ''detect'' via
+<pre>
+ $ ck detect patterns --help
+</pre>
+
+Also note, that it is very easy to record above results 
 inside your repository. Let's say you have a module
 ''results'' that you would like to use to record 
 the output (or update it if entry already exists). 
@@ -881,15 +929,15 @@ It is possible to get API of any such function via
  ck get_api --func=load_json_file
 </pre>
 
-== Using productivity functions from the CK kernel (unified across Python 2 and 3) ==
+== Using productivity functions from the CK kernel unified across all Python version ==
 
 Developers have very little time porting their Python scripts from Python 2 to 3
 or even make them compatible between two versions. At the same time, they often duplicate
 various functionality such as loading, processing and saving files. Eventually, we added
 all such functions to the CK kernel while hiding all the logic to support 
-2nd and 3rd version of Python from the users. We also unified API and it is possible
-to call any productivity function with dictionary as input and output. For example,
-loading JSON file from CK module can be done as following:
+2nd and 3rd version of Python from the users, and unifying unicoded IO. 
+We also unified API to call any productivity function with dictionary both for input and output. 
+For example, loading JSON file from CK module can be done as following:
 
 <pre>
  r=ck.load_json_file({'json_file':'my_json_file.json'})
@@ -945,6 +993,11 @@ Here is the list of some of the available productivity functions:
 * '''get_by_flat_key''' - get value in dict using flat key
 * '''set_by_flat_key''' - set value in dict using flat key
 * '''restore_flattened_dict''' - convert flat vector to dictionary
+
+Some of these functions can be invoked directly from the command line and hence reused in other scripts:
+* ''ck uid'' - generates unique ID in CK format
+* ''ck cid'' - detects if current directory belongs to a CK entry, and prints CID (repo UOA:module UOA: data UOA) of this entry
+* ''ck copy_path_to_clipboard'' - copies current path to the clipboard (if supported by OS and Python)
 
 == Summary of commands for locating entities ==
 
