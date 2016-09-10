@@ -121,50 +121,61 @@ during quick and agile development of research scenarios). For example, you can 
     print (json.dumps(r, indent=2))
 </pre>
 
-=== Special keys in API ===
+=== Unifying API keys ===
 
 One of the CK ideas is to chain various CK modules to implement experimental pipelines.
 We also use schema-free dictionary as input and output to be able to easily extend it,
-keep backward compatibility, and gradually unify keys (such as 'characteristics',
-'choices', 'features', 'state', etc) as described in these 
+keep backward compatibility, and gradually unify keys with the help of the community
+(such as 'characteristics', 'choices', 'features', 'state', etc) as described in these 
 publications: [http://arxiv.org/abs/1506.06256 1],[https://hal.inria.fr/hal-01054763 2].
 
-Here we list unified keys in the CK JSON API:
+Note, that if type of the key is not specified, it is a ''string'' by default.
+Passing Python objects other than ''bool'',''long'',''float'',''str'',''list'',''dict''
+is not recommended (though necessary in rare case) in functions that may be accessed
+via CK web service. 
 
-'''Input:'''
-* ''action''
-* ''module_uoa''
-* ''data_uoa''
-* ''repo_uoa''
+Below is the list unified keys in the CK JSON API:
 
-* ''out''
-* ''out_file''
+==== API Input ====
+* ''action'' - module function (action)
+* ''module_uoa'' - module UOA
+* ''data_uoa'' - data UOA
+* ''repo_uoa'' - repository UOA
+* ''cid'' - (repo_uoa:)module_uoa:data_uoa 
 
-* ''unparsed_cmd''
+* ''out'' - how to output information (''con'',''json'',''json_with_sep'',''json_file'')
+* ''out_file'' - path to output file is ''out==json_file''
 
-* ''cid''
-* ''cids''
-* ''xcids''
+* ''unparsed_cmd'' - anything after '--' in CK command line
 
-* ''host_os*''
-* ''target_os*''
-* ''target_device_id*''
+* ''cids'' - internal
+* ''xcids'' - internal
 
-* ''characteristics''
-* ''choices''
-* ''features''
-* ''state''
-* ''deps''
-
-'''Output:'''
-* ''return''
+==== API output ====
+* ''return'' - (int) return code 
 * ''error'' - error test if ''return''&gt;0
+
+==== API input and output ====
+* ''host_os'' - UOA of host OS (module ''os''). If omitted, CK will try to detect host OS.
+* ''target_os'' - UOA of target OS (module ''os''). If omitted, CK will use host OS UOA.
+* ''target_device_id'' - Identifier of a remote device (such as in ''adb device'').
+
+Next are keys used for our long-term initiative to enable faster, cheaper, more energy
+efficient and more reliable computer systems by continuously and collaboratively 
+learning their behavior (see [https://hal.inria.fr/hal-01054763 1],[http://arxiv.org/abs/1506.06256 2]):
+
+* ''characteristics'' - dictionary with characteristics of any object
+* ''choices'' - dictionary with exposed choices of a given object
+* ''features'' - features/properties of a given object
+* ''state'' - run-time state of a given object
+* ''tmp'' - temporary vars of an object
+* ''deps'' - software, hardware and other dependencies
 
 Note that keys are case sensitive. We suggest to use only alphanumeric characters in lower case, '_', '-' and '.'.
 
-=== Test ===
+=== Testing ===
 
-CK is using [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality.
+CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality.
 
 '''TBD'''
 
