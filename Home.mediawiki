@@ -48,10 +48,10 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 ** [[CK_Web_Service|Using CK web service with JSON API]]
 ** [[Indexing_entries|Speeding up CK search using Hadoop-based ElasticSearch]]
 ** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
+** [[Customization|Customizing CK]]''
 
 
 
-** [[Extensions_file_managers|Adding CK support to file managers]]
 
 * CK high-level practical usage scenarios:
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
@@ -66,6 +66,9 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 ** [[Advanced_usage_websites|Creating websites powered by CK]]
 ** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
+** [[Extensions_file_managers|Adding CK support to file managers]]
+
+
 
 * '''[[Plans|CK-powered projects, long-term plans and assorted ideas]]'''
 
