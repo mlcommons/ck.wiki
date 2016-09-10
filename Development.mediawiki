@@ -126,7 +126,8 @@ during quick and agile development of research scenarios). For example, you can 
 One of the CK ideas is to chain various CK modules to implement experimental pipelines.
 We also use schema-free dictionary as input and output to be able to easily extend it,
 keep backward compatibility, and gradually unify keys (such as 'characteristics',
-'choices', 'features', 'state', etc) as described in these publications ([http://arxiv.org/abs/1506.06256 1],[https://hal.inria.fr/hal-01054763 2]).
+'choices', 'features', 'state', etc) as described in these 
+publications: [http://arxiv.org/abs/1506.06256 1],[https://hal.inria.fr/hal-01054763 2].
 
 Here we list unified keys in the CK JSON API:
 
@@ -158,6 +159,8 @@ Here we list unified keys in the CK JSON API:
 '''Output:'''
 * ''return''
 * ''error'' - error test if ''return''&gt;0
+
+Note that keys are case sensitive. We suggest to use only alphanumeric characters in lower case, '_', '-' and '.'.
 
 === Test ===
 
