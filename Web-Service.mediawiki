@@ -1,10 +1,16 @@
 ''[[Home|Home]]''
 
 One of the most important CK features is the possibility
-to exchange data and crowdsource experiments 
+to easily exchange data and crowdsource experiments 
 (for example, benchmark and optimize various workloads
 across mobile devices and HPC servers provided by volunteers)
-via CK web service with JSON API.
+via CK web service with JSON API. 
+
+We use it to implement our community-driven crowd-benchmarking
+and crowd-tuning of software and hardware to speed it up, make
+it smaller, reduce power consumption, improve accuracy, etc:
+* [http://cknowledge.org/repo public repository of optimization knowledge]
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android application to connect to above service and crowdsource experiments using mobile devices provided by volunteers]
 
 Unified JSON API used in CK makes P2P data exchange
 simple and transparent. You just need to add 
@@ -12,37 +18,37 @@ a new CK repository, mark it remote, and provide
 hostname and port of the remote CK web service.
 
 Let's consider that you've started CK web service 
-on a machine with hostname "ck-server" as following:
-```
+on a machine with a hostname ''ck-server'' as following:
+<pre>
  $ ck start web
-```
+</pre>
 
 You can add a repository on your machine associated
-with this service as following:
+with this CK web service as following:
 
-```
+<pre>
  $ ck add repo:my-remote-repo --remote --hostname=ck-server --port=3344 --quiet
-```
+</pre>
 
 You can now access remote CK repository as any other local CK repository
-while CK will transparently pass your requests to this server via JSON API.
+while CK will transparently tunnel your requests to this server via JSON API.
 
 For example, you can list all modules on a remote CK server as following:
-```
+<pre>
  $ ck list my-remote-repo:module:*
-```
+</pre>
 
 You can also browse repository (or implement your own dashboard for experiments)
-using any standard browser via http://ck-server:3344 .
+using any standard browser via ''http://ck-server:3344'' .
 
 If you use Apache2, Microsoft IIS or Nginx to pass requests to CK server
-(useful to implement authentication) via PHP, you need to provide a full URL,
-i.e.
+via PHP (useful to implement authentication, for example) you need to provide 
+a full URL, i.e.
 
-```
+<pre>
  $ ck add repo:ck-remote-repo --remote --url=http://cknowledge.org/repo/ck.php? --quiet
-```
+</pre>
 
-Above example will let you access our public CK repository of optimization
-knowledge at http://cknowledge.org/repo used to crowdtune benchmarks and compilers
-(see http://arxiv.org/abs/1506.06256 for more details about this concept).
+See our [[Publications|publications]] to know more about our long-term vision
+about crowdsourcing performance analysis and tuning to enable efficient computer systems
+of tomorrow!
