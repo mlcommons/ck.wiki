@@ -19,7 +19,7 @@ Any help to improve it is very appreciated!
 == Obtaining OpenME via CK ==
 
 It is possible to install OpenME automatically via CK.
-The related CK packages are availale in the ''ck-autotuning'' repository:
+The related CK packages are available in the ''ck-autotuning'' repository:
 <pre>
  $ ck pull repo:ck-autotuning
  $ ck find package:lib-openme
@@ -43,36 +43,67 @@ You may need to change ''android21-arm64'' to the OS and arch of your mobile dev
 Most of the benchmarks in the ''ctuning-programs repository''
 are instrumented using xOpenME library, so you may see them 
 [https://github.com/ctuning/ctuning-programs/tree/master/program here]
-and use them as examples! Just search for ''openme.h'' or ''xopenme.h'' keywoards.
+and use them as examples! Just search for ''openme.h'' or ''xopenme.h'' keywords.
 
 == Using OpenME in PHP ==
 
+Accessing CK from PHP allows one to easily integrate CK modules
+with Microsoft IIS, Apache2, Mediawiki, Drupal and other systems.
+For example, our public CK live repository at [http://cknowledge.org/repo]
+is accessed like that!
 
+You can find PHP openme interface files in the official CK distribution
+in the ''$CK_ROOT/ck/repo/module/web/php'' directory. There you will
+see two files:
+* ''openme.php'' - OpenME for PHP
+* ''ck_web.php'' - library to glew Internet Server and OpenME.
 
+You will also see a directory ''server-side''. You can simply put those
+files to any web directory of your Internet Server, update local environment 
+to set $CK_ROOT and open this page ending with ''web.php'' in any browser.
 
-Note, that OpenME can be used as a standalone event-based plugin framework 
-that we already successfully used in:
-* GCC and LLVM compilers to make them interactive and enable plugin-based autotuning (see [https://hal.inria.fr/inria-00436029 article] for more details)
-* open up real applications for plugin-based autotuning (see [http://hal.inria.fr/hal-01054763 article] for more details)
+== Using OpenME to open up compilers ==
 
-We also provided a small JAVA version of OpenME interface to be able
-exchange information with CK web services. It is also available in
-''ck-autotuning'' repository:
+Note, that OpenME can be used as a standalone event-based plugin framework
+to access internal state of tools such as GCC and LLVM compilers via plugins.
+
+We already successfully used such approach in the past to add plugin-based
+framework to mainline GCC and make it interactive (see [ https://hal.inria.fr/inria-00436029 article] for more details).
+We have a similar prototype for Open64 and LLVM [https://github.com/ctuning/openme/tree/master/examples/interactive-compilers here].
+ 
+We also used such approach to open up real applications for plugin-based autotuning 
+(see [http://hal.inria.fr/hal-01054763 article] for more details)
+
+We would like to extend this approach - any help is appreciated!
+
+== Using OpenME in Java and Android ==
+
+We also provided a stripped Java version of OpenME interface to be able
+to use CK in Android-based mobile devices via [[Web-Service|CK web services]]. 
+
+It is also available in ''ck-autotuning'' repository:
 <pre>
  $ ck find package:lib-openme-java
+ $ ck install package:lib-openme-java --target_os=android19-arm
 </pre>
 
-We currently use JAVA version of OpenME interface for compiler/program 
-crowd-tuning/validation using Android-based commodity mobile
-phones and tables using our [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en Collective Mind Node] (see [http://arxiv.org/abs/1506.06256 P1] 
-and [http://hal.inria.fr/hal-01054763 P2] for more details).
+We currently use Java version of OpenME interface for compiler/program 
+crowd-tuning and bug detection using Android-based commodity mobile
+phones and tables using our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments universal Android app to crowdsource experiments] 
+(see the following articles [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2] and [http://bit.ly/ck-cnn 3] for more details).
 
-We also shared [https://github.com/gfursin/research-paper-title-generator-for-android all sources of an example] (can be immediately imported to Android Studio) which can [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator generate possible titles of research papers]
-on your Android device. It demonstrates how to use our Java-based OpenME interface 
+The sources of this app are now available at GitHub [https://github.com/ctuning/crowdsource-experiments-using-android-devices here].
+
+We also have this [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator silly Android app] 
+to automatically generate valid titles of possible research papers 
+(reflecting our annoyance with the current publication model where amount of publications
+is often more important than the novelty, availability and reproducibility of the results).
+The source code is also available [https://github.com/gfursin/research-paper-title-generator-for-android here]
+and we mainly use to demonstrates how to use our Java-based OpenME interface 
 to connect to CK JSON-based web service to generate and return
-such title to your mobile device. 
+such titles to your mobile device. 
 
-Typically, you need to do the following to use OpenME in your program:
+Here is an example of how to use OpenME in your Android Java apps:
 
 <pre>
  import org.ctuning.openme.openme;
@@ -134,7 +165,4 @@ Typically, you need to do the following to use OpenME in your program:
  publishProgress("\nGenerated research topic or paper title:\n\n" + title + "\n");
 </pre>
 
-Note that we continue extending OpenME / xOpenME interfaces.
-We plan to convert Collective Mind Node with OpenME to the new CK format.
-We would also like to prepare a standard Debian/JAVA/Windows OpenME package.
-Any help is appreciated!
+''We continue extending this technology, so any help (particularly for instrumenting LLVM and GCC) is appreciated!''
