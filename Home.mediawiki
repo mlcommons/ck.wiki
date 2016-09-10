@@ -10,7 +10,7 @@
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
 ** [[Generic_Tutorial|CK live tutorials]]'''''
-** [[Publications|Publications (including BibTex)]]
+** '''[[Publications|CK publications (including BibTex)]]'''
 
 * Index of artifacts (code and data) shared by the community in the CK format
 ** [[Shared_modules|All CK modules and their actions]]
