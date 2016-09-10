@@ -1,0 +1,48 @@
+''[[Home|Home]]''
+
+One of the most important CK features is the possibility
+to exchange data and crowdsource experiments 
+(for example, benchmark and optimize various workloads
+across mobile devices and HPC servers provided by volunteers)
+via CK web service with JSON API.
+
+Unified JSON API used in CK makes P2P data exchange
+simple and transparent. You just need to add 
+a new CK repository, mark it remote, and provide 
+hostname and port of the remote CK web service.
+
+Let's consider that you've started CK web service 
+on a machine with hostname "ck-server" as following:
+```
+ $ ck start web
+```
+
+You can add a repository on your machine associated
+with this service as following:
+
+```
+ $ ck add repo:my-remote-repo --remote --hostname=ck-server --port=3344 --quiet
+```
+
+You can now access remote CK repository as any other local CK repository
+while CK will transparently pass your requests to this server via JSON API.
+
+For example, you can list all modules on a remote CK server as following:
+```
+ $ ck list my-remote-repo:module:*
+```
+
+You can also browse repository (or implement your own dashboard for experiments)
+using any standard browser via http://ck-server:3344 .
+
+If you use Apache2, Microsoft IIS or Nginx to pass requests to CK server
+(useful to implement authentication) via PHP, you need to provide a full URL,
+i.e.
+
+```
+ $ ck add repo:ck-remote-repo --remote --url=http://cknowledge.org/repo/ck.php? --quiet
+```
+
+Above example will let you access our public CK repository of optimization
+knowledge at http://cknowledge.org/repo used to crowdtune benchmarks and compilers
+(see http://arxiv.org/abs/1506.06256 for more details about this concept).
