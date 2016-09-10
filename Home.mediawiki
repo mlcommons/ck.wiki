@@ -11,35 +11,56 @@
 ** [[Vision|Longer term vision]]
 ** [[Generic_Tutorial|CK live tutorials]]'''''
 ** '''[[Publications|CK publications (including BibTex)]]'''
+** [[Glossary|Glossary and abbreviations]]
 
 * Index of artifacts (code and data) shared by the community in the CK format
 ** '''[[Shared_modules|All CK modules and their actions]]'''
 ** '''[[Shared_repos|All CK-powered repositories]]'''
 
-* Practical usage scenarios powered by CK:
-** ''Artifact sharing and reuse''
 
-We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] before!
-** 
+* Practical use cases powered by Collective Knowledge (we strongly suggest to read [[Getting_started_guide|Getting Started Guides]] before)!
 
+** ''Artifact sharing, reproducibility and reuse''
 
+*** [[Getting_started_guide_new_artifacts|Adding and sharing new user artifacts and workflows]]
+*** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
 
+** ''Collaborative and reproducible research''
 
+*** [[Crowdsource_Experiments|Crowdsourcing experiments; validating results by the community]]
+*** [[Getting_started_guide_example4|Crowdsourcing experiments and validating research ideas via CK]]
+*** [[Advanced_usage_experiments|Collaborative experimentation]]
+** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 
-** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
-** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
-** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
-** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
-** [[Getting_started_guide_example4|Example 4: crowdsourcing experiments and validating research ideas via CK]]
-** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application via CK]]
-** [[Getting_started_guide_new_artifacts|Example 6: adding and sharing new user artifacts and workflows]]
+** ''Interactive articles and graphs powered by CK''
+*** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
+*** [[Advanced_usage_websites|Creating websites powered by CK]]
+
+** ''Personal Knowledge manager''
+*** [[Personal_knowledge_manager|Organizing all your local code and data]]
+*** [[Personal_knowledge_manager|Creating your own interactive CV and personal websites]]
+
+** ''Universal software and hardware benchmarking and other experimentation''
+
+*** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application via CK]]
+
+** ''Software and hardware autotuning and crowd-tuning''
+
+*** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
+*** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
+*** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
+*** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
+*** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
 ** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
+
 ** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
+
+*** [[Advanced_usage_analytics|Using predictive analytics]]
 ** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 ** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
 
+
 * CK specification
-** [[Glossary|Glossary and abbreviations]]
 ** '''[[Development|Development conventions]]'''
 ** [[Repository_structure|Repository structure]]''
 ** [[Managing_repositories|Managing repositories]]
@@ -48,24 +69,8 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 ** [[CK_Web_Service|Using CK web service with JSON API]]
 ** [[Indexing_entries|Speeding up CK search using Hadoop-based ElasticSearch]]
 ** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
+** [[Extensions_file_managers|Using CK in standard file managers]]
 ** '''[[Customization|Customizing CK]]'''
-
-
-
-
-* CK high-level practical usage scenarios:
-** [[Personal_knowledge_manager|Personal knowledge manager]]
-** [[Advanced_usage_experiments|Collaborative experimentation]]
-*** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
-*** [[Advanced_usage_analytics|Using predictive analytics]]
-*** [[Crowdsource_Experiments|Crowdsourcing experiments; validating results by the community]]
-*** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
-*** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
-** [[Advanced_usage_websites|Creating websites powered by CK]]
-** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
-** [[Extensions_file_managers|Adding CK support to file managers]]
-
-
 
 * '''[[Plans|CK-powered projects, long-term plans and assorted ideas]]'''
 
