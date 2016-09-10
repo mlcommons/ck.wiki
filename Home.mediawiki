@@ -45,6 +45,7 @@
 *** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
 *** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
 *** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
+*** Crowd-benchmarking and crowd-tuning DNN frameworks [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
 ** ''Software and hardware crowd-testing for automatic bug detection''
 *** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
 ** ''Unified predictive analytics''
