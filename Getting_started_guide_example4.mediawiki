@@ -2,7 +2,7 @@
 
 = Example 4: crowdsourcing experiments and validating research ideas via CK =
 
-We expect that you have already read previous sections of the [[Getting_started_guide|Getting Started Guide]], 
+We expect that you have already read previous sections of the [[Getting-started-guide|Getting Started Guide]], 
 are familiar with the main CK concepts, and have CK installed on your machine.
 
 The universal CK artifact format and very simple JSON based API allows users 

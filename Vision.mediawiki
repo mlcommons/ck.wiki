@@ -60,8 +60,8 @@ benchmarks and workloads, experiment crowdsourcing,
 predictive analytics, co-existance of multiple tools,
 interactive graphs and articles, etc):
 
-* [[Shared_repos|Shared repositories]]
-* [[Shared_modules|Shared modules and their actions]]
+* [[Shared-repos|Shared repositories]]
+* [[Shared-modules|Shared modules and their actions]]
 
 We gradually convert and share all artifacts and
 experimental workflows from

@@ -2,7 +2,7 @@
 
 = Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project =
 
-We expect that you have already followed the previous sections of the [[Getting_started_guide|Getting Started Guide]], so you are familiar with the main CK concepts and have installed CK on your machine.
+We expect that you have already followed the previous sections of the [[Getting-started-guide|Getting Started Guide]], so you are familiar with the main CK concepts and have installed CK on your machine.
 
 In this part, we will demonstrate how CK is used to reproduce performance/energy exploration of various algorithmic and OpenCL parameters of KFusion, a computer vision OpenCL-based application from the [http://apt.cs.manchester.ac.uk/projects/PAMELA/tools/SLAMBench/ SLAMBench suite] developed in the UK [http://apt.cs.manchester.ac.uk/projects/PAMELA PAMELA] project.
 

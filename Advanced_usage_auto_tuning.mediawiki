@@ -32,6 +32,6 @@ though we recently duplicated this functionality via python's
 Further details of the current implementation of universal autotuning 
 (for execution time, energy, accuracy, code size, compilation time, etc) 
 in CK are available in the following reproducible examples: 
-[[Getting_started_guide|E1 (Getting Started Guide)]], 
+[[Getting-started-guide|E1 (Getting Started Guide)]], 
 [[Getting_started_guide_example_slambench|E2]]
 and [[Getting_started_guide_example_hog|E3]]. 

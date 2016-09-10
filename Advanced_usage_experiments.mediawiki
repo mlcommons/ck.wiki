@@ -12,7 +12,7 @@ for conferences and journals.
 
 To set up an example, we are gradually converting all our research artifacts on software and hardware 
 performance/energy/size/cost benchmarking, autotuning, run-time adaptation and co-design 
-into new CK format, and sharing them via GITHUB [[Shared_repos|CK repositories]]. 
+into new CK format, and sharing them via GITHUB [[Shared-repos|CK repositories]]. 
 
 We also opened live public repositories to crowdsource autotuning/modeling of program behavior,
 and to share interactive graphs and reports [http://cknowledge.org/repo here] ([http://c-mind.org/repo outdated Collective Mind repo]).
