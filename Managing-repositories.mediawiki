@@ -25,7 +25,7 @@ you want to have a CK repository and then execute the following command:
  $ ck add repo:my-repo --quiet --here
 </pre>
 
-Whenever a new repository is registered in the CK, an entry ''repo:<new repo alias>'' 
+Whenever a new repository is registered in the CK, an entry ''repo:&lt;new repo alias&gt;'' 
 is also created in the ''local'' CK repository. This entry contains meta information
 about the new repo including its description and the full path. This allows
 CK to automatically find entries by searching through all repositories registered in the CK.
