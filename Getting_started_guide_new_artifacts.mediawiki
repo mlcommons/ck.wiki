@@ -382,7 +382,7 @@ There two simple but not CK-reusable ways to create such pipelines or workflows:
  ...
 </pre>
 
-* by invoking modules from any language either via standard ''system'' call or preferably via [[Extensions_openme|small OpenME interface]] to access CK from C/C++/Fortran/Java/PHP or existing tools like GCC and LLVM. However, we suggest two other CK-reusable way to prototype (and possibly share) research ideas.
+* by invoking modules from any language either via standard ''system'' call or preferably via [[OpenME|small OpenME interface]] to access CK from C/C++/Fortran/Java/PHP or existing tools like GCC and LLVM. However, we suggest two other CK-reusable way to prototype (and possibly share) research ideas.
 
 * Installing CK as a standard package from CK root directory  (unless already installed) via
 <pre>

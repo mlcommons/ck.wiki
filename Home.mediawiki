@@ -41,14 +41,16 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 * CK specification
 ** [[Glossary|Glossary and abbreviations]]
 ** '''[[Development|Development conventions]]'''
-
-
+** [[Repository_structure|Repository structure]]''
 ** [[Managing_repositories|Managing repositories]]
-** [[Basic_usage_entries|Creating/deleting/updating/renaming/moving entries]]
-** [[Basic_usage_search|Searching entries]]
-** [[ck_as_web_service_with_json_api|Accessing CK as a web service with JSON API (including remote repositories)]]
-** [[Indexing|Speeding up CK queries using Hadoop-based ElasticSearch]]
-** [[Extensions_openme|Instrumenting programs and tools using OpenME plugin interface]]
+** [[Managing_entries|Creating/deleting/updating/renaming/moving entries]]
+** [[Searching_entries|Searching entries]]
+** [[CK_Web_Service|Using CK web service with JSON API]]
+** [[Indexing_entries|Speeding up CK search using Hadoop-based ElasticSearch]]
+** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
+
+
+
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 
 * CK high-level practical usage scenarios:
@@ -67,7 +69,7 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 
 * '''[[Plans|CK-powered projects, long-term plans and assorted ideas]]'''
 
-* '''[[Contacts|Contacts]]'''
+* '''[[Contacts|Contact us]]'''
 
 '''Acknowledgments:''' 
 ''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''
