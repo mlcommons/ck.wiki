@@ -43,12 +43,12 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 ** '''[[Development|Development conventions]]'''
 ** [[Repository_structure|Repository structure]]''
 ** [[Managing_repositories|Managing repositories]]
-** [[Managing_entries|Creating/deleting/updating/renaming/moving entries]]
+** [[Managing_entries|Managing entries]]
 ** [[Searching_entries|Searching entries]]
 ** [[CK_Web_Service|Using CK web service with JSON API]]
 ** [[Indexing_entries|Speeding up CK search using Hadoop-based ElasticSearch]]
 ** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
-** [[Customization|Customizing CK]]''
+** '''[[Customization|Customizing CK]]'''
 
 
 
@@ -56,15 +56,12 @@ We strongly suggest to read [[Getting_started_guide|Getting Started Guide]] befo
 * CK high-level practical usage scenarios:
 ** [[Personal_knowledge_manager|Personal knowledge manager]]
 ** [[Advanced_usage_experiments|Collaborative experimentation]]
-*** [[Advanced_usage_productivity|Reusing CK kernel common productivity functions]]
-*** [[Advanced_usage_software|Supporting multiple version of tools and libraries]]
 *** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
 *** [[Advanced_usage_analytics|Using predictive analytics]]
 *** [[Crowdsource_Experiments|Crowdsourcing experiments; validating results by the community]]
 *** [[Advanced_usage_interactive|Creating interactive graphs and reports]]
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
 ** [[Advanced_usage_websites|Creating websites powered by CK]]
-** [[Advanced_usage_moving|Moving research artifacts to a new machine]]
 ** [[Advanced_usage_auto_paper|Automatically generating research papers via CK]]
 ** [[Extensions_file_managers|Adding CK support to file managers]]
 
