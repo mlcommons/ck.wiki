@@ -12,7 +12,7 @@ schema-free files. All these files can be directly edited, copied, shared,
 moved, deleted, thus preventing researchers from being locked on some
 proprietary formats or "black-box" databases. 
 
-CK repository always has 3 levels of directories related to ''module UOA'',''data UOA'' and ''JSON meta''
+CK repository always has 3 main levels of directories related to ''module UOA'',''data UOA'' and ''JSON meta''
 as schematically shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
