@@ -169,4 +169,4 @@ CK is using [https://travis-ci.org/ctuning/ck Travis CI] to test internal functi
 '''TBD'''
 
 === Fun ===
-* Original CK GIT commits as a video: http://cknowledge.org/soft/commits/ck-visualization.mp4
+* Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
