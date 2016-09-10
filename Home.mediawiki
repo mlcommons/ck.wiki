@@ -38,7 +38,7 @@
 ** ''Universal software and hardware benchmarking and other experimentation''
 *** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application]]
 ** ''Software and hardware autotuning and crowd-tuning''
-*** [[Detecting_platform|Detecting platform properties (features)]]
+*** [[Detecting platform properties|Detecting platform properties (features)]]
 *** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
 *** [[Getting_started_guide|Example 1: using universal CK-based program multi-objective autotuning workflow]]
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
