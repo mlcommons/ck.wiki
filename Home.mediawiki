@@ -21,7 +21,7 @@
 ** '''[[Shared_repos|All CK-powered repositories]]'''
 
 
-* Practical use cases powered by CK (check [[Getting_started_guide|Getting Started Guides]] before)
+* '''Practical use cases powered by CK (check [[Getting_started_guide|Getting Started Guides]] before)'''
 ** ''Artifact sharing, reproducibility and reuse''
 *** [[Getting_started_guide_new_artifacts|Adding and sharing new user artifacts and workflows]]
 *** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
@@ -43,11 +43,13 @@
 *** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 *** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
 *** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
-** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
-** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
+*** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
+*** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
+** ''Software and hardwre crowd-testing for bug detection''
+*** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
+** ''Unified predictive analytics''
 *** [[Advanced_usage_analytics|Using predictive analytics]]
-** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
-** [[Reproducing_milepost_project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
+*** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
 
 
 * CK specification

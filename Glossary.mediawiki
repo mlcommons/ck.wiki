@@ -3,9 +3,9 @@
 === Glossary and Abbreviations ===
 
 * '''CK''' - Collective Knowledge Framework
-* '''CK repository''' == '''CKR''' - Collective Knowledge Repository (directory with collection of CK modules and data)
-* '''CK module''' == '''CK plugin''' == '''CK container''' == '''CK code''' - Python wrapper with JSON API abstracting some data class in CKR
-* '''CK data''' == '''CK entry''' - data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
+* '''CK repository''' or '''CKR''' - Collective Knowledge Repository (directory with collection of CK modules and data)
+* '''CK module''' or '''CK plugin''' or '''CK container''' or '''CK code''' - Python wrapper with JSON API abstracting some data class in CKR
+* '''CK data''' or '''CK entry''' - data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
 * '''cm''' - Collective Meta (usually a directory with various meta info in JSON format inside a given entry in JSON format)
 * '''CK UID''' - 16 hexadecimal characters
 * '''CK UOA''' - CK UID or alias
