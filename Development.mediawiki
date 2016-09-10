@@ -6,50 +6,10 @@
 * '''''/ck/kernel.py''''' - CK main kernel in python 
 * '''''/ck/repo''''' - CK repository with main CK modules: ''index'', ''kernel'', ''module'', ''repo'', ''test'', ''web''
 
-=== CK kernel updates ===
-* Open a ticket with issues or suggestions here: https://github.com/ctuning/ck/issues
-* Send patches with a description to the mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
-
-=== CK entry information ===
-
-Information about any CK entry is stored in ''{entry_path}/.cm/info.json'' with the following format:
-
-<pre>
- {
-  "control": {
-    "engine": "CK", 
-    "version": [...] # engine version as a list of values from high to low number
-    "copyright": # brief copyright text
-    "license": # brief license text
-    "iso_datetime": # creation date and time in ISO format
-    "author": # author (if defined)
-    "author_email": # author email, if defined using "ck setup kernel"
-    "author_webpage": # author webpage, if defined using "ck setup kernel"
-  }, 
-  "data_name": # user friendly name of the entry (most of the time copy of alias)
-  "backup_module_uid": # uid of the module that created this entry
-  "backup_module_uoa": # uoa of the module that created this entry
- }
-</pre>
-
-Any further updates are recorded in the file ''	&lt;entry_path&gt;/.cm/updates.json''.
-
-This file is not loaded during standard search thus speeding up queries ...
-
-=== Flat format to reference keys in dictionaries ===
-
-We specially use easily extensible no-schema data representation in CK 
-to allow researchers quickly prototype ideas rather than
-spending their time and effort on preparing strict typed
-data that can evolve over time. Instead, if prototype
-is successful and is planned to be shared with the
-community, only then users can provide description of the
-data.
-
-In some cases, we also use our own ''flat key format'' to reference any key in the dictionary. 
-Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
-
-For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
+=== CK kernel development ===
+* Open a ticket with issues or suggestions at [https://github.com/ctuning/ck/issues]
+* Send a pull request to [ https://github.com/ctuning/ck/pulls ]
+* Send patches with a description to [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]
 
 === Python source code indentation ===
 
@@ -172,6 +132,47 @@ learning their behavior (see [https://hal.inria.fr/hal-01054763 1],[http://arxiv
 * ''deps'' - software, hardware and other dependencies
 
 Note that keys are case sensitive. We suggest to use only alphanumeric characters in lower case, '_', '-' and '.'.
+
+=== CK entry information ===
+
+Information about any CK entry is stored in ''{entry_path}/.cm/info.json'' with the following format:
+
+<pre>
+ {
+  "control": {
+    "engine": "CK", 
+    "version": [...] # engine version as a list of values from high to low number
+    "copyright": # brief copyright text
+    "license": # brief license text
+    "iso_datetime": # creation date and time in ISO format
+    "author": # author (if defined)
+    "author_email": # author email, if defined using "ck setup kernel"
+    "author_webpage": # author webpage, if defined using "ck setup kernel"
+  }, 
+  "data_name": # user friendly name of the entry (most of the time copy of alias)
+  "backup_module_uid": # uid of the module that created this entry
+  "backup_module_uoa": # uoa of the module that created this entry
+ }
+</pre>
+
+Any further updates are recorded in the file ''	&lt;entry_path&gt;/.cm/updates.json''.
+
+This file is not loaded during standard search thus speeding up queries ...
+
+=== Flat format to reference keys in dictionaries ===
+
+We specially use easily extensible no-schema data representation in CK 
+to allow researchers quickly prototype ideas rather than
+spending their time and effort on preparing strict typed
+data that can evolve over time. Instead, if prototype
+is successful and is planned to be shared with the
+community, only then users can provide description of the
+data.
+
+In some cases, we also use our own ''flat key format'' to reference any key in the dictionary. 
+Such flat key always starts with # followed by #key if it's a dictionary key or @number if it's a value in a list.
+
+For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''##a@0#c'' 
 
 === Testing ===
 
