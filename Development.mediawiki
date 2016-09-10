@@ -13,44 +13,44 @@
 
 === Python source code indentation ===
 
-Here is an abstract example of a Python source code with our indentation:
+We use the following indentation of a Python source code:
 
 <pre>
 def test(i):
-     """
+    """
 
-     Input:  {
-             }
+    Input:  {
+            }
 
-     Output: {
-               return       - return code =  0, if successful
-                                          >  0, if error
-               (error)      - error text if return > 0
-             }
+    Output: {
+              return       - return code =  0, if successful
+                                         >  0, if error
+              (error)      - error text if return > 0
+            }
 
-     """
+    """
 
-     j={'a':'b',
-        'c':'d'}
+    j={'a':'b',
+       'c':'d'}
 
-     if a==b:
-        for x in y:
-            try:
-               print ('abc')
-            except Exception as e: 
-               print ('error')
-               pass
+    if a==b:
+       for x in y:
+           try:
+              print ('abc')
+           except Exception as e: 
+              print ('error')
+              pass
 
 
-        while p.poll() == None and t<xto:
-           time.sleep(0.1)
-           t=time.time()-t0
-     elif c==d:
-        print ('qqq')
-     else:
-        print ('xyz')
+       while p.poll() == None and t<xto:
+          time.sleep(0.1)
+          t=time.time()-t0
+    elif c==d:
+       print ('qqq')
+    else:
+       print ('xyz')
 
-     return {'return':0}
+    return {'return':0}
 </pre>          
 
 === Function API ===
