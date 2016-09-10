@@ -1,31 +1,54 @@
 ''[[Home|Home]]''
 
-CK is written in Python for productivity reasons (it is very fast and 
-simple to develop new functionality while using JSON 
-and numerous enhancement math packages). 
+CK is written in Python for productivity reasons since it is very fast and 
+simple to prototype new ideas and develop new functionality while using dictionaries,
+JSON, and numerous third-party packages.
 
-However, we also need to be able to invoke CK from other languages,
-to expose various run-time parameters to outside world, or to
-change internal run-time parameters guided by plugins (see 
-this [http://hal.inria.fr/hal-01054763 paper]). 
+However, we also need to access CK from programs, libraries and tools
+written in other languages to be able to expose or even modify various features, 
+optimization choices and decisions, run-time parameters and statistics
+to outside world in a unified CK way via JSON API (for example, to create
+interactive compilers as described in [https://hal.inria.fr/inria-00436029 this paper].
 
-For this purpose, we are developing a separate OpenME light-weight 
-event-based plugin framework and xOpenME which is a striped version
-without plugins. They are available as packages in the CK ''ck-autotuning'' 
-repository:
+Eventually, we have developed a small OpenME library as a light-weight 
+event-based plugin framework, and xOpenME which is a striped version
+of OpenME without plugins. It is available at [https://github.com/ctuning/openme GitHub]
+and can call CK from programs written in C,C++,Fortran,Java and PHP. 
+Any help to improve it is very appreciated!
+
+== Obtaining OpenME via CK ==
+
+It is possible to install OpenME automatically via CK.
+The related CK packages are availale in the ''ck-autotuning'' repository:
 <pre>
  $ ck pull repo:ck-autotuning
  $ ck find package:lib-openme
  $ ck find package:lib-rtl-xopenme
 </pre>
 
-It is possible to easily install them via CK (for any target including Android):
+You can install them simply as following
 <pre>
- $ ck install package:lib-rtl-xopenme
  $ ck install package:lib-rtl-xopenme
 </pre>
 
-Brief description and examples are available in [[Getting_started_guide_example_hog#Exposing_runtime_parameters_via_xOpenME_interface|Getting Started Guide]].
+You can even install it for Android target via
+<pre>
+ $ ck install package:lib-rtl-xopenme --target_os=android21-arm64
+</pre>
+You may need to change ''android21-arm64'' to the OS and arch of your mobile device
+(get a list of available options via ''ck list os:android*'').
+
+== Using xOpenME in C,C++ and Fortran ==
+
+Most of the benchmarks in the ''ctuning-programs repository''
+are instrumented using xOpenME library, so you may see them 
+[https://github.com/ctuning/ctuning-programs/tree/master/program here]
+and use them as examples! Just search for ''openme.h'' or ''xopenme.h'' keywoards.
+
+== Using OpenME in PHP ==
+
+
+
 
 Note, that OpenME can be used as a standalone event-based plugin framework 
 that we already successfully used in:

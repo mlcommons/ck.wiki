@@ -49,6 +49,13 @@ a full URL, i.e.
  $ ck add repo:ck-remote-repo --remote --url=http://cknowledge.org/repo/ck.php? --quiet
 </pre>
 
+Note, that default CK distribution already has one remote repository registered: ''remote-ck''.
+It is connected with our public [http://cknowledge.org/repo] crowdtuning service 
+and you can also use it for test:
+<pre>
+ $ ck list remote-ck:module:*
+</pre>
+
 See our [[Publications|publications]] to know more about our long-term vision
 about crowdsourcing performance analysis and tuning to enable efficient computer systems
 of tomorrow!
