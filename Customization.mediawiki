@@ -15,11 +15,11 @@ However, if needed, you can customize CK as described below.
 
 When CK is executed for the first time, it creates a ''kernel:default'' entry
 in the ''local'' repository. The meta of this entry can be used to customize
-CK behavior. You can edit it via user-friendly command line front-end as following:
+CK behavior. You can update it via user-friendly command line front-end as following:
 <pre>
  # ck setup kernel
 </pre>
-or edit it directly via
+or edit it as JSON directly via
 <pre>
  $ ck edit kernel:default
 </pre>
