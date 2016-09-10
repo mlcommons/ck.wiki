@@ -56,8 +56,6 @@ For example, <FLAT_KEY> for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' is ''#
 Here is an abstract example of a Python source code with our indentation:
 
 <pre>
- def test(i):
-     """
 
      Input:  {
              }
@@ -68,7 +66,6 @@ Here is an abstract example of a Python source code with our indentation:
                (error)      - error text if return > 0
              }
 
-     """
 
      j={'a':'b',
         'c':'d'}
