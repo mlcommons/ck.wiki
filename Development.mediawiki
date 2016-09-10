@@ -176,9 +176,7 @@ For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' 
 
 === Testing ===
 
-CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality.
-
-'''TBD'''
+CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality. '''''TBD'''''
 
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
