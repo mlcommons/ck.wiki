@@ -1,10 +1,42 @@
 ''[[Home|Home]]''
 
+CK can work out of the box without any specific environment variables.
+However, if needed, you can customize CK as described below.
 
+== CK environment variables ==
 
+* ''CK_ROOT'' - you can help CK find CK root directory (may be needed when accessing CK from the Internet Server)
+* ''CK_REPOS'' - directory where new CK repositories are created (note that you should change it before first CK usage, otherwise you local settings from the ''local'' repo will be lost)
+* ''CK_LOCAL_REPO'' - full path to local repository (may be useful when you want to preserve your local settings in a place different from $CK_REPOS)
+* ''CK_TOOLS'' - directory where tools from CK packages will be automatically installed
+* ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing
 
+== CK kernel customization ==
 
-By default, new data entries are added to the default
-CK repository located in the user space directory
-''$HOME/CK/local'' (unless changed using environment
-variable ''CK_LOCAL_REPO'').
+When CK is executed for the first time, it creates a ''kernel:default'' entry
+in the ''local'' repository. The meta of this entry can be used to customize
+CK behavior. You can edit it via user-friendly command line front-end as following:
+<pre>
+ # ck setup kernel
+</pre>
+or edit it directly via
+<pre>
+ $ ck edit kernel:default
+</pre>
+or using any editor via
+<pre>
+ $ vim $CK_ROOT/CK/local/kernel/default/.cm/meta.json
+</pre>
+
+You can specify the default authorship and copyright of the newly created modules and entries
+(otherwise cTuning info will be used), turn on or off indexing, configure web front-end, and
+so on.
+
+== Speeding up search via ElasticSearch ==
+
+You can turn on and off transparent indexing of JSON meta information of CK entries 
+via third-party ElasticSearch as described [[Indexing-entries|here]].
+
+== Questions ==
+
+''If you have further questions, do not hesitate to ask the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list].''
