@@ -1,2 +1,10 @@
 ''[[Home|Home]]''
 
+
+
+
+
+By default, new data entries are added to the default
+CK repository located in the user space directory
+''$HOME/CK/local'' (unless changed using environment
+variable ''CK_LOCAL_REPO'').
