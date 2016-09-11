@@ -178,7 +178,7 @@ using CK ''env'' module as describe in the next section.
 
 * ''If you want to know which variables are passed to ''limit'', ''parse_version'' and ''setup'', simply print the input and stop the script. The reason is that  we successfully use ''agile development methodology'' where input is continuously extended while keeping backward compatibility, so the API documentation may not be always up to date.''
 
-=== Setting up environment ===
+=== Setting up software environment ===
 
 ''Env'' entries are used to store prepared environment for a detected software instance 
 in an ''env.sh'' script on a Linux host or ''env.bat'' script on a Windows host. 
@@ -214,7 +214,7 @@ you can query a CK to find such environment, call it, and then call a compiler, 
 
 However, do not worry, CK automates this too as will be shown in this section below!
 
-=== Installing missing software ===
+=== Automating installation of missing software ===
 
 ''Package'' entries
 
