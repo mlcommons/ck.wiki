@@ -7,10 +7,8 @@
 Researchers and engineers often hardwire names, paths and versions
 of libraries, tools, benchmarks and data sets in their
 scripts for quick prototyping due to a constant lack of time. 
-
 However, rapidly evolving software and hardware make such scripts 
 outdated and often useless very quickly. 
-
 Worse, sharing such scripts with the community, places
 extra burden on other users to adapt such scripts to
 a different environment.
@@ -18,7 +16,6 @@ a different environment.
 
 Docker and Virtual Machines may partially solve this problem 
 by providing a snapshot of all user tools and libraries.
-
 However, Docker can not help in cases when researchers would like to 
 validate and improve shared techniques in their native environment,
 with their own or latest tools, libraries, benchmarks and data sets, 
