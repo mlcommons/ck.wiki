@@ -14,9 +14,9 @@ Worse, sharing such scripts with the community, places
 extra burden on other users to adapt such scripts to
 a different environment.
 
-Docker and Virtual Machines may partially solve this problem 
-by providing a snapshot of all user tools and libraries.
-However, Docker can not help in cases when researchers would like to 
+[https://www.docker.com Docker] and [https://www.virtualbox.org/wiki/Downloads Virtual Machines] 
+may partially solve this problem by providing a snapshot of all user tools and libraries.
+However, Docker can not help in cases when researchers want to 
 validate and improve shared techniques in their native environment,
 with their own or latest tools, libraries, benchmarks and data sets, 
 and possibly even using a different OS and architecture.
@@ -31,20 +31,27 @@ often want a flexible project that can be tried with
 different versions of a given compiler (say GCC or LLVM),
 analytics tool (old R versus new R), or different libraries
 such as comparing cuBLAS vs OpenBLAS vs CLBlast, which may
-co-exist in parallel!
+co-exist in parallel! Furthermore, the learning curve
+of cmake is quite steep and it is unlikely that researchers
+will use it for small prototypes.
+
+We and our colleagues have been facing similar problems
+in our computer systems' research (particularly
+on collaborative benchmarking, universal multi-objective
+autotuning and machine learning) for more than a decade.
+We have also been observing the suffering of reviewers
+during [http://cTuning.org/ae Artifact Evaluation] at major
+computer systems' conferences including PPoPP, CGO and
+PACT. Thankfully, CK helped us address this problem
+as following.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
-We have been facing similar problems in our computer systems' research 
-(particularly on collaborative autotuning and machine learning) 
-for more than a decade. We have also been observing the suffering 
-of reviewers during [http://cTuning.org/ae Artifact Evaluation] 
-at major computer systems' conferences including PPoPP, CGO and PACT.
+
+
 
 
 template ->
-
-We managed to solve this problem in the CK as following.
 
 
 
