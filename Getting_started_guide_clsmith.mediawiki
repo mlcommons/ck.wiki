@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 = Converting CLsmith tool (PLDI'15 artifact) to CK format =
 

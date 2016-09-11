@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 Here we describe how to install [http://ctuning.org/milepost-gcc MILEPOST GCC] 
 and [http://cTuning.org/ctuning-cc cTuning CC] via CK

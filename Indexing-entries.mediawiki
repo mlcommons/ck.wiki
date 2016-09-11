@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 It is possible to considerably speed up CK search
 by turning on third-party ElasticSearch. CK will then 

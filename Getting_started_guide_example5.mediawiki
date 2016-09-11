@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 = Example 5: compiling and running simple CUDA application via CK =
 

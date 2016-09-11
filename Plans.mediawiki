@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 Here we list possible CK extension ideas for student internships, Google Summer of Code, collaborative grants, industrial projects, etc. You are welcome to add your own CK-powered projects
 or ideas here!

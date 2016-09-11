@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 We continuously share various benchmarks, kernels, codelets, data sets, exploration plugins, 
 compiler descriptions and related packages in CK format to help researchers quickly prototype 

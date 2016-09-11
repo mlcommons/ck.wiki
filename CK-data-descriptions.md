@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 ** Descriptions of publicly shared CK entries (data and code) **
 

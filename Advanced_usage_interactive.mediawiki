@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 CK component structure and support of web services makes it possible
 to directly create interactive graphs, articles and other objects

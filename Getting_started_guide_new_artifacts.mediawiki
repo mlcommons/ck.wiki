@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 = Example 6: adding and sharing new user artifacts and workflows =
 

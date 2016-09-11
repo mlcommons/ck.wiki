@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 = Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project =
 

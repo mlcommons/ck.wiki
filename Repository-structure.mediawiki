@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 When quickly prototyping research ideas during agile development, 
 we often have to change API and data formats until we find the optimal solution. 

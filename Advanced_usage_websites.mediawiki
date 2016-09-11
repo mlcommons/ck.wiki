@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 CK web service, originally used to exchange knowledge and browse repository, 
 can be easily used as a simple and personal web server similar to Drupal

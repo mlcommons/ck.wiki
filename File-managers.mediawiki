@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 We are gradually adding CK to various file managers in Linux and Windows to let users reference, cross-link and quickly find CK entries
 from their text documents. For example, we would like to add CK support to emacs, vim, Windows explorer, Midnight commander, etc - 

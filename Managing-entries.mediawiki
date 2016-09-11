@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 You can read about basic CK functionality to add, delete, load and move entries
 in the [[Getting-started-guide|Getting Started Guide]]. Here we provide some

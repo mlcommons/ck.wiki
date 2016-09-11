@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 ''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
@@ -10,7 +10,7 @@
 
 
 The main motivation behind developing cTuning, Collective Mind and CK technology
-was to preserve, organize, describe, cross-link and reuse our own áode and data 
+was to preserve, organize, describe, cross-link and reuse our own code and data 
 on Linux, Windows and Android devices from all our past and on-going R&D while 
 easily sharing it with our collaborators and the community. 
 

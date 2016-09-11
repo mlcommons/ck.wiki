@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications and citations rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
 

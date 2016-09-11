@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 * CK kernel: ''program:shared-codelet-adaptive-filter''
 * CK kernel class (code species): ''program.species:threshold-filter''

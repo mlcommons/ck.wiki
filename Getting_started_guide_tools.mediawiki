@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 = Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices =
 

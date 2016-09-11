@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 CK is written in Python for productivity reasons since it is very fast and 
 simple to prototype new ideas and develop new functionality while using dictionaries,

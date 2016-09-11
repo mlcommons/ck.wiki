@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 One of the most important CK features is the possibility
 to easily exchange data and crowdsource experiments 

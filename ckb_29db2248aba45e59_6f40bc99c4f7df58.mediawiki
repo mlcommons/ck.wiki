@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 Notes for paper "Collective Mind: towards practical and collaborative autotuning" (reproducibility, unexpected behavior, etc)
 

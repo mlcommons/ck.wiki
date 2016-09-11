@@ -1,7 +1,5 @@
 &#91; [[Home|Home]] &#93;
 
-----
-
 ''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 '''TBD'''

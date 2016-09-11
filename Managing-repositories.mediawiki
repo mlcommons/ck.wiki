@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 By default, all repositories are created in a CK directory in a user space (usually $HOME/CK on Linux/MacOS or %USERPROFILE%\CK on Windows).
 

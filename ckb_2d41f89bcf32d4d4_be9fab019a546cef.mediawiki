@@ -1,4 +1,4 @@
-''[[Home|Home]]''
+&#91; [[Home|Home]] &#93;
 
 More auto-tuning examples are available in our reproducible paper about CK. Get all artifacts using:
 
