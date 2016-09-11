@@ -176,10 +176,7 @@ using CK ''env'' module as describe in the next section.
 
 * Whenever you want to add and share description of a new software, we use a Wikipedia-like concept, i.e. you should find similar existing software entry, copy it to the new CK entry via ''ck cp soft:compiler.gcc my-repo:soft:new-soft'', and then edit ''meta.json'' and ''customize.py'' files in the newly created entry.
 
-* If you want to know which variables are passed to ''limit'', ''parse_version''
-  and ''setup'', simply print the input and stop the script. The reason is that 
-  we successfully use ''agile development methodology'' where input is continuously extended 
-  while keeping backward compatibility, so the API documentation may not be always up to date. 
+* If you want to know which variables are passed to ''limit'', ''parse_version'' and ''setup'', simply print the input and stop the script. The reason is that  we successfully use ''agile development methodology'' where input is continuously extended while keeping backward compatibility, so the API documentation may not be always up to date. 
 
 === Setting up environment ===
 
