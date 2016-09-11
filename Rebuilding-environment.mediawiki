@@ -42,12 +42,9 @@ autotuning and machine learning) for more than a decade.
 We have also been observing the suffering of reviewers
 during [http://cTuning.org/ae Artifact Evaluation] at major
 computer systems' conferences including PPoPP, CGO and
-PACT. Thankfully, CK helped us address this problem
-as following.
+PACT. 
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
-
-Our solution is to use CK modules as platform independent
+Our solution to above problems is to use CK modules as platform independent
 templates with JSON API for any required software. Such modules 
 can detect whether a required software is installed, prepare environment scripts 
 for all available versions of this software (that may co-exist in parallel),
@@ -55,24 +52,16 @@ invoke software with a correct environment, parse output, and
 embed it into unified JSON output. In such case, researchers
 can quickly prototype their software and hardware independent
 experimental workflows with unified API from shared or newly created modules
-simply as LEGO (TM).
-
-
-
-
-
-
-
-The solution we found is to use CK modules as wrappers 
-around existing tools which use CK JSON API, can detect available versions, 
-set up environment for a given one (thus allowing multiple versions of the 
-same tool easily co-exist), prepare command line and input files, run a tool 
-or prepare call to a library, parse output files and prepare JSON output
-in CK format, as conceptually shown below:
-
-
-
-
+simply as LEGO (TM) as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
+
+To implement ...
+
+
+
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
+
+
 
