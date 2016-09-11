@@ -56,10 +56,9 @@ simply as LEGO (TM) as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
-To implement ...
-
-
-
+We implemented this functionality using four CK modules ''soft'', ''env'', ''package'' and ''os''
+in the ''ck-env'' repository (execute ''ck pull repo:ck-env'' from command line to obtain it)
+as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
