@@ -66,16 +66,16 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
-=== Describing existing software ===
+=== Describing and detecting existing software ===
 
 '''Soft''' entries are used to describe how to detect whether a required 
 software is already installed in the system, automatically find all available 
 versions, and generate a local script for each or selected version 
 to set up all required environment variables such as paths to binaries, 
-libraries, include files, scripts and auxilary tools.
+libraries, include files, scripts and auxiliary tools.
 
-The community already shared many soft entries to detect various types
-of software in the ''ck-env'' repository. You can list all shared 
+The community already shared many CK entries to detect various types
+of software in the ''ck-env'' repository. You can list all available 
 software descriptions via
 <pre>
  $ ck pull repo:ck-env
@@ -83,16 +83,110 @@ software descriptions via
 </pre>
 
 When searching for a specific software description, you can use wildcards
-or search for user-friendly tags as show in the following example
+or tags separated by comma as show in the following example
 (flag --all tells CK to show full CID including a repository of a given entry):
 <pre>
  $ ck list soft:compiler*
- $ ck search soft --tags=blas --all
+ $ ck search soft --tags=lib,blas --all
 </pre>
 
+For example, CK entry ''soft:compiler.gcc'' has the following ''meta.json''
+description:
 
+<pre>
+{
+  "auto_detect": "yes", 
+  "customize": {
+    "add_only_with_version": "yes", 
+    "add_to_path": "yes", 
+    "check_that_exists": "yes", 
+    "env_prefix": "CK_ENV_COMPILER_GCC", 
+    "languages": [
+      "C", 
+      "CPP", 
+      "F77", 
+      "F90", 
+      "F95"
+    ], 
+    "limit_recursion_dir_search": {
+      "linux": 3, 
+      "win": 4
+    }, 
+    "only_for_target_os_tags": [
+      "mingw", 
+      "linux"
+    ], 
+    "soft_file": {
+      "linux": "gcc", 
+      "win": "gcc.exe"
+    }, 
+    "soft_file_from_host_os": "yes", 
+    "soft_version_cmd": {
+      "linux": "--version > $#filename#$ 2>&1", 
+      "win": " --version > $#filename#$ 2>&1"
+    }
+  }, 
+  "soft_name": "GCC compiler", 
+  "tags": [
+    "compiler", 
+    "gcc", 
+    "lang-c" 
+  ]
+}
+</pre>
 
-=== Preparing software environment ===
+Basically, it describes how to find GCC on various OS and obtain its version.
+It also has user-friendly tags which helps you find this software or 
+later set a software dependency in your research projects.
+
+After finding a required software entry in the CK such as GCC, 
+you can now attempt to automatically detect it on your system simply
+as following
+<pre>
+ $ ck detect soft:compiler.gcc
+</pre>
+or via
+<pre>
+ $ ck detect soft --tags=compiler,gcc
+</pre>
+
+If software is not found, a user will be shown a file ''install.txt''
+from the same entry as well as either ''install.linux.txt'' on Linux 
+or ''install.win.txt'' on Windows. These files describe how install
+a required software with all dependencies:
+<pre>
+ $ cat `ck find soft:compiler.gcc`/install.linux.txt
+</pre>
+
+Above entry also has a Python script ''customize.py''. You can view it
+as following:
+<pre>
+ $ cat `ck find soft:compiler.gcc`/customize.py
+</pre>
+
+It has several functions including ''limit'' to prune falsely detect software instances
+(for example, stripped GCC binary can be found in other projects such as X11),
+''parse_version'' to obtain versions of each found GCC instance, and ''setup''
+which sets up environment variables for a given version of a software 
+such as ''PATH'', ''LD_LIBRARY_PATH'', ''CK_CC'', and so on.
+These variables will be recorded to a special OS script 
+using CK ''env'' module as describe in the next section.
+
+''Hints:
+
+* Whenever you want to add and share description of a new software, 
+we use a Wikipedia-like concept, i.e. you should
+find similar existing software entry, copy it to the new CK entry
+via ''ck cp soft:compiler.gcc my-repo:soft:new-soft'',
+and then edit ''meta.json'' and ''customize.py'' files 
+in the newly created entry.
+
+* If you want to know which variables are passed to ''limit'', ''parse_version''
+and ''setup'', simply print the input and stop the script. The reason is that 
+we successfully use ''agile development methodology'' where input is continuously extended 
+while keeping backward compatibility, so the API documentation may not be always up to date. 
+
+=== Setting up environment ===
 
 
 ''Env'' entries
@@ -108,7 +202,7 @@ or search for user-friendly tags as show in the following example
 
 === Sharing workloads in a unified format ===
 
-Such approch allows us ...
+Such approach allows us ...
 
 Building a common pool of realistic benchmarks, kernels and datasets 
 shared by the community - vital to build next generation of faster, more ...
