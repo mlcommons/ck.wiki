@@ -21,22 +21,34 @@ validate and improve shared techniques in their native environment,
 with their own or latest tools, libraries, benchmarks and data sets, 
 and possibly even using a different OS and architecture.
 
+[http://cmake.org Cmake] can help users detect 
+software dependencies and build a project in a user
+environment. However, cmake tries to be smart by selecting
+the most suitable version of a required software dependency
+and then produces a fixed Makefile for a given project
+which is vital for end-users. In contract, researchers
+often want a flexible project that can be tried with
+different versions of a given compiler (say GCC or LLVM),
+analytics tool (old R versus new R), or different libraries
+such as comparing cuBLAS vs OpenBLAS vs CLBlast, which may
+co-exist in parallel!
+
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
+We have been facing similar problems in our computer systems' research 
+(particularly on collaborative autotuning and machine learning) 
+for more than a decade. We have also been observing the suffering 
+of reviewers during [http://cTuning.org/ae Artifact Evaluation] 
+at major computer systems' conferences including PPoPP, CGO and PACT.
+
+
+template ->
+
+We managed to solve this problem in the CK as following.
 
 
 
 
-
-However, it does not
-fully fit our CK concept, where we would like to share open components 
-with a unified API that can be reused, validated and extended on any OS 
-and in any environment. 
-
-This is particularly important for our research on software and hardware 
-performance/energy/resiliency/scalability analysis, optimization, adaptation 
-and co-design, when we would like to continuously validate and improve our 
-techniques and tools on newer software and hardware.
 
 The solution we found is to use CK modules as wrappers 
 around existing tools which use CK JSON API, can detect available versions, 
@@ -50,7 +62,4 @@ in CK format, as conceptually shown below:
 
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
-
-
-
 
