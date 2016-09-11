@@ -180,8 +180,39 @@ using CK ''env'' module as describe in the next section.
 
 === Setting up environment ===
 
+''Env'' entries are used to store prepared environment for a detected software instance 
+in an ''env.sh'' script on a Linux host or ''env.bat'' script on a Windows host. 
+The meta description of these entries contain software tags, detect version and various
+auxiliary info (such as specific command line switches for compilers).
 
-''Env'' entries
+It is possible to see all software registered in the CK with their UID, versions
+and tags in a user friendly way via
+<pre>
+ $ ck show env
+</pre>
+
+It is also possible to prune this list by tags via
+<pre>
+ $ ck show env --tags=gcc
+<pre>
+
+You can see how a meta of one of the added ''env'' entries look like via
+<pre>
+ $ ck load `ck search env --tags=gcc` --min
+</pre>
+
+You can also see a generated environment script on a Linux host as following
+<pre>
+ $ CID=`ck search env --tags=gcc` ; P=`ck find $CID`; cat $P/env.sh
+</pre>
+
+The idea is that when your research project needs a compiler,
+you can query a CK to find such environment, call it, and then call a compiler, i.e.
+<pre>
+ $ CID=`ck search env --tags=gcc` ; P=`ck find $CID`; . $P/env.sh ; which $CK_CC ; $CK_CC --version
+</pre>
+
+However, do not worry, CK automates this too as will be shown in this section below!
 
 === Installing missing software ===
 
@@ -191,6 +222,9 @@ using CK ''env'' module as describe in the next section.
 
 --target_os
 --target_device_id
+
+detecting platform info!
+
 
 === Sharing workloads in a unified format ===
 
@@ -209,6 +243,8 @@ program
 compile/run
 
 deps
+
+ set env (automation)
 
 host_os
 target_os
