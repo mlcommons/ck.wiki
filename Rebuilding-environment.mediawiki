@@ -75,12 +75,17 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 --target_os
 --target_device_id
 
-== Unifying and sharing workloads ==
+== Sharing workloads in a unified format ==
 
-Building a common pool of shared realistic benchmarks, kernels and datasets 
-from the community - vital to build next generation of faster, more ...
+Such approch allows us ...
 
-(ARM TechCon)
+Building a common pool of realistic benchmarks, kernels and datasets 
+shared by the community - vital to build next generation of faster, more ...
+
+easily benchmark and tune across any platform and environment
+while continuously exchanging optimization knowledge with the community
+
+(cknowledge.org/repo, papers, tech con ARM TechCon)
 
 program
 
@@ -103,4 +108,4 @@ pipeline
 autotuning
 crowdtuning
 
-More in use cases 
+For further information please check section ''[[Home|Practical use cases powered by CK]]'' in the CK documentation.
