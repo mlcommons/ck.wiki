@@ -47,11 +47,17 @@ as following.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
+Our solution is to use CK modules as platform independent
+templates with JSON API for any required software. Such modules 
+can detect whether a required software is installed, prepare environment scripts 
+for all available versions of this software (that may co-exist in parallel),
+invoke software with a correct environment, parse output, and
+embed it into unified JSON output. In such case, researchers
+can quickly prototype their software and hardware independent
+experimental workflows with unified API from shared or newly created modules
+simply as LEGO (TM).
 
 
-
-
-template ->
 
 
 
