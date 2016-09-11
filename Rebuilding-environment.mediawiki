@@ -90,8 +90,8 @@ or tags separated by comma as show in the following example
  $ ck search soft --tags=lib,blas --all
 </pre>
 
-For example, CK entry ''soft:compiler.gcc'' has the following ''meta.json''
-description:
+For example, CK entry ''soft:compiler.gcc'' has the following 
+self-explanatory ''meta.json'' description:
 
 <pre>
 {
@@ -178,9 +178,14 @@ using CK ''env'' module as describe in the next section.
 
 * ''If you want to know which variables are passed to ''limit'', ''parse_version'' and ''setup'', simply print the input and stop the script. The reason is that  we successfully use ''agile development methodology'' where input is continuously extended while keeping backward compatibility, so the API documentation may not be always up to date.''
 
+* ''If you are lost in the API and meta, simply send your question to the [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] ;)''
+
+We would like to thank the community for sharing more and more of such
+software descriptions - any help is very welcome!
+
 === Setting up software environment ===
 
-''Env'' entries are used to store prepared environment for a detected software instance 
+'''Env''' entries are used to store prepared environment for a detected software instance 
 in an ''env.sh'' script on a Linux host or ''env.bat'' script on a Windows host. 
 The meta description of these entries contain software tags, detect version and various
 auxiliary info (such as specific command line switches for compilers).
@@ -216,21 +221,113 @@ However, do not worry, CK automates this too as will be shown in this section be
 
 === Automating installation of a missing software ===
 
+Whenever a required software is not found, rather then asking a user 
+to install it, we've implemented a CK functionality to automatically
+attempt to install it using '''package''' module.
 
+''Package'' entries describe how to install a specific version of a given software 
+using ''install.sh'' script on a Linux host or ''install.bat'' on a Windows host.
+Entries may even contain a package for this software or contain instructions about
+how to download it (using ''wget'' or ''git'' for example). 
 
-''Package'' entries
+For example, you can list all available packages in the public ''ck-caffe'' GitHub repository 
+(intended to unify benchmarking and optimization of a [http://caffe.berkeleyvision.org Caffe Deep Learning framework]
+across multiple platforms) via
+<pre>
+ $ ck pull repo:ck-caffe
+ $ ck list ck-caffe:package:*
+</pre>
 
-''Os'' entries
+You can also list only packages related to Caffe via
+<pre>
+ $ ck search package --tags=caffe
+</pre>
+
+or related to Caffe models via
+<pre>
+ $ ck list package:*caffemodel*
+</pre>
+
+You can then install a required packages simply as following:
+<pre>
+ $ ck install package:caffemodel-bvlc-googlenet
+ $ ck install package:imagenet-2012-val
+ $ ck install package:lib-caffe-bvlc-master-cuda
+</pre>
+
+Note, that if a package has other software dependencies, CK will attempt
+to automatically detect and register or install them too!
+
+You may see a meta description of a ''imagenet-2012-val'' package as following:
+<pre>
+ $ ck load package:imagenet-2012-val --min
+</pre>
+
+Similarly to ''soft'' entries, we also attempted to use keys as self-explanatory as possible in the ''package'' entries:
+
+<pre>
+{
+  "check_exit_status": "yes",
+  "customize": {
+    "extra_dir": "",
+    "force_ask_path":"yes",
+    "no_os_in_suggested_path": "yes", 
+    "no_ver_in_suggested_path": "yes", 
+    "install_env": {
+       "IMAGENET_VAL_URL":"http://www.image-net.org/challenges/LSVRC/2012/nnoupb/ILSVRC2012_img_val.tar",
+       "IMAGENET_VAL_MD5":"29b22e2961454d5413ddabcf34fc5622"
+    },
+    "version": "2012"
+  },
+  "deps": {
+  },
+  "need_cpu_info": "no",
+  "end_full_path": {
+    "linux": "ILSVRC2012_val_00000001.JPEG"
+  }, 
+  "process_script": "install",
+  "soft_uoa": "ff47fc6a33b4b03b",
+  "suggested_path": "dataset-imagenet-ilsvrc2012-val",
+  "tags": [
+    "dataset", 
+    "imagenet", 
+    "raw",
+    "val",
+    "caffe",
+    "ilsvrc2012"
+  ]
+}
+</pre>
+
+Note, that ''soft_uoa'' points to the UID of the related ''soft'' entry for this package 
+to let CK automatically set up and register environment after this package is installed.
+By default, packages are installed in the $HOME/CK-TOOLS directory on Linux or %USERPROFILE%\CK-TOOLS
+on Windows.
+
+You can also see the installation script as following:
+<pre>
+ $ cat `ck find package:imagenet-2012-val`/install.sh
+</pre>
+
+You can help the community by sharing more packages using above example as a template!
 
 === Registering software for a different target device ===
+
+''Os'' entries
 
 --target_os
 --target_device_id
 
 detecting platform info!
 
+=== Detecting and unifying platform info ===
 
-=== Implementing Sw/HW independent template (example of unified workloads) ===
+See github + cknowledge.org/...
+
+
+=== Implementing portable and customizable workload template ===
+
+Example
 
 Such approach allows us ...
 
