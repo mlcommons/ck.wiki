@@ -59,14 +59,48 @@ using any installed compiler.
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
 We've implemented this functionality using four CK modules ''soft'', ''env'', ''package'' and ''os''
-available in the ''ck-env'' repository as conceptually shown in the following figure:
+available in the ''ck-env'' repository (you can obtain it from the command
+line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
-You can obtain this repository via
-<pre>
- $ ck pull repo:ck-env
-</pre>
+''Soft'' entries 
+
+''Env'' entries
+
+''Package'' entries
+
+''Os'' entries
+
+--target_os
+--target_device_id
+
+== Unifying and sharing workloads ==
+
+Building a common pool of shared realistic benchmarks, kernels and datasets 
+from the community - vital to build next generation of faster, more ...
+
+(ARM TechCon)
+
+program
+
+compile/run
+
+deps
+
+host_os
+target_os
+target_device_id
+
+dataset
+
+input/output
 
 
 
+
+pipeline
+autotuning
+crowdtuning
+
+More in use cases 
