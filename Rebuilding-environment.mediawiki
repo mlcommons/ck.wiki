@@ -64,7 +64,30 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
-''Soft'' entries 
+'''Soft''' entries are used to describe how to detect whether a required 
+software is already installed in the system, automatically find all available 
+versions, and generate a local script for each or selected version 
+to set up all required environment variables such as paths to binaries, 
+libraries, include files, scripts and auxilary tools.
+
+The community already shared many soft entries to detect various types
+of software in the ''ck-env'' repository. You can list all shared 
+software descriptions via
+<pre>
+ $ ck pull repo:ck-env
+ $ ck list soft
+</pre>
+
+When searching for a specific software description, you can use wildcards
+or search for user-friendly tags as show in the following example
+(flag --all tells CK to show full CID including a repository of a given entry):
+<pre>
+ $ ck list soft:compiler*
+ $ ck search soft --tags=blas --all
+</pre>
+
+
+
 
 ''Env'' entries
 
