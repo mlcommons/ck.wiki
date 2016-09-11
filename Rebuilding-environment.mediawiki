@@ -5,14 +5,17 @@
 '''TBD'''
 
 Researchers and engineers often hardwire names, paths and versions
-of libraries, tools, benchmarks and data sets in their
-scripts for quick prototyping due to a constant lack of time. 
+of libraries, tools, benchmarks, data sets and experimental results 
+in their scripts for quick prototyping due to a constant lack of time,
+as conceptuall shown in the following figure:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
+
 However, rapidly evolving software and hardware make such scripts 
 outdated and often useless very quickly. 
 Worse, sharing such scripts with the community, places
 extra burden on other users to adapt such scripts to
 a different environment.
-
 
 Docker and Virtual Machines may partially solve this problem 
 by providing a snapshot of all user tools and libraries.
@@ -47,7 +50,6 @@ in CK format, as conceptually shown below:
 
 
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
