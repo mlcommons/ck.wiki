@@ -214,11 +214,15 @@ you can query a CK to find such environment, call it, and then call a compiler, 
 
 However, do not worry, CK automates this too as will be shown in this section below!
 
-=== Automating installation of missing software ===
+=== Automating installation of a missing software ===
+
+
 
 ''Package'' entries
 
 ''Os'' entries
+
+=== Registering software for a different target device ===
 
 --target_os
 --target_device_id
@@ -226,7 +230,7 @@ However, do not worry, CK automates this too as will be shown in this section be
 detecting platform info!
 
 
-=== Sharing workloads in a unified format ===
+=== Implementing Sw/HW independent template (example of unified workloads) ===
 
 Such approach allows us ...
 
