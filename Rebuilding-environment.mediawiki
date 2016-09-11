@@ -52,15 +52,21 @@ invoke software with a correct environment, parse output, and
 embed it into unified JSON output. In such case, researchers
 can quickly prototype their software and hardware independent
 experimental workflows with unified API from shared or newly created modules
-simply as LEGO (TM) as conceptually shown in the following figure:
+simply as LEGO (TM). The following figure conceptually shows
+a CK module ''program'' that can compile and run a given program
+using any installed compiler.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
 We implemented this functionality using four CK modules ''soft'', ''env'', ''package'' and ''os''
-in the ''ck-env'' repository (execute ''ck pull repo:ck-env'' from command line to obtain it)
-as conceptually shown in the following figure:
+available in the ''ck-env'' repository as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
+
+You can obtain this repository via
+<pre>
+ $ ck pull repo:ck-env
+</pre>
 
 
 
