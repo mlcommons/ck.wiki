@@ -20,8 +20,13 @@ Docker and Virtual Machines may partially solve this problem
 by providing a snapshot of all user tools and libraries.
 
 However, Docker can not help in cases when researchers would like to 
-validate shared techniques with their own or latest tools, libraries, 
-benchmarks and data sets.
+validate and improve shared techniques in their native environment,
+with their own or latest tools, libraries, benchmarks and data sets, 
+and possibly even using a different OS and architecture.
+
+
+
+
 
 
 
