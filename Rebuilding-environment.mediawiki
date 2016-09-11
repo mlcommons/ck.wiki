@@ -4,6 +4,43 @@
 
 '''TBD'''
 
+Researchers and engineers often hardwire names, paths and versions
+of libraries, tools, benchmarks and data sets in their
+scripts for quick prototyping due to a constant lack of time. 
+
+However, rapidly evolving software and hardware make such scripts 
+outdated and often useless very quickly. 
+
+Worse, sharing such scripts with the community, places
+extra burden on other users to adapt such scripts to
+a different environment.
+
+
+Docker and Virtual Machines may partially solve this problem 
+by providing a snapshot of all user tools and libraries.
+
+However, Docker can not help in cases when researchers would like to 
+validate shared techniques with their own or latest tools, libraries, 
+benchmarks and data sets.
+
+
+
+However, it does not
+fully fit our CK concept, where we would like to share open components 
+with a unified API that can be reused, validated and extended on any OS 
+and in any environment. 
+
+This is particularly important for our research on software and hardware 
+performance/energy/resiliency/scalability analysis, optimization, adaptation 
+and co-design, when we would like to continuously validate and improve our 
+techniques and tools on newer software and hardware.
+
+The solution we found is to use CK modules as wrappers 
+around existing tools which use CK JSON API, can detect available versions, 
+set up environment for a given one (thus allowing multiple versions of the 
+same tool easily co-exist), prepare command line and input files, run a tool 
+or prepare call to a library, parse output files and prepare JSON output
+in CK format, as conceptually shown below:
 
 
 
