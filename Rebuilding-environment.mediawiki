@@ -58,7 +58,7 @@ using any installed compiler.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
-We implemented this functionality using four CK modules ''soft'', ''env'', ''package'' and ''os''
+We've implemented this functionality using four CK modules ''soft'', ''env'', ''package'' and ''os''
 available in the ''ck-env'' repository as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
