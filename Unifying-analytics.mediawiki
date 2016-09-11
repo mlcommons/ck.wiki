@@ -1,0 +1,9 @@
+''[[Home|Home]]''
+
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+'''TBD'''
+
+** ''Unified predictive analytics''
+*** [[Advanced_usage_analytics|Using predictive analytics]]
+*** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]

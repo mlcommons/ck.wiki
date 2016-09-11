@@ -1,0 +1,11 @@
+''[[Home|Home]]''
+
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+'''TBD'''
+
+** ''Collaborative and reproducible research''
+*** [[Crowdsource_Experiments|Crowdsourcing experiments; validating results by the community]]
+*** [[Getting_started_guide_example4|Crowdsourcing experiments and validating research ideas]]
+*** [[Advanced_usage_experiments|Collaborative experimentation]]
+*** [[Advanced_usage_auto_paper|Automatically generating research papers]]

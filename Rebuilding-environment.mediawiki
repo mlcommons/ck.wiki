@@ -1,5 +1,9 @@
 ''[[Home|Home]]''
 
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+'''TBD'''
+
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]

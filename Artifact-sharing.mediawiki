@@ -1,0 +1,8 @@
+''[[Home|Home]]''
+
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+'''TBD'''
+
+*** [[Getting_started_guide_new_artifacts|Adding and sharing new user artifacts and workflows]]
+*** [[Advanced_usage_reproducibility|Sharing artifacts and reproducing experiments]]
