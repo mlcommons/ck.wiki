@@ -4,6 +4,8 @@
 
 '''TBD'''
 
+=== Introduction ===
+
 Researchers and engineers often hardwire names, paths and versions
 of libraries, tools, benchmarks, data sets and experimental results 
 in their scripts for quick prototyping due to a constant lack of time.
@@ -64,6 +66,8 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
+=== Describing existing software ===
+
 '''Soft''' entries are used to describe how to detect whether a required 
 software is already installed in the system, automatically find all available 
 versions, and generate a local script for each or selected version 
@@ -88,8 +92,12 @@ or search for user-friendly tags as show in the following example
 
 
 
+=== Preparing software environment ===
+
 
 ''Env'' entries
+
+=== Installing missing software ===
 
 ''Package'' entries
 
@@ -98,7 +106,7 @@ or search for user-friendly tags as show in the following example
 --target_os
 --target_device_id
 
-== Sharing workloads in a unified format ==
+=== Sharing workloads in a unified format ===
 
 Such approch allows us ...
 
