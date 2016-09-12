@@ -728,7 +728,7 @@ The most important keys here are:
   }, 
 </pre>
 
-* ''run_vars'' - environmen variables required before running this program.
+* ''run_vars'' - environment variables required before running this program.
 
 Furthermore, ''program'' module can also take ''--target_os'' and ''--target_device_id'' as input
 to build and run this program on a remote device.
@@ -744,7 +744,7 @@ For example, it is possible to run it on your Android mobile phone or tablet con
 Above approach allows computer systems' researchers avoid wasting considerable amount of 
 time writing their own ad-hoc experimental workflows for various architectures.
 Instead, they can reuse CK ''program'' module with shared programs and datasets, and 
-focus on new expeirments and innovation.
+focus on new experiments and innovation.
 
 It is possible to easily integrate ''program'' with other scripts or CK modules 
 due to a unified JSON input/output. It is possible to obtain API for each module's action via
@@ -794,10 +794,10 @@ of the ''program'' module to understand above concepts better:
 </pre>
 
 Next, we've created a higher-level function ''pipeline'' in this module to 
-enable reproducibl experimentation by chaining other CK modules to compile and run
+enable reproducible experimentation by chaining other CK modules to compile and run
 code several times while setting and monitoring CPU and GPU frequency between experiments,
 profiling code, extracting program and dataset features, performing basic statistical 
-analysis of results, and so on. This experimental pipeline is continuosly extended by the community to chain new tools
+analysis of results, and so on. This experimental pipeline is continuously extended by the community to chain new tools
 when they become available such as [ http://github.com/dividiti/dvdt-prof dividiti's OpenCL profiler].
 You can see all currently available options via
 <pre>
@@ -820,26 +820,34 @@ module as conceptually shown in the following figure:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
 
-For example, you can invoke compiler flags autotuning of above susan program
-on your machine simply as following:
+For example, you can invoke compiler flags autotuning of the previously mentioned ''susan'' program
+with a selected data set on your machine simply as following:
 <pre>
  $ ck autotune program:cbench-automotive-susan
 </pre>
 
 CK will then automatically detect available compilers, ask you to select a specific
-version, will select its flags (shared using ''compiler'' module, see ''ck list compiler''),
-embed it to the "choices" input key, and will perform 30 iterations with random selection of flags.
+version, will select its flags, embed it to the "choices" input key, and will perform 30 iterations with random selection of flags.
 At the end, CK will report you which CK entry your results are in, and how to visualize
 results using CK module ''graph'' from the ''ck-analytics'' repository.
 
+You may check available compiler descriptions via
+<pre>
+ $ ck list compiler
+</pre>
 
+You can also see an example of compiler choices for GCC 6.1.0 as CK JSON meta via
+<pre>
+ $ ck load compiler:gcc-6.1.0-auto --min
+</pre>
 
+We expect that users will be gradually describe more compiler version
+or provide more flags and optimizations passes to the meta.
 
+=== Implementing portable crowdsourcing of experiments ===
 
 It should now be enough to start tuning and learning program behavior across multiple systems 
 and later predict optimizations when enough knowledge is collected.
-
-=== Implementing portable crowdsourcing of experiments ===
 
 crowdtuning example ...
 remote-ck repo
