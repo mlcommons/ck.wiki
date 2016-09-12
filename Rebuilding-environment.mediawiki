@@ -355,11 +355,68 @@ for this target via
 
 === Detecting platform properties ===
 
-unifying 
+Researchers often write ad-hoc scripts to detect various properties of the host 
+and target machine. We decided to unify this process and provided
+several CK modules ''platform.os'', ''platform.cpu'', ''platform.gpu'',
+''platform.nn'' and ''platform'' with ''detect'' function 
+to obtain OS,CPU,GPU,Neural Network Accelerator,
+and general platform properties respectively and record them 
+in JSON format. 
 
+For example, you can obtain your host OS and CPU properties via 
+<pre>
+ $ ck detect platform.os
+ $ ck detect platform.gpu
+</pre>
 
-See github + cknowledge.org/...
+or you can detect all available properties and output in JSON via 
+<pre>
+ $ ck detect platform --out=json
+</pre>
 
+You can also detect properties of target devices other than your host
+(such as Android) as following:
+<pre>
+ $ ck detect platform --target_os=android21-arm64
+</pre>
+
+If you have more than one Android device connected, you can
+find its UID via ''adb devices'' and then specify it via ''--target_device_id''
+as following:
+<pre>
+ $ ck detect platform --target_os=android21-arm64 --target_device_id={take from "adb devices"}
+</pre>
+
+Finally, ''platform.init'' entries keep various auxiliary scripts and tools 
+required for different platforms (for example, to read or set CPU and GPU
+frequency, set frequency governors, measure power consumption, etc). 
+We plan to extend it in the future (including auto-detection of a correct platform).
+You can obtain a list of available ones via:
+<pre>
+ $ ck list platform.init
+</pre>
+
+Our idea is to let the community collaboratively extend these modules
+via GitHub while unifying output (properties) across various platforms 
+including Linux, MacOS, BSD, Windows, Android, etc.
+
+This is vital for collaborative and reproducible computer systems' research
+including our own projects on machine learning based crowd-tuning, autotuning, run-time adaptation
+and SW/HW co-design ([http://arxiv.org/abs/1506.06256], [https://hal.inria.fr/hal-01054763],
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC],
+[http://arxiv.org/abs/1407.3487]).
+
+Note, that we also started recording and publicly share properties of various
+platforms in the CK format during our program/compiler crowdtuning campaign 
+via [https://github.com/ctuning/ck-crowdtuning-platforms GitHub].
+You can easily obtain this repository (continuously updated) and use it 
+for your own research or to embed it to your tools via
+<pre>
+ $ ck pull repo:ck-crowdtuning-platforms
+</pre>
+
+You can also see this list of platforms participated in our experiment crowdsourcing
+in the HTML form [http://cknowledge.org/repo here].
 
 === Implementing portable and customizable workload template ===
 
