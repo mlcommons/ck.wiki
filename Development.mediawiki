@@ -184,7 +184,7 @@ For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' 
 When referencing other modules inside a given module, we strongly suggest
 to reference them by their UID instead of alias. We envision that in the 
 future API may dramatically change - in such case, we may still keep the same alias,
-but will change UID. In such case, shared experimental pipelines will stlil work 
+but will change UID. In such case, shared experimental pipelines will still work 
 correctly by finding modules with correct UID.
 
 We use key ''module_deps'' in the module meta to match alias with UID.
@@ -211,6 +211,8 @@ the following dependencies in its meta:
 
 These sub-modules can be referenced in the ''program'' source code
 via ''compiler_uid=cfg["module_deps"]["compiler"]''.
+
+CK data entries can be referenced by UID in a similar way.
 
 === Testing ===
 
