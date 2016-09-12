@@ -13,7 +13,12 @@
 
 === Python source code indentation ===
 
-We use the following indentation of a Python source code:
+Whenever you develop a new Python code, we strongly suggest 
+to use [https://www.python.org/dev/peps/pep-0008/#indentation PEP-8 style guide].
+
+When editing existing Python code, we suggest to keep original style
+(unless you agree with the author to convert it to PEP-8).
+Below is an example of the original indentation we have been using in the CK:
 
 <pre>
 def test(i):
