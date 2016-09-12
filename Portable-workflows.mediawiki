@@ -879,7 +879,11 @@ in the repository about hardware, compilers, workloads and optimizations.
 Furthermore, unified JSON API of the CK web service allowed us to implement
 a simple Android application that can let volunteers use their mobile phones
 and tablets to participate in crowd-tuning. You can download this application
-[here] and get its sources at [GitHub].
+via [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Google Play Store] 
+and get its sources at [https://github.com/ctuning/crowdsource-experiments-using-android-devices GitHub].
+In fact, this application is a universal framework for crowdsourcing experiments
+since it simply queries available public servers for available experiment packs,
+downloads and runs them, and then send required statistics back to the server.
 
 We now continue adding more collaborative optimization scenarios 
 such as OpenCL/CUDA/CPU-based library crowd-tuning (see our [http://github.com/dividiti/ck-caffe CK-based CAFFE DNN framework],
