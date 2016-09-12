@@ -889,7 +889,7 @@ We now continue adding more collaborative optimization scenarios
 such as OpenCL/CUDA/CPU-based library crowd-tuning (see our [http://github.com/dividiti/ck-caffe CK-based CAFFE DNN framework],
 [http://github.com/dividiti/gemmbench CK-GEMMBENCH]) and compiler bug detection 
 (see [https://github.com/ctuning/ck-clsmith CK-powered CLSMITH])
-with the help of the community, [http://dividiti.com and the non-profit [http://cTuning.org cTuning foundation].
+with the help of the community, [http://dividiti.com dividiti] and the non-profit [http://cTuning.org cTuning foundation].
 
 We also started converting all our past research techniques to CK 
 to help the community not only reproduce our past research, but also build upon it 
