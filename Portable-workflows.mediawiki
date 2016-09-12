@@ -626,10 +626,109 @@ source file and the following partially self-explanatory JSON meta:
 }
 </pre>
 
+The most important keys here are:
+
+* ''source_files'' - program source files;
+* ''tags'' - list of user-friendly tags to classify and find this program;
+* ''compile_deps'' - software dependencies required to compile this program:
+
+<pre>
+  "compile_deps": {              
+    "compiler": {                # specifies that CK should find CK environment with a C compiler
+                                 # by default, we provided pre-installed environments for GCC
+      "local": "yes", 
+      "sort": 10, 
+      "tags": "compiler,lang-c"  
+    }, 
+
+    "xopenme": {                 # specifies dependency on our xOpenME library (stripped plugin based framework)
+                                 #  which is used to instrument programs and expose
+                                 #  various run-time features in JSON format.
+                                 # You may keep this dependency even if you don't use 
+                                 #  this library (since we use it in most of CK benchmarks and 
+                                 #  you may want to use and extend it in the future)
+                                 #  or you can remove this dependency.
+      "local": "yes", 
+      "sort": 20, 
+      "tags": "lib,xopenme"
+    }
+  }, 
+</pre>
+
+* ''build_compiler_vars'' - build variables which will be added to the compilation command line. They will be likely prefixed with -D on Linux and with /D on Windows (this information is set by the compiler CK environment).
+* ''run_cmds'' - available command lines that may invoke various algorithms inside a given program (such as detecting corners, edges, etc):
+
+<pre>                           
+  "run_cmds": {                
+
+    "corners": {               # User key describing a given execution command line
+
+      "dataset_tags": [        # Data set tags - will be used to query CK
+        "image",               # and automatically find related entries such as images
+        "pgm", 
+        "dataset"
+      ], 
+
+      "run_time": {            # Next is the execution command line format
+                               # $#BIN_FILE#$ will be automatically substituted with the compiled binary
+                               # $#dataset_path#$$#dataset_filename#$ will be substituted with
+                               # the first file from the CK data set entry (see above example
+                               # of adding new data sets to CK).
+                               # tmp-output.tmp is and output file of a processed image.
+                               # Basically, you can shuffle below words to set your own CMD
+
+        "run_cmd_main": "$#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -c", 
+
+        "run_cmd_out1": "tmp-output1.tmp",  # If !='', add redirection of the stdout to this file
+        "run_cmd_out2": "tmp-output2.tmp",  # If !='', add redirection of the stderr to this file
+
+        "run_output_files": [               # Lists files that are produced during
+                                            # benchmark execution. Useful when program
+                                            # is executed on remote device (such as
+                                            # Android mobile) to pull necessary
+                                            # files to host after execution
+          "tmp-output.tmp", 
+          "tmp-ck-timer.json"
+        ],
 
 
+        "run_correctness_output_files": [   # List files that should be used to check
+                                            # that program executed correctly.
+                                            # For example, useful to check benchmark correctness
+                                            # during automatic compiler/hardware bug detection
+          "tmp-output.tmp", 
+          "tmp-output2.tmp"
+        ], 
 
+        "fine_grain_timer_file": "tmp-ck-timer.json"  # If XOpenME library is used, it dumps run-time state
+                                                      # and various run-time parameters (features) to tmp-ck-timer.json.
+                                                      # This key lists JSON files to be added to unified 
+                                                      # JSON program workflow output
+      },
 
+      "hot_functions": [                 # Specify hot functions of this program
+        {                                # to analyze only these functions during profiling
+          "name": "susan_corners",       # or during standalone kernel extraction
+          "percent": "95"                # with run-time memory state (see "codelets"
+                                         #  shared in CK repository from the MILEPOST project
+                                         #  and our recent papers for more info)
+        }
+      ] 
+
+      "ignore_return_code": "no"         # Some programs have return code >0 even during
+                                         # successful program execution. We use this return code
+                                         # to check if benchmark failed particularly during
+                                         # auto-tuning or compiler/hardware bug detection
+                                         #  (when randomly or semi-randomly altering code,
+                                         #   for example, see Grigori Fursin's PhD thesis with a technique
+                                         #   to break assembler instructions to detect 
+                                         #   memory performance bugs) 
+    }, 
+    ...
+  }, 
+</pre>
+
+* ''run_vars'' - environmen variables required before running this program.
 
 
 
@@ -646,7 +745,13 @@ input/output
 See module how it is implemented
 --help
 
-=== Chaining CK modules into pipelines as LEGO (TM) ===
+Hint: avoid using aliases for CK entries and modules,
+use UID instead. See how we specify module_deps in cfg ...
+
+
+=== Chaining CK modules into experiment pipelines as LEGO (TM) ===
+
+show interface from another module + output ...
 
 pipeline (workflow)
 
