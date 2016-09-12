@@ -353,7 +353,7 @@ for this target via
  $ ck install package:lib-rtl-xopenme --target_os=android21-arm64
 </pre>
 
-=== Detecting platform properties ===
+=== Detecting and unifying platform properties ===
 
 Researchers often write ad-hoc scripts to detect various properties of the host 
 and target machine. We decided to unify this process and provided
