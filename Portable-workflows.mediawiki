@@ -831,41 +831,74 @@ version, will select its flags, embed it to the "choices" input key, and will pe
 At the end, CK will report you which CK entry your results are in, and how to visualize
 results using CK module ''graph'' from the ''ck-analytics'' repository.
 
+Again, you can easily retarget autotuning via
+<pre>
+ $ ck autotune program:cbench-automotive-susan --target_os=android19-arm
+ $ ck autotune program:cbench-automotive-susan --target_os=mingw-64
+ ...
+</pre>
+
 You may check available compiler descriptions via
 <pre>
  $ ck list compiler
 </pre>
 
-You can also see an example of compiler choices for GCC 6.1.0 as CK JSON meta via
+You can also see an example of compiler choices for GCC 6.1.0 in CK format via
 <pre>
  $ ck load compiler:gcc-6.1.0-auto --min
 </pre>
 
-We expect that users will be gradually describe more compiler version
-or provide more flags and optimizations passes to the meta.
+We expect that users will be gradually add more compiler versions
+or provide more optimization flags and passes to the meta.
 
 === Implementing portable crowdsourcing of experiments ===
 
-It should now be enough to start tuning and learning program behavior across multiple systems 
-and later predict optimizations when enough knowledge is collected.
+Integrated CK web-service with JSON API, also makes it relatively straightforward
+to record benchmarking and autotuning results in some remote server rather than 
+in the local repository of the user machine. 
+This should then be enough to start collaboratively benchmarking, tuning and 
+learning behavior of shared workloads across multiple systems provided by volunteers,
+exchange results via public (or private) repositories of knowledge, 
+and even classify and predict optimizations when enough knowledge is collected.
 
-crowdtuning example ...
-remote-ck repo
-http://cknowledge.org/repo
-Android app
+We've implemented several several crowd-tuning scenarios such as 
+GCC and LLVM compiler flag multi-objective autotuning in a ''ck-crowdtuning'' repository.
+You can obtain it and start immediately participating in collaborative
+performance tuning via
+<pre>
+ $ ck pull repo:ck-crowdtuning
+ $ ck crowdtune program
+</pre>
 
+All the results are publicly shared in the CK-based public repository
+at [http://cknowledge.org/repo]. This dashboard is implemented 
+in a module ''program.optimization'' via ''show'' function which
+returns prepared HTML while cross-linking all available information
+in the repository about hardware, compilers, workloads and optimizations.
 
+Furthermore, unified JSON API of the CK web service allowed us to implement
+a simple Android application that can let volunteers use their mobile phones
+and tablets to participate in crowd-tuning. You can download this application
+[here] and get its sources at [GitHub].
 
-Building a common pool of realistic benchmarks, kernels and datasets 
-shared by the community - vital to build next generation of faster, more ...
+We now continue adding more collaborative optimization scenarios 
+such as OpenCL/CUDA/CPU-based library crowd-tuning (see our [http://github.com/dividiti/ck-caffe CK-based CAFFE DNN framework],
+[http://github.com/dividiti/gemmbench CK-GEMMBENCH]) and compiler bug detection 
+(see [https://github.com/ctuning/ck-clsmith CK-powered CLSMITH])
+with the help of the community, [http://dividiti.com and the non-profit [http://cTuning.org cTuning foundation].
 
-easily benchmark and tune across any platform and environment
-while continuously exchanging optimization knowledge with the community
+We also started converting all our past research techniques to CK 
+to help the community not only reproduce our past research, but also build upon it 
+(see [http://github.com/ctuning/reproduce-milepost-project CK-powered MILEPOST GCC]
+and our [http://ctuning.org/reproducibility-wiki initiative on reproducible research]).
 
+The community also helps us add more realistic workloads (programs, benchmarks, kernels and datasets),
+collaboratively crowd-benchmark and crowd-tune them across as many platforms 
+as possible, continuously exchange optimization knowledge via our open repository 
+[http://cknowledge.org/repo], and then extrapolate it to suggest 
+how to build next generation of efficient self-tuning computer systems 
+while dramatically reducing development costs (see our [[Publications|publications]] for more details) -
+please, join our collaborative effort!
 
-
-
-
-
-''For further information please check section [[Home|"Practical use cases powered by CK"]] in the CK documentation.''
-''Also, if you have any questions, do not hesitate to ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
+''If you have any questions, do not hesitate to contact [[Contacts|us]] 
+or ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
