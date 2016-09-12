@@ -313,14 +313,45 @@ You can help the community by sharing more packages using above example as a tem
 
 === Registering software for a different target device ===
 
-''Os'' entries
+Sometimes we need to install software on our host while it is intended 
+for another target device such as Android and Windows-based mobile phones
+(compilers, libraries, auxiliary tools and scripts). 
 
---target_os
---target_device_id
+Hence, we provided an option ''--target_os'' in the CK to let users
+specify a target OS/arch tuple stored using CK ''os'' module
+from the ''ck-env'' repository.
 
-detecting platform info!
+You can see available OS/arch tuples via
+<pre>
+ $ ck list os
+</pre>
 
-=== Detecting and unifying platform info ===
+For example, if you want to detect GCC from Android NDK for Android21 target
+with ARM64 (Samsung Galaxy S7), you can find the most close ''os'' entry 
+and then add it to the ''ck detect soft'' command as following:
+
+<pre>
+ $ ck list os:android*
+ $ ck detect soft:compiler.gcc.android.ndk --target_os=android21-arm64
+</pre>
+
+Now, you can see all software registered for this target via
+<pre>
+ $ ck show env --target_os=android21-arm64
+</pre>
+
+You can also install (and possibly build) packages (such
+as XOpenME interface to instrument programs from the ''ck-autotuning'' repo)
+for this target via
+<pre>
+ $ ck pull repo:ck-autotuning
+ $ ck install package:lib-rtl-xopenme --target_os=android21-arm64
+</pre>
+
+=== Detecting platform properties ===
+
+unifying 
+
 
 See github + cknowledge.org/...
 
