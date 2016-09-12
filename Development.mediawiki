@@ -183,7 +183,7 @@ For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' 
 
 CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality. 
 
-'''User perspective'''
+==== User perspective ====
 
 You can run tests with this command:
 <pre>
@@ -200,7 +200,7 @@ To specify which tests to run, you may use one or more of the following argument
 
 # ''--test_file_pattern'' - pattern for test file names to run (using shell style pattern matching). If not given, the assumed pattern is ''test*.py''. Example: ''ck run test --repo_uoa=default --test_module_uoa=kernel --test_file_pattern=test_original_tests.py'' to run only the original tests for the kernel.
 
-'''Module/tests developer perspective'''
+==== Module/tests developer perspective ====
 
 Tests for a module must reside in the ''test/'' directory in the module's CK entry. It's highly recommended that the files are named ''test_SOMETHING.py' (replace _SOMETHING_ with something meaningful), as this is the default filename pattern. 
 
