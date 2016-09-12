@@ -428,7 +428,10 @@ for your own research or to embed it to your tools via
 </pre>
 
 You can also see online list of platforms participated in our experiment crowdsourcing
-cross-linked with all available optimization statistics at [http://cknowledge.org/repo].
+cross-linked with shared [http://github.com/ctuning/ctuning-programs benchmarks], [http://github.com/ctuning/ctuning-datasets-min datasets],
+and all available optimization statistics at [http://cknowledge.org/repo].
+
+Next, we describe how we used above functionality to implement such crowd-tuning.
 
 === Implementing portable and customizable workload template ===
 
