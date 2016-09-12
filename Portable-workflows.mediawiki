@@ -818,7 +818,7 @@ start exploring exposed ''choices'', applies Pareto filter and complexity reduct
 (if needed), and records behavior in a '' local'' CK repository using ''experiment'' 
 module as conceptually shown in the following figure:
 
-[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
 For example, you can invoke compiler flags autotuning of above susan program
 on your machine simply as following:
