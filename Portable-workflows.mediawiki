@@ -785,7 +785,7 @@ It is also possible to compile program from another module or python script via
 Note, that instead of ''program'' we used its alias ''b0ac08fe1d3c2615'' 
 (obtained via ''ck info module:program'') since we strongly recommend
 to reference other modules or data from within CK via their UID and not alias,
-as described [[https://github.com/ctuning/ck/wiki/Development#Referencing_other_modules_and_entries|here]].
+as described [[Development#Referencing_other_modules_and_entries|here]].
 
 You may be interested to have a look at the implementation 
 of the ''program'' module to understand above concepts better:
