@@ -433,15 +433,17 @@ It is vital to enable collaborative and reproducible computer systems' research.
 
 For example, we used all above functionality to involve the community 
 and make our machine learning based crowd-tuning, autotuning, run-time adaptation and SW/HW co-design techniques 
-practical ([schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems], 
-[http://bit.ly/ck-date16], [http://arxiv.org/abs/1506.06256 3], [https://hal.inria.fr/hal-01054763 4],
+practical ([schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], 
+[http://bit.ly/ck-date16 2], [http://arxiv.org/abs/1506.06256 3], [https://hal.inria.fr/hal-01054763 4],
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 5],
 [http://arxiv.org/abs/1407.3487 6]) as following.
 
-We've implemented module ''program'' from the ''ck-autotuning'' repository
+We've implemented module '''program''' from the ''ck-autotuning'' repository
+as a universal workflow template with JSON API
 to be able to share various programs, benchmarks, kernels, codelets in
 a platform-independent format, describe their software dependencies,
-compile and run them for any target device, and record their behavior 
+compile and run them with different optimization choices 
+for any target device, and record their behavior 
 in a unified JSON.
 
 For example, let us have a look at the popular program ''susan'' to detect image corners
@@ -645,6 +647,8 @@ input/output
 
 pipeline
 autotuning
+ compiler.description
+
 crowdtuning
 
 
