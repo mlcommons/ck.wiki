@@ -396,19 +396,29 @@ You can obtain a list of available ones via:
  $ ck list platform.init
 </pre>
 
-Our idea is to let the community collaboratively extend these modules
-via GitHub while unifying output (properties) across various platforms 
-including Linux, MacOS, BSD, Windows, Android, etc.
+Note that other repositories may have similar modules for a specialized hardware.
+For example, repository ''ck-autotuning'' has a module to detect GPGPU properties
+(currently CUDA and OpenCL capabilities):
+<pre>
+ $ ck pull repo:ck-autotuning
+ $ ck detect platform.gpgpu
+</pre>
 
-This is vital for collaborative and reproducible computer systems' research
-including our own projects on machine learning based crowd-tuning, autotuning, run-time adaptation
-and SW/HW co-design ([http://arxiv.org/abs/1506.06256], [https://hal.inria.fr/hal-01054763],
+Our idea is to let the community collaboratively extend these modules
+or add new via CK and GitHub while unifying their output (properties) 
+across various platforms including Linux, MacOS, BSD, Windows, Android, etc.
+In the future, we may be interested to add more tools such as 
+[https://www.open-mpi.org/projects/hwloc/ hwloc] to the CK.
+
+We believe that such approach is vital to enable  collaborative and reproducible 
+computer systems' research including our own projects on machine learning based crowd-tuning, 
+autotuning, run-time adaptation and SW/HW co-design ([http://arxiv.org/abs/1506.06256], [https://hal.inria.fr/hal-01054763],
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC],
 [http://arxiv.org/abs/1407.3487]).
 
-Note, that we also started recording and publicly share properties of various
+For example, we also started recording and publicly share properties of various
 platforms in the CK format during our program/compiler crowdtuning campaign 
-via [https://github.com/ctuning/ck-crowdtuning-platforms GitHub].
+at [https://github.com/ctuning/ck-crowdtuning-platforms GitHub].
 You can easily obtain this repository (continuously updated) and use it 
 for your own research or to embed it to your tools via
 <pre>
