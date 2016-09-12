@@ -807,21 +807,37 @@ You can see all currently available options via
 This function also unifies the input and output API according to our concept of collaborative 
 and machine-learning based program auto-tuning and crowd-tuning as a natural science
 (see [http://arxiv.org/abs/1506.06256 PDF]). Basically we expose four main keys in the API: 
-* design and optimization ''choices''
-* multiple ''characteristics''
-* hardware and software ''features''
-* run-time ''state''
+* design and optimization '''choices'''
+* multiple '''characteristics'''
+* hardware and software '''features'''
+* run-time '''state'''
 
-It should now be enough to start learning program behavior across multiple systems 
+Such unification, in turn, allowed us to implement a universal and multi-objective
+autotuner that takes as input any other module with a ''pipeline'' function,
+start exploring exposed ''choices'', applies Pareto filter and complexity reduction 
+(if needed), and records behavior in a '' local'' CK repository using ''experiment'' 
+module as conceptually shown in the following figure:
+
+[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]
+
+For example, you can invoke compiler flags autotuning of above susan program
+on your machine simply as following:
+<pre>
+ $ ck autotune program:cbench-automotive-susan
+</pre>
+
+CK will then automatically detect available compilers, ask you to select a specific
+version, will select its flags (shared using ''compiler'' module, see ''ck list compiler''),
+embed it to the "choices" input key, and will perform 30 iterations with random selection of flags.
+At the end, CK will report you which CK entry your results are in, and how to visualize
+results using CK module ''graph'' from the ''ck-analytics'' repository.
+
+
+
+
+
+It should now be enough to start tuning and learning program behavior across multiple systems 
 and later predict optimizations when enough knowledge is collected.
-
-
-
-
-autotuning
- compiler.description
-
-graph
 
 === Implementing portable crowdsourcing of experiments ===
 

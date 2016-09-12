@@ -214,9 +214,11 @@ via ''compiler_uid=cfg["module_deps"]["compiler"]''.
 
 CK data entries can be referenced by UID in a similar way.
 
-=== Testing ===
+=== Continuous Integration ===
 
-CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality. 
+CK uses the following frameworks to test its internal functionality:
+* Linux: [https://travis-ci.org/ctuning/ck Travis CI]
+* Windows: [https://ci.appveyor.com/project/gfursin/ck AppVeyor]
 
 ==== User perspective ====
 
