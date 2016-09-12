@@ -1029,7 +1029,7 @@ CK provides several commands for locating entities. (To run examples below, plea
 Continuously evolving software and hardware dramatically complicates life of researchers
 (as we experienced during past 20 years), since they need to rebuild their ad-hoc experimental 
 scripts any time software or hardware API is changing. CK helps solve this problem as
-described in the [[Rebuilding-environment|second section]] of the Getting Started Guide.
+described in the [[Portable-workflows|second section]] of the Getting Started Guide.
 
 == Conclusions ==
 

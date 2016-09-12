@@ -8,7 +8,7 @@
 
 * Introduction
 ** '''[[Getting-started-guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
-** '''[[Rebuilding-environment|Getting Started Guide 2 (enabling SW/HW independent research workflows)]]'''
+** '''[[Portable-workflows|Getting Started Guide 2 (enabling SW/HW independent research workflows)]]'''
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
 ** [[Tutorial|CK live tutorials]]'''''
