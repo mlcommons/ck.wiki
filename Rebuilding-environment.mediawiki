@@ -335,6 +335,11 @@ and then add it to the ''ck detect soft'' command as following:
  $ ck detect soft:compiler.gcc.android.ndk --target_os=android21-arm64
 </pre>
 
+You can see meta information of this ''os:android21-arm64'' meta via
+<pre>
+ $ ck load os:android21-arm64 --min
+</pre>
+
 Now, you can see all software registered for this target via
 <pre>
  $ ck show env --target_os=android21-arm64
@@ -393,4 +398,8 @@ pipeline
 autotuning
 crowdtuning
 
-For further information please check section ''[[Home|Practical use cases powered by CK]]'' in the CK documentation.
+
+
+
+''For further information please check section [[Home|"Practical use cases powered by CK"]] in the CK documentation.''
+''Also, if you have any questions, do not hesitate to ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
