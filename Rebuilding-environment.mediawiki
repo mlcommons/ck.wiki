@@ -412,9 +412,9 @@ In the future, we may be interested to add more tools such as
 
 We believe that such approach is vital to enable  collaborative and reproducible 
 computer systems' research including our own projects on machine learning based crowd-tuning, 
-autotuning, run-time adaptation and SW/HW co-design ([http://arxiv.org/abs/1506.06256], [https://hal.inria.fr/hal-01054763],
-[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC],
-[http://arxiv.org/abs/1407.3487]).
+autotuning, run-time adaptation and SW/HW co-design ([http://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/hal-01054763 2],
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 3],
+[http://arxiv.org/abs/1407.3487 4]).
 
 For example, we also started recording and publicly share properties of various
 platforms in the CK format during our program/compiler crowdtuning campaign 
