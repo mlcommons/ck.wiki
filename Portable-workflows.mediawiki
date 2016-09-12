@@ -793,11 +793,28 @@ of the ''program'' module to understand above concepts better:
  $ cat `ck find module:program`/module.py
 </pre>
 
+Next, we've created a higher-level function ''pipeline'' in this module to 
+enable reproducibl experimentation by chaining other CK modules to compile and run
+code several times while setting and monitoring CPU and GPU frequency between experiments,
+profiling code, extracting program and dataset features, performing basic statistical 
+analysis of results, and so on. This experimental pipeline is continuosly extended by the community to chain new tools
+when they become available such as [ http://github.com/dividiti/dvdt-prof dividiti's OpenCL profiler].
+You can see all currently available options via
+<pre>
+ $ ck pipeline program --help
+</pre>
 
+This function also unifies the input and output API according to our concept of collaborative 
+and machine-learning based program auto-tuning and crowd-tuning as a natural science
+(see [http://arxiv.org/abs/1506.06256 PDF]). Basically we expose four main keys in the API: 
+* design and optimization ''choices''
+* multiple ''characteristics''
+* hardware and software ''features''
+* run-time ''state''
 
+It should now be enough to start learning program behavior across multiple systems 
+and later predict optimizations when enough knowledge is collected.
 
-
-pipeline (workflow)
 
 
 
