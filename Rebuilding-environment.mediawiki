@@ -412,7 +412,9 @@ In the future, we may be interested to add more tools such as
 
 We believe that such approach is vital to enable  collaborative and reproducible 
 computer systems' research including our own projects on machine learning based crowd-tuning, 
-autotuning, run-time adaptation and SW/HW co-design ([http://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/hal-01054763 2],
+autotuning, run-time adaptation and SW/HW co-design, where the community
+can gradually cross link information about all hardware, workloads and optimizations 
+([http://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/hal-01054763 2],
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 3],
 [http://arxiv.org/abs/1407.3487 4]).
 
@@ -425,8 +427,8 @@ for your own research or to embed it to your tools via
  $ ck pull repo:ck-crowdtuning-platforms
 </pre>
 
-You can also see this list of platforms participated in our experiment crowdsourcing
-in the HTML form [http://cknowledge.org/repo here].
+You can also see online list of platforms participated in our experiment crowdsourcing
+cross-linked with all available optimization statistics at [http://cknowledge.org/repo].
 
 === Implementing portable and customizable workload template ===
 
