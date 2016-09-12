@@ -774,8 +774,7 @@ It is also possible to compile program from another module or python script via
 ''access'' function from the CK kernel
 <pre>
     r=ck.access({"action":"compile",
-                 "module_uoa":"b0ac08fe1d3c2615" # We suggest to reference other modules from CK via their UID and not alias,
-                                                 # as described [[https://github.com/ctuning/ck/wiki/Development#Referencing_other_modules_and_entries|here]],
+                 "module_uoa":"b0ac08fe1d3c2615", 
                  "data_uoa":"cbench-automotive-susan", 
                  "speed":"yes",
                  "target_os":"android19-arm"})
@@ -783,13 +782,23 @@ It is also possible to compile program from another module or python script via
     print (r)
 </pre> 
 
+Note, that instead of ''program'' we used its alias ''b0ac08fe1d3c2615'' 
+(obtained via ''ck info module:program'') since we strongly recommend
+to reference other modules or data from within CK via their UID and not alias,
+as described [[https://github.com/ctuning/ck/wiki/Development#Referencing_other_modules_and_entries|here]].
+
+You may be interested to have a look at the implementation 
+of the ''program'' module to understand above concepts better:
+<pre>
+ $ cat `ck find module:program`/module.py
+</pre>
 
 
-show interface from another module + output ...
+
+
 
 pipeline (workflow)
 
-See module how it is implemented 
 
 
 autotuning
