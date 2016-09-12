@@ -730,24 +730,22 @@ The most important keys here are:
 
 * ''run_vars'' - environmen variables required before running this program.
 
+Furthermore, ''program'' module can also take ''--target_os'' and ''--target_device_id'' as input
+to build and run this program on a remote device.
+
+For example, it is possible to run it on your Android mobile phone or tablet connected via ADB as following:
+<pre>
+ $ ck compile program:cbench-automotive-susan --speed --target_os=android19-arm
+ $ ck run program:cbench-automotive-susan --target_os=android19-arm
+</pre>
 
 
-
- set env (automation)
-
-host_os
-target_os
-target_device_id
 
 
 input/output
 
 See module how it is implemented
 --help
-
-Hint: avoid using aliases for CK entries and modules,
-use UID instead. See how we specify module_deps in cfg ...
-
 
 === Chaining CK modules into experiment pipelines as LEGO (TM) ===
 
