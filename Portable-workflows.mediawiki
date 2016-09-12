@@ -641,15 +641,29 @@ target_os
 target_device_id
 
 
-
 input/output
 
+See module how it is implemented
+--help
 
-pipeline
+=== Chaining CK modules into pipelines as LEGO (TM) ===
+
+pipeline (workflow)
+
+See module how it is implemented 
+
+
 autotuning
  compiler.description
 
-crowdtuning
+graph
+
+=== Implementing portable crowdsourcing of experiments ===
+
+crowdtuning example ...
+remote-ck repo
+http://cknowledge.org/repo
+Android app
 
 
 
