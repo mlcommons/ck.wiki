@@ -181,7 +181,34 @@ For example, &lt;FLAT_KEY&gt; for key ''c'' in dictionary ''{"a":[{"c":"d"}]}'' 
 
 === Testing ===
 
-CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality. '''''TBD'''''
+CK uses [https://travis-ci.org/ctuning/ck Travis CI] to test internal functionality. 
+
+'''User perspective'''
+
+You can run tests with this command:
+<pre>
+ $ ck run test
+</pre>
+
+In this format, the command runs every test in every repository it found (including the default one). 
+
+To specify which tests to run, you may use one or more of the following arguments:
+
+# `--repo_uoa` - if given, only tests for this repo are run. Example: `ck run test --repo_uoa=default` to run only tests for the default repo.
+
+# `--test_module_uoa` - if given, only tests for modules with this UOA are run. Example: `ck run test --repo_uoa=default --test_module_uoa=kernel` to run only tests for the kernel module in the default repo (the kernel itself).
+
+# `--test_file_pattern` - pattern for test file names to run (using shell style pattern matching). If not given, the assumed pattern is `test*.py`. Example: `ck run test --repo_uoa=default --test_module_uoa=kernel --test_file_pattern=test_original_tests.py` to run only the original tests for the kernel.
+
+'''Module/tests developer perspective'''
+
+Tests for a module must reside in the `test/` directory in the module's CK entry. It's highly recommended that the files are named `test_SOMETHING.py' (replace _SOMETHING_ with something meaningful), as this is the default filename pattern. 
+
+Tests are Python modules. The `ck`, `work` and `cfg` variables are injected by CK (just like they are for the modules). 
+
+Tests Python modules must contain classes extending from `unittest.TestCase`. The actual testing methods are method of these classes called `test_*`. More information on standard tools for writing tests can be found here: https://docs.python.org/2/library/unittest.html
+
+One can look at the kernel's tests for some examples: `ck/repo/module/kernel/test/test_kernel.py` and `ck/repo/module/kernel/test/test_original_tests.py`.
 
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
