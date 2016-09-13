@@ -2,7 +2,8 @@
 
 Our main motivation to develop [http://cTuning.org cTuning] and CK technology
 was to preserve, organize, describe, cross-link and reuse all code, data 
-and experiments across different platforms in a totally open, free and platform
+and experiments from our past and on-going [[Plans|research projects]]
+across different platforms in a totally open, free and platform
 independent format (to avoid locking users on specific tools or OS) 
 while simplifying their [[Artifact-sharing|sharing]] with our collaborators and the community. 
 
@@ -10,7 +11,7 @@ We now use CK in our every-day life as a universal and portable knowledge manage
 (see [[Getting-started-guide|Getting started guide]] for more details]). 
 Furthermore, it helped us simplify the following tasks such as 
 
-* ''Powering various websites with cross-linked info (see more details [[Creating-websites|here]]):'' [http://cTuning.org/ae CK-powered Artifact Evaluation website], [http://fursin.net/research.html personal research wesbite], [http://cTuning non-profit foundation web site], [http://cknowledge.org/repo Optimization Knowledge repository], etc
+* ''Powering various websites with cross-linked info (see more details [[Creating-websites|here]]):'' CK-powered [http://cTuning.org/ae Artifact Evaluation website], [http://fursin.net/research.html personal research wesbite], [http://cTuning non-profit foundation web site], [http://cknowledge.org/repo Optimization Knowledge repository] ...
 * ''Automatically generating CV with cross-linked meta:'' [http://fursin.net/cv.html example of CK-powered interactive CV]
 * ''Preparing interactive graphs:'' [http://cknowledge.org/repo/web.php?wcid=graph: online example]
 * ''Preparing interactive articles and reports:'' [http://cknowledge.org/repo/web.php?wcid=report: online example]
