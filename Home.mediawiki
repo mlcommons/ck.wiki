@@ -26,6 +26,7 @@ how CK helps them accelerate computer engineering:
 
 
 * Practical use cases enabled by CK
+** '''[[Enabling-open-science|Enabling truly collaborative, reproducible and open science]]'''
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
 ** '''[[Artifact-sharing|Sharing, referencing and reusing artifacts (open science)]]'''
 ** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
@@ -33,7 +34,6 @@ how CK helps them accelerate computer engineering:
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
 ** '''[[Autotuning|Unifying autotuning]]'''
 ** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
-** '''[[Enabling-open-science|Enabling truly collaborative, reproducible and open science]]'''
 
 
 * CK specification
