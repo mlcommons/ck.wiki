@@ -1,23 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please, do not forget to check CK Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]]to understand main concepts!''
+
 
 '''TBD'''
 
+== Introduction ==
 
+Unified JSON API and 
 
-
-== Dependencies ==
-* No dependencies for minimal version with experimentation
-* Additional modeling and t-test
-** [http://www.r-project.org R]
-*** SVM E1071 package: ''install.packages("e1071", dep = TRUE)''
-** Python MatPlotLib
-** Python Pandas
-
-Note: we use [http://continuum.io/downloads Anaconda python distribution] that includes most of the needed scientific packages
-
-== Description ==
 Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. 
 
 Basic idea behind predictive analytics, is to speed up exploration of large and multi-dimensional optimization spaces by focusing search on areas where speed up is most likely (either using similarities between objects based on some features, or using probabilistic focused exploration):
@@ -29,15 +20,25 @@ It's an on-going project, so please follow announcements at our [https://groups.
 
 
 
-
-
-
-= Example: using basic predictive modeling capabilities in CK =
+Integrated CK web-service with JSON API, also makes it relatively straightforward
+to record benchmarking and autotuning results in some remote server rather than 
+in the local repository of the user machine. 
+This should then be enough to start collaboratively benchmarking, tuning and 
+learning behavior of shared workloads across multiple systems provided by volunteers,
+exchange results via public (or private) repositories of knowledge, 
+and even classify and predict optimizations when enough knowledge is collected.
 
 Here we will demonstrate how to build a very simple decision tree, how to validate it
 and how to use it to predict new values.
 
-''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
+
+== Dependencies ==
+
+CK uses the following Python modules for predictive analytics: ''sklearn'', ''math'', ''matplotlib'', ''numpy'', ''pandas''.
+If you use [https://www.continuum.io/downloads Anaconda Scientific Python], 
+you will have most of those packages already installed.
+
+We also require ''dot'' tool to visualize decision trees.
 
 == Obtaining artifacts ==
 
@@ -177,17 +178,26 @@ Note, that you can record model in CK entry to be shared and reused as demonstra
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
 == Related examples ==
-You can find related examples on helping researchers prune large exploration spaces, focus search, find bugs, etc. by combining CK experiment automation and machine learning here:
+You can find related examples on helping researchers prune large exploration
+spaces, focus search, find bugs, etc. by combining CK experiment automation and
+machine learning here:
+
 * [[Getting_started_guide_example_slambench#Using_predictive_analytics_to_prune_exploration_space|Detecting bugs in SLAMBench exploraiton space ]]
 * [[Getting_started_guide_example_hog|Enabling predictive run-time scheduling in HOG]]
 
 == Improving models ==
 
-Our long term vision is to make experimentation and predictive analytics simple
+Our long term vision is to make experimentation and predictive analytics 
+
+accessible via web services
+
+simple
 enough and liberate researchers and engineers from manual tasks while using
 collective wisdom to improve predictions by finding and sharing missing
 features, selecting more appropriate models for a given task or existing
 modeling algorithms. You may check out our following papers
-([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
-1],[https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029
-3]) for more details.
+([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 1],
+ [https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029 3]) for more details.
+
+''Please, feel free to help us and discuss possible improvements via 
+[https://groups.google.com/forum/#!forum/collective-knowledge open CK mailing list]!''
