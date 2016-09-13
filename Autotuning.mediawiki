@@ -10,7 +10,6 @@
 *** [[Detecting platform properties|Detecting platform properties (features)]]
 *** [[Advanced_usage_auto_tuning|Performing universal, multi-objective autotuning]]
 *** [[Getting-started-guide-old|Example 1: using universal CK-based program multi-objective autotuning workflow]]
-*** [[Getting_started_guide_tools|Registering new compilers; cross-compiling for other targets; crowd-tuning across mobile devices]]
 *** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
 *** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
 *** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]

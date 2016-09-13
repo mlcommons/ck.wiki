@@ -25,7 +25,7 @@ as conceptually shown below:
 For example, users just need to set up CK environment for a given version
 of already pre-installed software (such as Intel compilers or SPEC benchmarks)
 and then use CK modules with JSON API to access such software as described
-in detail in this [[Getting_started_guide_tools|section]]. This allows
+in detail in this [[Portable-workflows|section]]. This allows
 researchers share their experimental setups while excluding proprietary 
 software and providing simple recipe how to install it and set up CK environment
 for unified communication. It also allows easy co-existence of multiple
