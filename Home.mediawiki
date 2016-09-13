@@ -3,8 +3,8 @@
 ''This documentation is continuously updated - please help us improve it via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
 
 You can find ARM's testimonial about 
-how CK helps accelerate computer engineering: 
-[https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf here (page 17)]!
+using CK to accelerate computer engineering: 
+[https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf here] (page 17)
 
 
 * [http://cknowledge.org Collective Knowledge website (with latest news)]
