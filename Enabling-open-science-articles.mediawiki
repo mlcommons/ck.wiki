@@ -2,7 +2,7 @@
 
 === Assorted articles and presentations  ===
 
-* [http://bit.ly/ck-date16 "Collective Knowledge: towards R&D sustainability", DATE'16]
+* [http://bit.ly/ck-date16 "Collective Knowledge: towards R&D sustainability"], DATE'16
 * [http://www.pl-enthusiast.net/2015/09/01/pl-conference-papers-to-get-a-journal PL conference papers to get a journal] - discussing ACM proposal to formally recognize conference publications as equal in quality as journal publications - controversial
 * Our experience report with encountered problems in computer systems' research and new proposal for ''community-driven reviewing and validation of publications'' [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]
 * [https://hal.inria.fr/inria-00436029 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]
@@ -55,6 +55,6 @@
 === National requirements ===
 * [https://www.epsrc.ac.uk/files/aboutus/standards/clarificationsofexpectationsresearchdatamanagement UK EPSRC expectations on research data management]
 * University of Manchester, UK:
-** http://www.library.manchester.ac.uk/services-and-support/staff/research/services/research-data-management/policy
-** http://www.library.manchester.ac.uk/services-and-support/staff/research/services/research-data-management/data-management-planning
+** [http://www.library.manchester.ac.uk/services-and-support/staff/research/services/research-data-management/policy Policy]
+** [http://www.library.manchester.ac.uk/services-and-support/staff/research/services/research-data-management/data-management-planning Data management planning]
 * Cornell University, USA: [http://data.research.cornell.edu/content/best-practices Best Practices]
