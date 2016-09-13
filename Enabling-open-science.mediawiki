@@ -3,12 +3,13 @@
 <center>
  [http://adapt-workshop.org/motivation2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]] ]
  [http://cTuning.org [[https://github.com/ctuning/ck-guide-images/blob/master/logo_ctuning.png]] ]
+ [http://dividiti.com [[https://github.com/ctuning/ck-guide-images/blob/master/dvdt_200.png]] ]
  [http://cTuning.org/ae/ppopp2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
  [http://cTuning.org/ae/cgo2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-cgo.png]] ]
  [http://cTuning.org/ae/pact2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-pact.png]] ]
- [http://dividiti.com [[https://github.com/ctuning/ck-guide-images/blob/master/dvdt_200.png]] ]
 </center>
 
+<p>
 One of the main reasons to develop our open source [http://github.com/ctuning/ck CK framework] and [http://cknowledge.org/repo repository]
 is to enable truly collaborative and reproducible research and experimentation with an open publication model!
 Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
