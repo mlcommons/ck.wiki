@@ -13,23 +13,24 @@
 </p>
 
 <p>
-We have developed our open source [http://github.com/ctuning/ck CK framework] and [http://cknowledge.org/repo repository]
+We have developed our open source [http://cknowledge.org CK framework] and [http://cknowledge.org/repo repository]
 to enable truly collaborative and reproducible research and experimentation with an open publication model.
 Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
 and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
 
-== News and upcoming events<br/> ==
+== News and upcoming events ==
 
-* [http://cknowledge.org/repo Open repository for collaborative and reproducible SW/HW optimization and co-design]
-* [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Our Dagstuhl report on Artifact Evaluation]
+* New version of [http://cknowledge.org/repo open repository for collaborative and reproducible SW/HW optimization and co-design] is available!
+* New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based application for experiment crowdsourcing] has been released!
+* We are organizing [http://cTuning.org/ae/ppopp2017.html upcoming PPoPP'17 artifact evaluation]
+* We are organizing [http://cTuning.org/ae/cgo2017.html upcoming CGO'17 artifact evaluation]
+* [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Dagstuhl report on Artifact Evaluation] is online
 * [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT
-* [http://cTuning.org/ae/ppopp2017.html upcoming PPoPP'17 artifact evaluation]
-* [http://cTuning.org/ae/cgo2017.html upcoming CGO'17 artifact evaluation]
 * [http://adapt-workshop.org ADAPT'16 @ HiPEAC'16] featured for the first time [http://dl.acm.org/citation.cfm?id=2618142 our open publication model with community-driven reviewing, public Reddit-based discussions and artifact evaluation]
 * [http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 Dagstuhl perspective workshop on artifact evaluation for conferences and journals]
 
-== Motivation<br/> ==
+== Motivation ==
 
 Since 2006 we have been trying to solve problems with reproducibility of experimental results in computer engineering ''as a side effect'' of our [http://cTuning.org/project-milepost MILEPOST] , [http://cTuning.org cTuning.org], [http://c-mind.org Collective Mind] and [http://github.com/ctuning/ck Collective Knowledge] projects (speeding up optimization, benchmarking and co-design of computer systems using auto-tuning, big data, predictive analytics and crowdsourcing). <span style="font-size: small">We focus on the following technological and social aspects to enable collaborative, systematic and reproducible research and experimentation particularly related to benchmarking, optimization and co-design of faster, smaller, cheaper, more power efficient and reliable software and hardware:</span>
 
@@ -61,7 +62,7 @@ Together with the community and [http://cTuning.org not-for-profit cTuning found
 *developing new (interactive) visualization techniques for "big" experimental data
 *enabling interactive articles
 
-== Our events<br/> ==
+== Our events ==
 
 *[http://cTuning.org/ae Artifact Evaluation procedures for computer systems conferences]
 *[http://cTuning.org/ae/ppopp2016.html PPoPP'16 artifact evaluation]
@@ -81,7 +82,7 @@ Together with the community and [http://cTuning.org not-for-profit cTuning found
 *[http://ctuning.org/lab/education cTuning lectures (2008-2010)]
 *[http://hal.inria.fr/inria-00436029 GCC Summit'09 discussion]
 
-== Resources<br/> ==
+== Resources ==
 
 *[[Reproducibility:Links|Collection of related tools]]
 *[[Reproducibility:Initiatives|Collection of related initiatives]]
@@ -93,25 +94,25 @@ Together with the community and [http://cTuning.org not-for-profit cTuning found
 *[[Reproducibility:Jokes|Collection of jokes]]
 *[[Reproducibility:Events|Collection of related events]]
 
-== Discussions<br/> ==
+== Discussions ==
 
 *[http://www.linkedin.com/groups/Reproducible-research-experimentation-in-computer-7433414 LinkedIn group on reproducible research]
 *[http://groups.google.com/group/collective-knowledge Main mailing list] (general collaborative and reproducible R&D in computer engineering)
 *[http://groups.google.com/group/ctuning-discussions cTuning foundation mailing list] (collaborative and reproducible hardware and software benchmarking, auto-tuning and co-design)
 
-== Follow us<br/> ==
+== Follow us ==
 
 *[https://twitter.com/c_tuning cTuning foundation twitter]
 *[https://www.facebook.com/pages/CrowdTuning-Foundation/668405119902805 cTuning foundation facebook page] (recent)
 *[http://dividiti.blogspot.com dividiti blog]
 *[http://cknowledge.org/repo Collective Knowledge repository] (new)
 
-== Archive<br/> ==
+== Archive ==
 
 *[http://ctuning.org/wiki/index.php?title=Discussions:New_Publication_Model Outdated cTuning wiki page related to reproducible research and open publication model]
 *Outdated cTuning repository for program/processor performance/power/size optimization (2008-2010): [ [http://ctuning.org/wiki/index.php/CDatabase database], [http://ctuning.org/wiki/index.php?title=Special:CPredict web-service for online prediction of optimizations] ]
 *[http://c-mind.org/repo Collective Mind repository] (outdated)
 
-== Acknowledgments<br/> ==
+== Acknowledgments ==
 
 We would like to thank our colleagues from the [http://cTuning.org/lab/people cTuning foundation], [http://dividiti.com dividiti], [http://www.artifact-eval.org artifact-eval.org colleagues], [http://www.occamportal.org OCCAM project] for their help, feedback, participation and support.
