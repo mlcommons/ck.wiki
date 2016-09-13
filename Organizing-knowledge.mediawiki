@@ -1,16 +1,16 @@
 &#91; [[Home|Home]] &#93;
 
-The main motivation behind developing cTuning, Collective Mind and CK technology
+Our main motivation to develop [http://cTuning.org cTuning] and CK technology
 was to preserve, organize, describe, cross-link and reuse all code, data 
 and experiments across different platforms in a totally open, free and platform
 independent format (to avoid locking users on specific tools or OS) 
-while simplifying sharing with our collaborators and the community. 
+while simplifying their sharing with our collaborators and the community. 
 
 We now use CK in our every-day life as a universal and portable knowledge manager
 (see [[Getting-started-guide|Getting started guide]] for more details]). 
 Furthermore, it helped us simplify the following tasks such as 
 
-* ''Powering various websites with cross-linked info (see more details [[Advanced_usage_website|here]]):'' [http://fursin.net Grigori Fursin's web site], [http://cTuning.org/ae Artifact Evaluation website], [http://cTuning cTuning web site], [http://cknowledge.org/repo cKnowledge repository], etc
+* ''Powering various websites with cross-linked info (see more details [[Creating-websites|here]]):'' [http://fursin.net Grigori Fursin's web site], [http://cTuning.org/ae Artifact Evaluation website], [http://cTuning cTuning web site], [http://cknowledge.org/repo cKnowledge repository], etc
 * ''Automatically generating CV with cross-linked meta:'' [http://fursin.net/cv.html Grigori Fursin's CV powered by CK]
 * ''Preparing interactive graphs:'' [http://cknowledge.org/repo/web.php?wcid=graph: Live example]
 * ''Preparing interactive articles and reports:'' [http://cknowledge.org/repo/web.php?wcid=report: Live example]
