@@ -14,7 +14,7 @@
 
 <p>
 We have developed our open source [http://github.com/ctuning/ck Collective Knowledge framework] and [http://cknowledge.org/repo live repository]
-to enable truly collaborative and reproducible research and experimentation with an open publication model.
+to enable collaborative and reproducible experimentation with an [http://adapt-workshop.org/motivation2016.html open publication model].
 Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
 and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
