@@ -1,6 +1,6 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously updated - please help us and discuss how to improve it [https://groups.google.com/forum/#!forum/collective-knowledge here]!''
+''This documentation is continuously updated - please help us improve it via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
 
 You may be interested to read ARM's testimonial about 
 how CK helps accelerate computer engineering: 
