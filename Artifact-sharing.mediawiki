@@ -17,7 +17,7 @@ Though it helps validate some research results, it usually does not help
 the community extend them and build upon them.
 
 CK is intended to address some of these issues as described in the Getting
-Started Guide [[Getting-started-guide.mediawiki|part 1]] and 
+Started Guide [[Getting-started-guide|part 1]] and 
 [[Portable-workflows|part 2]]. Please, read them first!
 
 Basically, [http://cknowledge.org CK] is a small, portable and customizable 
@@ -26,16 +26,17 @@ with JSON API, quickly prototype experimental workflows (such as multi-objective
 automate, crowdsource and reproduce experiments, unify predictive analytics (scikit-learn, R, DNN)
 and even enable interactive articles (see CK-powered live repository with all the results 
 from our past computer systems' research [http://cknowledge.org/repo here]).
-We hope it will considerably simplify Artifact Evaluation and will enable
-truly collaborative and reproducible experimentation!
+We hope it will considerably simplify [http://cTuning.org/ae Artifact Evaluation] 
+and will enable truly collaborative and reproducible experimentation!
 
 We use CK in our every day research life and in multiple collaborative projects,
 and publish reproducible and reusable [[Publications|papers and reports]].
-You can find an example of our interactive report [[http://cknowledge.org/interactive-report|here]].
+You can find an example of our interactive report [http://cknowledge.org/interactive-report here].
 Please, check out all available CK-based [[Shared-repos|repositories]]
 and [[Shared-modules|modules]] which you can reuse for your own experiments.
 
-''It is a quickly evolving project so if you would like to join or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list].''
+''It is a quickly evolving project so if you would like to join or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list]. ''
+''You may also find many public resources and tools related to Open Science [[Enabling-open-science|here]].''
 
 Next we describe how to use CK to share your own benchmarks, 
 data sets, tools, experimental results, models, scripts,
@@ -633,18 +634,19 @@ You can find more details about managing repositories [[ckb_032630d041b4fd8a_bef
 
 == CK-based open research and publication model ==
 
-Our long-term dream ([http://bit.ly/ck-date16], [http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], 
-[http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
+Our long-term dream ([http://bit.ly/ck-date16 1], [http://arxiv.org/abs/1407.3487 2], [https://hal.inria.fr/hal-01054763 3], 
+[http://arxiv.org/abs/1506.06256 4], [http://arxiv.org/abs/1406.4020 5]) 
 is to enable truly collaborative, rigorous and reproducible research and experimentation 
 in computer engineering via realistic workload sharing, crowd-tuning and learning similar to physics 
 and open-source software movements. 
 
-We also hope that CK will fix our broken publication model in computer engineering: 
-rather than spending all the time trying to publish an idea (since it sometimes make take 
+We also hope that CK will fix our broken publication model in computer engineering.
+Currently, authors spend most of the effort trying to publish an idea (since it sometimes make take 
 a few years to publish it in good conferences while ideas are easily stolen during this process) 
 and later spending a little bit of time trying to fit some experiments to support such idea 
-(very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers ), 
-CK allows authors to quickly prototype their ideas from shared components, crowdsource experiments, 
+(very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers).
+
+Instead, CK allows authors to quickly prototype their ideas from shared components, crowdsource experiments, 
 publish open access paper with a shared experimental setup, validate idea across many platforms 
 and environments by volunteers (and possibly remotely collecting results from volunteers in an author's CK repository), 
 publicly discuss it with the community (for example via [http://reddit.com Reddit] or [http://slashdot.org Slashdot]), 
