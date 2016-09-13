@@ -1,0 +1,5 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
+
+=== Assorted jokes about reproducibility ===
+* [http://matt.might.net/articles/crapl CRAPL license]
+* Research paper/topic title generator for computer systems' research: [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator&hl=en Android app], [[Generating-paper-title-joke|CK-based implementation]]
