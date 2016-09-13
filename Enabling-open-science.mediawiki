@@ -55,25 +55,17 @@ software and hardware:
 * improving sharing, description of dependencies, and statistical reproducibility of experimental results and related material;
 * supporting and improving [http://cTuning.org/ae Artifact Evaluation] for major workshops and conferences including PPoPP, CGO and PACT.
 
-== Community-driven research ==
+== Resources ==
 
-Together with the community, [http://cTuning.org non-profit cTuning foundation] and [http://dividiti.com dividiti] we are working on the following topics
-to enable open research:
-
-* developing tools and methodology to capture, preserve, formalize, systematize, exchange and improve knowledge and experimental results including negative ones
-* describing and cataloging whole experimental setups with all related material including algorithms, benchmarks, codelets, datasets, tools, models and any other artifact
-* developing specification to preserve experiments including all software and hardware dependencies
-* dealing with variability and rising amount of experimental data using statistical analysis, data mining, predictive modeling and other techniques
-* developing new predictive analytics techniques to explore large design and optimization spaces
-* validating and verifying experimental results by the community
-* developing common research interfaces for existing or new tools
-* developing common experimental frameworks and repositories (enable automation, re-execution and sharing of experiments)
-* sharing rare hardware and computational resources for experimental validation
-* implementing previously published experimental scenarios (auto-tuning, run-time adaptation) using common infrastructure
-* implementing open access to publications and data (particularly discussing intellectual property IP and legal issues)
-* speeding up analysis of "big" experimental data
-* developing new (interactive) visualization techniques for "big" experimental data
-* enabling interactive articles
+* [[Enabling-open-science-tools|Collection of related tools]]
+* [[Enabling-open-science-initiatives|Collection of related initiatives]]
+* [[Enabling-open-science-datasets|Collection of related benchmarks and data sets]]
+* [[Enabling-open-science-repos|Collection of public repositories]]
+* [[Enabling-open-science-lectures|Collection of related lectures]]
+* [[Enabling-open-science-articles|Collection of related articles]]
+* [[Enabling-open-science-blogs|Collection of related blogs]]
+* [[Enabling-open-science-jokes|Collection of jokes]]
+* [[Enabling-open-science-events|Collection of related events]]
 
 == Our events ==
 
@@ -99,17 +91,25 @@ to enable open research:
 * [http://ctuning.org/lab/education cTuning lectures (2008-2010)]
 * [http://hal.inria.fr/inria-00436029 GCC Summit'09 discussion]
 
-== Resources ==
+== Community-driven research ==
 
-* [[Reproducibility:Links|Collection of related tools]]
-* [[Reproducibility:Initiatives|Collection of related initiatives]]
-* [[Reproducibility:Datasets|Collection of related benchmarks and data sets]]
-* [[Reproducibility:Repositories|Collection of public repositories]]
-* [[Reproducibility:Lectures|Collection of related lectures]]
-* [[Reproducibility:Articles|Collection of related articles]]
-* [[Reproducibility:Blogs|Collection of related blogs]]
-* [[Reproducibility:Jokes|Collection of jokes]]
-* [[Reproducibility:Events|Collection of related events]]
+Together with the community, [http://cTuning.org non-profit cTuning foundation] and [http://dividiti.com dividiti] we are working on the following topics
+to enable open research:
+
+* developing tools and methodology to capture, preserve, formalize, systematize, exchange and improve knowledge and experimental results including negative ones
+* describing and cataloging whole experimental setups with all related material including algorithms, benchmarks, codelets, datasets, tools, models and any other artifact
+* developing specification to preserve experiments including all software and hardware dependencies
+* dealing with variability and rising amount of experimental data using statistical analysis, data mining, predictive modeling and other techniques
+* developing new predictive analytics techniques to explore large design and optimization spaces
+* validating and verifying experimental results by the community
+* developing common research interfaces for existing or new tools
+* developing common experimental frameworks and repositories (enable automation, re-execution and sharing of experiments)
+* sharing rare hardware and computational resources for experimental validation
+* implementing previously published experimental scenarios (auto-tuning, run-time adaptation) using common infrastructure
+* implementing open access to publications and data (particularly discussing intellectual property IP and legal issues)
+* speeding up analysis of "big" experimental data
+* developing new (interactive) visualization techniques for "big" experimental data
+* enabling interactive articles
 
 == Discussions ==
 

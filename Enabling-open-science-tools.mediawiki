@@ -1,0 +1,41 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]]] &#93;
+
+=== '''Assorted (offline and online) tools'''<br/> ===
+
+*[https://www.docker.io Docker tool] - pack, ship and run applications as a lightweight container
+*[http://www.virtualbox.org VirtualBox] - create VM images
+*[http://www.occamportal.org OCCAM] - open curation for computer architecture modeling
+*[http://vida-nyu.github.io/reprozip ReproZip] - automatically packing experiments ([https://www.usenix.org/conference/tapp13/technical-sessions/presentation/chirigati related article])
+*[http://reproducible.io CARE tool] - Comprehensive Archiver for Reproducible Execution
+*[http://rr-project.org RR] - Mozilla project: records nondeterministic executions and debugs them deterministically
+*[http://www.pgbovine.net/cde.html CDE tool] - automatically create portable Linux applications with all dependencies
+*[http://ipython.org/notebook.html IPython Notebook] - a web-based interactive computational environment where you can combine code execution, text, mathematics, plots and rich media into a single document
+*[http://www.rstudio.com R-studio] - open source and enterprise-ready professional software for R
+*[https://www.codalab.org Codelab] - an experimental platform for collaboration and competition
+*[https://www.grid5000.fr Grid5000]  - large-scale and versatile testbed for experiment-driven research in all areas of computer science, with a focus on parallel and distributed computing including Cloud, HPC and Big Data
+*[http://www.mygrid.org.uk MyGrid] - develops a suite of tools designed to "help e-Scientists get on with science and get on with scientists"
+*[http://figshare.com FigShare] - managing research in a cloud
+*[http://www.runmycode.org RunMyCode] - online workflows
+*[https://www.aptlab.net AptLab] - online workflows
+*[http://www.taverna.org.uk Taverna] - designing and executing workflows
+*[http://boinc.berkeley.edu BOINC] - open-source software for volunteer computing and grid computing
+*[https://mulcyber.toulouse.inra.fr/projects/ngspipelines NGS pipelines] - integrates pipelines and user interfaces to help biologists to analyse data outputed from biological applications such as RNAseq, sRNAseq, ChipSeq, BS-seq
+*[http://www.seek4science.org SEEK for Science] - finding, sharing and exchanging Data, Models, Simulations and Processes in Science
+*[http://www.cs.umd.edu/projects/skoll/Skoll/Home.html Skoll] - a process & Infrastructure for Distributed, continuous Quality assurance
+*[http://nepi.inria.fr NEPI] - simplifying network experimentation
+*[http://pgbovine.net/burrito.html Burrito] - rethinking the Electronic Lab Notebook
+*[http://orgmode.org Org mode] - keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system
+*[http://hal.inria.fr/inria-00436029 open source cTuning technology] - towards collaborative and reproducible performance autotuning via public repository of optimization knowledge, crowdsourcing, machine learning and collective intelligence (2006-cur.)
+
+=== '''Collective Knowledge Framework'''<br/> ===
+
+*[http://github.com/ctuning/ck Collective Knowledge Framework] - tiny, open source, python application (~200Kb) to help researchers decompose their ad-hoc experimental workflows, benchmarks, data sets, scripts and VM/Docker images into reusable and customizable components with Python wrappers and unified JSON API while using already installed and possibly proprietary tools, benchmarks and data sets:
+
+**[http://cknowledge.org/repo example of a CK-based interactive article with reproducible OpenCL autotuning experiments]
+**[http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK format]
+**[http://github.com/ctuning/reproduce-pamela-project Artifact repository for UK PAMELA project]
+**[http://github.com/ctuning/reproduce-carp-project Artifact repository for EU FP7 CARP project]
+**[http://github.com/ctuning/ctuning-programs Example of benchmarks shared in CK format]
+**[http://github.com/ctuning/ctuning-datasets-min Example of data sets shared in CK format]
+**[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
+**[http://github.com/ctuning/ck/wiki Full documentation]
