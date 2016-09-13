@@ -2,8 +2,8 @@
 
 <center>
  [http://adapt-workshop.org/motivation2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]] ]
- [http://cTuning.org [[https://github.com/ctuning/ck-guide-images/blob/master/logo_ctuning.png]] ]
- [http://dividiti.com [[https://github.com/ctuning/ck-guide-images/blob/master/dvdt_200.png]] ]
+ [http://cTuning.org [[https://github.com/ctuning/ck-guide-images/blob/master/logo_ctuning.png]] ]&nbsp;&nbsp;
+ [http://dividiti.com [[https://github.com/ctuning/ck-guide-images/blob/master/dvdt_200.png]] ]&nbsp;&nbsp;
  [http://cTuning.org/ae/ppopp2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
  [http://cTuning.org/ae/cgo2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-cgo.png]] ]
  [http://cTuning.org/ae/pact2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-pact.png]] ]
