@@ -85,8 +85,8 @@ to enable open research:
 * [http://cTuning.org/ae/ppopp2016.html PPoPP'16 artifact evaluation]
 * [http://cTuning.org/ae/cgo2016.html CGO'16 artifact evaluation]
 * [http://adapt-workshop.org/index2016.html ADAPT'15] @ HiPEAC'15 - workshop on adaptive self-tuning computer systems
-* [[Reproducibility:AE:PPoPP2015|PPoPP'15 artifact evaluation]]
-* [[Reproducibility:AE:CGO2015|CGO'15 artifact evaluation]]
+* [http://ctuning.org/event/ae-ppopp2015 PPoPP'15 artifact evaluation]
+* [http://ctuning.org/event/ae-cgo2015 CGO'15 artifact evaluation]
 * [http://adapt-workshop.org/2015 ADAPT'15] @ HiPEAC'15 - workshop on adaptive self-tuning computer systems
 * [http://adapt-workshop.org/2014 ADAPT'14] @ HiPEAC'14 - workshop on adaptive self-tuning computer systems [ [http://adapt-workshop.org/2014/program.htm program and publications] ]
 * [http://www.occamportal.org/images/reproduce/TETC-SI-REPRODUCE.pdf Special journal issue] on Reproducible &nbsp;Research &nbsp;Methodologies at IEEE TETC
