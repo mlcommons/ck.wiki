@@ -190,7 +190,7 @@ for OpenCL libraries on architecture with CPU and GPU depending on the dataset a
 * [ http://cknowledge.org/interactive-report Interactive report]
 * [ http://bit.ly/ck-date16 DATE'16]
 
-[[image-hog-model-sklearn-dtc4.model.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
 
 == Improving models ==
 
