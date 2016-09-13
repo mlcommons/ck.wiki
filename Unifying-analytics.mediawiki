@@ -1,36 +1,42 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check CK Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]]to understand main concepts!''
-
-
-'''TBD'''
+''Please, do not forget to check Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]] to understand main CK concepts!''
 
 == Introduction ==
 
-Unified JSON API and 
+JSON API of CK modules allows users to expose ''features'',
+''choices'', ''characteristics'' and a ''state'' from the information flow,
+and model behavior of any object  as a function of ''features'', ''choices''
+and the ''state'' (see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
 
-Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. 
-
-Basic idea behind predictive analytics, is to speed up exploration of large and multi-dimensional optimization spaces by focusing search on areas where speed up is most likely (either using similarities between objects based on some features, or using probabilistic focused exploration):
-* [http://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC paper 1]
-* [http://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:2osOgNQ5qMEC paper 2]
-* [https://hal.inria.fr/hal-01054763 paper 3]
-
-It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-knowledge mailing list]!
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
 
 
+Therefore, we've also implemented a universal machine learning module ''model''
+with 3 functions ''build'' (to build a predictive model), 
+''validate'' (to cross-validate new models) and ''use''
+to predict values or classes (such as optimizations).
 
-Integrated CK web-service with JSON API, also makes it relatively straightforward
-to record benchmarking and autotuning results in some remote server rather than 
-in the local repository of the user machine. 
-This should then be enough to start collaboratively benchmarking, tuning and 
-learning behavior of shared workloads across multiple systems provided by volunteers,
-exchange results via public (or private) repositories of knowledge, 
-and even classify and predict optimizations when enough knowledge is collected.
+It is available in the ''ck-analytics'' repository and attempts
+to unify various available regression and classification algorithms
+under one API which users can embed into their pipelines.
 
-Here we will demonstrate how to build a very simple decision tree, how to validate it
-and how to use it to predict new values.
+Furthermore, after we've opened the first machine learning web service
+with JSON at the [http://cTuning.org cTuning.org] to predict optimizations,
+this approach gained popularity, and we've naturally extended 
+this concept with the help of a simple web server integrated with CK. 
 
+For example, [http://cknowledge.org/repo our live repo]
+provides an access to all above ML techniques via CK web service with unified JSON API!
+
+At the same time, we work with the community to gradually add more machine learning 
+algorithms including recent DNN frameworks ([http://github.com/dividiti/ck-caffe Caffe], 
+[http://github.com/ctuning/ck-tensorflow TensorFlow] and others) which can be accessible 
+in a unified way via CK web services with JSON API, and can be easily
+integrated with your own AI-based projects.
+
+Next we will demonstrate how to build a very simple decision tree using CK, 
+how to validate it, and how to use it to predict new values.
 
 == Dependencies ==
 
@@ -177,27 +183,25 @@ Note, that you can record model in CK entry to be shared and reused as demonstra
 * ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
-== Related examples ==
-You can find related examples on helping researchers prune large exploration
-spaces, focus search, find bugs, etc. by combining CK experiment automation and
-machine learning here:
+== Article ==
 
-* [[Getting_started_guide_example_slambench#Using_predictive_analytics_to_prune_exploration_space|Detecting bugs in SLAMBench exploraiton space ]]
-* [[Getting_started_guide_example_hog|Enabling predictive run-time scheduling in HOG]]
+You can find example of above decision trees in our project to enable run-time adaptation 
+for OpenCL libraries on architecture with CPU and GPU depending on the dataset and hardware features:
+
+* [ http://cknowledge.org/interactive-report Interactive report]
+* [ http://bit.ly/ck-date16 DATE'16]
+
 
 == Improving models ==
 
 Our long term vision is to make experimentation and predictive analytics 
-
-accessible via web services
-
-simple
-enough and liberate researchers and engineers from manual tasks while using
-collective wisdom to improve predictions by finding and sharing missing
+simpler for researchers and easily accessible via CK web services
+with JSON API. It should help liberate researchers and engineers from manual tasks 
+while using collective wisdom to improve predictions by finding and sharing missing
 features, selecting more appropriate models for a given task or existing
-modeling algorithms. You may check out our following papers
-([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 1],
- [https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029 3]) for more details.
+modeling algorithms. Please, check out the following papers with our 
+long-term vision [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2],
+[http://bit.ly/ck-date16 3] for further details.
 
-''Please, feel free to help us and discuss possible improvements via 
+''Please, feel free to help us extend this functionality or discuss ideas via 
 [https://groups.google.com/forum/#!forum/collective-knowledge open CK mailing list]!''
