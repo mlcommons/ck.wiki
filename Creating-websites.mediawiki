@@ -7,7 +7,7 @@ can also be easily used as a simple and personal web server similar to Drupal
 and Mediawiki (or even integrated with them).
 The difference is to use open, file-based, schema-free CK repository with DOI style Unique IDs and Hadoop-based 
 [http://elastic.co ElasticSearch] instead of MySQL databases. Furthermore, it makes it possible to easily 
-embed output of various CK modules to create [[Advanced_usage_interactive|live and interactive content]]
+embed output of various CK modules to create [[Interactive-articles|live and interactive content]]
 (interactive graphs, interactive articles, etc). 
 
 Here, we demonstrate yet another CK feature: creating static and fast websites 

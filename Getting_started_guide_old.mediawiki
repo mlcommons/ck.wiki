@@ -1022,7 +1022,7 @@ as well as interactive graphs and reports embedded to html as widgets:
 * http://cknowledge.ddns.net/repo/web.php?wcid=dataset:
 
 Preliminary notes on how to create interactive graphs and reports
-via CK are available [[Advanced_usage_interactive|here]].
+via CK are available [[Interactive-articles|here]].
 
 Note, that you can start your own CK web service simply via 
 <pre>
