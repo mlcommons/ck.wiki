@@ -2,7 +2,7 @@
 
 === '''Assorted (offline and online) tools'''<br/> ===
 
-* Open-source Collective Knowledge framework developed by the community: [http://github.com/ctuning/ck GitHub sources] - small, portable and customizable framework to share artifacts as reusable Python components with JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
+* [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
 **[https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app connected to CK to crowdsource experiments via mobile phones and tablets]
 **[http://github.com/dividiti/ck-caffe Caffe converted to CK to crowd-benchmark and crowdtune this DNN framework]
