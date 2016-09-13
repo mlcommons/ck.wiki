@@ -29,7 +29,7 @@
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
 ** '''[[Autotuning|Unifying autotuning]]'''
 ** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
-** '''[[Enabling-open-science|Enabling truly collaborative, reproducible and open science]]''
+** [[Enabling-open-science|Enabling truly collaborative, reproducible and '''open science''']]
 
 
 * CK specification
