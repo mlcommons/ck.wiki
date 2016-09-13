@@ -2,8 +2,6 @@
 
 ''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
-'''TBD'''
-
 CK unify JSON API and distributed Unique IDs for each entry makes it 
 relatively straightforward to implement and interactive graphs, articles 
 and other objects integrated with HTML pages. 
@@ -18,7 +16,7 @@ to help, please contact the CK community via this
 Here, we will just demonstrate a few examples of creating such
 interactive content based on autotuning examples of an image processing
 benchmark. These live examples can be found on the following pages:
-* [http://cknowledge.org/interactive-report Interactive autotuning and crowdtuning report]
+* [http://cknowledge.org/interactive-report interactive autotuning and crowdtuning report]
 * [http://cTuning.org interactive graph embedded to the HTML page]
 * [http://cknowledge.org/repo/web.php?template=cknowledge&wcid=8289e0cf24346aa7:50ce7ff44f79f8a0 live results during program crowd-tuning]
 * [http://cknowledge.org/repo/web.php?wcid=graph: all shared graphs at cknowledge.org/repo]
