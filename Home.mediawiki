@@ -21,9 +21,9 @@
 ** '''[[Shared-repos|All CK-powered repositories]]'''
 
 
-* Practical use cases powered by CK
+* Practical use cases enabled by CK
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
-** '''[[Artifact-sharing|Sharing and reusing artifacts (open research)]]'''
+** '''[[Artifact-sharing|Sharing, referencing and reusing artifacts (open science)]]'''
 ** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
 ** [[Unifying-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Enabling interactive articles and graphs]]

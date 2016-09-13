@@ -4,6 +4,183 @@
 
 '''TBD'''
 
-** ''Unified predictive analytics''
-*** [[Advanced_usage_analytics|Using predictive analytics]]
-*** [[Getting_started_guide_basic_ml|Example 9: using basic predictive modeling capabilities]]
+
+
+
+== Dependencies ==
+* No dependencies for minimal version with experimentation
+* Additional modeling and t-test
+** [http://www.r-project.org R]
+*** SVM E1071 package: ''install.packages("e1071", dep = TRUE)''
+** Python MatPlotLib
+** Python Pandas
+
+Note: we use [http://continuum.io/downloads Anaconda python distribution] that includes most of the needed scientific packages
+
+== Description ==
+Recording experiments in a unified format in CK allows users to easily expose them to powerful predictive analytics, extract various features and share improved models as CK modules and entries. We are currently converting outdated Collective Mind predictive analytics modules into new CK format and plan to release stable version in spring 2015. 
+
+Basic idea behind predictive analytics, is to speed up exploration of large and multi-dimensional optimization spaces by focusing search on areas where speed up is most likely (either using similarities between objects based on some features, or using probabilistic focused exploration):
+* [http://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC paper 1]
+* [http://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:2osOgNQ5qMEC paper 2]
+* [https://hal.inria.fr/hal-01054763 paper 3]
+
+It's an on-going project, so please follow announcements at our [https://groups.google.com/forum/#!forum/collective-knowledge mailing list]!
+
+
+
+
+
+
+= Example: using basic predictive modeling capabilities in CK =
+
+Here we will demonstrate how to build a very simple decision tree, how to validate it
+and how to use it to predict new values.
+
+''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
+
+== Obtaining artifacts ==
+
+You can obtain CK repository with various predictive analytics capabilities
+(currently via scikit-learn or R) as following:
+
+<pre>
+ $ ck pull repo:ck-analytics
+</pre>
+
+== Finding demo entry ==
+
+You can find a prepared demo entry via
+<pre>
+ $ ck find demo:ml-decision-tree
+</pre>
+
+This CK entry has several scripts to build, validate and reuse decision
+tree from a simple JSON input file (asked in ticket [https://github.com/ctuning/ck/issues/31 #31]).
+
+== Understanding input ==
+
+Our input file to build a model is ''model-input.json'':
+<pre>
+{
+  "ftable":          # Table with features
+     [
+       [20, "O3"],   # Feature vector 1
+       [20, "O2"],   # Feature vector 2
+       [20, "Os"]    ...
+     ],
+
+   "fkeys":          # Some key for each above feature
+     [
+        "program_size",
+        "opt_flag"
+     ],
+
+   "features_flat_keys_desc": {  # User friendly description 
+                                 # of each feature (via above key)
+                                 # as well as possibility to add types, ranges, etc
+      "program_size":{"name":"Program Size"},
+      "opt_flag":{"name":"Optimization Flag"}
+   },
+
+
+  "ctable": # Table of results (we will build model 
+            # to correlate these results with above features) 
+     [
+       [false], 
+       [true], 
+       [true] 
+     ],
+
+   "ckeys": # Key of the result
+     [
+        "is_cmov_expected"
+     ],
+
+  "keep_temp_files":"yes", # tells CK to keep all intermediate files
+                           # (useful for validation and debugging)
+
+  "model_module_uoa":"model.sklearn", # Select high-level modeling engine
+                                      # (currently model.sklearn or model.r) 
+  "model_name":"dtc",                 # Select algorithm (DTC - decision trees)
+  "model_file":"model-sklearn-dtc",   # Select filename to record model to
+  "model_params":{"max_depth":3}      # Customize algorithm (for example, select depth of the tree)
+}
+</pre>
+
+== Building model ==
+
+You can build a model using prepared script ''model-sklearn-dtc-build.bat'' or via
+<pre>
+ $ ck build model @model-input.json
+</pre>
+
+You should normally see the following new and model-related files in this directory:
+* ''model-sklearn-dtc.model.obj'' - model (python internal format)
+* ''model-sklearn-dtc.model.pdf'' - decision tree in pdf format (can be embedded to papers)
+* ''model-sklearn-dtc.model.png'' - decision tree as png image (can be embedded to web papers)
+* ''model-sklearn-dtc.model.dot'' - decision tree in dot format
+* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive programs and compilers]
+
+If you had categorical feature dimensions such as in our example, CK will make an internal conversion to 
+float. However, you may want to do it on your side to keep consistency between experiments.
+
+== Validating model ==
+
+You can validate your new model using prepared script ''model-sklearn-dtc-validate.bat'' or via
+<pre>
+ $ ck validate model @model-input.json
+</pre>
+
+For each feature vector, you should see the oracle and predicted value together with ''overall prediction rate'' and RMSE:
+
+<pre>
+1) [20, "O3"] => False False 
+2) [20, "O2"] => True True 
+3) [20, "Os"] => True True 
+
+Model RMSE =      0.0
+Prediction rate = 100.000%
+Mispredictions =  0 out of 3
+</pre>
+
+== Using model ==
+
+Now you can use model to predict values based on some new (unseen) features. You can check it via prepared script ''model-sklearn-dtc-use.bat'' or from CMD:
+<pre>
+ $ ck use model @model-input-use.json
+</pre>
+
+where ''model-input-use.json'' contains crated model file (without extension) and feature vector (not that you should now use floats instead of strings) as following
+<pre>
+ {
+  "features": [10, 1], 
+
+  "model_module_uoa":"model.sklearn",
+  "model_name":"dtc",
+  "model_file":"model-sklearn-dtc"
+ }
+</pre>
+
+As an output, you should received the following prediction
+<pre>
+Features:
+  ft0 -> 10
+  ft1 -> 1
+Prediction:
+  [True]
+</pre>
+
+Note, that you can record model in CK entry to be shared and reused as demonstrated in the following scripts:\
+* ''model-sklearn-dtc-build-and-record.bat'' - will record above model files to CK ''model:demo-ml-decision-tree'' entry
+* ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
+* ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
+
+== Related examples ==
+You can find related examples on helping researchers prune large exploration spaces, focus search, find bugs, etc. by combining CK experiment automation and machine learning here:
+* [[Getting_started_guide_example_slambench#Using_predictive_analytics_to_prune_exploration_space|Detecting bugs in SLAMBench exploraiton space ]]
+* [[Getting_started_guide_example_hog|Enabling predictive run-time scheduling in HOG]]
+
+== Improving models ==
+
+Our long term vision is to make experimentation and predictive analytics simple enough and liberate researchers and engineers from manual tasks while using collective wisdom to improve predictions by finding and sharing missing features, selecting more appropriate models for a given task or existing modeling algorithms. You may check out our following papers ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 1],[https://hal.inria.fr/hal-01054763 2],[https://hal.inria.fr/inria-00436029 3]) for more details.

@@ -876,17 +876,24 @@ Just navigate to any of the above directories and run demo scripts there with js
  $ ./model-sklearn-dtc-use.bat
 </pre>
 
+Note, that ''model'' module may require ''sklearn'', ''math'', ''matplotlib'', ''numpy'' Python packages
+as well as ''dot'' tool installed on your system. If you use [https://www.continuum.io/downloads Anaconda Scientific Python], 
+you will have most of those Python packages already installed.
+
 After our approach of accessing various machine learning algorithms via a web service
-provided in the [cTuning.org] since 2009 gained considerable popularity, we continue 
-extending this concept using CK web server. For example, [http://cknowledge.org/repo our live repo]
+provided in the [cTuning.org] since 2009 gained considerable popularity, we extended 
+this concept using simple web server integrated with CK. For example, [http://cknowledge.org/repo our live repo]
 provides an access to all above ML techniques via CK web service with unified JSON API!
 You can see if this module is available at the remote server using CK simply as following:
 <pre>
  $ ck list remote-ck:module:model*
 </pre>
 
-At the same time, we expect that the community will gradually add more machine learning 
-algorithms accessible via this public web service.
+At the same time, we work with the community to gradually add more machine learning 
+algorithms including recent DNN frameworks ([http://github.com/dividiti/ck-caffe Caffe], 
+[http://github.com/ctuning/ck-tensorflow TensorFlow] and others) which can be accessible 
+in a unified way via CK web services with JSON API, and can be easily
+integrated with your own AI-based projects.
 
 === Implementing portable crowdsourcing of experiments ===
 
