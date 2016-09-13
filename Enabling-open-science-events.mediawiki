@@ -1,0 +1,37 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
+
+=== Assorted events ===
+
+*2017.Feb [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
+*2017.Feb [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
+*2016.Nov [http://2016.rtss.org/artifact-evaluation-for-rtss RTSS'16 artifact evaluation]
+*2016.Sep: [http://cTuning.org/ae/pact2016.html PACT'16 artifact evaluation]
+*2016.May: [http://mmsys2016.itec.aau.at/dataset-track MMSys 2016 Dataset Track]
+*2016.March: Dagstuhl seminar on "Rethinking Experimental Methods in Computing": [http://www.dagstuhl.de/programm/kalender/semhp/?semnr=16111 Home Page]
+*2016.Jan: [http://adapt-workshop.org/index2016.html ADAPT'16] - workshop on adaptive, self-tuning computer systems that will feature our open publication model with community-driven reviewing, reddit-based discussions and artifact evaluation
+*2015.Nov.20: Deadline for artifact submission for accepted papers for [http://cTuning.org/event/ae-ppopp2016 PPoPP'16] and [http://cTuning.org/event/ae-cgo2016 CGO'16]
+*2015.Nov.1-4: Dastuhl perspective workshop on artifact evaluation: [http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 Home page], [http://www.dagstuhl.de/program/calendar/partlist/?semnr=15452 participants]
+*2015.Oct.19: [http://www.software.ac.uk/software-credit Software Credit Workshop] organized by Software Sustainability Institute in London. It will will explore what contribution software can and should make for academic reputational credit.
+*2015.Sep.23-25: [https://rd-alliance.org/plenary-meetings/rda-sixth-plenary-meeting.html Research Data Alliance 6th plenary meeting in Paris]
+*2015.Jul.27: [http://www.ntms-conf.org/ntms-2015/index.php/workshops/reproducibility-of-computation-based-research-workshop Workshop on Reproducibility of Computation Based Research:  Languages, Standards, Methodologies and Platforms]
+*2015.Feb.9: our joint CGO/PPoPP'15 session on artifact evaluation experience [http://www.slideshare.net/GrigoriFursin/presentation-fursin-aecgoppopp2015 PDF]
+*2015.Jan.: [http://www.sigops.org/osr.html ACM SIGOPS Operating Systems Review . Special Issue on Repeatability and Sharing of Experimental Artifacts]
+*2015.Jan.: [http://adapt-workshop.org ADAPT'15] - workshop on adaptive self-tuning computer systems. 
+*2014.Oct.27-30: [http://bigscientificdata.org/cask14 "1st International Workshop on Collaborative methodologies to Accelerate Scientific Knowledge discovery in big data (CASK) 2014"]
+*[http://www.occamportal.org/images/reproduce/TETC-SI-REPRODUCE.pdf Special journal issue] on Reproducible &nbsp;Research &nbsp;Methodologies at IEEE TETC
+*[http://wssspe.researchcomputing.org.uk/wssspe2 2nd Workshop on Sustainable Software for Science: Practice and Experiences (WSSSPE2)] to be held in conjunction with SC14, Sunday, 16 November 2014, New Orleans, LA, USA
+*[https://www.xsede.org/web/reproducibility Reproducibility @ XSEDE: An XSEDE14 workshop (July, 2014)]
+*[http://adapt-workshop.org/2014 ADAPT'14] - workshop on adaptive self-tuning computer systems [ [http://adapt-workshop.org/2014/program.htm program and publications] ]
+*[http://c-mind.org/events/trust2014 ACM SIGPLAN TRUST'14] @ PLDI'14
+*[http://www.software.ac.uk/cw14 Collaborative Workshop 2014 (CW14) - software in your reproducible research]
+*[http://www.occamportal.org/reproduce REPRODUCE'14] @ HPCA'14
+*[http://www.adapt-workshop.org/2014/program.htm ADAPT'14 panel] @ HiPEAC'14
+*[https://icerm.brown.edu/tw14-5-cemc Challenges in 21st Century Experimental Mathematical Computation] July 21-25, 2014
+*[http://www.eecg.toronto.edu/%7Eenright/wddd WDDD (Workshop on Duplicating, Deconstructing, and Debunking)]
+*[http://ctuning.org/making-computer-engineering-a-science-2013 HiPEAC'13 CSW thematic session] @ ACM ECRC "Making computer engineering a science"
+*[http://ctuning.org/hipeac3-thematic-session-2012-04 HiPEAC'12 CSW thematic session]
+*[http://www.executablepapers.com Elsevier:The Executable Paper Grand Challenge]
+*[http://exadapt.org/2012/program.html ASPLOS/EXADAPT'12 panel] @ ASPLOS'12
+*[http://www.stodden.net/AMP2011 AMP workshop 2011 (Reproducible Research: Tools and Strategies for Scientific Computing)]
+*[http://ctuning.org/lab/education cTuning lectures (2008-2010)]
+*[http://hal.inria.fr/inria-00436029 GCC Summit'09 discussion]
