@@ -113,7 +113,7 @@ to enable open research:
 
 == Discussions ==
 
-* [http://www.linkedin.com/groups/Reproducible-research-experimentation-in-computer-7433414 LinkedIn group on reproducible research]
+* [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducible research]
 * [http://groups.google.com/group/collective-knowledge Main mailing list] (open research powered by Collective Knowledge framework)
 * [http://groups.google.com/group/ctuning-discussions cTuning foundation mailing list] (collaborative computer systems' research)
 
