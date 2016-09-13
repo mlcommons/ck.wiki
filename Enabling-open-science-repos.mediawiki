@@ -44,3 +44,6 @@
 === Archive ===
 *[http://c-mind.org/repo Collective Mind pilot live repository] (deprecated in 2014 for [http://cknowledge.org/repo Collective Knowledge])
 *[http://ctuning.org/repo cTuning.org (performance tuning database, outdated)]
+
+
+''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

@@ -7,3 +7,6 @@
 * [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on collaborative and reproducible R&D]
 * [http://reproducibleresearch.net/blog reproducibleresearch.net/blog]
 * [http://reproduciblescience.blogspot.com reproduciblescience.blogspot.com]
+
+
+''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

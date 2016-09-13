@@ -15,7 +15,7 @@
 <p>
 We have developed our open source [http://github.com/ctuning/ck Collective Knowledge framework] and [http://cknowledge.org/repo live repository]
 to enable collaborative and reproducible experimentation with an [http://adapt-workshop.org/motivation2016.html open publication model].
-Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
+Here we collect links to various related initiatives, repositories, tools, articles and events - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
 and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
 
@@ -134,3 +134,6 @@ to enable open research:
 == Acknowledgments ==
 
 ''We would like to thank our colleagues from the [http://cTuning.org/lab.html cTuning foundation], [http://dividiti.com dividiti], [http://www.artifact-eval.org artifact-eval.org colleagues], [https://occam.cs.pitt.edu/ OCCAM project] for their help, feedback, participation and support.''
+
+
+''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

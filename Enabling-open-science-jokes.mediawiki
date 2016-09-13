@@ -3,3 +3,6 @@
 === Assorted jokes about reproducibility ===
 * [http://matt.might.net/articles/crapl CRAPL license]
 * Research paper/topic title generator for computer systems' research: [https://play.google.com/store/apps/details?id=ctuning.com.researchpapertitlegenerator&hl=en Android app], [[Generating-paper-title-joke|CK-based implementation]]
+
+
+''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
