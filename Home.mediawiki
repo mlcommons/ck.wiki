@@ -57,4 +57,5 @@ how CK helps them accelerate computer engineering:
 '''Acknowledgments:''' 
 ''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''
 
+
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
