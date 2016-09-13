@@ -877,8 +877,13 @@ Just navigate to any of the above directories and run demo scripts there with js
 
 After our approach of accessing various machine learning algorithms via a web service
 provided in the [cTuning.org] since 2009 gained considerable popularity, we continue 
-extending this concept using CK web server. For example, our live repo [cknowledge.org/repo] 
+extending this concept using CK web server. For example, [http://cknowledge.org/repo our live repo]
 provides an access to all above ML techniques via CK web service with unified JSON API!
+You can see if this module is available at the remote server using CK simply as following:
+<pre>
+ $ ck list remote-ck:module:model*
+</pre>
+
 At the same time, we expect that the community will gradually add more machine learning 
 algorithms accessible via this public web service.
 
