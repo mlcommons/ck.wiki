@@ -27,7 +27,7 @@
 ** '''[[Enabling-open-science|Enabling collaborative, reproducible and open science]]'''
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
 ** '''[[Artifact-sharing|Sharing and reusing artifacts]]'''
-** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
+** [[Unifying-experiments|Crowdsourcing and reproducing experiments]]
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
 ** '''[[Autotuning|Unifying autotuning]]'''
