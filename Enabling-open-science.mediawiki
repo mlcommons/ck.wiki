@@ -13,8 +13,8 @@
 </p>
 
 <p>
-One of the main reasons to develop our open source [http://github.com/ctuning/ck CK framework] and [http://cknowledge.org/repo repository]
-is to enable truly collaborative and reproducible research and experimentation with an open publication model!
+We have developed our open source [http://github.com/ctuning/ck CK framework] and [http://cknowledge.org/repo repository]
+to enable truly collaborative and reproducible research and experimentation with an open publication model.
 Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
 and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
