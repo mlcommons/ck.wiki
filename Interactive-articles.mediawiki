@@ -2,9 +2,19 @@
 
 ''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
-CK unify JSON API and distributed Unique IDs for each entry makes it 
-relatively straightforward to implement and interactive graphs, articles 
-and other objects integrated with HTML pages. 
+We attempt to unify various plotting mechanisms in the CK
+to reduce researchers burden. We have many examples 
+of unified 1D, 2D and 3D plotting in the CK
+repository ''ck-analytics'' via JSON API:
+
+<pre>
+ $ ck pull repo:ck-analytics
+ $ ck list ck-analytics:demo:graph*
+</pre>
+
+This approach together with distributed Unique IDs for each entry also makes 
+it relatively straightforward to implement interactive graphs, articles 
+and other objects integrated within HTML pages. 
 
 At the moment this functionality is working well but on a low SDK level,
 i.e. creating such content is not yet user-friendly. However,
