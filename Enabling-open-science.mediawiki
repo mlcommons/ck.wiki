@@ -128,7 +128,7 @@ to enable open research:
 == Archive ==
 
 * [http://ctuning.org/wiki/index.php?title=Discussions:New_Publication_Model Outdated cTuning wiki page related to reproducible research and open publication model]
-* Outdated cTuning repository for program/processor performance/power/size optimization (2008-2010): [ [http://ctuning.org/wiki/index.php/CDatabase database], [http://ctuning.org/wiki/index.php?title=Special:CPredict web-service for online prediction of optimizations] ]
+* Outdated cTuning repository for program/processor performance/power/size optimization (2008-2010): [http://ctuning.org/wiki/index.php/CDatabase database], [http://ctuning.org/cpredict web-service for online prediction of optimizations (first ML web-service with JSON API)]
 * Outdated Collective Mind repository for crowd-tuning (2012-2014): [http://c-mind.org/repo Link]
 
 == Acknowledgments ==
