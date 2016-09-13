@@ -22,11 +22,11 @@
 
 
 * Practical use cases powered by CK
+** [[Organizing-knowledge|Organizing and cross-linking all available knowledge]]
 ** '''[[Artifact-sharing|Sharing and reusing artifacts (open research)]]'''
 ** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
 ** [[Unifying-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
-** [[Organizing-knowledge|Organizing and cross-linking all available knowledge]]
 ** '''[[Autotuning|Unifying autotuning]]'''
 ** '''[[Efficient-computing|Combing all above to enable future faster, smaller, cheaper, more reliable and efficient self-tuning and adaptive software and hardware]]'''
 
