@@ -1,0 +1,46 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
+
+=== Assorted misc repositories and initiatives ===
+
+*[http://github.com/ctuning/ck Collective Knowledge] - sharing and reusing artifacts with distributed ID via GitHub
+**[http://cknowledge.org/repo CK-based open repository]
+**[http://github.com/dividiti/ck-caffe Caffe converted to CK to crowd-benchmark and crowdtune this DNN framework]
+**[http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK (OpenCL crowd-testing)]
+**[http://github.com/ctuning/reproduce-pamela-project PACT'16 artifact converted to CK (multi-objective SLAM autotuning)]
+**[http://github.com/ctuning/reproduce-carp-project Artifact repository for EU FP7 CARP project (polyhedral optimization)]
+**[http://github.com/ctuning/ctuning-programs Example of benchmarks shared in CK format]
+**[http://github.com/ctuning/ctuning-datasets-min Example of data sets shared in CK format]
+**[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
+**[http://github.com/ctuning/ck/wiki Full documentation]
+*[http://gigadb.org (GIGA)n DB]
+*[http://galaxyproject.org Data Intensive Biology]
+*[http://www.galaxyzoo.org/?lang=en GalaxyZoo] (classification of galaxies)
+*[https://olivearchive.org Olive Archive] (preserving executable content)
+*[http://openscience.us/repo Tera-PROMISE<br/>]
+*[https://www.openaire.eu OpenAire (CERN)<br/>]
+*[https://zenodo.org Zenodo]
+*[http://fair-dom.org FAIRDOM - establish a data and model management service facility for Systems Biology]
+*[http://researchcompendia.org ResearchCompendia<br/>]
+*[http://www.researchobject.org ResearchObject]
+*[http://www.researchobject.org/initiative Other initiatives related to ResearchObject]
+*[https://archive.org Internet Archive<br/>]
+*[http://www.nationalarchives.gov.uk The national archives<br/>]
+*[http://www.dcc.ac.uk Digital Curation Center]
+*[http://riojournal.com Research Ideas and Outcome Journal] - controversial
+*[http://www.wikidata.org/wiki/Wikidata:Introduction WikiData]
+*[http://www.dpn.org The digital preservation network<br/>]
+*[http://www.ddialliance.org Data Documentation Initiative]
+*[http://recomputation.org recomputation.org]
+*[https://open-data.europa.eu Open datasets<br/>]
+*[http://rmap-project.info/rmap RMap PROJECT] - preserve the many-to-many complex relationships among scholarly publications and their underlying data
+*[http://datahub.io DataHub]
+*[http://www.execandshare.org/CompanionSite www.execandshare.org] - creates a companion website associated with a submitted paper to implement the methodology presented in the paper
+*[https://www.datacite.org/contact Datacite] (citing data as DOI, Germany, has connections with CERN)
+*[http://www.crossref.org CrossRef]
+*[http://www.knowledge-exchange.info Knowledge Exchange]
+*[http://www.doi.org International DOI Foundation]
+*[http://www.occamportal.org OCCAM project] - open curation for computer architecture modeling
+
+=== Archive ===
+*[http://c-mind.org/repo Collective Mind pilot live repository] (deprecated in 2014 for [http://cknowledge.org/repo Collective Knowledge])
+*[http://ctuning.org/repo cTuning.org (performance tuning database, outdated)]
