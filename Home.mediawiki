@@ -28,7 +28,8 @@
 ** [[Unifying-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
 ** '''[[Autotuning|Unifying autotuning]]'''
-** '''[[Efficient-computing|Combing all above to enable future faster, smaller, cheaper, more reliable and efficient self-tuning and adaptive software and hardware]]'''
+** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
+** '''[[Enabling-open-science|Enabling truly collaborative, reproducible and open science]]''
 
 
 * CK specification

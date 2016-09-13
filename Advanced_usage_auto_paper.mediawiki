@@ -1,6 +1,10 @@
 &#91; [[Home|Home]] &#93;
 
-Unfortunately, academic promotion in computer engineering is still mainly based on a total number of publications and citations rather than novelty or practicality of the techniques, availability of code and data, statistical meaningfulness and reproducibility of experimental results. 
+Unfortunately, academic promotion in computer engineering
+is still mainly based on a total number of publications and
+citations rather than novelty or practicality of the
+techniques, availability of code and data, statistical
+meaningfulness and reproducibility of experimental results.
 
 This means that researchers willing to carefully validate their results and prepare their
 artifacts for sharing (code, data, models, results, interactive papers) will have to spend
@@ -30,7 +34,7 @@ promoting publishing of truly novel techniques with shared artifacts
 (see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
 However, if you still need to publish numerous papers, we can help you select
-many exciting topics via our [http://cknowledge.ddns.net/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
+many exciting topics via our [ http://cknowledge.org/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
 <pre>
@@ -63,4 +67,7 @@ representative papers out of numerous incremental ones similar
 to how we [http://arxiv.org/abs/1407.4075 
 find representative data sets and optimizations for programs] ;) ...
 
-Have fun!
+''If you would like to discuss these issues, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list],
+[LinedIn group] or update this [ public reproducibility wiki].''
+
+''Have fun!''
