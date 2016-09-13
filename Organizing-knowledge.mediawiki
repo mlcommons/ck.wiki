@@ -1,36 +1,20 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
-
-'''TBD'''
-
-** ''Personal Knowledge manager''
-*** [[Personal_knowledge_manager|Organizing all your local code and data]]
-*** [[Advanced_usage_websites|Creating your own interactive CV and personal websites]]
-
-
 The main motivation behind developing cTuning, Collective Mind and CK technology
-was to preserve, organize, describe, cross-link and reuse our own code and data 
-on Linux, Windows and Android devices from all our past and on-going R&D while 
-easily sharing it with our collaborators and the community. 
+was to preserve, organize, describe, cross-link and reuse all code, data 
+and experiments across different platforms in a totally open, free and platform
+independent format (to avoid locking users on specific tools or OS) 
+while simplifying sharing with our collaborators and the community. 
 
-For example, see our pilot live repositories of knowledge used with our
-collaborators: [http://cknowledge.org/repo CK repo] and [http://c-mind.org/repo cM (outdated)].
+We now use CK in our every-day life as a universal and portable knowledge manager
+(see [[Getting-started-guide|Getting started guide]] for more details]). 
+Furthermore, it helped us simplify the following tasks such as 
 
-We currently use and extend CK as an in-house knowledge manager in multiple R&D projects 
-(see Getting Started Guide). However, since it proved to be useful for our projects, 
-we decided to release CK to the community.
+* ''Powering various websites with cross-linked info (see more details [[Advanced_usage_website|here]]):'' [http://fursin.net Grigori Fursin's web site], [http://cTuning.org/ae Artifact Evaluation website], [http://cTuning cTuning web site], [http://cknowledge.org/repo cKnowledge repository], etc
+* ''Automatically generating CV with cross-linked meta:'' [http://fursin.net/cv.html Grigori Fursin's CV powered by CK]
+* ''Preparing interactive graphs:'' [http://cknowledge.org/repo/web.php?wcid=graph: Live example]
+* ''Preparing interactive articles and reports:'' [http://cknowledge.org/repo/web.php?wcid=report: Live example]
 
-Interestingly, CK also made it possible to easily and automatically generate 
-graphs, reports, personal websites and CVs from shared components:
-* [http://fursin.net Grigori Fursin's web site]
-* [http://fursin.net/cv.html CK powered CV in HTML]
-* [http://fursin.net/cv.pdf CK powered CV in PDF]
-* [http://cknowledge.org/repo/web.php?wcid=graph: Interactive graphs]
-* [http://cknowledge.org/repo/web.php?wcid=report: Interactive reports]
-
-We keep CK as a small SDK (~200Kb) under permissive license and with minimal dependencies
-to be able to easily integrate it with any other technology including file managers and 
-web services on Linux, Windows and Android.
-
-For example, in the future, we would like to provide GUI and better web interface for CK.
+We are also happy to see that the community started using CK too to share artifacts in the CK format
+with JSON API since it will eventually allow the community to gradually collect, organize, Classify and reuse  
+all research knowledge similar to Wikipedia!

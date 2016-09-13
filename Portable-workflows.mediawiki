@@ -346,7 +346,8 @@ Now, you can see all software registered for this target via
 </pre>
 
 You can also install (and possibly build) packages (such
-as XOpenME interface to instrument programs from the ''ck-autotuning'' repo)
+as XOpenME interface to instrument programs and expose
+their parameters via JSON from the ''ck-autotuning'' repo)
 for this target via
 <pre>
  $ ck pull repo:ck-autotuning

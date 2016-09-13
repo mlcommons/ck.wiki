@@ -987,12 +987,12 @@ Here is the list of some of the available productivity functions:
 * '''save_text_file'''
 * '''merge_dicts''' - intelligently merge dictionaries (per key while handling lists and sub-dicts)
 * '''compare_dicts''' - intelligently compare dictionaries
-* '''compare_flat_dicts'''
-* '''substitute_str_in_file'''
-* '''dumps_json'''
+* '''compare_flat_dicts''' - compare if two flat dictionaries are equal
+* '''substitute_str_in_file''' - substitute string in a given file
+* '''dump_json''' - dump json to string
 * '''input_json''' - input json from console and convert to dict
 * '''copy_to_clipboard'''
-* '''copy_path_to_clipboard'''
+* '''copy_path_to_clipboard''' - copy current path to clipboard (if supported by OS and Python)
 * '''convert_file_to_upload_string''' - useful for web services
 * '''convert_upload_string_to_file''' - useful for web services
 * '''list_all_files''' - list all files in a given directory recursively with some statistics and wild-cards
