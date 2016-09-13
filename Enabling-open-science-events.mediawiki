@@ -5,6 +5,7 @@
 *2017.Feb: [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
 *2017.Feb: [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
 *2016.Nov: [http://2016.rtss.org/artifact-evaluation-for-rtss RTSS'16 artifact evaluation]
+*2016.Sep: [http://cknowledge.org New Collective Knowledge framework has been released]
 *2016.Sep: [http://cTuning.org/ae/pact2016.html PACT'16 artifact evaluation]
 *2016.May: [http://mmsys2016.itec.aau.at/dataset-track MMSys 2016 Dataset Track]
 *2016.March: Dagstuhl seminar on "Rethinking Experimental Methods in Computing": [http://www.dagstuhl.de/programm/kalender/semhp/?semnr=16111 Home Page]
