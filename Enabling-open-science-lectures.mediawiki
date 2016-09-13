@@ -1,0 +1,6 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
+
+=== Assorted related lectures and online material ===
+
+* [https://www.coursera.org/course/repdata Online course on Reproducible Research as a part of the "Data Science" Specialization]
+* [http://cTuning.org/education.html cTuning foundation lectures on auto-tuning, run-time adaptation and predictive analytics with shared material]
