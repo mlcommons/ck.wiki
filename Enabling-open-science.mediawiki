@@ -7,7 +7,7 @@ Enabling collaborative and reproducible computer systems research with an open p
 
 
 <center>
-[[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png|ae-stamp-ppopp.png|link=http://cTuning.org/ae/ppopp2016.html]] 
+[http://cTuning.org/ae/ppopp2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
 [[File:Ae-stamp-cgo.png|Ae-stamp-cgo.png|link=http://cTuning.org/ae/cgo2016.html]] [[File:Logo-validated-by-the-community.png|Logo-validated-by-the-community.png|link=http://adapt-workshop.org/motivation2016.html]] &nbsp; &nbsp;&nbsp; [[File:CTuning foundation logo1.png|cTuning_foundation_logo1.png|link=http://cTuning.org]]&nbsp; &nbsp;&nbsp; [[File:dividiti.png|dividiti.png|link=http://dividiti.com]]</p><p style="text-align: center"></p><p style="text-align: center">This wiki is maintained by the [http://cTuning.org non-profit Tuning foundation].
 </center>
 
