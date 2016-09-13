@@ -1,9 +1,9 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously updated - please help us improve it or send suggestions to the [https://groups.google.com/forum/#!forum/collective-knowledge CK public mailing list]!''
+''This documentation is continuously updated - please help us and discuss how to improve it [https://groups.google.com/forum/#!forum/collective-knowledge here]!''
 
 You may be interested to read ARM's testimonial about 
-how CK helps them accelerate computer engineering: 
+how CK helps accelerate computer engineering: 
 [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf HiPEAC Info'45, page 17]
 
 
