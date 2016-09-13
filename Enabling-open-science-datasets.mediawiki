@@ -2,9 +2,9 @@
 
 === Assorted free and open source benchmarks and data sets related to computer engineering ===
 
-* ARM workload-automation: [https://github.com/ARM-software/workload-automation]
-* cTuning programs in [http://github.com/ctuning/ck CK format] participating in [http://cknowledge.org/repo crowdtuning]: [http://github.com/ctuning/ctuning-programs]
-* Thousands of cTuning data sets for crowd-tuning: [https://github.com/ctuning/ck/wiki/Shared-repos Link]
+* ARM workload-automation: [https://github.com/ARM-software/workload-automation GitHub link]
+* cTuning programs in [http://github.com/ctuning/ck CK format] participating in [http://cknowledge.org/repo crowdtuning crowd-tuning]: [http://github.com/ctuning/ctuning-programs GitHub link]
+* Thousands of cTuning data sets for [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments crowd-tuning]: [https://github.com/ctuning/ck/wiki/Shared-repos Link]
 * PRACE HPC benchmark (Unified European Applications Benchmark Suite): [http://www.prace-ri.eu/ueabs link], [http://www.prace-ri.eu/IMG/pdf/d7.4_3ip.pdf description]
 * HPCG: High Performance Conjugate Gradient Benchmark: [https://software.sandia.gov/hpcg/html/index.html Link]
 
