@@ -49,7 +49,7 @@ co-design of faster, smaller, cheaper, more power efficient and reliable
 software and hardware:
 
 * developing [http://github.com/ctuning/ck collaborative research and experimentation infrastructure] that can share artifacts as reusable components together with the whole experimental setups (see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2];
-* developing public and open source repositories of knowledge (see our pilot live repository [[http://cknowledge.org/repo CK] and our vision papers [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]);
+* developing public and open source repositories of knowledge (see our [http://cknowledge.org live repository] and our vision papers [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]);
 * evangelizing and enabling new open publication model for online workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
 * setting up and improving procedure for sharing and evaluating experimental results and all related material for workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
 * improving sharing, description of dependencies, and statistical reproducibility of experimental results and related material;
