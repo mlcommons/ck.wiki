@@ -851,6 +851,37 @@ You can also see an example of compiler choices for GCC 6.1.0 in CK format via
 We expect that users will be gradually add more compiler versions
 or provide more optimization flags and passes to the meta.
 
+We've also implemented a CK machine learning module ''model''
+with our JSON API and with 3 functions ''build'' (to build a predictive model), 
+''validate'' (to cross-validate new models) and ''use''
+to predict values or classes (such as optimizations).
+It is available in the ''ck-analytics'' repository and attempts
+to unify various available regression and classification algorithms
+which users can embed into their pipelines.
+
+You can find several related demos (including decision trees, 
+unified statistical analysis and graph capabilities in the CK) 
+in the following ''demo'' entries:
+<pre>
+ $ ck pull repo:ck-analytics
+ $ ck list ck-analytics:demo:*
+</pre>
+
+Just navigate to any of the above directories and run demo scripts there with json inputs:
+<pre>
+ $ cd `ck find demo:ml-decision-tree`
+ $ ./model-sklearn-dtc-build.bat
+ $ ./model-sklearn-dtc-validate.bat
+ $ ./model-sklearn-dtc-use.bat
+</pre>
+
+After our approach of accessing various machine learning algorithms via a web service
+provided in the [cTuning.org] since 2009 gained considerable popularity, we continue 
+extending this concept using CK web server. For example, our live repo [cknowledge.org/repo] 
+provides an access to all above ML techniques via CK web service with unified JSON API!
+At the same time, we expect that the community will gradually add more machine learning 
+algorithms accessible via this public web service.
+
 === Implementing portable crowdsourcing of experiments ===
 
 Integrated CK web-service with JSON API, also makes it relatively straightforward
