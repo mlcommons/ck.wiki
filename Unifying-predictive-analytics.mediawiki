@@ -9,8 +9,7 @@ JSON API of CK modules allows users to expose ''features'',
 and model behavior of any object  as a function of ''features'', ''choices''
 and the ''state'' (see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline12.png]]
-
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline2.png]]
 
 Therefore, we've also implemented a universal machine learning module ''model''
 with 3 functions ''build'' (to build a predictive model), 
@@ -191,6 +190,7 @@ for OpenCL libraries on architecture with CPU and GPU depending on the dataset a
 * [ http://cknowledge.org/interactive-report Interactive report]
 * [ http://bit.ly/ck-date16 DATE'16]
 
+[[image-hog-model-sklearn-dtc4.model.png]]
 
 == Improving models ==
 
