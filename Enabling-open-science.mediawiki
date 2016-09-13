@@ -13,7 +13,7 @@
 </p>
 
 <p>
-We have developed our open source [http://cknowledge.org CK framework] and [http://cknowledge.org/repo repository]
+We have developed our open source [http://github.com/ctuning/ck Collective Knowledge framework] and [http://cknowledge.org/repo repository]
 to enable truly collaborative and reproducible research and experimentation with an open publication model.
 Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
