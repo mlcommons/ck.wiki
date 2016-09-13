@@ -1,0 +1,9 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
+
+=== Assorted related blogs ===
+
+* [http://dividiti.blogspot.com dividiti.blogspot.com]
+* [https://groups.google.com/forum/#!forum/collective-knowledge Collective Knowledge mailing list]
+* [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on collaborative and reproducible R&D]
+* [http://reproducibleresearch.net/blog reproducibleresearch.net/blog]
+* [http://reproduciblescience.blogspot.com reproduciblescience.blogspot.com]
