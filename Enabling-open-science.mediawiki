@@ -40,7 +40,7 @@ of experimental results in computer engineering ''as a side effect'' of our
 and [http://cknowledge.org Collective Knowledge] projects to speed
 up optimization, benchmarking and co-design of computer systems and neural networks
 using multi-objective autotuning, big data, predictive analytics and experiment crowdsourcing
-(see our [https://hal.inria.fr/hal-01006563 experience report] and [http://cTuning.org/history.html cTuning foundation history]).
+(see our [https://hal.inria.fr/hal-01006563 '''experience report'''] and [http://cTuning.org/history.html the cTuning foundation history]).
 
 We now focus on the following technological and social
 aspects to enable collaborative, systematic and reproducible research and
@@ -48,10 +48,10 @@ experimentation particularly related to benchmarking, optimization and
 co-design of faster, smaller, cheaper, more power efficient and reliable
 software and hardware:
 
-* developing [http://github.com/ctuning/ck collaborative research and experimentation infrastructure] that can share artifacts as reusable components together with the whole experimental setups (see our papers [[http://arxiv.org/abs/1506.06256 1],[http://hal.inria.fr/hal-01054763 2]];
-* developing public and open source repositories of knowledge (see our pilot live repository [[http://cknowledge.org/repo CK] and our vision papers [[http://arxiv.org/abs/1506.06256 1],[http://hal.inria.fr/hal-01054763 2]]);
-* evangelizing and enabling new open publication model for online workshops, conferences and journals (see our proposal [[http://arxiv.org/abs/1406.4020 arXiv] , [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]]);
-* setting up and improving procedure for sharing and evaluating experimental results and all related material for workshops, conferences and journals (see our proposal [[http://arxiv.org/abs/1406.4020 arXiv] , [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]]);
+* developing [http://github.com/ctuning/ck collaborative research and experimentation infrastructure] that can share artifacts as reusable components together with the whole experimental setups (see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2];
+* developing public and open source repositories of knowledge (see our pilot live repository [[http://cknowledge.org/repo CK] and our vision papers [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]);
+* evangelizing and enabling new open publication model for online workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
+* setting up and improving procedure for sharing and evaluating experimental results and all related material for workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
 * improving sharing, description of dependencies, and statistical reproducibility of experimental results and related material;
 * supporting and improving [http://cTuning.org/ae Artifact Evaluation] for major workshops and conferences including PPoPP, CGO and PACT.
 
