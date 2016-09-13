@@ -22,7 +22,7 @@
 
 
 * Practical use cases powered by CK
-** [[Organizing-knowledge|Organizing and cross-linking all available knowledge]]
+** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
 ** '''[[Artifact-sharing|Sharing and reusing artifacts (open research)]]'''
 ** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
 ** [[Unifying-analytics|Unifying predictive analytics]]
