@@ -220,6 +220,8 @@ CK uses the following frameworks to test its internal functionality:
 * Linux: [https://travis-ci.org/ctuning/ck Travis CI]
 * Windows: [https://ci.appveyor.com/project/gfursin/ck AppVeyor]
 
+CK uses [https://coveralls.io/github/ctuning/ck CoverALLs] to measure test coverage.
+
 ==== User perspective ====
 
 You can run tests with this command:
