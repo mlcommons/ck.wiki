@@ -28,7 +28,7 @@
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
 ** '''[[Artifact-sharing|Sharing, referencing and reusing artifacts]]'''
 ** [[Unifying-experiments|Unifying, crowdsourcing and reproducing experiments]]
-** [[Unifying-analytics|Unifying predictive analytics]]
+** [[Unifying-predictive-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Enabling interactive articles and graphs]]
 ** '''[[Autotuning|Unifying autotuning]]'''
 ** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
