@@ -1,67 +1,48 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
-
-'''TBD'''
-
-
-When sharing code and data for our collaborative projects or during 
-[http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation for CGO/PPoPP], 
-we and our colleagues found it rather difficult to figure out
-which artifacts are shared, how they are connected in workflows
-whether it is possible to customize experiments and how to
-interpret the output.
-
-CK is intended to address some of these issues. It is possible
-to organize various artifacts commonly used in computer engineering
-(programs, data sets, scripts, models, graphs) into common groups, 
-interconnect them in workflows, and share them as reusable
-components via zip/tar archives or GIT services.
-
-Please, check out our evolving [[Getting_started_guide_new_artifacts|"Getting Started Guide"]]
-describing how pack and share your artifacts and workflows via CK.
-
-We currently actively use CK in our collaborative projects. You can find
-examples of shared CK repositories here:
-
-* EU CARP project (https://github.com/ctuning/reproduce-carp-project)
-** Obtain artifacts and scripts via CK: ''ck pull repo:reproduce-carp-project''
-* UK PAMELA project (https://github.com/ctuning/reproduce-pamela-project)
-** Obtain artifacts and scripts via CK: ''ck pull repo:reproduce-pamela-project''
-
-We are trying to continuously improve CK to simplify sharing of artifacts and reproducing
-of experiments. Hence, if you have a feedback or would like to help, please
-[[Contacts|get in touch]] !
-
-
-
-
-
 == Introduction ==
 
-Here we describe how to use CK to share your own benchmarks, 
+Since our first collaborative research projects started in 1998, we have been
+struggling sharing, porting, reproducing and adapting numerous and ever changing
+code, data and experimental results between researchers, workgroups and the community
+(see our [https://arxiv.org/abs/1406.4020 report]). Worse, most of the code and data 
+becomes outdated and unusable shortly after the project.
+
+Even after initiating and leading [http://cTuning.org/ae artifact evaluation] 
+at multiple leading conferences including PPoPP, PACT and CGO, 
+we have noticed, that researchers rarely share artifacts in a reusable
+and customizable format, most of the time simply due to a lack of time.
+
+Though it helps validate some research results, it usually does not help
+the community extend them and build upon them.
+
+CK is intended to address some of these issues as described in the Getting
+Started Guide [[Getting-started-guide.mediawiki|part 1]] and 
+[[Portable-workflows|part 2]]. Please, read them first!
+
+Basically, [http://cknowledge.org CK] is a small, portable and customizable 
+framework that helps users quickly develop and share their artifacts as reusable Python components 
+with JSON API, quickly prototype experimental workflows (such as multi-objective autotuning),
+automate, crowdsource and reproduce experiments, unify predictive analytics (scikit-learn, R, DNN)
+and even enable interactive articles (see CK-powered live repository with all the results 
+from our past computer systems' research [http://cknowledge.org/repo here]).
+We hope it will considerably simplify Artifact Evaluation and will enable
+truly collaborative and reproducible experimentation!
+
+We use CK in our every day research life and in multiple collaborative projects,
+and publish reproducible and reusable [[Publications|papers and reports]].
+You can find an example of our interactive report [[http://cknowledge.org/interactive-report|here]].
+Please, check out all available CK-based [[Shared-repos|repositories]]
+and [[Shared-modules|modules]] which you can reuse for your own experiments.
+
+''It is a quickly evolving project so if you would like to join or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list].''
+
+Next we describe how to use CK to share your own benchmarks, 
 data sets, tools, experimental results, models, scripts,
 and other artifacts, extend existing experimental setups,
 and assemble new experimental workflows as reusable CK components 
 with simple JSON API and meta-description via GitHub
 (or any other Git service), BitTorrent, or as a standard zip archive.
-
-CK is intended to enable and simplify collaborative research
-and experimentation similar to open-source software initiatives.
-Hence, it may also be useful to share experimental setups 
-along with publications for Artifact Evaluation for conferences, workshops 
-and journals such as [http://cTuning.org/event/ae-ppopp2016 PPoPP], 
-[http://cTuning.org/event/ae-cgo2016 CGO], [http://adapt-workshop.org ADAPT] 
-and many others.
-
-We actively use and improve CK for our every-day collaborative experimentation 
-in private workgroups and public collaborative projects. 
-Here are a few examples of open articles and projects with cross-linked artifacts shared in CK format:
-* Paper "Collective Mind, part II", 2015: ([http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 interactive article describing how to reproduce and crowdsource experimentation]), ([http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GitHub]), ([https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip])
-* Paper "Collective Mind", 2014: [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 interactive article describing how to reproduce and crowdsource experimentation], [http://github.com/ctuning/reproduce-ck-paper all artifacts in CK format at GitHub], [https://github.com/ctuning/reproduce-ck-paper/archive/master.zip CK zip]
-* CARP project: [http://github.com/ctuning/reproduce-carp-project artifacts (code and data) in CK format at GitHub]
-* PAMELA project: [http://github.com/ctuning/reproduce-pamela-project artifacts (code and data) in CK format at GitHub], [http://cknowledge.org/repo/web.php?wcid=bc0409fb61f0aa82:fb8db7bfa6a1a11d&reverse_table_sort=14 
-Slambench crowd-benchmarking results (performance, energy, accuracy, size, etc)]
 
 == Preparing CK repository ==
 
@@ -70,9 +51,7 @@ artifacts, you can skip this section. Otherwise, if you plan to share
 your artifacts with a few colleagues within a private workgroup or 
 with the whole community, you have two relatively simple options:
 * create local private CK repository and manually share it at any time as standard zip (or other) archive
-* create ''a shared CK repository'' which is synchronized via [http://www.github.com GitHub],
-[http://www.bitbucket.org Bitbucket] or any similar Git service.
-Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
+* create ''a shared CK repository'' which is synchronized via [http://www.github.com GitHub], [http://www.bitbucket.org Bitbucket] or any similar Git service. Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
 
 === Creating shared CK repository ===
 
@@ -83,7 +62,7 @@ For example, URL for our ''ctuning-programs'' repository with shared benchmarks 
 Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
 
 <pre>
-$ ck pull repo:my_shared_repo --url=<new repo URL>
+ $ ck pull repo --url=<new repo URL>
 </pre>
 
 Note, that if you want this repository to be automatically synced with GitHub
@@ -91,7 +70,7 @@ after each CK operation (add, rm, rename, update, ...), you should add
 ''--sync'' to the above CMD, i.e.:
 
 <pre>
-$ ck pull repo:my_shared_repo --url=<new repo URL> --sync
+ $ ck pull repo --url=<new repo URL> --sync
 </pre>
 
 Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
@@ -108,48 +87,16 @@ $ ck where repo:my_shared_repo
 </pre>
 and then manually add, commit and push changes to GitHub.
 
-Now, you can use newly created repository to store your artifacts 
-as any local CK repository. Furthermore, your colleagues (or Artifact Evaluation Committee) 
+Now, you can use newly created repository to store, share and cross-link
+all your artifacts. Furthermore, your colleagues (or Artifact Evaluation Committee) 
 can simply obtain this repository in a same way as above via:
 
 <pre>
-$ ck pull repo:my_shared_repo --url=<new repo URL> (--sync)
+ $ ck pull repo --url=<new repo URL>
 </pre>
 
 Note, that if the created GitHub repository is private, CK will be asking
 a username and password to access it (via local Git client).
-
-=== Creating local repository ===
-
-Whenever you want to organize your artifacts, say for a new project
-or just to group some common code and data together such as images, 
-you can create a new local CK repository. We already mentioned 
-in previous sections of this Getting Started Guide how to create 
-such repositories in more detail. You can do it simply as following
-(just substitute ''my_repo'' with any user friendly alias)
-
-<pre>
-$ ck add repo:my_repo --quiet
-</pre>
-
-This repository will be created in a user space directory $HOME/CK/my_repo
-(unless changed using environment variable CK_LOCAL_REPO). 
-
-Note, that if you would like to add a brief description and
-dependencies on other shared repositories, just remove ''--quiet''
-and you will be asked these questions:
-<pre>
-$ ck add repo:my_repo
-</pre>
-
-Alternatively, you can later update this repository interactively
-and you will be asked additional questions including
-user-friendly name and dependencies on other repositories:
-
-<pre>
-$ ck update repo:my_repo
-</pre>
-Please, check out these sections [[Managing-repositories|1]], [[ckb_032630d041b4fd8a_befd7892b0d469e9|2]] for more details on managing repositories in CK.
 
 == Adding new artifacts in the CK format ==
 
@@ -342,7 +289,6 @@ to the following Python dictionary ''i'' variable before calling ''ck.access'' f
  }
 </pre>
 
-
 Also, note that in general you should not use aliases inside
 modules (i.e. ''my_data'') but rather their UID to avoid
 alias clashes and incompatibility issues when sharing 
@@ -521,10 +467,10 @@ with CK installed as a Virtual Machine image (for example via
 
 However, since we are doing computer systems' R&D where software
 and even hardware is changing every day and becomes outdated very
-quickly, we noticed that most of our colleagues want to actually
-rebuild and rerun experimental setups using their own native
-tools (latest or different operating systems, compilers and
-libraries) rather than using VM images. 
+quickly, we often want to actually
+rebuild and rerun experimental setups using latest native
+tools, compilers and libraries rather than using quickly outdated 
+VM images. 
 
 Furthermore, in CK concept, we want all artifacts and
 experimental setups to be easily evolvable, extensible and
@@ -632,205 +578,7 @@ with <pre>platform.os or 41e31cc4496b8a8e .</pre>
 
 === Proxing (wrapping) native tools ===
 
-CK allows researchers to [[Getting_started_guide_tools|avoid hardwiring their native tools]] 
-when assembling experimental setups. Instead researchers can 
-use CK modules as a proxy that will set up environment for
-a given version of a tool, abstract interface from constant
-changes, prepare input files, call native tool, collect results
-and convert some of them into JSON output (see our papers
-[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 1] 
-and [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 2] 
-for more details).
-
-For this purpose, we created two modules ''soft'' and ''env''
-in ''ck-env'' repository. 
-
-Module ''soft'' allows users to describe
-existing tools and libraries, i.e. ''compiler.llvm'', 
-''compiler.cuda'', ''lib.mpfr'', ''lib.lapack'', 
-''bench.spec.cpu2006'', etc.
-
-You can check already added software descriptions via
-<pre>
- $ ck list soft
-</pre>
-
-Each software description entry has a meta information
-including tags (to let CK modules find related software
-by semantic information rather than hardwired names),
-preset environment variables, scripts to get installed
-version, etc.
-
-It also may have a python script ''customize.py'' to 
-detect and customize environment for a given version
-of a tool or library.
-
-You can check an example of CK GCC description via
-<pre>
- $ ck load soft:compiler.gcc --min
-</pre>
-
-You can also look at description of an OpenCL library (on Linux) via
-<pre>
- $ ck load soft:lib.opencl.linux --min
-</pre>
-
-As usual, if you want to add your own software description,
-you may just check the most close entry and copy it to a new
-entry while using it as a template.
-
-We added 2 main actions to the ''soft'' module - to detect
-current version of a given tool or library (whenever supported)
-and to set up a CK environment entry using ''env'' for a given
-software version, host and target OS. Environment entries are
-used to preset environment before executing a given tool
-thus allowing easy co-existence of multiple versions of 
-the same tool (for example, it proved to be very useful 
-when doing machine learning and autotuning research across various compilers).
-
-You can detect installed version of a given software via:
-<pre>
- $ ck detect soft:{soft UOA}
-</pre>
-
-For example, you can check the version of your currently used 
-python simply via
-<pre>
- $ ck detect soft:compiler.python
-</pre>
-
-Finally, you can set up a given version of a software (tool,
-library, benchmark) via
-<pre>
- $ ck setup soft:{soft UOA}
-</pre>
-
-For example, you can set up a given CUDA compiler on your
-machine via
-<pre>
- $ ck setup soft:compiler.cuda
-</pre>
-
-CK will then ask you a question about version and path
-to the compiler installation (can be ''/usr'' on Linux).
-
-Similarly, users can set up software for LLVM, Intel and Microsoft
- compilers, PGI, etc.
-
-It is then possible to check available environment entries
-in CK via
-<pre>
- $ ck show env
-</pre>
-
-It is possible to prune above list by tags, for example to 
-check all installed/registered compilers in CK via
-<pre>
- $ ck show env --tags=compiler
-</pre>
-
-It is also possible to prune this list by host or target OS,
-for example to look only software for Android (if you installed
-some, otherwise nothing will be returned) via
-<pre>
- $ ck show env target_os=android-32
-</pre>
-
-Note, that we already provided default environments for GCC
-on all major host platforms!
-
-Now, users can set up such environments in their own scripts 
-for a given software via semantic tags rather then hardwiring
-their paths and names:
-
-<pre>
- $ ck set env tags=compiler,gcc bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && gcc --version
-</pre>
-or on Windows (setting environment of any C compiler):
-<pre>
- $ call ck set env tags=compiler,lang-c bat_file=tmp-ck-env.bat --bat_new --print && call tmp-ck-env.bat && del /Q tmp-ck-env.bat && gcc --version
- $ if %errorlevel% neq 0 exit /b %errorlevel%
-</pre>
-
-''We plan to provide more info about adding your own software,
-but we hope that above notes can already help you understand
-CK concept and even possibly figure out further details.''
-
-=== Using CK packages to install native tools (rebuild experimental setups) ===
-
-Another common problem that researchers face when rebuilding experimental
-setups is a difficulty to reinstall all missing tools (unless already
-installed as a standard OS package) and lack of portability across
-different operating systems. 
-
-CK helped our colleagues unify this process and make it portable.
-For this purpose, we introduced a module ''package'' in ''ck-env''
-repository to serve as a container for different software while
-providing ''install'' action. Such action will not only install
-a given package but will also automatically set up an environment
-entry described above.
-
-We already shared several commonly used packages for Linux and Windows
-which you can list via (more to come)
-<pre>
- $ ck list package
-</pre>
-
-For example, you can check the meta information of a package
-''demo-compiler-llvm-trunk-linux64'' which is used to install
-latest LLVM for Linux from a truck via:
-<pre>
- $ ck load package:demo-compiler-llvm-trunk-linux64 --min
-</pre>
-
-Such entries have an archive of a tool (binary or sources)
-as well as OS-dependent script to perform all the actions 
-to install this tool (usually ''process.sh'' on Linux
-or ''process.bat'' on Windows). Note, that this script
-may also download an archive of a given tool version 
-from the web to avoid keeping and exchanging very large
-archives.
-
-For example, you can try to install above LLVM package via
-<pre>
- $ ck install package:demo-compiler-llvm-trunk-linux64
-</pre>
-
-During installation , CK will execute ''process.sh'' script
-in ''package:demo-compiler-llvm-trunk-linux64'' CK entry. 
-This script will download latest LLVM version via SVN from 
-http://llvm.org/svn/llvm-project, install it and will 
-register associated ''env'' entry in CK ''local'' repository. 
-
-If installation succeeded, you will see this LLVM ''env'' entry:
-<pre>
- $ ck show env --tags=llvm
-</pre>
-
-You can now test it via
-
-<pre>
- $ ck set env tags=compiler,llvm bat_file=tmp-ck-env.sh --bat_new --print && . ./tmp-ck-env.sh && rm tmp-ck-env.sh && llvm --help
-</pre>
-
-Furthermore, unified CK entries and meta description 
-makes it simple to resolve environment dependencies, i.e.
-if user's script attempts to set environment which is not
-registered. In such case, CK will search for a given package 
-with the same tags and will try to automatically install it 
-until all dependencies are resolved.
-
-This functionality, although quite basic and simple, 
-was enough to cover many of our collaborative research 
-and experimental scenarios including machine-learning based
-software/hardware performance/energy/resiliency/cost analysis, 
-tuning and run-time adaptation.
-
-In the future, we would also like to provide support
-for various native OS package managers to be able
-to install not only user or unreleased software (it takes
-time before latest tool is included as standard
-OS package) but also standard tools and libraries.
+You can read how to create portable workflows [[Portable-workflows|here]].
 
 == Manually sharing CK repositories ==
 
@@ -883,58 +631,24 @@ as a supplementary material via some official Digital Library).
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
 
-== Further details ==
-Above organization considerably simplified development time and artifact 
-sharing for our colleagues while reusing all common CK functionality
-and even allowing access to CK from other languages such as 
-C/C++/Fortran/PHP/Java via OpenME
-interface (included as CK package in ''ck-autotuning'' repo).
-
-Please, check out ''CK low-level SDK usage and specification'' sections 
-for more details on various CK conventions and internals. If something is unclear, please
-[[Contacts|provide feedback]] or even help improve/update this documentation!
-
-Also note that there are many more modules already exists for CK 
-than we could describe above. Therefore, we expect that the community
-will be gradually adding more info about existing modules here!
-
-== Examples of artifacts, collaborative scenarios, and live reports already shared via CK ==
-
-We have been sharing all our artifacts along with our publications since 2005, however we did not
-have a universal and convenient way to do so. Hence, we used mediawiki-based cTuning.org portal for
-sharing. Between 2012 and 2014, we developed and switched to [http://c-mind.org/repo Collective Mind for artifact sharing], 
-and now we exclusively use our Collective Knowledge Technology to share all our artifacts:
-
-* Paper "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
-* Paper "Collective Mind: towards practical and collaborative autotuning": [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK live report], [http://github.com/ctuning/reproduce-ck-paper CK main repo].
-* Project CARP: [http://github.com/ctuning/reproduce-carp-project CK main repo]
-* Project PAMELA [http://github.com/ctuning/reproduce-pamela-project CK main repo]
-
-In fact, it also simplified our life to keep track of all our past artifacts
-and even automatically generate CV from interconnected CK entries:
-* http://fursin.net/cv.html
-
-Hence, we hope CK will also help you organize your own research and artifacts
-in an open and common format.
-
 == CK-based open research and publication model ==
 
-Our long-term dream ([http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], [http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
+Our long-term dream ([http://bit.ly/ck-date16], [http://arxiv.org/abs/1407.3487 P1], [https://hal.inria.fr/hal-01054763 P2], 
+[http://arxiv.org/abs/1506.06256 P3], [http://arxiv.org/abs/1406.4020 P4]) 
 is to enable truly collaborative, rigorous and reproducible research and experimentation 
-in computer engineering via code/data systematization and sharing similar to physics 
-and open-source software movements:
+in computer engineering via realistic workload sharing, crowd-tuning and learning similar to physics 
+and open-source software movements. 
 
-* Artifact evaluation for workshops, conferences and journals: [http://cTuning.org/event/ae-ppopp2015 PPoPP'15], [http://cTuning.org/event/ae-cgo2015 CGO'15], [http://cTuning.org/event/ae-cgo2016 CGO'16], [http://cTuning.org/event/ae-ppopp2016 PPoPP'16], [http://adapt-workshop.org ADAPT].
-* [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]
-* [http://cTuning.org/reproducibility-wiki Our wiki on reproducible research]
+We also hope that CK will fix our broken publication model in computer engineering: 
+rather than spending all the time trying to publish an idea (since it sometimes make take 
+a few years to publish it in good conferences while ideas are easily stolen during this process) 
+and later spending a little bit of time trying to fit some experiments to support such idea 
+(very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers ), 
+CK allows authors to quickly prototype their ideas from shared components, crowdsource experiments, 
+publish open access paper with a shared experimental setup, validate idea across many platforms 
+and environments by volunteers (and possibly remotely collecting results from volunteers in an author's CK repository), 
+publicly discuss it with the community (for example via [http://reddit.com Reddit] or [http://slashdot.org Slashdot]), 
+fix problems, and later publish validated and extended (possibly journal) paper (see our [https://hal.inria.fr/hal-01006563 vision paper]).
+We have successfully validated this model at [http://adapt-workshop.org ADAPT'16 workshop] and will continue promoting it!
 
-Interestingly, CK can radically change our broken publication model in computer engineering: rather than spending all the time trying to publish an idea (since it sometimes make take a few years to publish it in good conferences while ideas are easily stolen during this process) and later spending a little bit of time trying to fit some experiments to support such idea (very common pitfall in computer engineering leading to numerous, incremental and often irreproducible and even wrong papers ), CK allows authors to quickly prototype their ideas from shared components, publish open access paper with a shared experimental setup, validate idea across many platforms and environments by volunteers (and possibly remotely collecting results from volunteers in an author's CK repository), publicly discuss it with the community (for example via [http://reddit.com Reddit] or [http://slashdot.org Slashdot]), fix problems, and later publish validated and extended (possibly journal) paper (see our [https://hal.inria.fr/hal-01006563 related publication] and [http://adapt-workshop.org ADAPT workshop] with above publication model). 
-<br>
-<br>
-At the same time, all participants including engineers get a credit if they improve shared CK components or provide more benchmarks and data sets needed for author's experiments similar to open source initiatives and Wikipedia. Furthermore, if someone later includes author's experimental workflow to validate new idea, that author still gets an indirect credit (again similar to open source software development). Hence, shared and reusable artifacts becomes as important as papers rather than being second-class citizen!
-
-----
-''We really appreciate any help or feedback to improve CK! We are also happy to help you
-if you are trying to use CK to pack your code and data for
-Artifact Evaluation. If you encounter problems or have
-suggestions, please do not hesitate to [[Contacts|get in touch]]!''
+''We really appreciate your help and feedback to improve CK! We are also happy to help you if you are trying to use CK to pack your code and data for Artifact Evaluation. If you encounter problems or have suggestions, please do not hesitate to get in touch with other CK users via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].

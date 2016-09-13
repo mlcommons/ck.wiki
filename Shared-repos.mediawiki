@@ -61,6 +61,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 * '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' - artifacts (code and data) from the EU FP7 CARP project (polyhedral optimization)
 * '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' - artifacts (code and data) related to SLAMBench from the UK PAMELA project (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report])
 * '''[https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper]''' - misc artifacts from our [http://arxiv.org/abs/1506.06256 CPC'15] paper on performance- and cost-aware software engineering (not yet completed)
+* '''[https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]''' - artifacts from our past MILEPOST project to extract program semantic features and reproduce machine-learning based compilation
 
 === List of non-cTuning Git-based CK repositories ===
 
