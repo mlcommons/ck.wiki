@@ -1,21 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
 <center>
+ [http://adapt-workshop.org/motivation2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]] ]
+ [http://cTuning.org [[https://github.com/ctuning/ck-guide-images/blob/master/logo_ctuning.png]] ]
  [http://cTuning.org/ae/ppopp2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
  [http://cTuning.org/ae/cgo2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-cgo.png]] ]
  [http://cTuning.org/ae/pact2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-pact.png]] ]
- [http://adapt-workshop.org/motivation2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]] ]
- [http://cTuning.org [[https://github.com/ctuning/ck-guide-images/blob/master/logo_ctuning.png]] ]
  [http://dividiti.com [[https://github.com/ctuning/ck-guide-images/blob/master/dvdt_200.png]] ]
 </center>
 
-
-* We have released our new, small, open-source, BSD-licensed Collective Knowledge Framework (cTuning 4 aka CK) for collaborative and reproducible R&D: [http://github.com/ctuning/ck Sources at GitHub], [http://github.com/ctuning/ck/wiki documentation], [http://cknowledge.org/repo live repository to crowdsource experiments such as multi-objective program autotuning], [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app to crowdsource experiments].
-* Enabling collaborative and reproducible computer systems research with an open publication model
-
-
-
-
+One of the main reasons to develop our open source [http://github.com/ctuning/ck CK framework] and [http://cknowledge.org/repo repository]
+is to enable truly collaborative and reproducible research and experimentation with an open publication model!
+Here we collect links to various related initiatives, repositories and tools - feel free to help us update it
+or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
+and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
 
 == News and upcoming events<br/> ==
 
