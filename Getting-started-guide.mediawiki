@@ -66,6 +66,8 @@ save results in a human readable and easily extensible schema-free JSON format,
 and exchange whole experimental setups and results with all dependencies 
 between workgroups using GIT or JSON-based web services.
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 Next, we will demonstrate how to convert above ad-hoc
 research scenario into customizable and reusable
 CK components and workflows.
