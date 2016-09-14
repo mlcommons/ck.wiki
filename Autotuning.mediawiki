@@ -25,7 +25,7 @@ reproducible, reusable and extensible CK workflows via GitHub:
 * [[AUtotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]].
 * [[Autotuning-example-slambench|Exploring design space of the OpenCL KFusion program from the PAMELA project (execution time vs accuracy vs energy vs size]].
 * [[Autotuning-example-hog|Autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]].
-* [[Autotuning-example-cuda-programs|Compiling and running simple CUDA application]]
+* [[Autotuning-example-cuda-programs|Compiling and running simple CUDA application]].
 
 ''If you have any questions or suggestions, please feel free to get in touch
 with the community via this public
