@@ -168,8 +168,8 @@ When using CK as an autotuning buildbot, our colleagues
 noticed that one of the very simple image B&W filter
 applications (similar to neural network threshold filter)
 had some unexpected speedups on different shared JPEG images
-(see [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 details]
-for more details). Later, we also noticed that some images
+(see details [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 here]).
+Later, we have also noticed that some images
 were takes from the surveillance camera during the day and 
 some during the night thus allowing us to derive missing
 feature in the system - time of the day, and enable run-time
@@ -225,6 +225,3 @@ for your shared interactive articles) and can be found via
 <pre>
  $ ck find dissemination.publication:cd11e3a188574d80
 </pre>
-
-
-''If you would like to join our effort or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinedIn group].''
