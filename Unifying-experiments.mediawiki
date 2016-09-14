@@ -35,7 +35,7 @@ multi-objective autotuning and crowd-tuning) use this module.
 Furthermore, it is possible to easily redirect information flow 
 to any server with CK web service and thus crowdsource experiments.
 For example, we have CK web-service running on [http://cknowledge.org/repo]
-in [https://azure.microsoft.com Microsoft Azure cloud] - it continuously collects 
+in the [https://azure.microsoft.com Microsoft Azure cloud] - it continuously collects 
 information about GCC/LLVM optimizations, SW/HW bug reports, etc from machines participating 
 in our experiment crowdsourcing campaign 
 (including from [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based mobile devices]).
