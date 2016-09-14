@@ -57,7 +57,7 @@ The main objective of this tutorial is to demonstrate how to use the Collective 
 ** crowdsourcing and improving experimental setups
 ** creating interactive reports with experiment replay ([http://cknowledge.org/repo live example])
 * Demos: reproducing CK-based and publicly shared experiments:
-** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs ([https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith link])
+** CLsmith tool from PLDI’15 to detect OpenCL compiler bugs ([https://github.com/ctuning/ck/wiki/Autotuning-example-clsmith link])
 ** Machine learning based adaptive CPU/GPU scheduling via CK (EU FP7 CARP project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])
 ** Crowdsourced compiler flag autotuning across multiple platforms including mobile phones (JSP’14, [https://play.google.com/store/apps/details?id=com.collective_mind.node&hl=en link])
 ** Universal OpenCL algorithm space exploration balancing execution time, accuracy and energy (UK PAMELA project, [http://cknowledge.org/repo/web.php?wcid=report:b0779e2a64c22907 link])

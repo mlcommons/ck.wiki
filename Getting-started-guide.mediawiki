@@ -779,7 +779,7 @@ for PPoPP, CGO and other major computer systems' conferences.
 
 For example, some researchers already started sharing their
 artifacts and workflows along with their publications in CK format:
-* '''CLSmith to collaboratively find bugs in compilers''': [https://github.com/ctuning/ck-clsmith CK repo at GitHub], [https://github.com/ctuning/ck/wiki/Getting_started_guide_clsmith docs], [http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html PLDI'15 paper], [http://arxiv.org/abs/1511.02725 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale Reddit discussion].
+* '''CLSmith to collaboratively find bugs in compilers''': [https://github.com/ctuning/ck-clsmith CK repo at GitHub], [https://github.com/ctuning/ck/wiki/Autotuning-example-clsmith docs], [http://multicore.doc.ic.ac.uk/publications/clsmith-pldi-15.html PLDI'15 paper], [http://arxiv.org/abs/1511.02725 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale Reddit discussion].
 * '''Gemmbench to share and crowd-benchmarks various GEMM implementations''': [https://github.com/dividiti/gemmbench CK repo at GitHub], [http://arxiv.org/abs/1511.03742 ADAPT'16 paper], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for Reddit discussion].
 
 Note, that as a part of an ACM taskforce on reproducible

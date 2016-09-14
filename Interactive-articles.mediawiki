@@ -148,7 +148,7 @@ your approach.
 
 Furthermore, it is possible even to push output of benchmarks 
 (such as slambench) directly to pages thus sharing efficient live demos 
-and live reports as briefly described [[Getting_started_guide_example_slambench|here]]:
+and live reports as briefly described [[Autotuning-example-slambench|here]]:
 * http://cknowledge.org/repo/web.php?wcid=1e348bd6ab43ce8a:3d487daf942ff64b
 
 ''This documentation should be improved - please contact [https://groups.google.com/forum/#!forum/collective-knowledge the CK community] if you would like to help!''

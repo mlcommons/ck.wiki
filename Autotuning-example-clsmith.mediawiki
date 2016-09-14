@@ -63,7 +63,7 @@ To run experiments with CLsmith, you need to following additional artifacts:
 * xOpenME - our run time library to expose various parameters to outside world via JSON files 
 
 You can check how to install/register above tools in CK from one of the previous example
-[[Getting_started_guide_example_slambench#Installing_software_dependencies|here]].
+[[Autotuning-example-slambench#Installing_software_dependencies|here]].
 
 Note, that if you already set up above environment, you can skip this section 
 and start running experiments via CK immediately!
