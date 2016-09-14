@@ -1,11 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
-Description of any shared CK entry (&lt;module_uid&gt;:&lt;data_uid&lt;) 
+Description of any shared CK entry (&lt;module_uid&gt;:&lt;data_uid&gt;) 
 can be added to this Wiki at following pages
 https://github.com/ctuning/ck/wiki/ckb_module_uid_data_uid.
 
-Users can simply invoke ''ck wiki'' when current path is inside a CK entry,
-or ''ck wiki <module_uoa>:<data_uoa>'' to open a given wiki page. 
+If you current path is inside a CK entry, you can simply envoke
+<pre>
+ $ ck wiki
+</pre>
+
+Alternatively, you can use the following format to open a wiki:
+<pre>
+ $ ck wiki <module_uoa>:<data_uoa>
+</pre>
+
 It can be useful to share knowledge and experience about CK entries
 similar to Wikipedia
 
@@ -13,8 +21,12 @@ It is also possible to provide help and hints about command line parameters.
 For example, description of a CK module ''repo'' is available
 at [https://github.com/ctuning/ck/wiki/ck_032630d041b4fd8a_befd7892b0d469e9].
 
-Alternatively, one can see this description from the command line as following:
+Alternatively, one can see this description about modules from the command line as following:
 
 <pre>
  $ ck webhelp repo
+</pre>
+ or
+<pre>
+ $ ck wiki module:repo
 </pre>
