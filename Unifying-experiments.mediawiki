@@ -1,40 +1,57 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+== Introduction ==
 
-'''TBD'''
+CK modules with JSON API and integrated web-service with the same JSON API
+helped us simplify and unify our experiments using machine learning-based
+and physics-based approach. Please, check [[Getting-started-guide|Getting Started Guide]] 
+and this part on [[Portable-workflows|universal autotuning]].
 
-== Crowd-tuning: example of experiment crowdsourcing ==
+Basically we expose four main keys in the information flow within experimental pipelines: 
+* design and optimization '''choices'''
+* multiple '''characteristics'''
+* hardware and software '''features'''
+* run-time '''state'''
 
-One of the main ideas behind CK is enable collaborative research, quickly prototype
-ideas and thus help boost innovation in computer engineering by reusing shared code 
-and data as components with very simple and extensible JSON API and meta-description. 
+Such unification, in turn, allowed us to implement a universal and multi-objective
+autotuner that takes as input any other module with a ''pipeline'' function,
+start exploring exposed ''choices'', applies Pareto filter and complexity reduction 
+(if needed), and records behavior in a '' local'' CK repository using ''experiment'' 
+module as conceptually shown in the following figure:
 
-Such components can be assembled together into workflows (pipelines) to quickly prototype 
-various experimental scenarios. Stable scenarios can be easily shared in a unified way
-to be validated and improved by the community. We use such approach to support 
-[http://cTuning.org/event/ae-ppopp2015 Artifact Evaluation Initiatives] 
-for conferences and journals.
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
 
-To set up an example, we are gradually converting all our research artifacts on software and hardware 
-performance/energy/size/cost benchmarking, autotuning, run-time adaptation and co-design 
-into new CK format, and sharing them via GITHUB [[Shared-repos|CK repositories]]. 
+We provided a module ''experiment'' in the ''ck-analytics'' repository which
+helps you record experiments in the CK repository, perform stat. analysis,
+visualize them, save to csv, render in HTML, etc. You can see available commands via
+<pre>
+ $ ck pull repo:ck-analytics
+ $ ck help experiment
+</pre>
 
-We also opened live public repositories to crowdsource autotuning/modeling of program behavior,
-and to share interactive graphs and reports [http://cknowledge.org/repo here] ([http://c-mind.org/repo outdated Collective Mind repo]).
+Most of our higher-level experimental scenarios (including crowd-benchmarking, 
+multi-objective autotuning and crowd-tuning) use this module.
 
-Please, check out a few of our recent vision papers for more
-details: [http://arxiv.org/abs/1506.06256 P1],
-[https://hal.inria.fr/hal-01054763 P2]. Also, check out ''Getting
-Started Guide'' to see shared and reproducible experimental
-scenarios powered by CK.
+Furthermore, it is possible to easily redirect information flow 
+to any server with CK web service and thus crowdsource experiments.
+For example, we have CK web-service running on [http://cknowledge.org/repo]
+in Microsoft Azure cloud, and it collect information about GCC/LLVM optimizations,
+SW/HW bug reports, etc from machines participating in our experiment crowdsourcing
+campaign (including from [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based mobile devices]).
 
-[[Crowdsourcing-Optimization|crowd-tuning]]
+Here is a list of our public experimental scenarios powered by CK:
+* ''[http://github.com/ctuning/ck-crowdtuning ck pull repo:ck-crowdtuning]'' - GCC/LLVM crowdtuning using shared programs and data sets
+* ''[http://github.com/dividiti/gemmbench ck pull repo --url=http://github.com/dividiti/gemmbench]'' - collaborative GEMM benchmarking and tuning (ongoing project)
+* ''[http://github.com/dividiti/ck-caffe ck pull repo --url=http://github.com/dividiti/ck-caffe]'' - Caffe crowd-tuning and crowd-benchmarking (ongoing project)
+* ''[http://github.com/ctuning/reproduce-milepost-project ck pull repo:reproduce-milepost-project'' - artifacts from the MILEPOST project (archive)
+* ''[http://github.com/ctuning/reproduce-pamela-project ck pull repo:reproduce-pamela-project'' - artifacts from the PAMELA project to crowd-tune SLAM (outdated)
 
-= Example 4: crowdsourcing experiments and validating research ideas via CK =
+You get pull those repositories to your system and check implementation of their modules
+to better understand concepts of unified and collaborative experimentation in the CK.
 
-We expect that you have already read previous sections of the [[Getting-started-guide|Getting Started Guide]], 
-are familiar with the main CK concepts, and have CK installed on your machine.
+Next we provide some more details about crowdsourcing experiments.
+
+== Example of crowdsourcing program benchmarking and validating research ideas via CK ==
 
 The universal CK artifact format and very simple JSON based API allows users 
 to access all functionality as a simple web service. This in turn, opens up
@@ -46,12 +63,7 @@ Such behavior can be analyzed to improve research techniques
 building predictive models of SW/HW behavior possibly using
 active learning, checking run-time adaptation scenarios, etc).
 
-We successfully used such approach to validate our [http://ctuning.org/project-milepost/ MILEPOST] project 
-(2006-2009), the Collective Mind project to crowd-benchmark/crowd-tune applications
-[https://play.google.com/store/apps/details?id=com.collective_mind.node using Android mobiles], and latest projects on collaborative and machine-learning 
-based autotuning and run-time adaptation.
-
-Here we present two shared research findings from the latest 2 papers 
+Here we present two shared research findings from 2 papers 
 which can be validated by the community (you may want to read these
 papers first for more details about our techniques):
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
@@ -212,7 +224,6 @@ for your shared interactive articles) and can be found via
 <pre>
  $ ck find dissemination.publication:cd11e3a188574d80
 </pre>
-
 
 
 ''If you would like to join our effort or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinedIn group].''
