@@ -16,15 +16,15 @@ API and JSON meta information!
 We have implemented this approach and successfully used it in many projects shared as 
 reproducible, reusable and extensible CK workflows via GitHub:
 
-* [http://cknowledge.org/repo open repository of optimization knowledge]
-* [https://github.com/ctuning/ck-crowdtuning software and hardware crowd-tuning using spare device provided by volunteers]
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app to crowdsource autotuning and benchmarking across mobile devices]
-* Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
-* Crowd-benchmarking and crowd-tuning BLAS: [http://github.com/dividiti/gemmbench]
-* [http://github.com/ctuning/reproduce-milepost-project Reproducing MILEPOST experimental workflow (self-tuning compiler)]
-* [[AUtotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
-* [[Autotuning-example-slambench|Exploring design space of the OpenCL KFusion program from the PAMELA project (execution time vs accuracy vs energy vs size]]
-* [[Autotuning-example-hog|Autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
+* [http://cknowledge.org/repo Open repository of optimization knowledge].
+* [https://github.com/ctuning/ck-crowdtuning Software and hardware crowd-tuning using spare device provided by volunteers].
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app to crowdsource autotuning and benchmarking across mobile devices].
+* Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow].
+* Crowd-benchmarking and crowd-tuning BLAS: [http://github.com/dividiti/gemmbench].
+* [http://github.com/ctuning/reproduce-milepost-project Reproducing MILEPOST experimental workflow (self-tuning compiler)].
+* [[AUtotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]].
+* [[Autotuning-example-slambench|Exploring design space of the OpenCL KFusion program from the PAMELA project (execution time vs accuracy vs energy vs size]].
+* [[Autotuning-example-hog|Autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]].
 * [[Autotuning-example-cuda-programs|Compiling and running simple CUDA application]]
 
 ''If you have any questions or suggestions, please feel free to get in touch
