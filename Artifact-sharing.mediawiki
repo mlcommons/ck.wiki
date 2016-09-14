@@ -152,7 +152,7 @@ of this module.
 
 You can see detailed examples to add and share your own data sets 
 and benchmarks (for research in computer engineering) in CK format 
-[[Getting_started_guide_new_artifacts_crowdtuning|here]].
+[[Sharing-workloads|here]].
 
 Note, that your entry will be assigned a permanent UID which you should use, 
 when referencing such entries (while you can use ''some-user-friendly-alias''
@@ -172,7 +172,7 @@ In this case, if you share such repository and someone else pulls it
 (for example during Artifact Evaluation), all dependent repositories
 will be also automatically installed.
 
-You may check [[Getting_started_guide_new_artifacts_crowdtuning|these examples]] 
+You may check [[Sharing-workloads|these examples]] 
 to add your own data set and benchmarks in existing CK format that can take 
 advantage of shared autotuning and crowd-tuning scenarios.
 
@@ -447,7 +447,7 @@ papers), replay shred experiments, and so on. Please, see first
 examples in this [[Getting-started-guide|Getting Started Guide]]
 for more details.
 
-Also, please check out the following [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+Also, please check out the following [[Sharing-workloads|examples]]
 to add your own data sets, benchmarks, scripts, etc in CK format, to be able to  take
 advantage of above autotuning and predictive analytics techniques.
 
@@ -575,6 +575,12 @@ Note, that JSON meta description of your module should have keys:
 
 Alternatively, you can simply substitute <pre>cfg['module_deps']['platform.os']</pre>
 with <pre>platform.os or 41e31cc4496b8a8e .</pre>
+
+=== Sharing workloads ===
+
+If you would like to add more workloads (programs and data sets) to be able
+to participate in [http://cknowledge.org/repo collaborative benchmarking and tuning of computer systems],
+you should read [[Sharing-workloads|this section]].
 
 === Proxing (wrapping) native tools ===
 

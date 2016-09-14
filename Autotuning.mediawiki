@@ -1048,7 +1048,7 @@ Now you can record data to the remote repo as if it's any local CK repository:
 
 === Adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
 
-Please, check out these [[Getting_started_guide_new_artifacts_crowdtuning|examples]]
+Please, check out these [[Sharing-workloads|examples]]
 to add your own data sets, benchmarks, scripts, etc.
 
 ----
@@ -1077,7 +1077,7 @@ for conferences with Artifact Evaluation.''
 *** [[Getting-started-guide-old|Example 1: using universal CK-based program multi-objective autotuning workflow]]
 *** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
 *** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
-*** [[Getting_started_guide_new_artifacts_crowdtuning|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
+*** [[Sharing-workloads|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
 *** [[Reproducing-MILEPOST-project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
 *** Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
 *** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]

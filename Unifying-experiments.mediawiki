@@ -158,8 +158,7 @@ it is often due to a lack of available multiple data sets
 or possibility to adding your own ones to existing benchmarks.
 
 CK solves all above problems by providing an easy possibility
-to [[Getting_started_guide_new_artifacts_crowdtuning|add and share 
-your own benchmarks and data sets in a unified format]] while 
+to [[Sharing-workloads|add and share your own benchmarks and data sets in a unified format]] while 
 taking advantage of the unified benchmark compilation and execution
 workflow (aka CK experimental pipeline) - 
 module ''program'' in ''ck-autotuning'' repository.

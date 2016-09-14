@@ -1,8 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
-= Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning =
-
-''We expect that you have read previous [[Home|"Getting Started Guide"]] sections including on [[Getting_started_guide_new_artifacts|how to add new artifacts to CK]], and familiar with CK high-level concepts and basic usage.''
+We expect that you have read Getting Started Guide [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]]!
+Here we describe how to add your own workloads to participate in CK-powered [http://cknowledge.org/repo crowd-benchmarking and crowd-tuning]!
 
 CK allows to reuse and extend existing components and their API
 as a template for new code and data (thus making research look
@@ -12,10 +11,15 @@ benchmarks, compiler descriptions and libraries, while taking
 advantage of shared scenarios for collaborative autotuning and
 crowd-benchmarking combined with predictive analytics.
 
-You should have shared ''ck-autotuning'' repository installed
-to reuse its modules:
+We expect that you already have ''ck-autotuning'' repository installed via
 <pre>
  $ ck pull repo:ck-autotuning
+</pre>
+
+If you want to participate in crowd-tuning, you should 
+also install ''ck-crowdtuning'' repository via
+<pre>
+ $ ck pull repo:ck-crowdtuning
 </pre>
 
 == Adding new data sets ==

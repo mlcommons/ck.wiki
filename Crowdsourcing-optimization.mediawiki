@@ -87,7 +87,7 @@ You can find current results [http://cTuning.org/crowd-results here]. Note that 
 You may easily reuse/extend meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
 
 == Adding your own workloads ==
-It's not yet very user friendly, but you can already do it following [[Getting_started_guide_new_artifacts_crowdtuning|this guide]]. 
+It's not yet very user friendly, but you can already do it following [[Sharing-workloads|this guide]]. 
 We plan to gradually improve and simplify this process!
 
 == Plans ==
