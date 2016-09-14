@@ -44,8 +44,8 @@ Here is a list of our public experimental scenarios powered by CK:
 * ''[http://github.com/ctuning/ck-crowdtuning ck pull repo:ck-crowdtuning]'' - GCC/LLVM crowdtuning using shared programs and data sets
 * ''[http://github.com/dividiti/gemmbench ck pull repo --url=http://github.com/dividiti/gemmbench]'' - collaborative GEMM benchmarking and tuning (ongoing project)
 * ''[http://github.com/dividiti/ck-caffe ck pull repo --url=http://github.com/dividiti/ck-caffe]'' - Caffe crowd-tuning and crowd-benchmarking (ongoing project)
-* ''[http://github.com/ctuning/reproduce-milepost-project ck pull repo:reproduce-milepost-project'' - artifacts from the MILEPOST project (archive)
-* ''[http://github.com/ctuning/reproduce-pamela-project ck pull repo:reproduce-pamela-project'' - artifacts from the PAMELA project to crowd-tune SLAM (outdated)
+* ''[http://github.com/ctuning/reproduce-milepost-project ck pull repo:reproduce-milepost-project]'' - artifacts from the MILEPOST project (archive)
+* ''[http://github.com/ctuning/reproduce-pamela-project ck pull repo:reproduce-pamela-project]'' - artifacts from the PAMELA project to crowd-tune SLAM algorithms (outdated)
 
 You get pull those repositories to your system and check implementation of their modules
 to better understand concepts of unified and collaborative experimentation in the CK.
@@ -213,15 +213,18 @@ You can see list of shared OS descriptions via:
 </pre>
 
 Also note, that since this script (to calculate speed ups via expected values)
-became useful for other colleagues, we then converted it into standard
-CK module ''program.experiment.speedup'' and shared via ''ck-autotuning''
-repository.
+became useful for other colleagues, we converted it into standard
+CK module ''program.experiment.speedup'' with JSON API, and 
+shared it within ''ck-autotuning'' repository.
 
-Finally, note that this script generates txt and html report in the same directory
-that we easily reuse in the [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-based interactive report] 
+Finally, note that this script generates ''txt'' and ''html'' report in the same directory
+that we reused in the [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-based interactive report] 
 for this article. This interactive publication is also
-shared in ''reproduce-ck-paper'' repository (to be used as template
-for your shared interactive articles) and can be found via
+shared in ''reproduce-ck-paper'' repository to be used as template
+for your own shared interactive articles, and can be found via
+
 <pre>
  $ ck find dissemination.publication:cd11e3a188574d80
 </pre>
+
+''If you would like to join our effort or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
