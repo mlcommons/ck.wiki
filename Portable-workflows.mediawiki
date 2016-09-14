@@ -199,7 +199,7 @@ and tags in a user friendly way via
 It is also possible to prune this list by tags via
 <pre>
  $ ck show env --tags=gcc
-<pre>
+</pre>
 
 You can see how a meta of one of the added ''env'' entries look like via
 <pre>
