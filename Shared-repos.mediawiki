@@ -47,6 +47,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 
 * '''[https://github.com/ctuning/ck-env ck-env]''' - enable package installation across different platforms (hardware, OS, libs) and simplify co-existence of multiple versions of tools and libraries during experimentation;
 * '''[https://github.com/ctuning/ck-analytics ck-analytics]''' - CK experimentation, statistical analysis, predictive analytics and graphs
+* '''[https://github.com/ctuning/ck-docker ck-docker]''' - automation of various Docker tasks (build, run, pull) via CK with examples;
 * '''[https://github.com/ctuning/ck-web ck-web]''' - CK web front-end for interactive articles, graphs and tables (see example of our live CK-powered repo [http://cknowledge.org/repo here])
 * '''[https://github.com/ctuning/ck-autotuning ck-autotuning]''' - customizable multi-objective program autotuning/benchmarking (OpenCL/CUDA/MPI/algorithm/compiler flags/etc) and design space exploration for heterogeneous multicore systems (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive report])
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels)

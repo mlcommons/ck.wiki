@@ -22,7 +22,8 @@ Started Guide [[Getting-started-guide|part 1]] and
 
 Basically, [http://cknowledge.org CK] is a small, portable and customizable 
 framework that helps users quickly develop and share their artifacts as reusable Python components 
-with JSON API, quickly prototype experimental workflows (such as multi-objective autotuning),
+with JSON API, organize all your code and data with distributed UIDs, 
+quickly prototype experimental workflows (such as multi-objective autotuning),
 automate, crowdsource and reproduce experiments, unify predictive analytics (scikit-learn, R, DNN)
 and even enable interactive articles (see CK-powered live repository with all the results 
 from our past computer systems' research [http://cknowledge.org/repo here]).
@@ -53,8 +54,6 @@ your artifacts with a few colleagues within a private workgroup or
 with the whole community, you have two relatively simple options:
 * create local private CK repository and manually share it at any time as standard zip (or other) archive
 * create ''a shared CK repository'' which is synchronized via [http://www.github.com GitHub], [http://www.bitbucket.org Bitbucket] or any similar Git service. Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
-
-=== Creating shared CK repository ===
 
 First, create a dummy repository at [http://www.github.com GitHub] (or similar service).
 Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
@@ -631,6 +630,27 @@ or GitHub/Bitbucket repository (unless you share your archive
 as a supplementary material via some official Digital Library).
 
 You can find more details about managing repositories [[ckb_032630d041b4fd8a_befd7892b0d469e9|here]].
+
+== Preparing Docker images ==
+
+It is possible to create Docker images for your project
+using ''ck-docker'' repository. You can obtain it via
+<pre>
+ $ ck pull repo:ck-docker
+</pre>
+
+You can read documentation about how to use CK to automate Docker 
+functions including ''build'',''run'' and ''push''
+[https://github.com/ctuning/ck-docker here].
+
+CK ''docker'' entries describe how to build and run images. 
+Hence, you can list already available ones via
+<pre>
+ $ ck list docker
+</pre>
+
+and then take the most close to your project, copy it,
+update meta and and start building your own image in just a few clicks!
 
 == CK-based open research and publication model ==
 
