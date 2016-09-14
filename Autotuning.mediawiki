@@ -8,7 +8,7 @@ a high-level overview of autotuning opportunities. Basically, our idea is to dec
 multi-objective autotuning, design explorationmachine learning and run-time adaptation
 from compilers, hardware and programs, and just treat them as any physical object 
 (our original background was in physics, quantum electronics and AI) as described in
-[http://arxiv.org/abs/1506.06256] and [https://hal.inria.fr/hal-01054763].
+[http://arxiv.org/abs/1506.06256 P1] and [https://hal.inria.fr/hal-01054763 P2].
 Furthermore, the community can share workloads, exploration tools, machine learning
 models, data sets, compilers, hardware descriptions as plugins with a unified JSON 
 API and JSON meta information! 
