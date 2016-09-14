@@ -2,8 +2,6 @@
 
 ''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
-'''TBD'''
-
 === Introduction ===
 
 Researchers and engineers often hardwire names, paths and versions

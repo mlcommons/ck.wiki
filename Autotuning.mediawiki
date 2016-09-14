@@ -1,17 +1,50 @@
 &#91; [[Home|Home]] &#93;
 
+== Introduction ==
 
-''Please, read  [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+Before using autotuning in CK you should first read [[Getting-started-guide|Getting Started Guide]]
+and how we implement [[Portable-workflows|Portable-workflows]]. The second link also has
+a high-level overview of autotuning opportunities. Basically, our idea is to decouple
+multi-objective autotuning, design explorationmachine learning and run-time adaptation
+from compilers, hardware and programs, and just treat them as any physical object 
+(our original background was in physics, quantum electronics and AI) as described in
+[http://arxiv.org/abs/1506.06256] and [https://hal.inria.fr/hal-01054763].
+Furthermore, the community can share workloads, exploration tools, machine learning
+models, data sets, compilers, hardware descriptions as plugins with a unified JSON 
+API and JSON meta information! 
 
-'''TBD'''
+We have implemented this approach and successfully used it in many projects shared as 
+reproducible, reusable and extensible CK workflows via GitHub:
 
+* [http://cknowledge.org/repo open repository of optimization knowledge]
+* [https://github.com/ctuning/ck-crowdtuning software and hardware crowd-tuning using spare device provided by volunteers]
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app to crowdsource autotuning and benchmarking across mobile devices]
+* Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
+* Crowd-benchmarking and crowd-tuning BLAS: [http://github.com/dividiti/gemmbench]
+* [http://github.com/ctuning/reproduce-milepost-project Reproducing MILEPOST experimental workflow (self-tuning compiler)]
+* [[AUtotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
+* [[Autotuning-example-slambench|Exploring design space of the OpenCL KFusion program from the PAMELA project (execution time vs accuracy vs energy vs size]]
+* [[Autotuning-example-hog|Autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
+* [[Autotuning-example-cuda-programs|Compiling and running simple CUDA application]]
 
+''If you have any questions or suggestions, please feel free to get in touch
+with the community via this public
+[https://groups.google.com/forum/#!forum/collective-knowledge mailing list]
+or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+
+== Autotuning examples ==
 
 === Obtaining the workflow and autotuning plugins ===
 
-We share our code and data as reusable components with JSON API and meta-description packed in so-called CK repositories. CK repositories can be shared via GitHub or any other Git repositories.
+We share our code and data as reusable components with JSON API and
+meta-description packed in so-called CK repositories. CK repositories can be
+shared via GitHub or any other Git repositories.
 
-For example, we have converted most public programs used in our [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. To install this repository, use:
+For example, we have converted most public programs used in our
+[http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK
+repository ''ctuning-programs'' available
+at https://github.com/ctuning/ctuning-programs. To install this repository,
+use:
 
 <pre>
  $ ck pull repo:ctuning-programs
@@ -58,16 +91,36 @@ You should now see at least the following sub-directories there:
 * ctuning-datasets-min
 * ctuning-programs
 
-Each directory has its own ''.ckr.json'' file with a unique identifier (UID) of the given repository, its alias, notes, URL (if shared) and dependencies on other repositories.
+Each directory has its own ''.ckr.json'' file with a unique identifier (UID)
+of the given repository, its alias, notes, URL (if shared) and dependencies
+on other repositories.
 
-In CK, each repository is associated with an API module that is used to describe and access its artifacts. This module, to some extent, becomes a container for the artifacts. For example, all programs are associated with a module called ''program'', all data sets - with a module called ''dataset'', etc. Therefore, each repository has the structure ''repo_dir/module_dir/data_dir''. This structure protects user experimental setups from changes in software and hardware: the module deals with such changes by setting the environment for multiple versions of a given tool or hardware.
+In CK, each repository is associated with an API module that is used
+to describe and access its artifacts. This module, to some extent, becomes
+a container for the artifacts. For example, all programs are associated with
+a module called ''program'', all data sets - with a module called ''dataset'',
+etc. Therefore, each repository has the structure
+''repo_dir/module_dir/data_dir''. This structure protects user experimental
+setups from changes in software and hardware: the module deals with such
+changes by setting the environment for multiple versions of a given tool
+or hardware.
 
-For example, in ''ctuning-programs/program'', you can find sub-directories (so-called CK entries) with shared benchmarks that we used in our past research, including ''cbench-automotive-susan''; in ''ctuning-datasets-min/dataset'', you can find sub-directories with shared data sets for the above programs, including ''image-pgm-0001/data.pgm'' which can be used as input for ''cbench-automotive-susan''.
+For example, in ''ctuning-programs/program'', you can find sub-directories
+(so-called CK entries) with shared benchmarks that we used in our past
+research, including ''cbench-automotive-susan'';
+in ''ctuning-datasets-min/dataset'', you can find sub-directories with shared
+data sets for the above programs, including ''image-pgm-0001/data.pgm'' which
+can be used as input for ''cbench-automotive-susan''.
 
-Finally, each CK entry contains any user files/sub-directories/archives in any format together with ''.cm''
-sub-directory (Collective Meta) which describes the entry and connects it with other modules/entries via ''meta.json'' and ''info.json'' files.
+Finally, each CK entry contains any user files/sub-directories/archives in any
+format together with ''.cm'' sub-directory (Collective Meta) which describes
+the entry and connects it with other modules/entries via ''meta.json'' and
+''info.json'' files.
 
-Note that all modules and entries always have an assigned unique ID (and an optional alias): 16 lower case hexadecimal characters. For example, CK data entry with UID ''ffbf51c23a91343c'' has alias ''cbench-automotive-susan'', while CK data entry with UID ''b2130844c38e4a56'' has alias ''image-pgm-0001''.
+Note that all modules and entries always have an assigned unique ID (and
+an optional alias): 16 lower case hexadecimal characters. For example, CK data
+entry with UID ''ffbf51c23a91343c'' has alias ''cbench-automotive-susan'',
+while CK data entry with UID ''b2130844c38e4a56'' has alias ''image-pgm-0001''.
 
 Whenever alias is used for an entry name instead of UID, a '.cm' sub-directory is created at the same level the entries' directory with two text files per entry:
 * ''.cm/alias-a-${alias}'', containing UID.
@@ -130,7 +183,9 @@ and execute modules.
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
 More importantly, we use human-readable and schema-free 
-JSON stored natively in a file system to be able to operate directly on files and descriptions without being locked into third party and possibly proprietary tools.
+JSON stored natively in a file system to be able to operate directly on files
+and descriptions without being locked into third party and possibly proprietary
+tools.
 
 Furthermore, we can easily share the whole repository including data 
 and code using existing and popular sharing technology such as Git, and
@@ -143,113 +198,11 @@ we provide lightweight portable containers which can be reused and extended via 
 In fact, we envision that CK can complement VM or Docker technology,
 particularly for sharing reusable components along with publications.
 
-We have gradually converged on this repository structure after many years of R&D. Interestingly, this repository structure has not undergone any major changes in the last 5 years, even though over the same period we have developed from scratch two frameworks to make use of it (Collective Knowledge and its backward-compatible precursor Collective Mind).
-
-=== Understanding the CK command line interface ===
-
-The CK command line front-end ''ck'' is invoked as follows:
-<pre>
- $ ck [module_function] [module_UOA] (options)
-</pre>
-
-CK prepares a dictionary from options and passes the prepared dictionary to the ''module_function'' function from the ''module_UOA'' module.
-
-For example, 
-
-<pre>
- $ ck list program uoa key1=value1 --key2=value2 --key3 @input1.json @input2.json
-</pre>
-will first result in the following input dictionary:
-
-<pre>
-  input={
-    "action":"list",
-    "module_uoa":"program",
-    "key1":"value1",
-    "key2":"value2",
-    "key2":"yes"
-  }
-</pre>
-
-Next, JSON dictionary from input1.json and input2.json will be merged with 
-this input.
-
-Further, any CK function also returns a dictionary with at least entry:
-<pre>
- return       # return code =  0, on success
-                #             >  0, on failure
- (error)      # error text if return > 0
-</pre>
-
-By default, CK does not show the output dictionary. To see it, add ''--out=json'' to the command line, for example:
-<pre>
- $ ck find module:program --out=json
-</pre>
-or to save it to a file:
-<pre>
- $ ck find module:program --out=json_file --out_file=tmp-output.json
-</pre>
-
-Such simple and extensible calling convention allows us to gradually 
-assemble various experimental workflows or extend functionality 
-from "lower level" modules in agile way as LEGO&reg;.
-
-It is possible to obtain information about input and output dictionary
-for a given function and a module (if omitted, a common function from CK
-kernel is used) via:
-<pre>
- $ ck list --help
-</pre>
-
-It is also possible to share usage examples or improve API using GITHUB wiki via:
-<pre>
- $ ck webhelp [module_uoa]
-</pre>
-
-For example, check out usage examples for the kernel via
-<pre>
- $ ck webhelp kernel
-</pre>
-
-Importantly, CK kernel implements a set of common functions across all modules. 
-It is possible to list them all via:
-<pre>
- $ ck
-</pre>
-or 
-<pre>
- $ ck help
-</pre>
-
-For example, it is possible to generate CK UID via:
-<pre>
- $ ck uid
-</pre>
-
-It is also possible to add, remove, rename, find, copy, load entries. For example,
-<pre>
- $ ck add test:xyz
- $ ck add test
- $ ck ren test:xyz test:xyz1
- $ ck cp test:xyz1 test:xyz2
- $ ck find test:xyz2
- $ ck rm test:xyz1
-</pre>
-
-All above entries will be created in the ''local'' CK repository 
-(which is created by default in ''$HOME/CK/local'').
-
-It is also possible to print meta description of a susan benchmark via:
-<pre>
- $ ck load program:cbench-automotive-susan
-</pre>
-We can also find all CK dataset entries by tags (recorded in meta description):
-<pre>
- $ ck search dataset --tags=image,ppm
-</pre>
-
-This should be enough to give a high-level idea behind CK. 
-More details are available in the CK specification in this wiki.
+We have gradually converged on this repository structure after many years
+of R&D. Interestingly, this repository structure has not undergone any major
+changes in the last 5 years, even though over the same period we have developed
+from scratch two frameworks to make use of it (Collective Knowledge and its
+backward-compatible precursor Collective Mind).
 
 === Compiling and running shared program ===
 
@@ -278,7 +231,9 @@ You can now compile susan benchmark simply via
  $ ck compile program:cbench-automotive-susan --speed
 </pre>
 
-By default, ''susan'' will be compiled using the available GCC compiler with the default optimization flag that should minimize the execution time (usually "-O3").
+By default, ''susan'' will be compiled using the available GCC compiler with
+the default optimization flag that should minimize the execution time (usually
+"-O3").
 
 Note, that ''cbench-automotive-susan'' uses OpenME 
 plugin framework (''CID=package:lib-rtl-xopenme'')
@@ -1046,38 +1001,20 @@ Now you can record data to the remote repo as if it's any local CK repository:
  $ ck add my-remote-repo:test:xyz 
 </pre>
 
-=== Adding new data sets and benchmarks for autotuning and crowd-benchmarking ===
+== Adding new data sets and benchmarks for autotuning and crowd-benchmarking ==
 
 Please, check out these [[Sharing-workloads|examples]]
 to add your own data sets, benchmarks, scripts, etc.
 
-----
+== Detecting platform properties ==
 
-''We hope this Getting Started Guide gave you an idea about capabilities 
-of our open Collective Knowledge SDK. We hope that it will help 
-make research and experimentation truly collaborative and reproducible 
-in a similar way to OSS and Wikipedia initiatives. We use CK
-in our everyday research while gradually improving and simplifying it.
-We also hope that if you find this project interesting, you can
-provide feedback and possibly share modules, benchmarks, data sets
-and tools in CK format. For example, you are very welcome to use 
-CK repositories to share artifacts along with your publications 
-for conferences with Artifact Evaluation.''
+We have also provided extensible modules to detect various properties 
+of platforms (useful for machine learning based autotuning and workload characterization)
+including CPU,OS,GPU,GPGPU,NN,etc. You can find further details [[Detecting-platform-properties|here]]!
 
+== The community ==
 
-
-
-
-
-== TBD ==
-
-*** [[Autotuning-example-cuda-programs|Example 5: compiling and running simple CUDA application]]
-*** [[Detecting platform properties|Detecting platform properties (features)]]
-*** [[Getting-started-guide-old|Example 1: using universal CK-based program multi-objective autotuning workflow]]
-*** [[Autotuning-example-slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
-*** [[Autotuning-example-hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
-*** [[Sharing-workloads|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
-*** [[Reproducing-MILEPOST-project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
-*** Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
-*** [[AUtotuning-example-clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
-
+''If you have any questions or suggestions, please feel free to get in touch
+with the community via this public
+[https://groups.google.com/forum/#!forum/collective-knowledge mailing list]
+or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''

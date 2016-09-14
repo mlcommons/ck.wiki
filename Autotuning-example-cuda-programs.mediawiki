@@ -1,6 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
-= Example 5: compiling and running simple CUDA application via CK =
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+= Example of compiling and running simple CUDA application via CK =
 
 Some of our colleagues use CUDA for their HPC applications
 and they asked us to provide support in CK. 

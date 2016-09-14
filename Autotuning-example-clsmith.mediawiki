@@ -1,6 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
-= Converting CLsmith tool (PLDI'15 artifact) to CK format =
+''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+
+= Example of converting CLsmith tool (PLDI'15 artifact) to the CK format =
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ae-pldi.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
