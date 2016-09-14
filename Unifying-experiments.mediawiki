@@ -168,7 +168,7 @@ When using CK as an autotuning buildbot, our colleagues
 noticed that one of the very simple image B&W filter
 applications (similar to neural network threshold filter)
 had some unexpected speedups on different shared JPEG images
-(see [[http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 details]] 
+(see [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 details]
 for more details). Later, we also noticed that some images
 were takes from the surveillance camera during the day and 
 some during the night thus allowing us to derive missing
