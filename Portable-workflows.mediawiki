@@ -434,7 +434,7 @@ It is vital to enable collaborative and reproducible computer systems' research.
 
 For example, we used all above functionality to involve the community 
 and make our machine learning based crowd-tuning, autotuning, run-time adaptation and SW/HW co-design techniques 
-practical ([schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], 
+practical ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], 
 [http://bit.ly/ck-date16 2], [http://arxiv.org/abs/1506.06256 3], [https://hal.inria.fr/hal-01054763 4],
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 5],
 [http://arxiv.org/abs/1407.3487 6]) as following.

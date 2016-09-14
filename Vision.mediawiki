@@ -2,13 +2,32 @@
 
 === Collective Knowledge concept ===
 
-The first step in our approach is gradual organization and systematization of existing code and data on local machines. Users can gradually classify their files by assigning a new or existing CK module written in Python. Such modules are used as wrappers (containers) to abstract, describe and manage related data. Modules have common actions (such as ''add, delete, load, update, find, etc'') and internal actions specific to a given class. 
+The first step in our approach is gradual organization and systematization
+of existing code and data on local machines. Users can gradually classify their
+files by assigning a new or existing CK module written in Python. Such modules
+are used as wrappers (containers) to abstract, describe and manage related
+data. Modules have common actions (such as ''add, delete, load, update, find,
+etc'') and internal actions specific to a given class.
 
-Modules and related data entries are always assigned a unique identifier (UID) and may also have a user-friendly alias (referenced by UOA - UID Or Alias) and a brief description. Any data entry in the system can be found and cross-linked using ''CID=module_uoa:data_uoa''. 
+Modules and related data entries are always assigned a unique identifier (UID)
+and may also have a user-friendly alias (referenced by UOA - UID Or Alias) and
+a brief description. Any data entry in the system can be found and cross-linked
+using ''CID=module_uoa:data_uoa''.
 
-All data entries are kept on a native file system thus ensuring platform portability. Users can add or gradually update meta-description of any data entry in a popular and human readable JSON format that can be modified using any available editor. This meta-description can be transparently indexed by third-party Hadoop-based ElasticSearch tool to enable fast and powerful search capabilities. Furthermore, data entries in our format can be now easily archived, shared via GIT and moved between different local repositories and user machines.
+All data entries are kept on a native file system thus ensuring platform
+portability. Users can add or gradually update meta-description of any data
+entry in a popular and human readable JSON format that can be modified using
+any available editor. This meta-description can be transparently indexed
+by third-party Hadoop-based ElasticSearch tool to enable fast and powerful
+search capabilities. Furthermore, data entries in our format can be now easily
+archived, shared via GIT and moved between different local repositories and
+user machines.
 
-Such relatively simple approach already allowed us to gradually abstract, organize and share all our past knowledge (not only results and data but also code) along with publications, protect it from continuous changes in the system, make it searchable, and connect it together to implement various research scenarios as conceptually shown in the figures below:
+Such relatively simple approach already allowed us to gradually abstract,
+organize and share all our past knowledge (not only results and data but also
+code) along with publications, protect it from continuous changes in the
+system, make it searchable, and connect it together to implement various
+research scenarios as conceptually shown in the figures below:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 

@@ -1,61 +1,34 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+One of the main reasons why we have developed [http://cknowledge.org Collective Knowledge Framework] (and previous [http://cTuning.org cTuning technology])
+is to collaboratively enable faster, more energy efficient, smaller, cheaper and more reliable self-tuning adaptive computer systems.
+Such systems, in turn, should be powerful enough to help us get back to our original research on AI via efficient and compact neural networks
+as described in our [http://arxiv.org/abs/1506.06256 motivation paper].
 
-'''TBD'''
+CK provided to be useful and we now partner with many academic and industrial partners to make it happen:
+* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation], [http://bit.ly/ck-date16 CK vision paper at DATE'16]
+* [http://dividiti.com dividiti (UK)]
+* [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM (see testimonial at page 17)]
+* [http://github.com/ctuning/ck-slsmith Imperial College (UK)]
+* [http://cTuning.org/ae leading conferences including PPoPP,PACT,CGO]
+* [http://tetracom.eu TETRACOM (EU)]
+* [http://github.com/ctuning/ck-caffe General Motors (USA)]
+* [http://cTuning.org non-profit cTuning foundation (France)]
 
-** ''Universal software and hardware benchmarking and other experimentation''
-*** [[Getting_started_guide_example5|Example 5: compiling and running simple CUDA application]]
-** ''Software and hardware autotuning and crowd-tuning''
-*** [[Detecting platform properties|Detecting platform properties (features)]]
-*** [[Getting-started-guide-old|Example 1: using universal CK-based program multi-objective autotuning workflow]]
-*** [[Getting_started_guide_example_slambench|Example 2: design space exploration of the OpenCL KFusion program from the PAMELA project]]
-*** [[Getting_started_guide_example_hog|Example 3: autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]]
-*** [[Sharing-workloads|Example 7: adding and sharing new benchmarks, data sets, compiler descriptions, libraries, etc. for crowd-benchmarking and crowd-tuning]]
-*** [[Reproducing-MILEPOST-project|Example 10: reproducing MILEPOST project (machine learning based self-tuning compiler)]]
-*** Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow]
-** ''Software and hardware crowd-testing for automatic bug detection''
-*** [[Getting_started_guide_clsmith|Example 8: converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]]
-
-
-We continuously share various benchmarks, kernels, codelets, data sets, exploration plugins, 
-compiler descriptions and related packages in CK format to help researchers quickly prototype 
-their ideas from the shared components, compare with existing techniques,
+The community continuously shares various workloads (programs, benchmarks, kernels, codelets, data sets), 
+SW/HW co-design exploration plugins, compiler descriptions and related packages in CK format to help researchers 
+quickly prototype their ideas from the shared components, compare with existing techniques,
 and reuse shared statistical analysis plugins, rather than wasting enormous amount
 of time on rebuilding their own experimental setups. 
 
-We hope that such approach will help eventually make software/hardware benchmarking,
+We hope that such approach will also help eventually make software/hardware benchmarking,
 autotuning and co-design practical and reproducible. In fact, we hope that CK
 will help move from ad-hoc and non-representative benchmarks to continuously
 evolving set of shared and realistic applications, kernels and data sets. 
 
-At the same time, the community can take advantage of powerful predictive analytics 
-to automatically find representative sets for a given user task as describe in our vision papers:
-[http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://hal.inria.fr/inria-00436034 P3], [https://hal.inria.fr/hal-00685276 P4], [http://dl.acm.org/citation.cfm?id=1880047 P5].
+At the same time, the community can take advantage of powerful predictive
+analytics accessible locally or via unified CK web service to automatically
+find representative sets for a given user task as describe in our [[Publications|vision publications]].
 
-This, in turn, helps us unify and improve our machine learning based exploration techniques 
-for fast and adaptive exploration of large and multi-dimensional design and optimization spaces
-([http://dl.acm.org/citation.cfm?id=1880047 P1], [http://dl.acm.org/citation.cfm?id=1065922 P2],
-[http://dl.acm.org/citation.cfm?id=1122412 P3]).
-
-Note, that CK-powered autotuning requires various scientific packages 
-for statistical analysis and adaptive exploration. We found that 
-[https://store.continuum.io/cshop/anaconda/anaconda python distribution] 
-contains most of the necessary functionality.
-
-Some of our exploration/modeling plugins use [http://www.r-project.org R language],
-though we recently duplicated this functionality via python's 
-[http://scikit-learn.org scikit-learn package] to minimize dependencies.
-
-Further details of the current implementation of universal autotuning 
-(for execution time, energy, accuracy, code size, compilation time, etc) 
-in CK are available in the following reproducible examples: 
-[[Getting-started-guide|E1 (Getting Started Guide)]], 
-[[Getting_started_guide_example_slambench|E2]]
-and [[Getting_started_guide_example_hog|E3]]. 
-
-
-
-
-ARM TechCon'16
-HiPEAC info
+''Feel free to join this community effort or tell your colleagues.''
+''You can always get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
