@@ -15,8 +15,9 @@ CK provided to be useful and we now partner with many academic and industrial pa
 * [http://github.com/ctuning/ck-caffe General Motors (USA)]
 * [http://cTuning.org non-profit cTuning foundation (France)]
 
-The community continuously shares various workloads (programs, benchmarks, kernels, codelets, data sets), 
-SW/HW co-design exploration plugins, compiler descriptions and related packages in CK format to help researchers 
+The community continuously shares various workloads (programs, benchmarks, kernels, codelets, data sets)
+with JSON meta information and JSON API, SW/HW co-design exploration plugins, compiler descriptions, and 
+related packages in the [[Getting-started-guide|CK format]] to help researchers 
 quickly prototype their ideas from the shared components, compare with existing techniques,
 and reuse shared statistical analysis plugins, rather than wasting enormous amount
 of time on rebuilding their own experimental setups. 
