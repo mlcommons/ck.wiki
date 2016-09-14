@@ -70,7 +70,7 @@ papers first for more details about our techniques):
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80
 * http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58
 
-== Obtaining CK repository with shared experimental setup ==
+=== Obtaining CK repository with shared experimental setup ===
 
 You can obtain all artifacts and experimental setups in CK format as following:
 <pre>
@@ -84,7 +84,7 @@ You can list them via
  $ ck list reproduce-ck-paper:script:reproduce-filter-*
 </pre>
 
-== Testing our remote demo repository ==
+=== Testing our remote demo repository ===
 
 We added to standard CK distribution ''remote-ck'' repository
 which transparently redirects all traffic to our pubic repository at http://cknowledge.org/repo
@@ -97,7 +97,7 @@ You can test it by loading shared test ''unicode'' entry via
 Normally, you should be able to see a dictionary with some unicoded text.
 In such case, you can proceed with next steps.
 
-== Research scenario: analyzing program execution time variation versus CPU frequency ==
+=== Research scenario: analyzing program execution time variation versus CPU frequency ===
 
 Very often authors in computer systems' research report only one 
 performance (energy, cost, etc) number while forgetting (sometimes on purpose)
@@ -150,7 +150,7 @@ to properly register your remote repository in the CK via
  $ ck recache repo
 </pre>
 
-== Research scenario: analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ==
+=== Research scenario: analyzing different compiler flags for the same programs vs different data sets (to enable run-time adaptation) ===
 
 Another common pitfall we observed in many papers on autotuning 
 is reporting results just for one data set. On the other hand,
