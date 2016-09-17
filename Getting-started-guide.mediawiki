@@ -315,6 +315,8 @@ We can also add entries with some comma-separated informal tags
 <pre>
  $ ck add my_cool_project:text:my_dataset2 --tags=project1,experiment1
  $ ck add my_cool_project:text:my_dataset3 --tags=project1,experiment2
+ $ ck add my_cool_project:text:my_dataset4 --tags=project1,experiment3
+ $ ck add my_cool_project:text:my_dataset5 --tags=project1,experiment4
 </pre>
 
 You can now list all of them via:
@@ -337,9 +339,29 @@ You can delete a given entry:
  $ ck rm text:my_dataset3
 </pre>
 
+You can delete entries by tags:
+<pre>
+ $ ck rm text:* --tags=experiment3
+</pre>
+
 You can rename a given entry:
 <pre>
  $ ck ren text:my_dataset2 :my_dataset2x
+ $ ck list text
+</pre>
+
+Note that we have skiped module in the second parameter -
+in such case CK reuses the module from the first parameter.
+This also holds for repositories, i.e. we can move ''my_dataset2x''
+to another repository (for example, local) as following:
+<pre>
+ $ ck mv text:my_dataset2x local::
+ $ ck list text --all
+</pre>
+
+You can copy a given entry to another one:
+<pre>
+ $ ck cp text:my_dataset5 :my_dataset5x
  $ ck list text
 </pre>
 
