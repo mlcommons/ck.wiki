@@ -239,7 +239,7 @@ The typical std output of the execution will be as following:
 
 Briefly, these parameters including ''run_time_state'' are exposed 
 via our xOpenME light-weight instrumentation library which described 
-in more detail in [[Autotuning-example-hog#Exposing_runtime_parameters_via_xOpenME_interface|another example]].
+in more detail in [[Autotuning-example-hog#Exposing_runtime_parameters_via_xOpenME_interface|another autotuning example]].
 
 It allows to expose video width and height, accelerator name,
 number of compute units, number of OpenMP threads, number of executed
