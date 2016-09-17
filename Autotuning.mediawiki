@@ -573,14 +573,15 @@ to one of the following values (-O3,-O2,-O1,-O0,-Os,-Ofast).
 === Adding and modifying description of compiler flags for autotuning ===
 
 Program pipeline attempts to detect compiler version and then find an associated
-CK entry under the ''compiler'' module with full description of compiler flags:
+CK entry under the ''compiler'' module with a full description of compiler flags:
 <pre>
  $ ck list compiler
 </pre>
 
-Note, that we added automatic extraction of compiler flags from GCC sources.
-If you go a tmp directory and extract any GCC source there, you can then
-run the following command to extract/count GCC boolean and parametric flags:
+Note, that we added automatic extraction of compiler flags from GCC sources
+using the following command (please ask us for more details if needed,
+since it's not yet very user friendly and required GCC sources installed
+somewhere):
 <pre>
  $ ck extract_opts compiler
 </pre>
@@ -588,54 +589,55 @@ run the following command to extract/count GCC boolean and parametric flags:
 You can see an example of automatically extracted optimization flags
 for GCC 5.2.0 in [http://cknowledge.org/repo/web.php?wcid=36ebc331048475bb:2a7072446aaa0544 CK live repo]
 or in [https://github.com/ctuning/ck-autotuning/tree/master/compiler/gcc-5.2.0-auto/.cm GitHub (desc.json)]. 
-Whenever mistakes are found, it is possible to collaboratively patch those files and gradually improve common experimental setups (similar to Wikipedia).
+If our automatic flag extraction produces wrong choices, it is possible to 
+manually patch those files and share improvements back via GitHub (community-driven
+research similar to Wikipedia).
 
 You can find full descriptions of automatically extracted compiler flags 
-as CK entries via
+in the following CK entries:
 <pre>
  $ ck list compiler:gcc-*-auto
 </pre>
 
-However, your local GCC may not support all the automatically extracted flags
-(and on the other hand support hardware specific flags). You can copy any existing entry and then edit the copy e.g.:
+Rather than automatically extracting flags, you can manually add an entry
+for a new compiler version by copying the most close entry and updating
+its meta, for example creating meta for new GCC version 7.0.0 from 6.1.0:
 <pre>
- $ ck cp compiler:gcc-4.9.0-auto :gcc-4.9.0-user
- $ CK_USER_COMPILER=`ck find compiler:gcc-4.9.0-user`
- $ vim $CK_USER_COMPILER/.cm/desc.json
+ $ ck cp compiler:gcc-6.1.0-auto :gcc-7.0.0-user
+ $ vim `ck find compiler:gcc-4.9.0-user`/.cm/desc.json
 </pre>
 
-You can simply edit the above `desc.json` file to add or remove flags. 
+You can simply add or remove various flags from the "choices" key in the meta.
 
-In order to reuse this description for your experiments, you need
-to re-setup experimental pipeline via:
+In order to reuse the new description of compiler flags for your experiments, 
+you need to setup experimental pipeline from scratch via:
 
 <pre>
  $ rm _setup_program_pipeline_tmp.json
  $ ck pipeline program:cbench-automotive-susan --cmd_key=edges --compiler_description_uoa=gcc-4.9.0-user --prepare --save_to_file=_setup_program_pipeline_tmp.json
 </pre>
 
-Note, that ''gcc-4.9.0'' entry was created in your local repository
-and not in ''ck-autotuning'' one to avoid polluting share repositories.
+Note, that ''gcc-7.0.0-user'' entry was created in your local repository
+and not in ''ck-autotuning'' to avoid polluting shared repositories.
 However, if you would like to share your new compiler description with
 the community (for example, for some specific ARM or Intel architecture),
-you can explicitly copy original entry to the ck-autotuning repository 
-and mark it for GIT sharing via:
+you can explicitly copy original entry to the ck-autotuning repository.
 <pre>
- $ ck copy compiler:gcc-4.9.0-auto ck-autotuning::gcc-4.9.0-user --share
+ $ ck copy compiler:gcc-7.0.0-user ck-autotuning::gcc-7.0.0-user
 </pre>
 
-After finishing editing this entry, you can go to ck-autotuning repository,
-commit changes and push them to GITHUB via (if you have writing rights
-for this repository) via:
+After that you can go to the ''ck-autotuning'' repository,
+commit changes and push them to GITHUB via 
+(if you have writing rights for this repository, otherwise
+create a pull request) via:
  $ ck where repo:ck-autotuning
  $ cd < above directory >
  $ git commit *
  $ git push
 
-Note, that at this stage researchers can reuse this shared pipeline 
-in their own scripts and tools for autotuning and predictive analytics. 
-They should simply pre-load such pipeline, change choices, run pipeline
-and collect characteristics, features and state via JSON files.
+Note, that at this stage researchers can update their repositories
+via ''ck pull all'' and immediatelly take advantage of the new
+compiler description in their program pipelines! 
 
 === Autotuning program and recording experiments via CK ===
 
@@ -671,7 +673,7 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
   "repetitions":3,
   "record":"yes",
   "record_uoa":"demo-autotune-flags-susan-linux-i10",
-  "tags":"my experiments, autotuning, compiler flags, gcc 5.1",
+  "tags":"my experiments,autotuning,compiler flags,gcc 5.1",
   "record_params": {
     "search_point_by_features":"yes"
   },
@@ -701,7 +703,7 @@ separate sub-list).
 
 * ''tags'' - these comma-separated tags will be added to the entry to be able to find experiments by these tags, i.e.
 <pre>
- $ ck find experiment --tags="gcc 5.1"
+ $ ck find experiment --tags="compiler flags, gcc 5.1"
 </pre>
 
 * ''record_params'' - customizes recording procedure. For example, multiple experiments can be recorded in a given ''experiment'' entry (''individual exploration points''). To avoid duplicating points with the same choices (i.e. compiler flags in our case), it is possible to set  "search_point_by_features"="yes", to find similar points by some ''features'' (see next key), aggregate result and perform statistical analysis.
@@ -891,6 +893,11 @@ You can find them via
 <pre>
  $ ck list demo:graph*
 </pre>
+
+Note, that this CK functionality requires ''matplotlib'', ''math' and ''numpy'' Python packages. 
+However, if you use [https://www.continuum.io/downloads Anaconda Scientific Python], 
+you will have most of those Python packages already installed.
+
 
 For example, it is possible to plot 2D scatter graph of code size vs execution time
 with variation via MatPlotLib with GUI as following:
