@@ -42,7 +42,7 @@ We will perform further experiments on ''realeyes-hog-opencl-tbb''. This program
 * OpenCL - your GPU vendor's OpenCL library.
 * [https://www.threadingbuildingblocks.org TBB] - Intel's Threading Building Blocks.
 * [http://opencv.org/ OpenCV] - popular open-source image/video processing library.
-* xOpenME - our runtime library to expose via JSON files various parameters to outside world (or to tune internal application parameters) - it's a stripped-down version of our [https://github.com/ctuning/openme OpenME] plugin framework.
+* xOpenME - our runtime library to instrument applications and tools, and expose their various run-time properties to the outside world via JSON or to tune their internal heuristics.
 
 We provide CK packages for all above dependencies except OpenCL. 
 We expect that OpenCL is already installed for your target machine 
@@ -198,7 +198,7 @@ First, let's try to run HOG while setting CPU and GPU frequency to max:
 </pre>
 
 Here, $PWD will be substituted by Linux bash with a current directory
-(otherwise, output wlil be recorded in the tmp directory of
+(otherwise, output will be recorded in the tmp directory of
 a compiler program). On Windows you may want to use ''%CD%'' instead.
 
 It should set CPU/GPU freq to max, select one of the available datasets, 

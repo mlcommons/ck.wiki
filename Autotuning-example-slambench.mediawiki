@@ -188,8 +188,8 @@ A7 and A15 cores as well as processor temperature and fan speed.
 
 == Compiling and running slambench via universal program pipeline ==
 
-If all above steps succeed, it is now possible to compile and run slambench
-via our universal and evolving CK program pipeline. 
+Now you should be able to compile and run slambench
+via preset CK program pipeline. 
 
 First, let's try to run CPU slambench while setting CPU and GPU frequency to max:
 <pre>
@@ -201,9 +201,11 @@ parameters), ask you to select one data set, run program 3 times,
 perform some basic statistical analysis of variation,
 and output some run-time characteristics.
 
-Note, that you should not select ''cmd_dse'' as a command line 
-since it has dummies to autotune algorithmic parameters 
-to balance accuracy vs fps and energy, as shown later.
+Note that you should not select ''cmd_dse'' as a command line 
+since it has special CK characters ''$#run_cmd_key_{SOME KEY}#$''
+that will be only substituted by CK during algorithmic parameter
+exploration to balance accuracy vs FPS (execution time) vs power consumption, 
+as shown later.
 
 The typical std output of the execution will be as following:
  {
@@ -229,20 +231,15 @@ The typical std output of the execution will be as following:
     "frames": 4,
     "input_size_x": 640,
     "input_size_y": 480,
-    "opencl_device": "Intel(R) HD Graphics 4400",
-    "opencl_device_units": 20,
-    "opencl_platform": "Intel(R) Corporation",
-    "openmp_max_threads": -1,
     "run_time_fps": 35.16001,
     "run_time_total": 0.113766
   },
   "total_execution_time_from_kernels": 0.18812500000000001
  } 
 
-Importantly, these parameters including ''run_time_state'' are exposed 
-via our OpenME interface, briefly described in the 
-[[AUtotuning-example-hog#Exposing_runtime_parameters_via_xOpenME_interface|next section]]
-of this Getting Started Guide.
+Briefly, these parameters including ''run_time_state'' are exposed 
+via our xOpenME light-weight instrumentation library which described 
+in more detail in [[Autotuning-example-hog#Exposing_runtime_parameters_via_xOpenME_interface|another example]].
 
 It allows to expose video width and height, accelerator name,
 number of compute units, number of OpenMP threads, number of executed

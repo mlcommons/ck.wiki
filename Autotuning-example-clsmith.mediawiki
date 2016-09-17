@@ -33,7 +33,7 @@ artifacts in CK format (for example, for [http://cTuning.org/event/ae-ppopp2016 
 [http://adapt-workshop.org ADAPT], [http://cTuning.org/event/ae-cgo2016 CGO],
 and other conferences and workshops).
 
-Next, we will decribe how to obtain and use CLsmith via CK.
+Next, we will describe how to obtain and use CLsmith via CK.
 
 == Obtaining reusable artifacts ==
 
@@ -106,7 +106,7 @@ $ ./_start_tool_clsmith_pipeline.bat
 </pre>
 
 In case of success, you can automatically explore all kernels from a selected
-data set (compiling and running all OpeNCL kernels) via a pre-defined script:
+data set (compiling and running all OpenCL kernels) via a pre-defined script:
 <pre>
 $ ./explore_datasets_any.bat
 </pre>
@@ -126,7 +126,7 @@ To do so, you will need ''ck-web'' package installed and ck web service stared:
  $ ck start web
 </pre>
 
-Now you can open your favourite web browser with the following link:
+Now you can open your favorite web browser with the following link:
 <pre>
  http://localhost:3344
 </pre>
@@ -203,7 +203,7 @@ We prepare a dummy repository on GITHUB (ck-clsmith), and pulled it via CK:
 === Dependencies ===
 We noticed that original CLsmith has 3 groups of files:
 * OpenCL launcher program
-* Datasets (generated openCL kernels)
+* Datasets (generated OpenCL kernels)
 * Scripts to run experiments, record results and analyze bugs
 
 At the same time, we need a standard compiler and OpenCL library
@@ -467,7 +467,7 @@ Next you can find the same JSON with explanations (do not copy/paste it):
 Then, we copy cl_launcher.c, cl_safe_math_macros.h, CLSmith.h and safe_math_macros.h
 to the newly created entry. We also create a small ''ck_postprocess.py''
 python script that demonstrating how to postprocess XOPENME JSON run-time output
-and possibly embedd own keys/values there:
+and possibly embed own keys/values there:
 
 <pre>
 import json
@@ -518,7 +518,7 @@ that perform experiments:
  $ ck add ck-clsmith:script:explore-datasets
 </pre>
 
-There we created various cusomizable OS or python 
+There we created various customizable OS or python 
 scripts to prepare program pipeline, run experiments,
 analyze and replay them, and visualize tables
 (as described at the beginning of this page).

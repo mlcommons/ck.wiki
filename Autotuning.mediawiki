@@ -5,7 +5,7 @@
 Before using autotuning in CK you should first read [[Getting-started-guide|Getting Started Guide]]
 and how we implement [[Portable-workflows|Portable-workflows]]. The second link also has
 a high-level overview of autotuning opportunities. Basically, our idea is to decouple
-multi-objective autotuning, design explorationmachine learning and run-time adaptation
+multi-objective autotuning, design exploration machine learning and run-time adaptation
 from compilers, hardware and programs, and just treat them as any physical object 
 (our original background was in physics, quantum electronics and AI) as described in
 [http://arxiv.org/abs/1506.06256 P1] and [https://hal.inria.fr/hal-01054763 P2].
@@ -22,7 +22,7 @@ reproducible, reusable and extensible CK workflows via GitHub:
 * Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow].
 * Crowd-benchmarking and crowd-tuning BLAS: [http://github.com/dividiti/gemmbench].
 * [http://github.com/ctuning/reproduce-milepost-project Reproducing MILEPOST experimental workflow (self-tuning compiler)].
-* [[AUtotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]].
+* [[Autotuning-example-clsmith|Converting CLsmith-generated tests (PLDI'15 artifact) to CK (OpenCL compiler testing)]].
 * [[Autotuning-example-slambench|Exploring design space of the OpenCL KFusion program from the PAMELA project (execution time vs accuracy vs energy vs size]].
 * [[Autotuning-example-hog|Autotuning, performance modeling and run-time adaptation (predictive scheduling) of the OpenCL HOG program from the CARP project]].
 * [[Autotuning-example-cuda-programs|Compiling and running simple CUDA and OpenCL applications]].
@@ -433,6 +433,14 @@ Hence, it is possible to see all repositories registered in CK via
  $ ck list repo
 </pre>
 
+Don't forget that it is possible to start compiler flag autotuning of a given program simply 
+as following (as briefly described in [[|Portable-workflows|Getting Started Guide, part II]]):
+<pre>
+ $ ck autotune program:cbench-automotive-susan
+</pre>
+
+However, here we want to provide lower-level details about how it works.
+
 In order to use autotuning in CK, one needs to "set up" program experimental
 pipeline as JSON input, i.e. resolve all dependencies and prepare the default set of
 all parameters. Autotuning module will be then just changing various parameters
@@ -607,6 +615,9 @@ its meta, for example creating meta for new GCC version 7.0.0 from 6.1.0:
  $ vim `ck find compiler:gcc-4.9.0-user`/.cm/desc.json
 </pre>
 
+Note, that we skipped module name in the second parameter ('':gcc-7.0.0-user''). 
+In such case CK reuses module from the first parameter, i.e. ''compiler''.
+
 You can simply add or remove various flags from the "choices" key in the meta.
 
 In order to reuse the new description of compiler flags for your experiments, 
@@ -630,13 +641,16 @@ After that you can go to the ''ck-autotuning'' repository,
 commit changes and push them to GITHUB via 
 (if you have writing rights for this repository, otherwise
 create a pull request) via:
+<pre>
  $ ck where repo:ck-autotuning
- $ cd < above directory >
- $ git commit *
+ $ cd `ck where repo:ck-autotuning`
+ $ git commit .cm/*
+ $ git commit compiler/*
  $ git push
+</pre>
 
 Note, that at this stage researchers can update their repositories
-via ''ck pull all'' and immediatelly take advantage of the new
+via ''ck pull all'' and immediately take advantage of the new
 compiler description in their program pipelines! 
 
 === Autotuning program and recording experiments via CK ===
@@ -647,16 +661,13 @@ autotuning of any choices and monitor any characteristics that pipeline
 (researchers) exposes. At the same time, users can gradually add various 
 universal exploration strategies as extra CK modules (plugins).
 
-It is possible to start automatic tuning of global compiler flags 
-(GCC by default) for ''cbench-automotive-susan'' using CK via 
-
+It is possible to perform automatic tuning of global compiler flags 
+(GCC by default) for ''cbench-automotive-susan'' by preparing the
+following autotuning scenario in the ''autotuning_configuration.json''
+file:
 <pre>
- $ ck autotune pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
-</pre>
+ $ cat > autotuning_configuration.json
 
-Here is a universal autotuning configuration for compiler flags (autotuning_configuration.json):
-
-<pre>
  {
   "choices_order": [
     ["##compiler_flags#*"]
@@ -679,6 +690,13 @@ Here is a universal autotuning configuration for compiler flags (autotuning_conf
   },
   "features_keys_to_process":["##choices#*"]
  }
+
+ Ctrl^D
+</pre>
+
+and then start autotuning via
+<pre>
+ $ ck autotune pipeline:program pipeline_from_file=_setup_program_pipeline_tmp.json @autotuning_configuration.json
 </pre>
 
 Here, the ''choices_order'' key specifies the list of pipeline dictionary keys that
@@ -708,7 +726,7 @@ separate sub-list).
 
 * ''record_params'' - customizes recording procedure. For example, multiple experiments can be recorded in a given ''experiment'' entry (''individual exploration points''). To avoid duplicating points with the same choices (i.e. compiler flags in our case), it is possible to set  "search_point_by_features"="yes", to find similar points by some ''features'' (see next key), aggregate result and perform statistical analysis.
 
-* ''features_keys_to_process'' - specifies a list of features (flat keys including wildcards) that CK will use to find similar sub-experiments and update these sub-experiments, instead of adding duplicate exploration points. In our example, we find similar experiments by all compiler flags.
+* ''features_keys_to_process'' - specifies a list of features (flat keys including wildcards) that CK will use to find similar sub-experiments in CK repository and update these sub-experiments, instead of adding duplicate exploration points. In our example, we will find in repository that an experiment with the same set of flags was already performed, and rather than adding a new point, we will update an existing one and will perform new statistical analysis on an updated point.
 
 Note that, by default, experiments will be recorded in a ''local'' CK repository. You can find recorded experiment entries (with full CID) via
 <pre>
