@@ -76,8 +76,8 @@
 
 === Tools and services ===
 
-* New version of [http://github.com/ctuning/ck Collective Knowledge] with [http://github.com/ctuning/ck/wiki/Portable-workflows rewritten documentation] has been released (several open projects with ARM and General Motors on artifact sharing and reproducible experimentation):
-** [http://cknowledge.org/blog-2016-09-15-summer-CK-digest Summer'16 news]
+* New version of [http://github.com/ctuning/ck Collective Knowledge] with [http://github.com/ctuning/ck/wiki/Portable-workflows rewritten documentation] has been released:
+** [http://cknowledge.org/blog-2016-09-15-summer-CK-digest Many CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 ** [http://cknowledge.org/repo Updated open repository of optimization knowledge]
 
 * [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
