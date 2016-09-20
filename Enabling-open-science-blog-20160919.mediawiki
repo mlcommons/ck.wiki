@@ -1,16 +1,16 @@
 &#91; [[Home|Home]] &gt; [[Enabling-open-science|Open Science]] &#93;
 
 ''Here is our summer'16 digest on collaborative and reproducible research!''
-''If you would like to discuss it, do not hesitate to get in touch with our community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducible research].''
+''Feel free to discuss it with our community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducible research].''
 
 
 === Data sets ===
 
-* Big list of various datasets: [https://github.com/caesar0301/awesome-public-datasets]
+* [https://github.com/caesar0301/awesome-public-datasets Big list of various datasets]
 
 === Events ===
 
-* '''2016.November.18:''' ["http://www.cs.fsu.edu/~nre Numerical Reproducibility at Exascale Workshop (NRE2016)"]. In cooperation with SC16, Salt Lake City, Utah. Submission deadline: '''September 26, 2016'''
+* '''2016.November.18:''' [http://www.cs.fsu.edu/~nre "Numerical Reproducibility at Exascale Workshop (NRE2016)"]. In cooperation with SC16, Salt Lake City, Utah. Submission deadline: '''September 26, 2016'''
 
 * '''2016.October.28-30:''' "Mozilla Festival'16", London, UK
 ** [https://mozillafestival.org/spaces-and-sessions#open-science Open Science Session] with [http://github.com/ctuning/ck Collective Knowledge Tutorial]
