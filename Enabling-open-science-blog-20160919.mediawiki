@@ -36,6 +36,8 @@
 
 * Simon Harper, [https://simon.harper.name/2015/01/06/the-problem-with-computer-science-research-prototypes "The Problem with Computer Science Research Prototypes"]
 
+* G.Fursin and C.Dubach, [http://dl.acm.org/citation.cfm?id=2618142 "Community-driven reviewing and validation of publications"], TRUST'14 @ PLDI'14
+
 * David H. Bailey, [http://www.davidhbailey.com/dhbpapers/reprod.pdf "Facilitating Reproducibility in Scientific Computing: Principles and Practice"]
 
 * Don Monroe, [http://cacm.acm.org/magazines/2015/12/194636-when-data-is-not-enough/fulltext "When Data Is Not Enough"], CACM
@@ -47,8 +49,6 @@
 * Jure Triglav, [http://juretriglav.si/thoughts-on-reproducibility-of-open-scientific-software "Thoughts on reproducibility of open scientific software"]
 
 * Amy E. Hodge, [https://library.stanford.edu/blogs/digital-library-blog/2016/03/sdr-deposit-week-facilitating-reproducibility "SDR Deposit of the Week: Facilitating reproducibility"]
-
-* G.Fursin and C.Dubach, [http://dl.acm.org/citation.cfm?id=2618142 "Community-driven reviewing and validation of publications"], TRUST'14 @ PLDI'14
 
 * Ian P. Gent, [http://arxiv.org/abs/1304.3674v1 "The Recomputation Manifesto"]
 
