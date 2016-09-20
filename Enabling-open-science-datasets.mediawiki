@@ -2,6 +2,7 @@
 
 === Assorted free and open source benchmarks and data sets related to computer engineering ===
 
+* [https://github.com/caesar0301/awesome-public-datasets Big list of various datasets]
 * ARM workload-automation: [https://github.com/ARM-software/workload-automation GitHub link]
 * cTuning programs in [http://github.com/ctuning/ck CK format] participating in [http://cknowledge.org/repo crowdtuning crowd-tuning]: [http://github.com/ctuning/ctuning-programs GitHub link]
 * Thousands of cTuning data sets for [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments crowd-tuning]: [https://github.com/ctuning/ck/wiki/Shared-repos Link]

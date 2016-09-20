@@ -2,7 +2,22 @@
 
 === Assorted articles and presentations  ===
 
-* [http://bit.ly/ck-date16 "Collective Knowledge: towards R&D sustainability"], DATE'16
+* Bruce R. Childers et.al. [http://ceur-ws.org/Vol-1686/WSSSPE4_paper_8.pdf "Active Curation of Artifacts and Experiments is Changing the Way Digital Libraries will Operate"], WSSSPE4
+* Simon Harper, [https://simon.harper.name/2015/01/06/the-problem-with-computer-science-research-prototypes "The Problem with Computer Science Research Prototypes"]
+* Grigori Fursin, et.al. [http://bit.ly/ck-date16 Collective Knowledge: towards R&D sustainability ], DATE 2016
+* David H. Bailey, [http://www.davidhbailey.com/dhbpapers/reprod.pdf "Facilitating Reproducibility in Scientific Computing: Principles and Practice"]
+* G.Fursin and C.Dubach, [http://dl.acm.org/citation.cfm?id=2618142 "Community-driven reviewing and validation of publications"], TRUST'14 @ PLDI'14
+* Don Monroe, [http://cacm.acm.org/magazines/2015/12/194636-when-data-is-not-enough/fulltext "When Data Is Not Enough"], CACM
+* David Rosenthal, [http://blog.dshr.org/2015/11/emulation-virtualization-as.html "Emulation & Virtualization as Preservation Strategies"], ([https://mellon.org/media/filer_public/0c/3e/0c3eee7d-4166-4ba6-a767-6b42e6a1c2a7/rosenthal-emulation-2015.pdf PDF])
+* Dirk Beyer et.al. [http://www.sosy-lab.org/~dbeyer/Publications/2015-SPIN.Benchmarking_and_Resource_Measurement.pdf "BenchExec: Reliable and Reproducible Measurement and Controlling of Computing Resources"]
+* Jure Triglav, [http://juretriglav.si/thoughts-on-reproducibility-of-open-scientific-software "Thoughts on reproducibility of open scientific software"]
+* Amy E. Hodge, [https://library.stanford.edu/blogs/digital-library-blog/2016/03/sdr-deposit-week-facilitating-reproducibility "SDR Deposit of the Week: Facilitating reproducibility"]
+* Ian P. Gent, [http://arxiv.org/abs/1304.3674v1 "The Recomputation Manifesto"]
+* Konrad Hinsen, [http://f1000research.com/articles/3-289/v3 "ActivePapers: a platform for publishing and archiving computer-aided research"]
+* Daniel S. Katz, Arfon M. Smith, [http://arxiv.org/abs/1407.5117 "Implementing Transitive Credit with JSON-LD"]
+* Ryan Chamberlain, Jennifer Schommer, [https://figshare.com/articles/Using_Docker_to_Support_Reproducible_Research/1101910 "Using Docker to Support Reproducible Research"]
+* B. A. Nosek, [http://science.sciencemag.org/content/348/6242/1422.full "Promoting an open research culture"]
+* The Economist, [http://www.economist.com/news/science-and-technology/21690020-reproducibility-should-be-sciences-heart-it-isnt-may-soon?fsrc=scn/fb/te/pe/ed/letsjusttrythatagain "Let's just try that again"]
 * [http://www.pl-enthusiast.net/2015/09/01/pl-conference-papers-to-get-a-journal PL conference papers to get a journal] - discussing ACM proposal to formally recognize conference publications as equal in quality as journal publications - controversial
 * Our experience report with encountered problems in computer systems' research and new proposal for ''community-driven reviewing and validation of publications'' [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]
 * [https://hal.inria.fr/inria-00436029 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]

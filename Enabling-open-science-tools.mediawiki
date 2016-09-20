@@ -3,6 +3,7 @@
 === '''Assorted (offline and online) tools'''<br/> ===
 
 * [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
+**[http://cknowledge.org/blog-2016-09-15-summer-CK-digest Many CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
 **[https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app connected to CK to crowdsource experiments via mobile phones and tablets]
 **[http://github.com/dividiti/ck-caffe Caffe converted to CK to crowd-benchmark and crowdtune this DNN framework]
@@ -14,6 +15,19 @@
 **[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
 **[http://github.com/ctuning/ck/wiki Full documentation]
 
+* [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
+* [https://www.softwareheritage.org Software Heritage - preserving software]
+* [http://www.prisma-statement.org PRISMA: transparent reporting of systematic reviews and meta-analyses]
+* [http://www.consort-statement.org Consort: transparent reporting of trials]
+* [http://ccl.cse.nd.edu/software/umbrella Umbrella] and [http://ccl.cse.nd.edu/software/parrot Parrot] for reproducible research;
+* [http://mozillascience.github.io/code-research-object Mozilla Science Lab -- Code as a Research Object]
+* [https://github.com/mbjones/codemeta "Minimal metadata schemas for science software and code, in JSON and XML"]
+* [https://osf.io Open Science Framework]
+* [https://www.eudat.eu EUDAT: the collaborative Pan-European infrastructure]
+* ScienceExchange: [https://www.scienceexchange.com main website]; [https://www.scienceexchange.com/reproducibility reproducibility page]
+* [https://travis-ci.org Travis CI: Test and Deploy with Confidence]
+* [http://pythonhosted.org/Sumatra Sumatra: automated tracking of scientific computations]
+* [https://ropensci.org R+OpenScience: Transforming science through open data]
 *[https://www.docker.io Docker tool] - pack, ship and run applications as a lightweight container
 *[http://www.virtualbox.org VirtualBox] - create VM images
 *[https://occam.cs.pitt.edu OCCAM] - open curation for computer architecture modeling
