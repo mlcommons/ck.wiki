@@ -1,0 +1,110 @@
+&#91; [[Home|Home]] &gt; [[Enabling-open-science|Open Science]] &#93;
+
+''Here is our summer'16 digest on collaborative and reproducible research!''
+''If you would like to discuss it, do not hesitate to get in touch with our community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducible research].''
+
+
+=== Data sets ===
+
+* Big list of various datasets: [https://github.com/caesar0301/awesome-public-datasets]
+
+=== Events ===
+
+* '''2016.November.18:''' ["http://www.cs.fsu.edu/~nre Numerical Reproducibility at Exascale Workshop (NRE2016)"]. In cooperation with SC16, Salt Lake City, Utah. Submission deadline: '''September 26, 2016'''
+
+* '''2016.October.28-30:''' "Mozilla Festival'16", London, UK
+** [https://mozillafestival.org/spaces-and-sessions#open-science Open Science Session] with [http://github.com/ctuning/ck Collective Knowledge Tutorial]
+** [https://mozillafestival.org/spaces-and-sessions#open-badges Open Badges]
+
+* '''2016.October.27:''' [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation about optimization knowledge sharing using Collective Knowledge Framework]
+
+* '''2016.September.14:''' [http://ctuning.org/ae/pact2016.html Artifact Evaluation for PACT'16 has been completed] (25th International Conference on Parallel Architectures and Compilation Techniques)!
+
+* '''2016.September.12:''' [http://wssspe.researchcomputing.org.uk/wssspe4/agenda "4th Workshop on Sustainable Software for Science: Practice and Experiences (WSSSPE4)"]
+
+* '''2016.February.16:''' [http://www.aaas.org/event/iii-arnold-workshop-modeling-and-code "III Arnold Workshop: Modeling and Code"]
+
+* '''2016.January.18:''' [http://adapt-workshop.org/index2016.html "ADAPT 2016 workshop"] - successfully used community driven artifact and publication reviewing ([https://www.reddit.com/r/adaptworkshop via Reddit])
+
+* '''2015.December.2:''' [http://www.stm-assoc.org/events/innovations-seminar-2015 "Play it again Sam"] - Research reproducibility and reputation management, "Innovations Seminar 2015", An STM Week Event
+
+* '''2015.November.2:''' [http://ipres2015.web.unc.edu "iPRES 2015 - 12th International Conference on Digital Preservation"], University of North Carolina at Chapel Hill
+
+=== Articles ===
+
+* Bruce R. Childers et.al. [http://ceur-ws.org/Vol-1686/WSSSPE4_paper_8.pdf "Active Curation of Artifacts and Experiments is Changing the Way Digital Libraries will Operate"], WSSSPE4
+
+* Simon Harper, [https://simon.harper.name/2015/01/06/the-problem-with-computer-science-research-prototypes "The Problem with Computer Science Research Prototypes"]
+
+* David H. Bailey, [http://www.davidhbailey.com/dhbpapers/reprod.pdf "Facilitating Reproducibility in Scientific Computing: Principles and Practice"]
+
+* Don Monroe, [http://cacm.acm.org/magazines/2015/12/194636-when-data-is-not-enough/fulltext "When Data Is Not Enough"], CACM
+
+* David Rosenthal, [http://blog.dshr.org/2015/11/emulation-virtualization-as.html "Emulation & Virtualization as Preservation Strategies"], ([https://mellon.org/media/filer_public/0c/3e/0c3eee7d-4166-4ba6-a767-6b42e6a1c2a7/rosenthal-emulation-2015.pdf PDF])
+
+* Dirk Beyer et.al. [http://www.sosy-lab.org/~dbeyer/Publications/2015-SPIN.Benchmarking_and_Resource_Measurement.pdf "BenchExec: Reliable and Reproducible Measurement and Controlling of Computing Resources"]
+
+* Jure Triglav, [http://juretriglav.si/thoughts-on-reproducibility-of-open-scientific-software "Thoughts on reproducibility of open scientific software"]
+
+* Amy E. Hodge, [https://library.stanford.edu/blogs/digital-library-blog/2016/03/sdr-deposit-week-facilitating-reproducibility "SDR Deposit of the Week: Facilitating reproducibility"]
+
+* G.Fursin and C.Dubach, [http://dl.acm.org/citation.cfm?id=2618142 "Community-driven reviewing and validation of publications"], TRUST'14 @ PLDI'14
+
+* Ian P. Gent, [http://arxiv.org/abs/1304.3674v1 "The Recomputation Manifesto"]
+
+* Konrad Hinsen, [http://f1000research.com/articles/3-289/v3 "ActivePapers: a platform for publishing and archiving computer-aided research"]
+
+* Daniel S. Katz, Arfon M. Smith, [http://arxiv.org/abs/1407.5117 "Implementing Transitive Credit with JSON-LD"]
+
+* Ryan Chamberlain, Jennifer Schommer, [https://figshare.com/articles/Using_Docker_to_Support_Reproducible_Research/1101910 "Using Docker to Support Reproducible Research"]
+
+* B. A. Nosek, [http://science.sciencemag.org/content/348/6242/1422.full "Promoting an open research culture"]
+
+* The Economist, [http://www.economist.com/news/science-and-technology/21690020-reproducibility-should-be-sciences-heart-it-isnt-may-soon?fsrc=scn/fb/te/pe/ed/letsjusttrythatagain "Let's just try that again"]
+
+* Grigori Fursin, et.al. [http://bit.ly/ck-date16 Collective Knowledge: towards R&D sustainability ], DATE 2016
+
+=== Initiatives ===
+
+* ACM initiative to unify Artifact Evaluation badging: [http://www.acm.org/publications/policies/artifact-review-badging "Result and Artifact Review and Badging"]
+
+* [https://wilkie.github.io/reproducibility-site/rubric.html Overview of various reproducibility frameworks]
+
+=== Jokes ===
+
+* [http://www.jir.com Journal of Irreproducible Results]
+
+=== Tools and services ===
+
+* New version of [http://github.com/ctuning/ck Collective Knowledge] with [http://github.com/ctuning/ck/wiki rewritten documentation] has been released (several open projects with ARM and General Motors on artifact sharing and reproducible experimentation):
+** [https://github.com/ctuning/ck/wiki/Portable-workflows Portable workflows documentation]
+** [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems presentation of CK-powered project with ARM]
+** [https://github.com/dividiti/ck-caffe CK-powered benchmarking of Caffe (Deep Neural Network framework)]
+** [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments New Android app to crowdsource experiments]
+** [http://cknowledge.org/repo Updated open repository of optimization knowledge]
+
+* [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
+
+* [https://www.softwareheritage.org Software Heritage - preserving software]
+
+* [http://www.prisma-statement.org PRISMA: transparent reporting of systematic reviews and meta-analyses]
+
+* [http://www.consort-statement.org Consort: transparent reporting of trials]
+
+* [http://ccl.cse.nd.edu/software/umbrella Umbrella] and [http://ccl.cse.nd.edu/software/parrot Parrot] for reproducible research;
+
+* [http://mozillascience.github.io/code-research-object Mozilla Science Lab -- Code as a Research Object]
+
+* [https://github.com/mbjones/codemeta "Minimal metadata schemas for science software and code, in JSON and XML"]
+
+* [https://osf.io Open Science Framework]
+
+* [https://www.eudat.eu EUDAT: the collaborative Pan-European infrastructure]
+
+* ScienceExchange: [https://www.scienceexchange.com main website]; [https://www.scienceexchange.com/reproducibility reproducibility page]
+
+* [https://travis-ci.org Travis CI: Test and Deploy with Confidence]
+
+* [http://pythonhosted.org/Sumatra Sumatra: automated tracking of scientific computations]
+
+* [https://ropensci.org R+OpenScience: Transforming science through open data]
