@@ -67,6 +67,9 @@ software and hardware:
 * [[Enabling-open-science-jokes|Collection of jokes]]
 * [[Enabling-open-science-events|Collection of related events]]
 
+== Blog ==
+* [[Enabling-open-science-blog-20160919|Summer'16 digest]]
+
 == Our events ==
 
 * [http://cTuning.org/ae Artifact Evaluation procedures for computer systems conferences]
