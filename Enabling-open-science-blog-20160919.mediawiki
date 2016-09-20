@@ -78,7 +78,7 @@
 
 * New version of [http://github.com/ctuning/ck Collective Knowledge] with [http://github.com/ctuning/ck/wiki rewritten documentation] has been released (several open projects with ARM and General Motors on artifact sharing and reproducible experimentation):
 ** [https://github.com/ctuning/ck/wiki/Portable-workflows Portable workflows documentation]
-** [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems presentation of CK-powered project with ARM]
+** [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems Presentation of CK-powered project with ARM]
 ** [https://github.com/dividiti/ck-caffe CK-powered benchmarking of Caffe (Deep Neural Network framework)]
 ** [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments New Android app to crowdsource experiments]
 ** [http://cknowledge.org/repo Updated open repository of optimization knowledge]
