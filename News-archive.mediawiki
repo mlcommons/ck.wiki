@@ -21,7 +21,7 @@
 * Stable Collective Knowledge v1.7.2 has been released. See [https://github.com/ctuning/ck/releases/tag/V1.7.2 release notes].
 * Congratulations to Abdul Memon (advised by [http://fursin.net/research.html Grigori Fursin] from the [http://cTuning.org cTuning foundation]) for successfully defending his thesis "[https://arxiv.org/abs/1506.06256 Crowdtuning: Towards Practical and Reproducible Auto-tuning via Crowdsourcing and Predictive Analytics]" in the [https://en.wikipedia.org/wiki/University_of_Paris-Saclay University of Paris-Saclay]. Most of the software, data sets and experiments are not only reproducible but also shared as reusable and extensible components via Collective Mind and [http://cknowledge.org/repo CK]!
 
-=== 2016.June ==
+=== 2016.June ===
 
 * Thanks to a one-year grant from [http://www.microsoft.com/ Microsoft], we have moved [http://cknowledge.org/repo Collective Knowledge Repository] to [http://azure.microsoft.com/ Azure cloud]!
 * Our [https://arxiv.org/abs/1506.06256 Collective Knowledge approach] for collaborative and reproducible experimentation was presented at the [https://ec.europa.eu/digital-single-market/en/news/smart-anything-everywhere-workshop-enhancing-digital-transformation-european-smes Smart Anything Everywhere Workshop: Enhancing digital transformation in European SMEs]!
