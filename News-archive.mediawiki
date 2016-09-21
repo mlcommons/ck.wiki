@@ -4,6 +4,7 @@
 * Upcoming CK presentation at [ARM TechCon'16 (Oct. 27)](http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems);
 
 === 2016.September ===
+* Summer'16 digest on reproducible research and open science is available: [[Enabling-open-science-blog-20160919|wiki]]
 * CK repository to crowd-benchmark and crowd-tuning CAFFE (DNN framework) is now available [here](http://github.com/dividiti/ck-caffe);
 * Fully updated documentation is now [available](http://github.com/ctuning/ck/wiki);
 * We have moved Open Science resources [here](http://github.com/ctuning/ck/wiki/Enabling-Open-Science);
