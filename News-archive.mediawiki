@@ -43,3 +43,6 @@
 
 === 2014.December ===
 * CK and ARM has received [HiPEAC technology transfer award](https://www.hipeac.net/research/technology-transfer-awards/2014).
+
+=== 2014.November ===
+* [http://twitter.com/grigori_fursin Grigori Fursin] started development of Collective Knowledge (open research framework) from scratch under BSD-license in the [http://cTuning.org non-profit cTuning foundation] funded by [http://tetracom.eu EU TETRACOM project]!
