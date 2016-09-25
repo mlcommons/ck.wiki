@@ -243,11 +243,30 @@ To specify which tests to run, you may use one or more of the following argument
 
 Tests for a module must reside in the ''test/'' directory in the module's CK entry. It's highly recommended that the files are named ''test_SOMETHING.py' (replace _SOMETHING_ with something meaningful), as this is the default filename pattern. 
 
-Tests are Python modules. The ''ck'', ''work'' and ''cfg'' variables are injected by CK (just like they are for the modules). 
+Tests are Python modules. The ''ck'', ''work'' and ''cfg'' variables are injected by CK (just like they are for the modules). Also, ''test_util'' variable is injected, which contains functions to help writing tests. More on this below.
 
 Tests Python modules must contain classes extending from ''unittest.TestCase''. The actual testing methods are method of these classes called ''test_*''. More information on standard tools for writing tests can be found here: https://docs.python.org/2/library/unittest.html
 
-One can look at the kernel's tests for some examples: ''ck/repo/module/kernel/test/test_kernel.py'' and ''ck/repo/module/kernel/test/test_original_tests.py''.
+One can look at the kernel's tests for some examples: 
+* ''ck/repo/module/kernel/test/test_kernel.py''
+* ''ck/repo/module/kernel/test/test_original_tests.py''.
+* ''ck/repo/module/kernel/test/test_mgmt.py''
+
+===== Test utility functions =====
+
+''test_util'' is a module, which is automatically injected in test modules as the ''test_util'' variable. It provides certain functions to facilitate tests writing. They come as [https://docs.python.org/2/reference/datamodel.html#context-managers With-statement context managers]. This means they're meant to be used as follows:
+
+```python
+with test_util.tmp_file(content='abcd') as fname:
+    # fname is a variable 'yielded' from the tmp_file context manager.
+    # It is the path to a temporary file with the given content,
+    # which was created on entering this 'with' block.
+    # The file will be automatically deleted before leaving this 'with' block.
+```
+
+The ''test_util'' module is located here: '''ck/repo/module/test/test_util.py'''
+
+Please, take a look at the code for the information about functions it provides. Examples of their usage can be found in the kernel tests. 
 
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
