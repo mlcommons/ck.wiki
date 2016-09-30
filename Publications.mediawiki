@@ -12,6 +12,8 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", Anton Lokhmotov and Grigori Fursin, IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference with BibTex] ]
 
+* "Collaborative design and optimization using Collective Knowledge", Anton Lokhmotov and Grigori Fursin, MULTIPROG'16 @ HiPEAC'16, Prague, Czech Republic, 2016 [ [http://research.ac.upc.edu/multiprog/multiprog2016/papers/multiprog-16.pdf PDF] ]
+
 * "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015 [ [http://arxiv.org/abs/1506.06256 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article with BibTex] ]
 
 * "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014 [ [https://hal.inria.fr/hal-01054763 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article with BibTex] ]
