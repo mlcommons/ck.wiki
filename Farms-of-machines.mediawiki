@@ -3,9 +3,5 @@
 
 
 
-You may also check out (and reference if useful) our [[Publications|related publications]]
-with long term vision, [http://cTuning.org/ae Artifact Evaluation initiate] for major ACM 
-computer systems' conferences, [http://cknowledge.org/interactive-report interactive and
-reproducible article] about OpenCL autotuning and machine learning based run-time adaptation,
-and ask questions or simply keep in touch with the community via 
-[https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
+If you have questions or feedback, do not hestiate to get in touch with the community 
+via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
