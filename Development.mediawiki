@@ -268,5 +268,18 @@ The ''test_util'' module is located here: '''ck/repo/module/test/test_util.py'''
 
 Please, take a look at the code for the information about functions it provides. Examples of their usage can be found in the kernel tests. 
 
+=== Running tests manually ===
+
+Go to CK folder and run tests:
+
+* Python2: ''python -m tests.test''
+* Python3: ''python3 -m tests.test''
+
+Check coverage:
+
+* ''coverage run -m tests.test''
+
+You can then see the coverage in the ''coverage.html'' file.
+    
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
