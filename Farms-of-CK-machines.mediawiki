@@ -1,7 +1,156 @@
 &#91; [[Home|Home]] &#93;
 
+Researchers often want to validate their ideas and experiments 
+(benchmarking, autotuning, new predictive modeling algorithm, etc) 
+across different machines with different environment 
+(OS, libraries, compilers, etc). 
+However, it is  often a very non-trivial task
+that can easily eat all available research time.
 
+To solve this problem, we provided a module ''machine''
+in the [ http://github.com/ctuning/ck-env CK env repository]
+to add, describe and control the status of any available machine 
+as a target for experiments. 
 
+It can be any local Linux, MacOS or Windows host,
+Linux/MacOS machines accessed via SSH, an Android device connected 
+via ADB or [https://github.com/ARM-software/workload-automation ARM's Workload Automation framework, 
+and a Windows based device connected via [ http://github.com/ctuning/ck-crowdnode CK crowdnode].
 
-If you have questions or feedback, do not hestiate to get in touch with the community 
+=== Adding new machine ===
+
+First, you need to make sure that you have ''ck-env'' repository installed:
+
+<pre> 
+ $ ck pull repo:ck-env
+</pre>
+
+You may also want to update all other repositories (we suggest to do it regularly):
+
+<pre> 
+ $ ck pull all --kernel
+</pre>
+
+Make sure that your target machine is connected or online (unless it's your host machine).
+
+Just for example, let's consider that you want to use an Android device connected to your host
+as a target for your experiments.
+
+Now you can describe this new machine as following (let's name it ''my-android-machine''):
+
+<pre> 
+ $ ck add machine:my-android-machine
+</pre>
+
+You will be asked various questions about the type of this machine. In our case,
+you need to select ''1) CK: Android machine accessed via adb''. 
+CK will attempt to automatically detect various properties of your connected device
+including Android version, device ID, ABI, required SDK, etc, and will eventually 
+add a CK entry ''machine:my-android-machine''.
+
+Note, if you have another Android device, you can add it using the same procedure
+(just name your target differently).
+
+=== Checking status of a farm ===
+
+You can now check the status of all target machines registered in the CK fromthe command line simply via
+
+<pre> 
+ $ ck show machine
+</pre>
+
+You can also view their status in your browser:
+
+<pre>
+ $ ck browse machine
+</pre>
+
+You can check the status of a give machine via
+
+<pre>
+ $ ck check machine:my-android-machine
+</pre>
+
+or in JSON (to use it during automation of experiments):
+
+<pre>
+ $ ck check machine:my-android-machine --out=json
+ $ ck check machine --help
+</pre>
+
+=== Using CK widget to detect machine parameters ===
+
+It is now possible to use CK widgets ''platform*'' to detect various parameters
+of machines in a farm by specifying ''--target='' flag:
+
+<pre>
+ $ ck detect platform.os --target=my-android-machine
+ $ ck detect platform.cpu --target=my-android-machine
+ $ ck detect platform.gpu --target=my-android-machine
+ $ ck detect platform --target=my-android-machine
+</pre>
+
+If you want to use these widgets in your own modules, you can obtain their JSON API
+using ''--help'' flag:
+
+<pre>
+ $ ck detect platform --help
+</pre>
+
+=== Compiling and running workloads on target machines ===
+
+You can now easily compile and run any workload shared in CK format (module ''program'')
+using any target machine from the farm.
+
+Let's consiser application for image corner detection (often used in automotive industry):
+
+<pre>
+ $ ck list program
+ $ ck list program:*susan
+</pre>
+
+If you want to compile it for Android device, do not forget to download and install Android NDK
+and Android SDK (CK will then automatically detect it on your Linux/MacOS or Windows machine):
+* https://developer.android.com/ndk/downloads/index.html
+* https://developer.android.com/studio/index.html
+
+Now you can compile this benchmark simply as following:
+
+<pre>
+ $ ck compile program:cbench-automotive-susan --speed --target=my-android-machine
+</pre>
+
+In case of successful compilation, you can now run it on your device as following
+
+<pre>
+ $ ck run program:cbench-automotive-susan --target=my-android-machine
+</pre>
+
+Note, that you can compile and run program in one go via CK universal program
+pipeline (the one which is used in autotuning, crowd-tuning and crowd-benchmarking):
+
+<pre>
+ $ ck pipeline program:cbench-automotive-susan --speed --target=my-android-machine
+</pre>
+
+=== Autotuning and crowdtuning on target machines ===
+
+Above organization allows us to reuse CK-based universal, multi-dimensionsal
+and multi-objective autotuning plugins ([https://hal.inria.fr/hal-01054763 1]) 
+for any machine in your farm as following:
+
+<pre>
+ $ ck autotune program:cbench-automotive-susan --target=my-android-machine
+</pre>
+
+If you want to share your optimization knowledge via [http://cknowledge.org/repo public repository]
+(as described in [http://arxiv.org/abs/1506.06256 1] and [http://bit.ly/ck-date16 2]), you can participate in crowdtuning via
+
+<pre>
+ $ ck crowdtune program:cbench-automotive-susan --target=my-android-machine
+</pre>
+
+=== Questions and feedback ===
+
+If you have questions or feedback, do not hesitate to get in touch with the community 
 via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
