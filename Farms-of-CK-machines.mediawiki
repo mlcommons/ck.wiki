@@ -53,7 +53,7 @@ Note, if you have another Android device, you can add it using the same procedur
 
 === Checking status of a farm ===
 
-You can now check the status of all target machines registered in the CK fromthe command line simply via
+You can now check the status of all target machines registered in the CK from the command line simply via
 
 <pre> 
  $ ck show machine
@@ -102,7 +102,7 @@ using ''--help'' flag:
 You can now easily compile and run any workload shared in CK format (module ''program'')
 using any target machine from the farm.
 
-Let's consiser application for image corner detection (often used in automotive industry):
+Let's consider application for image corner detection (often used in automotive industry):
 
 <pre>
  $ ck list program
@@ -135,7 +135,7 @@ pipeline (the one which is used in autotuning, crowd-tuning and crowd-benchmarki
 
 === Autotuning and crowdtuning on target machines ===
 
-Above organization allows us to reuse CK-based universal, multi-dimensionsal
+Above organization allows us to reuse CK-based universal, multi-dimensional
 and multi-objective autotuning plugins ([https://hal.inria.fr/hal-01054763 1]) 
 for any machine in your farm as following:
 
