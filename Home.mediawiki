@@ -11,7 +11,7 @@
 * Introduction
 ** '''[[Getting-started-guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
 ** '''[[Portable-workflows|Getting Started Guide 2 (enabling SW/HW independent research workflows)]]'''
-** '''[[Farms-of-machines|Getting Started Guide 3 (creating farms of machines for CK-powered experiments)]]'''
+** '''[[Farms-of-CK-machines|Getting Started Guide 3 (creating farms of machines for CK-powered experiments)]]'''
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
 ** [[Tutorial|CK live tutorials]]'''''
