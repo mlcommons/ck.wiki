@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+=== Intro ===
+
 Researchers often want to validate their ideas and experiments 
 (benchmarking, autotuning, new predictive modeling algorithm, etc) 
 across different machines with different environment 
@@ -14,8 +16,8 @@ as a target for experiments.
 
 It can be any local Linux, MacOS or Windows host,
 Linux/MacOS machines accessed via SSH, an Android device connected 
-via ADB or [https://github.com/ARM-software/workload-automation ARM's Workload Automation framework, 
-and a Windows based device connected via [ http://github.com/ctuning/ck-crowdnode CK crowdnode].
+via ADB or [https://github.com/ARM-software/workload-automation ARM's Workload Automation framework], 
+and a Windows based device connected via [http://github.com/ctuning/ck-crowdnode CK crowdnode].
 
 === Adding new machine ===
 
