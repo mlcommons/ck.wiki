@@ -15,10 +15,10 @@
 <p>
 We have developed our open source [http://github.com/ctuning/ck Collective Knowledge framework] and [http://cknowledge.org/repo live repository]
 to enable collaborative and reproducible research and experimentation with an [http://adapt-workshop.org/motivation2016.html open publication model].
-Since 2008, we regularly publish various [[Research-and-development-challenges]] in computer engineering 
+Since 2008, we regularly publish various [[Research-and-development-challenges|research development challenges]] in computer engineering 
 which have been (or not yet) solved with the help of the academic and industrial community. Note that our idea 
 is not just to solve some problem, but also to share all artifacts as reusable components with a unified API
-to let other researchers easily build upon them while contributing to Collective Knowledge!
+to let other researchers easily build upon them while contributing to [http://cknowledge.org Collective Knowledge]!
 We also collect links to various related initiatives, repositories, tools, articles and events - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
 and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
