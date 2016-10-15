@@ -36,8 +36,6 @@ In the mean time, you can add your modules manually at the end of this list.
 
 == Shared modules and their actions (automatically generated list) ==
 
-
-
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -83,6 +81,18 @@ Desc: announcements about jobs<br>
 CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
 
+=== apk (ck-env) ===
+
+Desc: APK entries<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''add'' - add apk
+* ''detect'' - detect installed APKs
+* ''install'' - install APK
+* ''uninstall'' - uninstall APK
+
 === award (ck-dissemination-modules) ===
 
 Desc: awards<br>
@@ -123,6 +133,17 @@ Actions (functions):
 * ''extract_to_pipeline'' - prepare compiler flag choices for universal tuning via program pipeline (experimental workflow)
 * ''html_viewer'' - viewing compiler description as HTML
 
+=== crowdnode (ck-env) ===
+
+Desc: module providing API to communicate with various ck-crowdnodes ...<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''pull'' - pull file from ck-crowdnode
+* ''push'' - push file to ck-crowdnode
+* ''shell'' - execute command on ck-crowdnode
+
 === dataset (ck-autotuning) ===
 
 Desc: datasets<br>
@@ -150,6 +171,12 @@ Actions (functions):
 
 Desc: demos<br>
 CK Repo URL: default
+
+
+=== device (ck-env) ===
+
+Desc: description of a given device for crowd-benchmarking and crowd-tuning<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 
 === dissemination.announcement (ck-dissemination-modules) ===
@@ -312,6 +339,15 @@ Actions (functions):
 * ''sort_table'' - sort table, substitute index with a sequence (html)
 * ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
 * ''substitute_x_with_loop'' - substitute x axis in table with a sequence
+
+=== experiment.bench.workload.android (ck-wa) ===
+
+Desc: crowd-benchmark shared workloads via ARM WA framework<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
 
 === experiment.check.algorithm.scalability (ck-crowdtuning) ===
 
@@ -641,6 +677,19 @@ Actions (functions):
 
 * ''setup'' - setup CK (user, license, indexing, web service, etc)
 
+=== machine (ck-env) ===
+
+Desc: description of a given machine for crowd-benchmarking and crowd-tuning<br>
+CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+
+Actions (functions):
+
+* ''add'' - add new machine description
+* ''browse'' - browse machines (open browser)
+* ''check'' - check machine status (online/offline)
+* ''init'' - init machine and update input
+* ''show'' - show available target machines and their status
+
 === math.conditions (ck-analytics) ===
 
 Desc: check conditions<br>
@@ -727,6 +776,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 Actions (functions):
 
 * ''find_close'' - find the most close description for the host OS
+* ''shell'' - shell in OS
 
 === package (ck-env) ===
 
@@ -781,6 +831,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''browse'' - browse platforms participated in experiment crowdsourcing (crowd-benchmarking and crowd-tuning)
 * ''deinit'' - de-initialize device (put shared computational devices to powersave mode after experiments)
 * ''detect'' - detect various properties (features) of a given platform
 * ''exchange'' - exchange various information with a public server (for crowd-benchmarking/crow-tuning)
@@ -795,6 +846,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''browse'' - browse platform.cpu participated in experiment crowdsourcing (crowd-benchmarking and crowd-tuning)
 * ''detect'' - detect various properties (features) of a given CPU
 * ''set_freq'' - set frequency of a given CPU (if supported)
 * ''show'' - viewing entries as html
@@ -817,6 +869,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''browse'' - browse platform.gpu participated in experiment crowdsourcing (crowd-benchmarking and crowd-tuning)
 * ''detect'' - detect various properties (features) of a given GPU
 * ''set_freq'' - set frequency of a given GPU (if supported)
 * ''show'' - viewing entries as html
@@ -834,6 +887,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''browse'' - browse platform.nn participated in experiment crowdsourcing (crowd-benchmarking and crowd-tuning)
 * ''detect'' - detect various properties (features) of a given neural network accelerator
 * ''set_freq'' - set frequency of a given neural network accelerator (if supported)
 * ''show'' - viewing entries as html
@@ -845,6 +899,7 @@ CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
 
 Actions (functions):
 
+* ''browse'' - browse platform.os participated in experiment crowdsourcing (crowd-benchmarking and crowd-tuning)
 * ''detect'' - detect various properties (features) of a host and target OS
 * ''show'' - viewing entries as html
 
@@ -1046,7 +1101,7 @@ CK Repo URL: default
 Actions (functions):
 
 * ''cmd'' - show cmd
-* ''test'' - test CK functionality (under development)
+* ''run'' - test CK functionality
 
 === tmp (default) ===
 
@@ -1062,11 +1117,13 @@ CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemi
 
 === wa (ck-wa) ===
 
-Desc: ARM workload automation wrapper<br>
-CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+Desc: CK front-end for ARM workload automation<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
 
 Actions (functions):
 
+* ''configure'' - configure device
+* ''crowdbench'' - crowd benchmark Android workloads via CK public repository (cknowledge.org/repo)
 * ''dashboard'' - ARM workload automation dashboard
 * ''import'' - import workloads from original WA
 * ''list'' - list workloads
@@ -1075,32 +1132,41 @@ Actions (functions):
 * ''runx'' - run workload via CK pipeline
 * ''show'' - WA dashboard
 
-=== wa-agenda (ck-wa) ===
-
-Desc: WA agenda<br>
-CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
-
-Actions (functions):
-
-* ''read'' - read WA agenda from .yaml, .json or entry
-
 === wa-device (ck-wa) ===
 
-Desc: configure device<br>
-CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+Desc: WA device in CK format<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
 
-Actions (functions):
 
-* ''add'' - add connected device
+=== wa-params (ck-wa) ===
+
+Desc: Cached WA parameters in CK format<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+
 
 === wa-result (ck-wa) ===
 
 Desc: WA results<br>
-CK Repo URL: [https://github.com/dividiti/ck-wa ck-wa]
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
 
 Actions (functions):
 
 * ''show'' - show results
+
+=== wa-scenario (ck-wa) ===
+
+Desc: common workload automation scenarios<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+
+Actions (functions):
+
+* ''add'' - add scenario (semi-manual)
+
+=== wa-tool (ck-wa) ===
+
+Desc: WA tool (instrument) in CK format<br>
+CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+
 
 === web (default) ===
 
