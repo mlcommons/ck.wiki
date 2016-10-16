@@ -4,7 +4,8 @@
 
 *[http://github.com/ctuning/ck Collective Knowledge] - sharing and reusing artifacts with distributed ID via GitHub
 **[http://cknowledge.org/repo CK-based open repository]
-**[http://github.com/dividiti/ck-caffe Caffe converted to CK to crowd-benchmark and crowdtune this DNN framework]
+**[http://github.com/ctuning/ck-wa CK front-end developed by ARM and cTuning foundation for systematic and reproducible benchmarking and tuning of real workloads]
+**[http://github.com/dividiti/ck-caffe CK worklow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization]
 **[http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK (OpenCL crowd-testing)]
 **[http://github.com/ctuning/reproduce-pamela-project PACT'16 artifact converted to CK (multi-objective SLAM autotuning)]
 **[http://github.com/ctuning/reproduce-carp-project Artifact repository for EU FP7 CARP project (polyhedral optimization)]

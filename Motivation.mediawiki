@@ -109,6 +109,7 @@ researchers start new experiments or reproduce others' results
 in minutes rather than days and weeks, as described here:
 * http://cknowledge.org/interactive-report
 * http://github.com/dividiti/ck-caffe
+* http://github.com/ctuning/ck-wa
 * http://github.com/ctuning/ck/wiki/Autotuning-example-slambench
 * https://github.com/ctuning/ck/wiki/Autotuning-example-clsmith
 * http://github.com/ctuning/reproduce-pamela-project
