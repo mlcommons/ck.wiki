@@ -277,7 +277,7 @@ Go to CK folder and run tests:
 
 Check coverage:
 
-* ''coverage run -m tests.test''
+* ''coverage run -m tests.test && coverage html''
 
 You can then see the coverage in the ''htmlcov/index.html'' file.
     
