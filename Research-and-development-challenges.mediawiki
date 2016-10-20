@@ -1,3 +1,74 @@
 &#91; [[Home|Home]] &#93;
 
-=== Open challenges - intro ===
+=== Introduction to open challenges ===
+
+Having an interdisciplinary background in physics, electronics and AI,
+we have been trying to bring the methodology from natural sciences 
+for systematic, collaborative and reproducible experimentation to computer engineering 
+for more than a decade ([https://hal.inria.fr/hal-01006563 new publication model], 
+[http://cTuning.org/history.html cTuning history]).
+
+Our idea was to enable continuous sharing of artifacts and results 
+along with publications to be validated and improved by the community.
+This would also let the community focus on innovation rather than
+wasting time rebuilding experimental setups from numerous articles.
+
+However, we faced numerous problems including ever changing hardware
+and software stack, stochastic behavior of computer systems,
+lack of large, diverse and representative workloads, and lack
+of mechanisms for efficient knowledge sharing and reuse.
+
+Eventually, we decided to develop a common experimental framework
+and repository to let researchers share all their artifacts and 
+workflows in some format, crowdsource empirical experiments and 
+exchange results with the community. 
+
+The first framework and repository, called cTuning, has been released
+in 2008 ([http://cTuning.org cTuning.org], [https://hal.inria.fr/inria-00436029 article]), 
+and immediately helped enable the world's first machine learning based compiler 
+([http://www-03.ibm.com/press/us/en/pressrelease/27874.wss IBM's press-release], 
+[http://cTuning.org/project-milepost project website], 
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC paper]).
+
+Importantly, having common infrastructure and repository of optimization knowledge
+combined with statistical analysis and predictive analytics enabled crowdsourcing 
+of empirical experiments similar to [http://setiathome.berkeley.edu/ SETI@home],
+and open challenges in computer systems' research similar to [https://www.kaggle.com Kaggle].
+
+Furthermore, the new portable version of cTuning technology 
+([http://github.com/ctuning/ck Collective Knowledge aka CK])
+considerably simplifies open challenges by letting users share their artifacts 
+as reusable Python components with JSON API; quickly prototype experimental workflows 
+(such as multi-objective autotuning); automate, crowdsource and reproduce experiments; 
+unify predictive analytics (scikit-learn, R, DNN); and enable interactive articles.
+
+Thus, researchers can now easily build upon others' work, quickly prototype new ideas,
+validate them with the help of the community (see [http://cknowledge.org/repo public results]), 
+and share back improved artifacts via GitHub!
+
+
+
+=== Open Challenges in computer engineering ===
+
+
+=== Unsorted ===
+
+
+=== Archive ===
+
+
+=== Questions/comments/discussions ===
+
+Please subscribe to our mailing lists:
+
+* Open, collaborative and reproducible R&D including knowledge preservation, sharing and reuse: http://groups.google.com/group/collective-knowledge
+* Software and hardware multi-objective (performance/energy/accuracy/size/reliability/cost) benchmarking, autotuning, crowdtuning and run-time adaptation: http://groups.google.com/group/ctuning-discussions
+
+=== Acknowledgments ===
+
+This open initiative is coordinated by the [http://cTuning.org cTuning foundation] (non-profit research organization)
+We thank the [http://dividiti.com dividiti] for continuing support. We would also like to
+thank Microsoft Research program for one-year grant to host the [http://cknowledge.org/repo CK live repository with crowdsourced experiments] 
+in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
