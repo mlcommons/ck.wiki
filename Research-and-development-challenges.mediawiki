@@ -140,7 +140,7 @@ we had several successful stories improving GCC within GSOC program!
 * '''Related info:''' [http://arxiv.org/abs/1511.02725 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
 
-=== Unsorted (2007-2014) ===
+=== Unsorted challenges (2007-2014) ===
 
 Open challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
 
