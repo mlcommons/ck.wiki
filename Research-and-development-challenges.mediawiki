@@ -55,6 +55,13 @@ and share back improved artifacts via GitHub!
 
 * General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
 
+=== Our events with open challenges ===
+* [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
+* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 (Santa Clara, USA)]
+* [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
+* [http://cTuning.org/ae Artifact Evaluation sessions at PPoPP,CGO,ADAPT,PACT in 2014-2016]
+* [http://ctuning.org/wiki/index.php/Dissemination:HiPEAC3_Thematic_Session:Collective_Tuning HiPEAC thematic session in 2012 (Göteborg, Sweden)]
+
 === <b>Current open challenges in computer engineering</b> ===
 
 Here our academic and industrial partners share open R&D challenges 
@@ -69,9 +76,11 @@ we had several successful stories improving GCC within GSOC program!
 
 ==== Improving ARM's Workload Automation ====
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
-==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
-==== Sharing realistic workload (programs/kernels, data sets and tools) in CK format ====
 ==== Improving Caffe crowd-benchmarking ====
+==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
+==== Sharing realistic workload (programs/kernels, data sets and tools) in the CK format ====
+==== Making any algorithm more efficient and sharing it in the CK format ====
+==== Crowdsourcing GCC and LLVM tuning ====
 ==== Comparing and tuning DNN frameworks ====
 ==== Creating univeral workload auto-tuner and crowd-tuner ====
 ==== Enabling fine-grain auto-tuning support in GCC ====
@@ -82,11 +91,13 @@ we had several successful stories improving GCC within GSOC program!
 
 
 
+* 2007-2014: Challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
+** Improving Interactive Compilation Interface for GCC (fine-grain tuning, function cloning for adaptive applications and program instrumentation): [http://ctuning.org/wiki/index.php/CTools:ICI:Projects main wiki], 
 
 === Archive ===
 
-
-
+* '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework has been added to mainline GCC 4.6+!
+* '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki].
 
 === Questions/comments/discussions ===
 
