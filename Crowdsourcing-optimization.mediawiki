@@ -71,6 +71,11 @@ $ ck autotune program:{above program name}
 
 Don't hesitate to provide feedback or ask questions using our [https://groups.google.com/forum/#!forum/collective-knowledge public CK mailing list]!
 
+Extra crowd-tuning and crowd-benchmarking scenarios are available in third-party repositories. 
+Please check their readme to find out how to participate:
+* ARM uses CK to crowd-benchmark and crowd-tuning realistic workloads: [https://github.com/ctuning/ck-wa]
+* General Motors and dividiti uses CK to crowd-benchmark and crowd-tune Caffe and other DNN frameworks: [http://github.com/dividiti/ck-caffe]
+
 == Crowd results ==
 
 You can find current results [http://cTuning.org/crowd-results here]. Note that collected results are immediately classified (for example, workloads vs optimizations) using active learning. This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see our papers for more details.
@@ -91,7 +96,14 @@ It's not yet very user friendly, but you can already do it following [[Sharing-w
 We plan to gradually improve and simplify this process!
 
 == Plans ==
-Our collaborative approach opens up many interesting R&D opportunities. Our current shared experimental scenarios including GCC and LLVM compiler flag tuning, and we plan to add automatic GCC/LLVM comparison, creation of small and representative benchmarks, OpenCL/CUDA tuning, scalability testing, compiler bug detection and numerical stability analysis (see CK-based interactive report: http://cknowledge.org/interactive-report )! We also encourage the community to share more realistic workloads 
+Our collaborative approach opens up many interesting R&D opportunities as well
+as collaborative solving of [[Research-and-development-challenges|open challenges]]. 
+Our current shared experimental scenarios including GCC and LLVM compiler flag
+tuning, and we plan to add automatic GCC/LLVM comparison, creation of small and
+representative benchmarks, OpenCL/CUDA tuning, scalability testing, compiler
+bug detection and numerical stability analysis (see CK-based interactive
+report: http://cknowledge.org/interactive-report )! We also encourage the
+community to share more realistic workloads
 (benchmarks, codelets and data sets). If you are interested to join and/or sponsor this R&D,
 do not hesitate to [http://github.com/ctuning/ck/wiki/Contacts get in touch]! 
 
