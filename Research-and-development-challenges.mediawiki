@@ -55,7 +55,7 @@ and share back improved artifacts via GitHub!
 
 * General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
 
-== Current challenges in computer engineering ==
+=== <b>Current challenges in computer engineering</b> ===
 
 
 === Unsorted ===
@@ -80,6 +80,6 @@ and [http://dividiti.com dividiti]. We would also like to
 thank Microsoft Research program for one-year grant to host the [http://cknowledge.org/repo CK live repository with crowdsourced experiments] 
 in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
 
-''If you would like to share your own CK-powered challenges and/or sponsor this activity, do not hesitate to [[Contacts|get in touch with us]]!''
+''If you would like to share your own CK-powered challenges and/or sponsor this activity, do not hesitate to [mailto:Grigori.Fursin@cTuning.org get in touch with us]!''
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
