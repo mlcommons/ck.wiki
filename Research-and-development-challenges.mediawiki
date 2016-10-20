@@ -140,17 +140,18 @@ we had several successful stories improving GCC within GSOC program!
 * '''Related info:''' [http://arxiv.org/abs/1511.02725 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
 
-=== Unsorted ===
+=== Unsorted (2007-2014) ===
 
-* 2007-2014: Challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
-** Improving Interactive Compilation Interface for GCC (fine-grain tuning, function cloning for adaptive applications and program instrumentation): [http://ctuning.org/wiki/index.php/CTools:ICI:Projects main wiki], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Cloning function cloning to statically enable run-time adaptation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimization_Description fine-grain tuning], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimizations fine-grain tuning 2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation instrumentation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation:TestPaperEg.cpp instrumentation C++ test].
-** Improving cTuning prediction web-service and optimization database: [http://ctuning.org/wiki/index.php/CDatabase:Projects wiki]
-** Improving collaborative benchmark and public datasets: [http://ctuning.org/wiki/index.php/CTools:CBench:Projects wiki]
-** Enhancing Continuous Collective Compilation Framework: [http://ctuning.org/wiki/index.php/CTools:CCC:Projects wiki]
-** Enhancing cTuningCC - universal wrapper around any compiler to enable machine-learning based optimization: [http://ctuning.org/wiki/index.php/CTools:CTuningCC:Feedback wiki]
-** Improving UNIDAPT framework - universal run-time adaptation based on decision trees and several function clones pre-optimized for representative data sets: [http://ctuning.org/wiki/index.php/CTools:UNIDAPT:Projects wiki]
-** Connecting JIT to cTuning: [http://ctuning.org/wiki/index.php/CTools:CVirt:Projects wiki]
-** Connecting Hardware Simulators to cTuning database: [http://ctuning.org/wiki/index.php/CTools:CArch:Projects wiki]
+Open challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
+
+* Improving Interactive Compilation Interface for GCC (fine-grain tuning, function cloning for adaptive applications and program instrumentation): [http://ctuning.org/wiki/index.php/CTools:ICI:Projects main wiki], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Cloning function cloning to statically enable run-time adaptation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimization_Description fine-grain tuning], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimizations fine-grain tuning 2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation instrumentation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation:TestPaperEg.cpp instrumentation C++ test].
+* Improving cTuning prediction web-service and optimization database: [http://ctuning.org/wiki/index.php/CDatabase:Projects wiki]
+* Improving collaborative benchmark and public datasets: [http://ctuning.org/wiki/index.php/CTools:CBench:Projects wiki]
+* Enhancing Continuous Collective Compilation Framework: [http://ctuning.org/wiki/index.php/CTools:CCC:Projects wiki]
+* Enhancing cTuningCC - universal wrapper around any compiler to enable machine-learning based optimization: [http://ctuning.org/wiki/index.php/CTools:CTuningCC:Feedback wiki]
+* Improving UNIDAPT framework - universal run-time adaptation based on decision trees and several function clones pre-optimized for representative data sets: [http://ctuning.org/wiki/index.php/CTools:UNIDAPT:Projects wiki]
+* Connecting JIT to cTuning: [http://ctuning.org/wiki/index.php/CTools:CVirt:Projects wiki]
+* Connecting Hardware Simulators to cTuning database: [http://ctuning.org/wiki/index.php/CTools:CArch:Projects wiki]
 
 === Archive ===
 
