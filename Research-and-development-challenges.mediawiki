@@ -80,6 +80,9 @@ solve some of these challenges within
 [https://developers.google.com/open-source/gsoc/ Google Summer of Code program] - 
 we had several successful stories improving GCC within GSOC program!
 
+==== Research challenges as open-source development ====
+* Big list of ideas provided by the community as [[Plans|GitHub tickets]].
+
 ==== Improving ARM's Workload Automation ====
 
 * Public CK repo: [http://github.com/ctuning/ck-wa]
