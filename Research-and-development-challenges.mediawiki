@@ -81,7 +81,7 @@ solve some of these challenges within
 we had several successful stories improving GCC within GSOC program!
 
 ==== Research challenges as open-source development ====
-* Big list of ideas provided by the community as [[Plans|GitHub tickets]].
+* Big list of ideas provided by the community as [[Plans|GitHub tickets for CK-powered repositories]].
 
 ==== Improving ARM's Workload Automation ====
 
@@ -89,6 +89,11 @@ we had several successful stories improving GCC within GSOC program!
 * Related info: [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16 vision paper], [https://github.com/ARM-software/workload-automation ARM WA framework], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
 
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
+
+* The community continuously shares top performing GCC and LLVM optimizations for various shared benchmarks and applications with different data sets at the [http://cknowledge.org/repo CK live repo].
+  We would like to use this information to train predictive models which can successfully predict optimizations for new programs based on semantic, data set, hardware and dynamic features. We would also like to use unexpected behavior and miss-predictions to improve model accuracy or find missing features. 
+* Related info: [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], 
+  [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
 
 ==== Improving Caffe crowd-benchmarking ====
 
