@@ -4,7 +4,7 @@
 
 CK modules with JSON API and integrated web-service with the same JSON API
 helped us simplify and unify our experiments using machine learning-based
-and physics-based approach. Please, check [[Getting-started-guide|Getting Started Guide]] 
+and physics-based approach. Please check [[Getting-started-guide|Getting Started Guide]] 
 and this part on [[Portable-workflows|universal autotuning]].
 
 Basically we expose four main keys in the information flow within experimental pipelines: 

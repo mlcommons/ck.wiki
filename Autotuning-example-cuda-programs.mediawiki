@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 = Example of compiling and running simple CUDA application via CK =
 

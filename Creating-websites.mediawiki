@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 CK web service with unified JSON API, originally used to exchange knowledge and browse repository, 
 can also be easily used as a simple and personal web server similar to Drupal

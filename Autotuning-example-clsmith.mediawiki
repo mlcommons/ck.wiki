@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 = Example of converting CLsmith tool (PLDI'15 artifact) to the CK format =
 
@@ -82,7 +82,7 @@ They are available in the following directory:
  $ ck find script:explore-datasets
 </pre>
 
-Please, change your current directory to above one.
+Please change your current directory to above one.
 
 CK format allows us to implement universal OpenCL kernel launcher
 as standard CK program which takes as parameters dataset entry with kernels,

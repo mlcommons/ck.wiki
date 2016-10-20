@@ -1028,7 +1028,7 @@ Now you can record data to the remote repo as if it's any local CK repository:
 
 == Adding new data sets and benchmarks for autotuning and crowd-benchmarking ==
 
-Please, check out these [[Sharing-workloads|examples]]
+Please check out these [[Sharing-workloads|examples]]
 to add your own data sets, benchmarks, scripts, etc.
 
 == Detecting platform properties ==

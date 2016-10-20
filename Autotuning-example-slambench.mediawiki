@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 = Example of design space exploration of the OpenCL KFusion program from the PAMELA project =
 
@@ -126,7 +126,7 @@ installation of this package:
  $ ck install package:lib-rtl-xopenme
 </pre>
 
-''Note, that we plan to improve and automate this process further! Please, keep in touch about the progress!''
+''Note, that we plan to improve and automate this process further! Please keep in touch about the progress!''
 
 == Installing hardware and OS dependent scripts ==
 

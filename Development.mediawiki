@@ -266,7 +266,7 @@ with test_util.tmp_file(content='abcd') as fname:
 
 The ''test_util'' module is located here: '''ck/repo/module/test/test_util.py'''
 
-Please, take a look at the code for the information about functions it provides. Examples of their usage can be found in the kernel tests. 
+Please take a look at the code for the information about functions it provides. Examples of their usage can be found in the kernel tests. 
 
 === Running tests manually ===
 

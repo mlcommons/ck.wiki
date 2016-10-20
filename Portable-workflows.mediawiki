@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 === Introduction ===
 
@@ -944,7 +944,7 @@ as possible, continuously exchange optimization knowledge via our open repositor
 [http://cknowledge.org/repo], and then extrapolate it to suggest 
 how to build next generation of efficient self-tuning computer systems 
 while dramatically reducing development costs (see our [[Publications|publications]] for more details) -
-please, join our collaborative effort!
+please join our collaborative effort!
 
 ''If you have any questions, do not hesitate to contact [[Contacts|us]] 
 or ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

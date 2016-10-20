@@ -18,7 +18,7 @@ the community extend them and build upon them.
 
 CK is intended to address some of these issues as described in the Getting
 Started Guide [[Getting-started-guide|part 1]] and 
-[[Portable-workflows|part 2]]. Please, read them first!
+[[Portable-workflows|part 2]]. Please read them first!
 
 Basically, [http://cknowledge.org CK] is a small, portable and customizable 
 framework that helps users quickly develop and share their artifacts as reusable Python components 
@@ -33,7 +33,7 @@ and will enable truly collaborative and reproducible experimentation!
 We use CK in our every day research life and in multiple collaborative projects,
 and publish reproducible and reusable [[Publications|papers and reports]].
 You can find an example of our interactive report [http://cknowledge.org/interactive-report here].
-Please, check out all available CK-based [[Shared-repos|repositories]]
+Please check out all available CK-based [[Shared-repos|repositories]]
 and [[Shared-modules|modules]] which you can reuse for your own experiments.
 
 ''It is a quickly evolving project so if you would like to join or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list]. ''
@@ -443,7 +443,7 @@ modules already shared in CK to apply statistical analysis,
 predictive analytics, crowdsource experiments, plot graphs, 
 visualize table in HTML, prepare [[Getting_started_guide.mediawiki|web widgets]] 
 with interactive graphs (for interactive
-papers), replay shred experiments, and so on. Please, see first
+papers), replay shred experiments, and so on. Please see first
 examples in this [[Getting-started-guide|Getting Started Guide]]
 for more details.
 

@@ -3,8 +3,8 @@
 === Introduction to open challenges ===
 
 Having an interdisciplinary background in physics, electronics and AI,
-we have been trying to bring the methodology from natural sciences 
-for systematic, collaborative and reproducible experimentation to computer engineering 
+we have been trying to bring the methodology for systematic, collaborative 
+and reproducible experimentation from natural sciences to computer engineering 
 for more than a decade ([https://hal.inria.fr/hal-01006563 new publication model], 
 [http://cTuning.org/history.html cTuning history]).
 
@@ -36,7 +36,8 @@ of empirical experiments similar to [http://setiathome.berkeley.edu/ SETI@home],
 and open challenges in computer systems' research similar to [https://www.kaggle.com Kaggle].
 
 Furthermore, the new portable version of cTuning technology 
-([http://github.com/ctuning/ck Collective Knowledge aka CK])
+([http://github.com/ctuning/ck Collective Knowledge aka CK], 
+[https://github.com/ctuning/ck/wiki/Motivation CK motivation])
 considerably simplifies open challenges by letting users share their artifacts 
 as reusable Python components with JSON API; quickly prototype experimental workflows 
 (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; 
@@ -44,17 +45,25 @@ unify predictive analytics (scikit-learn, R, DNN); and enable interactive articl
 
 Thus, researchers can now easily build upon others' work, quickly prototype new ideas,
 validate them with the help of the community (see [http://cknowledge.org/repo public results]), 
-and share back improved artifacts via GitHub!
+and share back improved artifacts via GitHub! 
 
+=== Who uses our approach ===
 
+* ARM uses our platform to crowd-benchmark realistic workloads and make future processors faster, smaller, more power efficient and more reliable ([http://github.com/ctuning/ck-wa CK-powered workload automation], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16]).
 
-=== Open Challenges in computer engineering ===
+* Imperial College London uses CK to crowdsource compiler/OpenGL bug detection ([http://github.com/ctuning/ck-clsmith CK-powered CLSmith]).
+
+* General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
+
+=== Current challenges in computer engineering ===
 
 
 === Unsorted ===
 
 
 === Archive ===
+
+
 
 
 === Questions/comments/discussions ===
@@ -70,5 +79,8 @@ This open initiative is coordinated by the [http://cTuning.org cTuning foundatio
 We thank the [http://dividiti.com dividiti] for continuing support. We would also like to
 thank Microsoft Research program for one-year grant to host the [http://cknowledge.org/repo CK live repository with crowdsourced experiments] 
 in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
+
+''If you would like to share your own CK-powered challenges and/or sponsor this activity,
+do not hesitate to [[Contacts|get in touch with us]]!''
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]

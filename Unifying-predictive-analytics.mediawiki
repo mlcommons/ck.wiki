@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please, do not forget to check Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]] to understand main CK concepts!''
+''Please do not forget to check Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]] to understand main CK concepts!''
 
 == Introduction ==
 
@@ -199,9 +199,9 @@ simpler for researchers and easily accessible via CK web services
 with JSON API. It should help liberate researchers and engineers from manual tasks 
 while using collective wisdom to improve predictions by finding and sharing missing
 features, selecting more appropriate models for a given task or existing
-modeling algorithms. Please, check out the following papers with our 
+modeling algorithms. Please check out the following papers with our 
 long-term vision [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2],
 [http://bit.ly/ck-date16 3] for further details.
 
-''Please, feel free to help us extend this functionality or discuss ideas via 
+''Please feel free to help us extend this functionality or discuss ideas via 
 [https://groups.google.com/forum/#!forum/collective-knowledge open CK mailing list]!''
