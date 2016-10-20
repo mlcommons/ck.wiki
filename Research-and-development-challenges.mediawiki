@@ -55,10 +55,32 @@ and share back improved artifacts via GitHub!
 
 * General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
 
-=== <b>Current challenges in computer engineering</b> ===
+=== <b>Current open challenges in computer engineering</b> ===
 
+Here our academic and industrial partners share open R&D challenges 
+to be solved using Collective Knowledge Framework. If you would
+like to provide solutions to these challenges, keep in touch
+with the community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list] 
+or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group]. 
+If you are a student, you may be interested to propose and
+solve some of these challenges within 
+[https://developers.google.com/open-source/gsoc/ Google Summer of Code program] - 
+we had several successful stories improving GCC within GSOC program!
+
+==== Improving ARM's Workload Automation ====
+==== Improving GCC/LLVM high-level compiler flag predictions ====
+==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
+==== Sharing realistic workload (programs/kernels, data sets and tools) in CK format ===
+==== Improving Caffe crowd-benchmarking ====
+==== Comparing and tuning DNN frameworks ====
+==== Creating univeral workload auto-tuner and crowd-tuner ====
+==== Enabling fine-grain auto-tuning support in GCC ====
+==== Enabling fine-grain auto-tuning support in LLVM ====
+==== Enabling universal run-time adaptation ====
 
 === Unsorted ===
+
+
 
 
 === Archive ===
