@@ -277,9 +277,9 @@ Go to CK folder and run tests:
 
 Check coverage:
 
-* ''coverage run -m tests.test''
+* ''coverage run -m tests.test && coverage html''
 
-You can then see the coverage in the ''coverage.html'' file.
+You can then see the coverage in the ''htmlcov/index.html'' file.
     
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
