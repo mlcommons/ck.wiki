@@ -70,7 +70,7 @@ we had several successful stories improving GCC within GSOC program!
 ==== Improving ARM's Workload Automation ====
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
 ==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
-==== Sharing realistic workload (programs/kernels, data sets and tools) in CK format ===
+==== Sharing realistic workload (programs/kernels, data sets and tools) in CK format ====
 ==== Improving Caffe crowd-benchmarking ====
 ==== Comparing and tuning DNN frameworks ====
 ==== Creating univeral workload auto-tuner and crowd-tuner ====
