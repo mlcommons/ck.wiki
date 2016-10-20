@@ -83,7 +83,7 @@ we had several successful stories improving GCC within GSOC program!
 ==== Improving ARM's Workload Automation ====
 
 * Public CK repo: [http://github.com/ctuning/ck-wa]
-* Related info: [https://github.com/ARM-software/workload-automation ARM WA], [http://bit.ly/ck-date16 DATE'16 vision paper], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
+* Related info: [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16 vision paper], [https://github.com/ARM-software/workload-automation ARM WA framework], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
 
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
 
@@ -109,7 +109,7 @@ we had several successful stories improving GCC within GSOC program!
 
 ==== Implementing MILEPOST GCC and cTuning CC in CK ====
 
-* Public CK repo: []
+* Public CK repo: [https://github.com/ctuning/reproduce-milepost-project]
 * Related info: []
 
 === Unsorted ===
@@ -119,8 +119,9 @@ we had several successful stories improving GCC within GSOC program!
 
 === Archive ===
 
-* '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework has been added to mainline GCC 4.6+!
 * '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki]. As a result, the first version of universal, multi-objective and multi-dimensional autotuner and crowd-tuner has been developed in the cTuning framework!
+* '''2010 - final version of public MILEPOST GCC''': [http://cTunin.org/project-milepost project wiki]; reproduced in the CK framework in 2016 [https://github.com/ctuning/reproduce-milepost-project CK Github repo]
+* '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework has been added to mainline GCC 4.6+!
 
 === Questions/comments/discussions ===
 
