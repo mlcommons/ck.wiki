@@ -85,40 +85,60 @@ we had several successful stories improving GCC within GSOC program!
 
 ==== Improving ARM's Workload Automation ====
 
-* Public CK repo: [http://github.com/ctuning/ck-wa]
-* Related info: [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16 vision paper], [https://github.com/ARM-software/workload-automation ARM WA framework], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
+* '''Public CK repo:''' [http://github.com/ctuning/ck-wa]
+* '''Related info:''' [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16 vision paper], [https://github.com/ARM-software/workload-automation ARM WA framework], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
 
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
 
-* The community continuously shares top performing GCC and LLVM optimizations for various shared benchmarks and applications with different data sets at the [http://cknowledge.org/repo CK live repo]. We would like to use this information to train predictive models which can successfully predict optimizations for new programs based on semantic, data set, hardware and dynamic features. We would also like to use unexpected behavior and miss-predictions to improve model accuracy or find missing features. 
-* Related info: [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
+* '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/reproduce-milepost-project]
+* '''Notes:''' The community continuously shares top performing GCC and LLVM optimizations for various shared benchmarks and applications with different data sets at the [http://cknowledge.org/repo CK live repo]. We would like to use this information to train predictive models which can successfully predict optimizations for new programs based on semantic, data set, hardware and dynamic features. We would also like to use unexpected behavior and miss-predictions to improve model accuracy or find missing features. 
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
+
+==== Participating in GCC/LLVM high-level crowd-tuning ====
+
+* '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
+* '''Notes:''' Please help the community by running our [https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization crowd-benchmarking and crowd-tuning framework]
 
 ==== Improving Caffe crowd-benchmarking ====
+* '''Public CK repo:''' [http://github.com/dividiti/ck-caffe]
+* '''Notes:''' we would like to add more optimizations and characteristics to the CK-powered Caffe (and other DNN) benchmarking and tuning using spare devices provided by volunteers.
+* '''Related info:''' [http://bit.ly/ck-cnn P1]
 
 ==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
+* '''Public CK repo:''' [http://github.com/dividiti/gemmbench], [http://github.com/ctuning/ck-math]
+* '''Notes:''' we would like to share top performing implementations of BLAS routines (execution time, energy usage, accuracy, memory footprint, etc) across divers hardware and multiple data sets in the CK format.
+* '''Related info:''' [http://arxiv.org/abs/1511.03742 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for/ open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
 ==== Sharing realistic workload (programs/kernels, data sets and tools) in the CK format ====
+* '''Public CK repos:''' [http://github.com/ctuning/ctuning-programs], [http://github.com/ctuning/ck-wa], [http://github.com/dividiti/ck-caffe], [http://github.com/dividiti/gemmbench], [https://github.com/ctuning/ctuning-datasets-min], [https://github.com/ctuning/ck/wiki/Shared-repos]
+* '''Notes:''' the community gradually shares various benchmarks, data sets and tools in the CK format to build a large set of workloads necessary to build faster, smaller, more power efficient and more reliable computer systems - join this effort!
+* '''Related info:''' [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P1], [http://arxiv.org/abs/1506.06256 P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
-==== Making any algorithm more efficient and sharing it in the CK format ====
-
-==== Crowdsourcing GCC and LLVM tuning ====
-
-==== Comparing and tuning DNN frameworks ====
-
-==== Creating universal SW/HW auto-tuner and crowd-tuner ====
+==== Making real algorithms more efficient and sharing it in the CK format ====
+* '''Public CK repos:''' [http://github.com/dividiti/ck-caffe], [http://github.com/dividiti/gemmbench], [http://github.com/ctuning/ck-autotuning]
+* '''Notes:''' you can join the community effort to optimize realistic workloads shared in the CK format (Caffe, TensorFlow, BLAS, etc)!
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
 ==== Enabling fine-grain auto-tuning support in GCC ====
+* '''Public CK repos:''' [http://github.com/ctuning/ck-autotuning], [https://github.com/ctuning/ck-dev-compilers], [https://github.com/ctuning/reproduce-milepost-project]
+* '''Notes:''' We need to improve GCC plugin interface to be able to influence all internal decisions during fine-grain optimization via plugins and CK
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://hal.inria.fr/inria-00436029 P3]
 
 ==== Enabling fine-grain auto-tuning support in LLVM ====
+* '''Public CK repos:''' [http://github.com/ctuning/ck-autotuning], [https://github.com/ctuning/ck-dev-compilers], [https://github.com/ctuning/reproduce-milepost-project]
+* '''Notes:''' We need to improve LLVM plugin interface to be able to influence all internal decisions during fine-grain optimization via plugins and CK
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://hal.inria.fr/inria-00436029 P3]
 
 ==== Enabling universal run-time adaptation ====
+* '''Public CK repos:''' [http://github.com/ctuning/ck-autotuning], [https://github.com/ctuning/ck-crowdtuning]
+* '''Notes:''' We would like to statically enable dynamic optimizations (crowdsource optimization of hot functions across different data sets and hardware, and create adaptive apps using decision trees and function clones.
+* '''Related info:''' [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&cstart=20&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C P1], [http://bit.ly/ck-multiprog16 P2], [http://arxiv.org/abs/1506.06256 P3], [http://hal.inria.fr/hal-01054763 P4], [https://hal.inria.fr/inria-00436029 P5]
 
 ==== Unifying SW/HW bug detection ====
+* '''Public CK repo:''' [http://github.com/ctuning/ck-clsmith]
+* '''Notes:''' we would like to improve our engine to crowdsource bug detection in any software (compilers, OpenCL, OpenGL) and hardware.
+* '''Related info:''' [http://arxiv.org/abs/1511.02725 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
-==== Implementing MILEPOST GCC and cTuning CC in CK ====
-
-* Public CK repo: [https://github.com/ctuning/reproduce-milepost-project]
-* Related info: []
 
 === Unsorted ===
 
