@@ -47,7 +47,13 @@ Thus, researchers can now easily build upon others' work, quickly prototype new 
 validate them with the help of the community (see [http://cknowledge.org/repo public results]), 
 and share back improved artifacts via GitHub! 
 
-=== Who uses our approach ===
+Finally, our approach has been backed up by [http://acm.org ACM] 
+and helped initiate and improve [http://cTunin.org/ae Artifact Evaluation] 
+for major computer systems' conferences including PPoPP,PACT and CGO.
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
+
+=== Who uses our collaborative R&D approach ===
 
 * ARM uses our platform to crowd-benchmark realistic workloads and make future processors faster, smaller, more power efficient and more reliable ([http://github.com/ctuning/ck-wa CK-powered workload automation], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16]).
 
@@ -75,29 +81,46 @@ solve some of these challenges within
 we had several successful stories improving GCC within GSOC program!
 
 ==== Improving ARM's Workload Automation ====
+
+* Public CK repo: [http://github.com/ctuning/ck-wa]
+* Related info: [https://github.com/ARM-software/workload-automation ARM WA], [http://bit.ly/ck-date16 DATE'16 vision paper], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 talk]
+
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
+
 ==== Improving Caffe crowd-benchmarking ====
+
 ==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
+
 ==== Sharing realistic workload (programs/kernels, data sets and tools) in the CK format ====
+
 ==== Making any algorithm more efficient and sharing it in the CK format ====
+
 ==== Crowdsourcing GCC and LLVM tuning ====
+
 ==== Comparing and tuning DNN frameworks ====
+
 ==== Creating univeral workload auto-tuner and crowd-tuner ====
+
 ==== Enabling fine-grain auto-tuning support in GCC ====
+
 ==== Enabling fine-grain auto-tuning support in LLVM ====
+
 ==== Enabling universal run-time adaptation ====
+
+==== Implementing MILEPOST GCC and cTuning CC in CK ====
+
+* Public CK repo: []
+* Related info: []
 
 === Unsorted ===
 
-
-
 * 2007-2014: Challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
-** Improving Interactive Compilation Interface for GCC (fine-grain tuning, function cloning for adaptive applications and program instrumentation): [http://ctuning.org/wiki/index.php/CTools:ICI:Projects main wiki], 
+** Improving Interactive Compilation Interface for GCC (fine-grain tuning, function cloning for adaptive applications and program instrumentation): [http://ctuning.org/wiki/index.php/CTools:ICI:Projects main wiki], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Cloning function cloning to statically enable run-time adaptation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimization_Description fine-grain tuning], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Fine_Grain_Optimizations fine-grain tuning 2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation instrumentation], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Instrumentation:TestPaperEg.cpp instrumentation C++ test].
 
 === Archive ===
 
 * '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework has been added to mainline GCC 4.6+!
-* '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki].
+* '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki]. As a result, the first version of universal, multi-objective and multi-dimensional autotuner and crowd-tuner has been developed in the cTuning framework!
 
 === Questions/comments/discussions ===
 
@@ -114,5 +137,3 @@ thank Microsoft Research program for one-year grant to host the [http://cknowled
 in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
 
 ''If you would like to share your own CK-powered challenges and/or sponsor this activity, do not hesitate to [mailto:Grigori.Fursin@cTuning.org get in touch with us]!''
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
