@@ -27,6 +27,7 @@
 
 * Practical use cases enabled by CK
 ** '''[[Enabling-open-science|Enabling collaborative, reproducible and open science]]'''
+*** '''[[Research-and-development-challenges|Our open challenges]]'''
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
 ** '''[[Artifact-sharing|Sharing and reusing artifacts]]'''
 ** [[Unifying-experiments|Crowdsourcing and reproducing experiments]]
