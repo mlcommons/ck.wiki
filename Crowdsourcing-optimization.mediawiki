@@ -96,8 +96,8 @@ It's not yet very user friendly, but you can already do it following [[Sharing-w
 We plan to gradually improve and simplify this process!
 
 == Plans ==
-Our collaborative approach opens up many interesting R&D opportunities as well
-as collaborative solving of [[Research-and-development-challenges|open challenges]]. 
+Our collaborative approach opens up many interesting R&D opportunities including
+collaborative solving of [[Research-and-development-challenges|open challenges]]. 
 Our current shared experimental scenarios including GCC and LLVM compiler flag
 tuning, and we plan to add automatic GCC/LLVM comparison, creation of small and
 representative benchmarks, OpenCL/CUDA tuning, scalability testing, compiler
