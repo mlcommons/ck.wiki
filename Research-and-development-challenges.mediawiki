@@ -90,10 +90,8 @@ we had several successful stories improving GCC within GSOC program!
 
 ==== Improving GCC/LLVM high-level compiler flag predictions ====
 
-* The community continuously shares top performing GCC and LLVM optimizations for various shared benchmarks and applications with different data sets at the [http://cknowledge.org/repo CK live repo].
-  We would like to use this information to train predictive models which can successfully predict optimizations for new programs based on semantic, data set, hardware and dynamic features. We would also like to use unexpected behavior and miss-predictions to improve model accuracy or find missing features. 
-* Related info: [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], 
-  [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
+* The community continuously shares top performing GCC and LLVM optimizations for various shared benchmarks and applications with different data sets at the [http://cknowledge.org/repo CK live repo]. We would like to use this information to train predictive models which can successfully predict optimizations for new programs based on semantic, data set, hardware and dynamic features. We would also like to use unexpected behavior and miss-predictions to improve model accuracy or find missing features. 
+* Related info: [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
 
 ==== Improving Caffe crowd-benchmarking ====
 
