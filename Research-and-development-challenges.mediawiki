@@ -1,5 +1,12 @@
 &#91; [[Home|Home]] &#93;
 
+=== Our events with open challenges ===
+* [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
+* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 (Santa Clara, USA)]
+* [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
+* [http://cTuning.org/ae Artifact Evaluation sessions at PPoPP,CGO,ADAPT,PACT in 2014-2016]
+* [http://ctuning.org/wiki/index.php/Dissemination:HiPEAC3_Thematic_Session:Collective_Tuning HiPEAC thematic session in 2012 (Göteborg, Sweden)]
+
 === Introduction to open challenges ===
 
 Having an interdisciplinary background in physics, electronics and AI,
@@ -60,13 +67,6 @@ for major computer systems' conferences including PPoPP,PACT and CGO.
 * Imperial College London uses CK to crowdsource compiler/OpenGL bug detection ([http://github.com/ctuning/ck-clsmith CK-powered CLSmith]).
 
 * General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
-
-=== Our events with open challenges ===
-* [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
-* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 (Santa Clara, USA)]
-* [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
-* [http://cTuning.org/ae Artifact Evaluation sessions at PPoPP,CGO,ADAPT,PACT in 2014-2016]
-* [http://ctuning.org/wiki/index.php/Dissemination:HiPEAC3_Thematic_Session:Collective_Tuning HiPEAC thematic session in 2012 (Göteborg, Sweden)]
 
 === <b>Current open challenges in computer engineering</b> ===
 
