@@ -23,7 +23,7 @@ and repository to let researchers share all their artifacts and
 workflows in some format, crowdsource empirical experiments and 
 exchange results with the community. 
 
-The first framework and repository, called cTuning, has been released
+The first framework and repository, called cTuning, was released
 in 2008 ([http://cTuning.org cTuning.org], [https://hal.inria.fr/inria-00436029 article]), 
 and immediately helped enable the world's first machine learning based compiler 
 ([http://www-03.ibm.com/press/us/en/pressrelease/27874.wss IBM's press-release], 
@@ -155,9 +155,9 @@ Open challenges based on previous cTuning technology (cTuning1, [http://c-mind.o
 
 === Archive ===
 
-* '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki]. As a result, the first version of universal, multi-objective and multi-dimensional autotuner and crowd-tuner has been developed in the cTuning framework!
+* '''2012 - Google Summer of Code project''': developing cTuning plugins to autotune GCC and enable run-time adaptation in statically compiled programs: [http://ctuning.org/wiki/index.php/CTools:GSOC2012 wiki]. As a result, the first version of universal, multi-objective and multi-dimensional autotuner and crowd-tuner was developed in the cTuning framework!
 * '''2010 - final version of public MILEPOST GCC (including ICI/GCC pass manager and plugin framework; function cloning; semantic feature extractor; connector with cTuning predictive analytics web services)''': [http://cTuning.org/project-milepost project wiki]; reproduced in the CK framework in 2016 [https://github.com/ctuning/reproduce-milepost-project CK Github repo]
-* '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework has been added to mainline GCC 4.6+!
+* '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework was added to mainline GCC 4.6+!
 
 === Questions/comments/discussions ===
 
