@@ -139,6 +139,10 @@ we had several successful stories improving GCC within GSOC program!
 * '''Notes:''' we would like to improve our engine to crowdsource bug detection in any software (compilers, OpenCL, OpenGL) and hardware.
 * '''Related info:''' [http://arxiv.org/abs/1511.02725 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
+==== Enabling P2P knowledge exchange ====
+* '''Notes:''' at the moment, we use relatively centralized approach to preserve and process knowledge via [http://cknowledge.org/repo CK public server]. However, our long-term vision is to enable first processing of data on participating machines while sharing only important knowledge or unexpected behavior in a distributed P2P fashion. This will also help us avoid or solve big data problem. CK was designed with an integrated web-service especially for this purpose, but we didn't yet have time to implement P2P communication and processing - help will be appreciated!
+* '''Related info:''' [http://arxiv.org/abs/1511.02725 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngmg/adapt16_submission_integrating_a_largescale open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
+
 
 === Unsorted challenges (2007-2014) ===
 
