@@ -10,6 +10,8 @@ methodology, and lack of common ways to reuse and grow optimization knowledge.
 Failing to optimize properly, however, leads to overly-expensive, under-performing and energy-hungry systems.
 Very soon there won't be any other way to develop highly efficient systems than by leveraging community effort.
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-issues.png]]
+
 Together with the community, we are developing [http://github.com/ctuning/ck-wa '''Workload Knowledge'''] -
 an open framework for gathering, sharing reproducing, and reusing knowledge about system design 
 and optimization using real-world workloads. Powered by 3 open-source projects 
@@ -31,20 +33,20 @@ analytics and interactive reports. It serves as the
 
 ''[http://jupyter.org/Jupyter Jupyter Notebooks]'' help analyze and disseminate results in a convenient, interactive way. 
 
-We hope that combination of these tools will dramatically simplify workload benchmarking, 
+We hope that in a long term combination of these tools will dramatically simplify workload benchmarking, 
 tuning and adaptation across diverse hardware and environments, and involve the community
 to collaborative optimize workloads and share optimization knowledge 
 via public or private repositories ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16], 
 [http://tinyurl.com/zyupd5v DATE'16], [http://arxiv.org/abs/1506.06256 CPC'15],
-[http://hal.inria.fr/hal-01054763 JSP'14]).
-
-This, in turn, should boost innovation and considerably speed up time to market
-for the new efficient systems.
+[http://hal.inria.fr/hal-01054763 JSP'14]). This, in turn, should help us boost innovation 
+and considerably reduce time to market for the new and highly efficient systems.
 
 === Try it yourself ===
 
 You can try our "one-button" approach and participate in crowd-benchmarking 
 and crowd-tuning by following [http://github.com/ctuning/ck-wa these guidelines].
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-demo.png]]
 
 You can see current optimization results in the [http://cknowledge.org/repo live CK repository].
 
@@ -55,30 +57,23 @@ further developments and discussions via
 this [http://groups.google.com/group/collective-knowledge mailing list].
 You can also report issues at [ http://github.com/ctuning/ck-wa/issues GitHub].
 
-We 
+We plan to release a new [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments CK-powered Android application] 
+by the end of October to be able to collaboratively benchmark and optimize [http://github.com/dividiti/ck-caffe Caffe and other DNN libraries]
+across [cTuning.org/crowdtuning-mobiles diverse mobile devices] provided by volunteers.
 
 === Live repository ===
 
 * http://cknowledge.org/repo - just choose "crowd-benchmark shared workloads via ARM WA framework" scenario!
 
-=== Coordinators ===
+=== Consortium ===
 
 This public activity is coordinated by [http://dividiti.com dividiti],
 [http://cTuning.org cTuning foundation] and [http://www.arm.com ARM].
 
-<p align="center">
-<div style="text-align:center;color:#af0000;">
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-ck.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
- [[https://github.com/ctuning/ck-guide-images/blob/master/logo-ck.png]]
- [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
-
-  <h1>
-   <p>Join our growing community!
-   <p>Share workloads and workflows!
-   <p>Participate in crowd-benchmarking and crowd-tuning!
-  </h1>
-</div>
-</p>
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-join.png]]
 
 === Collective Knowledge Concept ===
 
@@ -93,6 +88,11 @@ CK allows universal, extensible, collaborative, multi-dimensional and multi-obje
 
 === Related initiatives ===
 
+We are developing a common methodology for artifact sharing and evaluation
+at the leading [http://cTuning.org/ae conferences] and [http://adapt-workshop.org workshops]. 
+We hope this will help connect industry and academia where researchers will
+be using real workloads rather than quickly outdated and possibly
+unrepresentative benchmarks!
 
 === Publications and presentations ===
 
