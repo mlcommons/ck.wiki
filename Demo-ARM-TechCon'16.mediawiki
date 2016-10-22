@@ -1,5 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
+
 === Introduction ===
 
 Designing and optimizing computer systems in terms of performance, energy
@@ -44,10 +45,11 @@ via public or private repositories ([http://schedule.armtechcon.com/session/know
 [http://hal.inria.fr/hal-01054763 JSP'14]). This, in turn, should help us boost innovation 
 and considerably reduce time to market for the new and highly efficient systems.
 
-=== Try it yourself ===
+=== '''Demo''' ===
 
 You can try our "one-button" approach and participate in crowd-benchmarking 
-and crowd-tuning by following [http://github.com/ctuning/ck-wa these guidelines].
+and crowd-tuning of shared workloads 
+by following [http://github.com/ctuning/ck-wa these guidelines].
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-demo.png]]
 
