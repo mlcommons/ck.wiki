@@ -16,16 +16,28 @@ and optimization using real-world workloads. Powered by 3 open-source projects
 and [http://jupyter.org/Jupyter Notebooks]), Workload Knowledge will dramatically 
 accelerate innovation in computer engineering and lead to designing highly efficient systems.
 
-This development is coordinated by [dividiti](http://dividiti.com), 
-[cTuning foundation](http://cTuning.org) and [ARM](http://www.arm.com).
+This development is coordinated by [http://dividiti.com dividiti],
+[http://cTuning.org cTuning foundation] and [http://www.arm.com ARM].
 
-![logo](https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png)
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
+<span style="color:#af0000;font-size:150%;">
+ <center>
+  <p>Join our growing community!
+  <p>Share workloads and workflows!
+  <p>Participate in crowd-benchmarking and crowd-tuning!
+ </center>
+</span>
+
+=== Try it yourself ===
 
 === Live repository ===
 
+=== Collective Knowledge Concept ===
+
 
 === Related initiatives ===
+
 
 === Publications ===
 
@@ -39,4 +51,4 @@ You can download all above references in the BibTex format [https://raw.githubus
 
 === Feedback ===
 If you have questions or comments, feel free to get in touch with us 
-via our [http://groups.google.com/group/collective-knowledge public mailing list]
+via our [http://groups.google.com/group/collective-knowledge public mailing list].
