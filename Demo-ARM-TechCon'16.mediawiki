@@ -21,16 +21,16 @@ and optimization using real-world workloads. Powered by 3 open-source projects
 and [http://jupyter.org/Jupyter Notebooks]), Workload Knowledge will dramatically 
 accelerate innovation in computer engineering and lead to designing highly efficient systems.
 
-''[https://github.com/ARM-software/workload-automation ARM's Workload Automation]'' helps users
-automate execution and measurement collection on ARM devices.
+''[https://github.com/ARM-software/workload-automation ARM's Workload Automation]''  
+automates all kind of execution and measurement collection on diverse ARM devices.
 
 ''[http://github.com/ctuning/ck Collective Knowledge framework and
-repository]'' enables collaborative and reproducible computer systems' research
+repository]'' enables collaborative and reproducible empirical experimentation
 via unified artifact sharing (as Python components with simple JSON API and
 JSON meta description), portable experimental workflows, experiment
-crowdsourcing, statistical analysis of empirical results, extensible autotuning, 
-predictive analytics and interactive reports. It serves as the
-[http://github.com/ctuning/ck-wa front-end] for ARM WA.
+crowdsourcing, statistical analysis of empirical results, extensible 
+multi-objective autotuning, predictive analytics and interactive reports. 
+It serves as the [http://github.com/ctuning/ck-wa front-end] for ARM WA.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-pipeline1.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-pipeline2.png]]
