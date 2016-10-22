@@ -28,8 +28,8 @@ automate execution and measurement collection on ARM devices.
 repository]'' enables collaborative and reproducible computer systems' research
 via unified artifact sharing (as Python components with simple JSON API and
 JSON meta description), portable experimental workflows, experiment
-crowdsourcing, statistical analysis, extensible autotuning, predictive
-analytics and interactive reports. It serves as the
+crowdsourcing, statistical analysis of empirical results, extensible autotuning, 
+predictive analytics and interactive reports. It serves as the
 [http://github.com/ctuning/ck-wa front-end] for ARM WA.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-pipeline1.png]]
