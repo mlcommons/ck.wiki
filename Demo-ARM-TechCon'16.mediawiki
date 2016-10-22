@@ -24,7 +24,7 @@ accelerate innovation in computer engineering and lead to designing highly effic
 ''[https://github.com/ARM-software/workload-automation ARM's Workload Automation]''  
 automates all kind of execution and measurement collection on diverse ARM devices.
 
-''[http://github.com/ctuning/ck Collective Knowledge framework and
+''[http://github.com/ctuning/ck/wiki Collective Knowledge framework and
 repository]'' enables collaborative and reproducible empirical experimentation
 via unified artifact sharing (as Python components with simple JSON API and
 JSON meta description), portable experimental workflows, experiment
