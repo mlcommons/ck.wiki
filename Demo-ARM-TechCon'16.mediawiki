@@ -19,6 +19,7 @@ accelerate innovation in computer engineering and lead to designing highly effic
 This development is coordinated by [http://dividiti.com dividiti],
 [http://cTuning.org cTuning foundation] and [http://www.arm.com ARM].
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-ck.png]]
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
 <span style="color:#af0000;font-size:150%;">
