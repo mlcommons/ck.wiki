@@ -3,10 +3,12 @@
 === Introduction ===
 
 Designing and optimizing computer systems in terms of performance, energy
-consumption, reliability and other metrics has become extremely complex and
+consumption, accuracy, reliability and other metrics has become extremely complex and
 costly due to an ever growing number of design and optimization choices, 
 constantly changing SW and HW, lack of common performance analysis and optimization 
 methodology, and lack of common ways to reuse and grow optimization knowledge.
+Failing to optimize properly, however, leads to overly-expensive, under-performing and energy-hungry systems.
+Very soon there won't be any other way to develop highly efficient systems than by leveraging community effort.
 
 Together with the community, we are developing [http://github.com/ctuning/ck-wa '''Workload Knowledge'''] -
 an open framework for gathering, sharing reproducing, and reusing knowledge about system design 
@@ -16,14 +18,28 @@ and optimization using real-world workloads. Powered by 3 open-source projects
 and [http://jupyter.org/Jupyter Notebooks]), Workload Knowledge will dramatically 
 accelerate innovation in computer engineering and lead to designing highly efficient systems.
 
+''[https://github.com/ARM-software/workload-automation ARM's Workload Automation]'' helps users
+automate execution and measurement collection on ARM devices.
 
+''[http://github.com/ctuning/ck Collective Knowledge framework and repository]'' enables collaborative and reproducible
+computer systems' research via unified artifact sharing, portable experimental workflows, experiment crowdsourcing, statistical analysis,
+extensible autotuning, predictive analytics and interactive reports. It serves as the [http://github.com/ctuning/ck-wa front-end] for ARM WA.
 
-On-going project - some results are available at http://cknowledge.org/repo !
+''[http://jupyter.org/Jupyter Notebooks]'' help analyze and disseminate results in a convenient, interactive way. 
 
+We hope that these tools will dramatically simplify workload benchmarking, tuning and adaptation 
+across diverse hardware and environments, and involve the community
+to collaborative optimize workloads and share optimization knowlege 
+via public or private repositories ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16], 
+[http://tinyurl.com/zyupd5v DATE'16], [http://arxiv.org/abs/1506.06256 CPC'15],
+[http://hal.inria.fr/hal-01054763 JSP'14]).
 
+This, in turn, should boost innovation and considerably speed up time to market
+for the new efficient systems.
 
+=== Coordinators ===
 
-This development is coordinated by [http://dividiti.com dividiti],
+This public activity is coordinated by [http://dividiti.com dividiti],
 [http://cTuning.org cTuning foundation] and [http://www.arm.com ARM].
 
 <p align="center">
@@ -42,14 +58,23 @@ This development is coordinated by [http://dividiti.com dividiti],
 
 === Try it yourself ===
 
-* http://github.com/ctuning/ck
+You can try our "one-button" approach and participate in crowd-benchmarking 
+and crowd-tuning by following [http://github.com/ctuning/ck-wa these guidelines].
+
+You can see current optimization results in the [http://cknowledge.org/repo live CK repository].
+
+Note, that this is an on-going and quickly evolving project
+in a beta state, so some glitches are possible! 
+However, we decided to open it now to let the community participate in all
+further developments and discussions via 
+this [http://groups.google.com/group/collective-knowledge mailing list].
+You can also report issues at [ http://github.com/ctuning/ck-wa/issues GitHub].
 
 === Live repository ===
 
-* http://cknowledge.org/repo - choose ARM workload crowd-benchmarking scenario
+* http://cknowledge.org/repo - just choose "crowd-benchmark shared workloads via ARM WA framework" scenario!
 
 === Collective Knowledge Concept ===
-
 
 CK allows universal, extensible, collaborative, multi-dimensional and multi-objective autotuning.
 
@@ -63,13 +88,12 @@ CK allows universal, extensible, collaborative, multi-dimensional and multi-obje
 === Related initiatives ===
 
 
-=== Publications ===
+=== Publications and presentations ===
 
-This concepts has been described in the following publications:
-
-* http://tinyurl.com/zyupd5v (DATE'16)
-* http://arxiv.org/abs/1506.06256 (CPC'15)
-* http://hal.inria.fr/hal-01054763 (Journal of Scientific Programming'14)
+* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16]
+* [http://tinyurl.com/zyupd5v DATE'16]
+* [http://arxiv.org/abs/1506.06256 CPC'15]
+* [http://hal.inria.fr/hal-01054763 Journal of Scientific Programming'14]
 
 You can download all above references in the BibTex format [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib here].
 
