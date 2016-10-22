@@ -16,25 +16,49 @@ and optimization using real-world workloads. Powered by 3 open-source projects
 and [http://jupyter.org/Jupyter Notebooks]), Workload Knowledge will dramatically 
 accelerate innovation in computer engineering and lead to designing highly efficient systems.
 
+
+
+On-going project - some results are available at http://cknowledge.org/repo !
+
+
+
+
 This development is coordinated by [http://dividiti.com dividiti],
 [http://cTuning.org cTuning foundation] and [http://www.arm.com ARM].
 
+<p align="center">
 <div style="text-align:center;color:#af0000;font-size:150%;">
 
  [[https://github.com/ctuning/ck-guide-images/blob/master/logo-ck.png]]
  [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
-  <p>Join our growing community!
-  <p>Share workloads and workflows!
-  <p>Participate in crowd-benchmarking and crowd-tuning!
+  <h1>
+   <p>Join our growing community!
+   <p>Share workloads and workflows!
+   <p>Participate in crowd-benchmarking and crowd-tuning!
+  </h1>
 </div>
+</p>
 
 === Try it yourself ===
 
+* http://github.com/ctuning/ck
+
 === Live repository ===
+
+* http://cknowledge.org/repo - choose ARM workload crowd-benchmarking scenario
 
 === Collective Knowledge Concept ===
 
+
+CK allows universal, extensible, collaborative, multi-dimensional and multi-objective autotuning.
+
+* https://github.com/ctuning/ck/wiki
+* https://github.com/ctuning/ck/wiki/Getting-Started-Guide
+* https://github.com/ctuning/ck/wiki/Portable-workflows
+* https://github.com/ctuning/ck/wiki/Farms-of-CK-machines
+* https://github.com/ctuning/ck/wiki/Shared-repos
+* https://github.com/ctuning/ck/wiki/Shared-modules
 
 === Related initiatives ===
 
