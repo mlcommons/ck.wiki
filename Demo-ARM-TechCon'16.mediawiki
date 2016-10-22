@@ -31,6 +31,9 @@ crowdsourcing, statistical analysis, extensible autotuning, predictive
 analytics and interactive reports. It serves as the
 [http://github.com/ctuning/ck-wa front-end] for ARM WA.
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-pipeline1.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-pipeline2.png]]
+
 ''[http://jupyter.org/Jupyter Jupyter Notebooks]'' help analyze and disseminate results in a convenient, interactive way. 
 
 We hope that in a long term combination of these tools will dramatically simplify workload benchmarking, 
