@@ -49,7 +49,7 @@ and considerably reduce time to market for the new and highly efficient systems.
 
 You can try our "one-button" approach and participate in crowd-benchmarking 
 and crowd-tuning of shared workloads 
-by following [http://github.com/ctuning/ck-wa these guidelines].
+by following [http://github.com/ctuning/ck-wa#installation these guidelines].
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-demo.png]]
 
