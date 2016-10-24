@@ -1,5 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
+This demo accompanies our [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems joint ARM-dividiti talk] 
+with the long-term vision how to collaboratively design faster, smaller, more power efficient 
+and more reliable computer systems at ARM TechCon'16.
 
 === Introduction ===
 
@@ -42,8 +45,11 @@ tuning and adaptation across diverse hardware and environments, and involve the 
 to collaborative optimize workloads and share optimization knowledge 
 via public or private repositories ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16], 
 [http://tinyurl.com/zyupd5v DATE'16], [http://arxiv.org/abs/1506.06256 CPC'15],
-[http://hal.inria.fr/hal-01054763 JSP'14]). This, in turn, should help us boost innovation 
-and considerably reduce time to market for the new and highly efficient systems.
+[http://hal.inria.fr/hal-01054763 JSP'14]). Furthermore, 
+this practical approach helped us connect industry and academia 
+via [[Research-and-development-challenges.mediawiki|open R&D challenges]],
+boost innovation, and considerably reduce time to market 
+for the new efficient systems.
 
 === '''Try it yourself''' ===
 
@@ -53,7 +59,12 @@ by following [http://github.com/ctuning/ck-wa#installation these guidelines].
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-demo.png]]
 
-You can see current optimization results in the [http://cknowledge.org/repo live CK repository].
+You can also check our crowd-benchmarking of a popular Caffe Deep Learning
+framework [http://github.com/dividiti/ck-caffe here]. Note that related 
+Android application will be publicly released at the end of October. 
+
+You can see current optimization results from such crowdsourced benchmarking
+and optimization scenarios in the [http://cknowledge.org/repo live CK repository].
 
 Note, that this is an on-going and quickly evolving project
 in a beta state, so some glitches are possible! 
@@ -68,7 +79,7 @@ across [cTuning.org/crowdtuning-mobiles diverse mobile devices] provided by volu
 
 === Live repository ===
 
-* http://cknowledge.org/repo - just choose "crowd-benchmark shared workloads via ARM WA framework" scenario!
+* http://cknowledge.org/repo - just choose "crowd-benchmark shared workloads via ARM WA framework" scenario, or Caffe crowd-benchmarking!
 
 === Consortium ===
 

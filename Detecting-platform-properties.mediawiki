@@ -1,1 +1,94 @@
-test
+&#91; [[Home|Home]] &#93;
+
+== CK platform widgets ==
+
+We created various CK research widgets to help researchers detect features
+(properties) of various platforms (Linux, MacOS, Android, Windows) in a unified way.
+
+You can detect the following features:
+
+=== ''OS features'' ===
+
+<pre>
+ $ ck detect platform.os (--target= or --target_os=) (--device_id=)
+</pre>
+
+For example, it is possible to detect OS features of an Android device via
+<pre>
+ $ ck detect platorm.os --target_os=android21-arm
+</pre>
+
+You can see JSON API (to be used in your CK modules, Python scripts or Jupyter notebooks) via
+<pre>
+ $ ck detect platform.os --help
+</pre>
+
+=== ''CPU features '' ===
+
+<pre>
+ $ ck detect platform.cpu (--target= or --target_os=) (--device_id=)
+</pre>
+
+=== ''GPU features '' ===
+
+<pre>
+ $ ck detect platform.gpu (--target= or --target_os=) (--device_id=)
+</pre>
+
+=== ''GPGPU features '' ===
+
+This feature detects GPGPU CUDA and OpenCL capabilities and may require
+CUDA compiler or OpenCL library installed (they will be automatically
+detected and installed by CK):
+
+<pre>
+ $ ck detect platform.gpgpu (--target= or --target_os=) (--device_id=)
+</pre>
+
+You can also specify which type of GPGPU you would like to detect
+
+<pre>
+ $ ck detect platform.gpgpu (--opencl or --cuda)
+</pre>
+
+You can also select from multiple devices and platforms via
+<pre>
+ $ ck detect platform.gpgpu (--opencl or --cuda) --select
+</pre>
+
+=== ''All platform features '' ===
+
+<pre>
+ $ ck detect platform (--target= or --target_os=) (--device_id=)
+</pre>
+
+=== Typical usage in CK modules or Jupyter notebooks ===
+
+<pre>
+    # Get platform params
+    hos='' # get from CK cmd: i.get('host_os','')
+    tos='' # get from CK cmd: i.get('target_os', '')
+    tdid='' # get from CK cmd: i.get('device_id', '')
+
+    ii={'action':'detect',
+        'module_uoa':'platform'
+        'out':oo,
+        'host_os':hos,
+        'target_os':tos,
+        'target_device_id':tdid}
+    r=ck.access(ii)
+    if r['return']>0: return r
+
+    pft=r['features'] # all features
+
+    hos=r['host_os_uoa'] # (auto-detected) host OS UOA
+    hosd=r['host_os_dict'] # meta of host OS
+
+    tos=r['os_uoa']  # (auto-detected) target OS UOA
+    tosd=r['os_dict'] # meta of target OS
+
+    tdid=r['device_id'] # Android device ID (if any)
+
+    remote=tosd.get('remote','') # 'yes', if remote target such as Android
+</pre>
+
