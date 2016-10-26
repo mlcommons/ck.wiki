@@ -31,6 +31,11 @@ You can see JSON API (to be used in your CK modules, Python scripts or Jupyter n
  $ ck detect platform.os --help
 </pre>
 
+You can see JSON output via
+<pre>
+ $ ck detect platform.os --out=json
+</pre>
+
 === ''CPU features '' ===
 
 <pre>
