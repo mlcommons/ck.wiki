@@ -5,6 +5,14 @@
 We created various CK research widgets to help researchers detect features
 (properties) of various platforms (Linux, MacOS, Android, Windows) in a unified way.
 
+They are available in the ''ck-env'' repos except ''platform.gpgpu'' which is available in ''ck-autotuning'' repos:
+You can obtain them via
+
+<pre>
+ $ ck pull repo:ck-env
+ $ ck pull repo:ck-autotuning
+</pre>
+
 You can detect the following features:
 
 === ''OS features'' ===
