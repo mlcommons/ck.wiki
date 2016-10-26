@@ -71,11 +71,11 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 * '''[https://github.com/dividiti/gemmbench gemmbench]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - Crowd-benchmarking, autotuning and crowd-tuning of various implementations of GEMM algorithm with multiple data sets shared by the community (see [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] for more details).
 * '''[https://github.com/gfursin/ck-dissemination ck-dissemination]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination'') - [http://fursin.net/research Grigori Fursin's] R&D notes in the CK format.
 
-=== List of repositories shared as zip archive ===
+=== KDataSets to support computer systems research from PLDI'10 paper ===
 
 [http://fursin.net/research Grigori Fursin] shared all data sets from the PLDI'10 paper 
 [http://dl.acm.org/citation.cfm?id=1806647 "Evaluating iterative optimization across 1000 datasets"] 
-in the CK format via Google Drive:
+in the Collective Knowledge Format via Google Drive:
 * [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing]
 
 === List of repositories shared via BitTorrent ===
