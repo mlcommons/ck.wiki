@@ -61,6 +61,9 @@
 * [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=5768098 Vinton G. Cerf. "Bit Rot: Long-Term Preservation of Digital Information" [Point of View]]
 * [http://www.nature.com/news/the-top-100-papers-1.16224 About citations: less related though interesting]
 
+=== Books with shared artifacts ===
+* [http://www.knosof.co.uk/ESEUR Empirical Software Engineering using R]
+
 === Journals with artifact sharing and evaluation ===
 
 * [http://www.ipol.im IPOL Journal: Image Processing On Line<br/>]
