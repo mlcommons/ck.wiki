@@ -20,30 +20,26 @@ knowledge about system design and optimization using real-world workloads.
 Here we demonstrate how to enable crowd-benchmarking and crowd-tuning of Caffe,
 a popular Deep Learning framework.
 
-**NB:** If you already have successfully used Caffe on your system, the following instructions should just work. Otherwise, please [https://github.com/dividiti/ck-caffe/blob/master/README.md#installing-ck-caffe install Caffe dependencies] first.
+'''NB:''' If you already have successfully used Caffe on your system, the following instructions should just work. Otherwise, please [https://github.com/dividiti/ck-caffe/blob/master/README.md#installing-ck-caffe install Caffe dependencies] first. If you have any issues, please consult the [http://github.com/ctuning/ck README] as well.
 
 First, install CK (requires Python (2.7 or 3.2+) and Git):
 ```
  $ sudo pip install ck
 ```
-If you have any issues, please check [http://github.com/ctuning/ck CK readme].
 
 Next, pull the [https://github.com/dividiti/ck-caffe CK-Caffe] repository:
 ```
  $ ck pull repo --url=https://github.com/dividiti/ck-caffe
 ```
 
-Now you should be able to automatically install Caffe with dependencies
-such as BLAS libraries and data sets, and start participating in crowd-benchmarking simply by e.g.:
+Now you should be able to automatically install Caffe with dependencies such as BLAS libraries and data sets, and start participating in crowd-benchmarking simply by e.g.:
 
 ```
  $ ck crowdbench caffe --user={your email or ID to acknowledge contributions} --env.CK_CAFFE_BATCH_SIZE=2
 ```
 
 You can see continuously aggregated results in the 
-[public Collective Knowledge repository](http://cknowledge.org/repo)
+[http://cknowledge.org/repo public Collective Knowledge repository]
 under the 'crowd-benchmark Caffe library' scenario.
 
-Please note that CK is an on-going, heavily evolving, community-driven long-term project to enable collaborative and systematic benchmarking
-and tuning of realistic workloads across diverse hardware!
-Please [https://github.com/ctuning/ck#questionscommentsdiscussions join the community]!
+Please note that CK is an on-going, heavily evolving, community-driven long-term project to enable collaborative and systematic benchmarking and tuning of realistic workloads across diverse hardware! Please [https://github.com/ctuning/ck#questionscommentsdiscussions join the community]!
