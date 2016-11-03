@@ -12,39 +12,34 @@ by leveraging community effort.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-wa-issues.png]]
 
-Together with the community, we are developing an open Collective Knowledge
-framework and repository (CK) for gathering, sharing reproducing, and reusing
+Together with a growing community community across industry and academia, 
+we are developing Collective Knowledge (CK), an open 
+framework and repository for collecting, sharing, reproducing and reusing
 knowledge about system design and optimization using real-world workloads.
 
-Here we demonstrate how it is possible to quickly install Caffe (a popular
-Deep Learning framwork) with all dependencies via CK to be able to crowd-benchmark
-and crowd-tune it!
+Here we demonstrate how to enable crowd-benchmarking and crowd-tuning of Caffe,
+a popular Deep Learning framework.
 
-At first, you need to install CK (requires Python 2.7 or 3.2+ and Git client):
+'''NB:''' If you already have successfully used Caffe on your system, the following instructions should just work. Otherwise, please [https://github.com/dividiti/ck-caffe/blob/master/README.md#installing-ck-caffe install Caffe dependencies] first. If you have any issues, please consult the [http://github.com/ctuning/ck README] as well.
+
+First, install CK (requires Python (2.7 or 3.2+) and Git):
 ```
  $ sudo pip install ck
 ```
 
-If you have any issues, check [http://github.com/ctuning/ck CK readme].
-
-Next, you need to pull CK-Caffe repository:
-
+Next, pull the [https://github.com/dividiti/ck-caffe CK-Caffe] repository:
 ```
  $ ck pull repo --url=https://github.com/dividiti/ck-caffe
 ```
 
-Now you should be able to automatically install Caffe with all dependencies
-and data sets, and start participating in crowd-benchmarking simply via:
+Now you should be able to automatically install Caffe with dependencies such as BLAS libraries and data sets, and start participating in crowd-benchmarking simply by e.g.:
 
 ```
  $ ck crowdbench caffe --user={your email or ID to acknowledge contributions} --env.CK_CAFFE_BATCH_SIZE=2
 ```
 
 You can see continuously aggregated results in the 
-[public Collective Knowledge repository](http://cknowledge.org/repo)
-under 'crowd-benchmark Caffe library' scenario.
+[http://cknowledge.org/repo public Collective Knowledge repository]
+under the 'crowd-benchmark Caffe library' scenario.
 
-Note, that this is an on-going, heavily evolving, community-driven 
-and long-term project to enable collaborative and systematic benchmarking
-and tuning of realistic workloads across diverse hardware!
-Please, be patient of join this public activity!
+Please note that CK is an on-going, heavily evolving, community-driven long-term project to enable collaborative and systematic benchmarking and tuning of realistic workloads across diverse hardware! Please [https://github.com/ctuning/ck#questionscommentsdiscussions join the community]!
