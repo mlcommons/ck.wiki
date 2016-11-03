@@ -143,6 +143,11 @@ we had several successful stories improving GCC within GSOC program!
 * '''Notes:''' at the moment, we use relatively centralized approach to preserve and process knowledge via [http://cknowledge.org/repo CK public server]. However, our long-term vision is to enable first processing of data on participating machines while sharing only important knowledge or unexpected behavior in a distributed P2P fashion. This will also help us avoid or solve big data problem. CK was designed with an integrated web-service especially for this purpose, but we didn't yet have time to implement P2P communication and processing - help will be appreciated!
 * '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
+==== Enabling AI and machine-learning based self-learning, self-tuning and self-adapting systems ====
+
+* '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
+* '''Notes:''' Collecting enough optimization statistics about various SW/HW species, we should be able to develop AI/machine learning based self-learning, self-tuning and self-adapting systems as described in our vision papers below. 
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
 
 === Unsorted challenges (2007-2014) ===
 
