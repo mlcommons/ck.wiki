@@ -21,7 +21,7 @@
 
 * Index of artifacts (code and data) shared by the community in the CK format
 ** '''[[Shared-modules|All CK modules and their actions]]'''
-** '''[https://github.com/ctuning/ck-env/tree/master/soft All software descriptions (to be automatically detected and used in your research)]'''
+** '''[[Shared-soft-description|All software descriptions (to automatically adapt portable workflows)]]'''
 ** '''[[Shared-repos|All CK-powered repositories]]'''
 
 
