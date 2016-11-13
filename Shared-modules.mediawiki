@@ -36,6 +36,7 @@ In the mean time, you can add your modules manually at the end of this list.
 
 == Shared modules and their actions (automatically generated list) ==
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)<br>
@@ -98,6 +99,17 @@ Actions (functions):
 Desc: awards<br>
 CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 
+
+=== caffe (ck-caffe) ===
+
+Desc: caffe CK front-end<br>
+CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+
+Actions (functions):
+
+* ''crowdbench'' - crowd-benchmark caffe
+* ''demo'' - classification demo using webcam
+* ''replay'' - replay experiment
 
 === cfg (default) ===
 
@@ -340,6 +352,50 @@ Actions (functions):
 * ''stat_analysis'' - process multiple experimental results and perform statistial analysis (including expected values)
 * ''substitute_x_with_loop'' - substitute x axis in table with a sequence
 
+=== experiment.bench.caffe (ck-caffe) ===
+
+Desc: crowd-benchmark Caffe library<br>
+CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+
+=== experiment.bench.caffe.mobile (ck-caffe) ===
+
+Desc: crowd-benchmark Caffe library using mobile devices<br>
+CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+
+Actions (functions):
+
+* ''process'' - process raw results from mobile devices
+* ''process_unexpected_behavior'' - record unexpected behavior
+* ''show'' - show results
+
+=== experiment.bench.dnn.mobile (ck-crowdtuning) ===
+
+Desc: crowd-benchmark DNN libraries using mobile devices<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''process'' - process raw results from mobile devices
+* ''process_unexpected_behavior'' - record unexpected behavior
+* ''show'' - show results
+
+=== experiment.bench.tensorflow (ck-tensorflow) ===
+
+Desc: crowd-benchmark TensorFlow library<br>
+CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+
 === experiment.bench.workload.android (ck-wa) ===
 
 Desc: crowd-benchmark shared workloads via ARM WA framework<br>
@@ -402,6 +458,16 @@ Actions (functions):
 Desc: raw experiment container<br>
 CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 
+
+=== experiment.scenario.mobile (ck-crowdtuning) ===
+
+Desc: experiment scenarios to be executed on mobile devices during crowdsourcing<br>
+CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+
+Actions (functions):
+
+* ''get'' - get scenarios depending on user's mobile device features
+* ''process'' - process all scenarios (check files, get md5, get length)
 
 === experiment.tune.compiler.flags (ck-crowdtuning) ===
 
@@ -959,6 +1025,7 @@ Actions (functions):
 * ''classify'' - classify solutions
 * ''compare_results'' - compare results (if similar or not)
 * ''crowdsource'' - crowdsource program optimization
+* ''dashboard'' - show local results
 * ''explore'' - explore program optimizations
 * ''get'' - get solutions
 * ''get_workloads'' - get workloads for a given solution
@@ -1093,6 +1160,16 @@ Actions (functions):
 
 * ''draw'' - draw experiment table (in txt or html)
 
+=== tensorflow (ck-tensorflow) ===
+
+Desc: TensorFlow CK front-end<br>
+CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+
+Actions (functions):
+
+* ''crowdbench'' - crowd-benchmark TensorFlow
+* ''replay'' - replay experiment
+
 === test (default) ===
 
 Desc: functionality tests<br>
@@ -1130,7 +1207,6 @@ Actions (functions):
 * ''replay'' - replay a given experiment
 * ''run'' - run workload(s)
 * ''runx'' - run workload via CK pipeline
-* ''show'' - WA dashboard
 
 === wa-device (ck-wa) ===
 
