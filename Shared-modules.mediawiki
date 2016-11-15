@@ -34,22 +34,19 @@ we plan to develop an improved service similar to DOI to let users register
 and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/47 #47]). 
 In the mean time, you can add your modules manually at the end of this list.
 
-== Shared modules and their actions (automatically generated list) ==
-
-
 
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 
 === ae.person.table (ck-web-artifact-evaluation) ===
 
 Desc: generate AE table
-CK Repo URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
-How to get: ck pull repo:ck-web-artifact-evaluation
+<br>CK Repo URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
+<br>How to get: ck pull repo:ck-web-artifact-evaluation
 
 Actions (functions):
 
@@ -58,8 +55,8 @@ Actions (functions):
 === algorithm (ck-autotuning) ===
 
 Desc: algorithm
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -68,7 +65,7 @@ Actions (functions):
 === all (default) ===
 
 Desc: common operations for the whole CK
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -77,22 +74,22 @@ Actions (functions):
 === announcements.funding (ck-dissemination-modules) ===
 
 Desc: announcments about funding
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === announcements.job (ck-dissemination-modules) ===
 
 Desc: announcements about jobs
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === apk (ck-env) ===
 
 Desc: APK entries
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -104,15 +101,15 @@ Actions (functions):
 === award (ck-dissemination-modules) ===
 
 Desc: awards
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === caffe (ck-caffe) ===
 
 Desc: caffe CK front-end
-CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
-How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
+<br>CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
 
 Actions (functions):
 
@@ -123,14 +120,14 @@ Actions (functions):
 === cfg (default) ===
 
 Desc: configuration entries
-CK Repo URL: default
+<br>CK Repo URL: default
 
 
 === choice (ck-autotuning) ===
 
 Desc: exploring choices in multi-dimensional spaces (customizing autotuning)
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -140,15 +137,15 @@ Actions (functions):
 === class (ck-dissemination-modules) ===
 
 Desc: universal classifications
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === compiler (ck-autotuning) ===
 
 Desc: describing compilers and their optimization choices
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -160,8 +157,8 @@ Actions (functions):
 === crowdnode (ck-env) ===
 
 Desc: module providing API to communicate with various ck-crowdnodes ...
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -172,8 +169,8 @@ Actions (functions):
 === dataset (ck-autotuning) ===
 
 Desc: datasets
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -186,8 +183,8 @@ Actions (functions):
 === dataset.features (ck-autotuning) ===
 
 Desc: dataset features
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -197,91 +194,91 @@ Actions (functions):
 === demo (default) ===
 
 Desc: demos
-CK Repo URL: default
+<br>CK Repo URL: default
 
 
 === device (ck-env) ===
 
 Desc: description of a given device for crowd-benchmarking and crowd-tuning
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 
 === dissemination.announcement (ck-dissemination-modules) ===
 
 Desc: dissemination: announcements
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.conference (ck-dissemination-modules) ===
 
 Desc: dissemination: conference titles
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.event (ck-dissemination-modules) ===
 
 Desc: dissemination: events
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.hardware (ck-dissemination-modules) ===
 
 Desc: dissemination: hardware
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.journal (ck-dissemination-modules) ===
 
 Desc: dissemination: journal titles
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.keynote (ck-dissemination-modules) ===
 
 Desc: dissemination: keynotes
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.lecture (ck-dissemination-modules) ===
 
 Desc: dissemination: lectures
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.patent (ck-dissemination-modules) ===
 
 Desc: dissemination: patents
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.pitfall (ck-dissemination-modules) ===
 
 Desc: dissemination: pitfalls
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.poster (ck-dissemination-modules) ===
 
 Desc: dissemination: posters
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.presentation (ck-dissemination-modules) ===
 
 Desc: dissemination: presentations
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 Actions (functions):
 
@@ -290,15 +287,15 @@ Actions (functions):
 === dissemination.press-release (ck-dissemination-modules) ===
 
 Desc: dissemination: press-releases
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.publication (ck-dissemination-modules) ===
 
 Desc: dissemination: publications (can be interactive)
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 Actions (functions):
 
@@ -308,36 +305,36 @@ Actions (functions):
 === dissemination.publication.artifact (ck-dissemination-modules) ===
 
 Desc: dissemination: artifacts along with publications
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.repo (ck-dissemination-modules) ===
 
 Desc: dissemination: public repositories of knowledge/artifacts
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.soft (ck-dissemination-modules) ===
 
 Desc: dissemination: software
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === dissemination.workshop (ck-dissemination-modules) ===
 
 Desc: dissemination: workhsop titles
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === docker (ck-docker) ===
 
 Desc: abstracting docker
-CK Repo URL: [https://github.com/ctuning/ck-docker ck-docker]
-How to get: ck pull repo:ck-docker
+<br>CK Repo URL: [https://github.com/ctuning/ck-docker ck-docker]
+<br>How to get: ck pull repo:ck-docker
 
 Actions (functions):
 
@@ -349,8 +346,8 @@ Actions (functions):
 === env (ck-env) ===
 
 Desc: software environments (to abstract multiple tools and their versions)
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -362,8 +359,8 @@ Actions (functions):
 === experiment (ck-analytics) ===
 
 Desc: universal experiment entries
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -391,8 +388,8 @@ Actions (functions):
 === experiment.bench.caffe (ck-caffe) ===
 
 Desc: crowd-benchmark Caffe library
-CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
-How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
+<br>CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
 
 Actions (functions):
 
@@ -403,8 +400,8 @@ Actions (functions):
 === experiment.bench.caffe.mobile (ck-caffe) ===
 
 Desc: crowd-benchmark Caffe library using mobile devices
-CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
-How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
+<br>CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: ck pull repo --url=https://github.com/dividiti/ck-caffe
 
 Actions (functions):
 
@@ -415,8 +412,8 @@ Actions (functions):
 === experiment.bench.dnn.mobile (ck-crowdtuning) ===
 
 Desc: crowd-benchmark DNN libraries using mobile devices
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -427,8 +424,8 @@ Actions (functions):
 === experiment.bench.tensorflow (ck-tensorflow) ===
 
 Desc: crowd-benchmark TensorFlow library
-CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
-How to get: ck pull repo:ck-tensorflow
+<br>CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: ck pull repo:ck-tensorflow
 
 Actions (functions):
 
@@ -439,8 +436,8 @@ Actions (functions):
 === experiment.bench.workload.android (ck-wa) ===
 
 Desc: crowd-benchmark shared workloads via ARM WA framework
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 Actions (functions):
 
@@ -449,8 +446,8 @@ Actions (functions):
 === experiment.check.algorithm.scalability (ck-crowdtuning) ===
 
 Desc: crowdsource program scalability
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -462,8 +459,8 @@ Actions (functions):
 === experiment.check.numerical.stability (ck-crowdtuning) ===
 
 Desc: crowdsource program numerical stability
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -475,8 +472,8 @@ Actions (functions):
 === experiment.detect.opencl.bugs (ck-crowdtuning) ===
 
 Desc: crowdsource OpenCL bug detection
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -488,8 +485,8 @@ Actions (functions):
 === experiment.model.program.behavior (ck-crowdtuning) ===
 
 Desc: crowdsource modeling of program behavior
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -501,15 +498,15 @@ Actions (functions):
 === experiment.raw (ck-analytics) ===
 
 Desc: raw experiment container
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 
 === experiment.scenario.mobile (ck-crowdtuning) ===
 
 Desc: experiment scenarios to be executed on mobile devices during crowdsourcing
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -519,8 +516,8 @@ Actions (functions):
 === experiment.tune.compiler.flags (ck-crowdtuning) ===
 
 Desc: crowdtune compiler flags (exploration)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -530,8 +527,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (exploration)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -543,8 +540,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc.e (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (minimize execution time)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -556,8 +553,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc.e.x (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (minimize execution time, do not degrade code size)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -569,8 +566,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc.es (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (minimize execution time and code size)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -582,8 +579,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc.s (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (minimize code size, do not degrade execution time)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -595,8 +592,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.gcc.x (ck-crowdtuning) ===
 
 Desc: crowdtune GCC compiler flags (do not degrade execution time, do not degrade code size)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -608,8 +605,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.llvm (ck-crowdtuning) ===
 
 Desc: crowdtune LLVM compiler flags (exploration)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -621,8 +618,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.llvm.e (ck-crowdtuning) ===
 
 Desc: crowdtune LLVM compiler flags (minimize execution time)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -634,8 +631,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.llvm.e.x (ck-crowdtuning) ===
 
 Desc: crowdtune LLVM compiler flags (minimize execution time, do not degrade code size)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -647,8 +644,8 @@ Actions (functions):
 === experiment.tune.compiler.flags.llvm.x (ck-crowdtuning) ===
 
 Desc: crowdtune LLVM compiler flags (do not degrade execution time, do not degrade code size)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -660,8 +657,8 @@ Actions (functions):
 === experiment.tune.cuda.ws.e (ck-crowdtuning) ===
 
 Desc: crowdtune CUDA work size (execution time)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -673,8 +670,8 @@ Actions (functions):
 === experiment.tune.opencl.lws.e (ck-crowdtuning) ===
 
 Desc: crowdtune OpenCL local work size (execution time)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -686,8 +683,8 @@ Actions (functions):
 === experiment.tune.opencl.lws.ep (ck-crowdtuning) ===
 
 Desc: crowdtune OpenCL local work size (execution time/FPS vs energy)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -699,8 +696,8 @@ Actions (functions):
 === experiment.user (ck-crowdtuning) ===
 
 Desc: experiment participants and their stats
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -709,15 +706,15 @@ Actions (functions):
 === experiment.view (ck-analytics) ===
 
 Desc: customizable views for experiments
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 
 === fgg.misc (ck-env) ===
 
 Desc: auxiliary functions shared by Grigori Fursin
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -729,8 +726,8 @@ Actions (functions):
 === gemmbench.crowdtuning (gemmbench) ===
 
 Desc: basic gemmbench crowdtuning
-CK Repo URL: [https://github.com/dividiti/gemmbench gemmbench]
-How to get: ck pull repo --url=https://github.com/dividiti/gemmbench
+<br>CK Repo URL: [https://github.com/dividiti/gemmbench gemmbench]
+<br>How to get: ck pull repo --url=https://github.com/dividiti/gemmbench
 
 Actions (functions):
 
@@ -741,8 +738,8 @@ Actions (functions):
 === graph (ck-analytics) ===
 
 Desc: universal graphs for experiments
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -754,8 +751,8 @@ Actions (functions):
 === graph.dot (ck-analytics) ===
 
 Desc: .dot graphs (graphviz - useful ot customize decision trees from predictive analytics)
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -764,7 +761,7 @@ Actions (functions):
 === index (default) ===
 
 Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -777,8 +774,8 @@ Actions (functions):
 === jnotebook (ck-analytics) ===
 
 Desc: Jupyter Notebook
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -788,7 +785,7 @@ Actions (functions):
 === kernel (default) ===
 
 Desc: kernel configuration
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -797,8 +794,8 @@ Actions (functions):
 === machine (ck-env) ===
 
 Desc: description of a given machine for crowd-benchmarking and crowd-tuning
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -811,8 +808,8 @@ Actions (functions):
 === math.conditions (ck-analytics) ===
 
 Desc: check conditions
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -821,8 +818,8 @@ Actions (functions):
 === math.frontier (ck-analytics) ===
 
 Desc: detecting (Pareto) frontier for multi-objective optimizations
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -831,8 +828,8 @@ Actions (functions):
 === math.variation (ck-analytics) ===
 
 Desc: analyzing variation of experimental results (min,max,average,expected values,etc)
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -843,8 +840,8 @@ Actions (functions):
 === model (ck-analytics) ===
 
 Desc: universal predictive modeling
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -856,8 +853,8 @@ Actions (functions):
 === model.r (ck-analytics) ===
 
 Desc: predictive modeling via R
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -867,8 +864,8 @@ Actions (functions):
 === model.sklearn (ck-analytics) ===
 
 Desc: predictive modeling via python-based scikit-learn
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -879,7 +876,7 @@ Actions (functions):
 === module (default) ===
 
 Desc: CK modules (aka wrappers or containers)
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -889,15 +886,15 @@ Actions (functions):
 === organization (ck-dissemination-modules) ===
 
 Desc: dissemination: organizations
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === os (ck-env) ===
 
 Desc: description of operating systems (OS)
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -907,8 +904,8 @@ Actions (functions):
 === package (ck-env) ===
 
 Desc: managing software packages (installing tools, registering in CK environments)
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -919,8 +916,8 @@ Actions (functions):
 === person (ck-dissemination-modules) ===
 
 Desc: dissemination: people
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 Actions (functions):
 
@@ -929,15 +926,15 @@ Actions (functions):
 === photo (ck-dissemination-modules) ===
 
 Desc: photos (can be used as data sets)
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === pipeline (ck-autotuning) ===
 
 Desc: defining universal pipelines (experiment workflows)
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -949,8 +946,8 @@ Actions (functions):
 === pipeline.cmd (ck-autotuning) ===
 
 Desc: demonstrating command line pipeline (for CMD-based autotuning)
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -959,8 +956,8 @@ Actions (functions):
 === platform (ck-env) ===
 
 Desc: detecting and describin platforms
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -975,8 +972,8 @@ Actions (functions):
 === platform.cpu (ck-env) ===
 
 Desc: describing and detecting platform's CPUs
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -988,8 +985,8 @@ Actions (functions):
 === platform.gpgpu (ck-autotuning) ===
 
 Desc: describing and detecting platform's GPU
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1000,8 +997,8 @@ Actions (functions):
 === platform.gpu (ck-env) ===
 
 Desc: describing and detecting platform's GPU
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -1013,15 +1010,15 @@ Actions (functions):
 === platform.init (ck-env) ===
 
 Desc: scripts and tools to initialize a given platform
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 
 === platform.nn (ck-env) ===
 
 Desc: describing and detecting platform's GPU
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -1033,8 +1030,8 @@ Actions (functions):
 === platform.os (ck-env) ===
 
 Desc: describing and detecting platform's operating systems
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -1045,8 +1042,8 @@ Actions (functions):
 === program (ck-autotuning) ===
 
 Desc: program compilation and execution workflow (pipeline)
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1066,8 +1063,8 @@ Actions (functions):
 === program.behavior (ck-autotuning) ===
 
 Desc: program behavior
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1076,15 +1073,15 @@ Actions (functions):
 === program.dynamic.features (ck-autotuning) ===
 
 Desc: program semantic features
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 
 === program.experiment.speedup (ck-autotuning) ===
 
 Desc: example of a script to reproduce and crowdsource experiments: checking program speedups vs a set of compiler flags vs a few data sets
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1094,8 +1091,8 @@ Actions (functions):
 === program.optimization (ck-crowdtuning) ===
 
 Desc: program optimization
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -1119,8 +1116,8 @@ Actions (functions):
 === program.optimization.mobile (ck-crowdtuning) ===
 
 Desc: collaborative program optimization using mobile devices (such as Android mobile phones and tables)
-CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
-How to get: ck pull repo:ck-crowdtuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: ck pull repo:ck-crowdtuning
 
 Actions (functions):
 
@@ -1132,8 +1129,8 @@ Actions (functions):
 === program.output (ck-autotuning) ===
 
 Desc: check program output
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1142,15 +1139,15 @@ Actions (functions):
 === program.species (ck-autotuning) ===
 
 Desc: classification of similar programs using machine learning or manually by the community
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 
 === program.static.features (ck-autotuning) ===
 
 Desc: program semantic features
-CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-How to get: ck pull repo:ck-autotuning
+<br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: ck pull repo:ck-autotuning
 
 Actions (functions):
 
@@ -1159,8 +1156,8 @@ Actions (functions):
 === qr-code (ck-web) ===
 
 Desc: generating QR codes
-CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
-How to get: ck pull repo:ck-web
+<br>CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
+<br>How to get: ck pull repo:ck-web
 
 Actions (functions):
 
@@ -1169,7 +1166,7 @@ Actions (functions):
 === repo (default) ===
 
 Desc: CK repositories
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -1196,8 +1193,8 @@ Actions (functions):
 === report (ck-analytics) ===
 
 Desc: preparing experimental reports (html)
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -1206,15 +1203,15 @@ Actions (functions):
 === research.topic (ck-dissemination-modules) ===
 
 Desc: systematizing research topics
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === script (ck-env) ===
 
 Desc: scripts
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -1223,8 +1220,8 @@ Actions (functions):
 === soft (ck-env) ===
 
 Desc: managing software (registering in CK environment)
-CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-How to get: ck pull repo:ck-env
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: ck pull repo:ck-env
 
 Actions (functions):
 
@@ -1242,8 +1239,8 @@ Actions (functions):
 === table (ck-analytics) ===
 
 Desc: preparing experimental tables (txt,html)
-CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
-How to get: ck pull repo:ck-analytics
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: ck pull repo:ck-analytics
 
 Actions (functions):
 
@@ -1252,8 +1249,8 @@ Actions (functions):
 === tensorflow (ck-tensorflow) ===
 
 Desc: TensorFlow CK front-end
-CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
-How to get: ck pull repo:ck-tensorflow
+<br>CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: ck pull repo:ck-tensorflow
 
 Actions (functions):
 
@@ -1263,7 +1260,7 @@ Actions (functions):
 === test (default) ===
 
 Desc: functionality tests
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -1273,21 +1270,21 @@ Actions (functions):
 === tmp (default) ===
 
 Desc: temporary code or data
-CK Repo URL: default
+<br>CK Repo URL: default
 
 
 === video (ck-dissemination-modules) ===
 
 Desc: videos (can be used as data sets)
-CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
-How to get: ck pull repo:ck-dissemination-modules
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: ck pull repo:ck-dissemination-modules
 
 
 === wa (ck-wa) ===
 
 Desc: CK front-end for ARM workload automation
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 Actions (functions):
 
@@ -1303,22 +1300,22 @@ Actions (functions):
 === wa-device (ck-wa) ===
 
 Desc: WA device in CK format
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 
 === wa-params (ck-wa) ===
 
 Desc: Cached WA parameters in CK format
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 
 === wa-result (ck-wa) ===
 
 Desc: WA results
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 Actions (functions):
 
@@ -1327,8 +1324,8 @@ Actions (functions):
 === wa-scenario (ck-wa) ===
 
 Desc: common workload automation scenarios
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 Actions (functions):
 
@@ -1337,14 +1334,14 @@ Actions (functions):
 === wa-tool (ck-wa) ===
 
 Desc: WA tool (instrument) in CK format
-CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
-How to get: ck pull repo:ck-wa
+<br>CK Repo URL: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: ck pull repo:ck-wa
 
 
 === web (default) ===
 
 Desc: CK web service
-CK Repo URL: default
+<br>CK Repo URL: default
 
 Actions (functions):
 
@@ -1354,8 +1351,8 @@ Actions (functions):
 === wfe (ck-web) ===
 
 Desc: CK web front-end (browsing repository and entries, visualizing experiments, viewing interactive graphs and articles, etc)
-CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
-How to get: ck pull repo:ck-web
+<br>CK Repo URL: [https://github.com/ctuning/ck-web ck-web]
+<br>How to get: ck pull repo:ck-web
 
 Actions (functions):
 
