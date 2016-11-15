@@ -9,7 +9,6 @@ and python detection script in [https://github.com/ctuning/ck-env/tree/master/so
 Please, feel free to add new or improve existing entries while supporting Linux, MacOS, Windows and Android.
 
 
-
 === android.sdk (Android SDK) ===
 
 Name: 
@@ -17,7 +16,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/android.sdk link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -32,7 +31,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/autotuning.ccc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -47,7 +46,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/autotuning.cltune link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -62,7 +61,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/autotuning.fco link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -77,7 +76,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/bench.pencil link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -92,7 +91,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/bench.slambench link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -107,7 +106,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/bench.spec.cpu2000 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -122,7 +121,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/bench.spec.cpu2006 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -137,7 +136,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/bench.spec.cpu95 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -152,7 +151,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.computecpp link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -167,7 +166,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.ctuning-cc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -182,7 +181,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.cuda link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -197,7 +196,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.gcc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -212,7 +211,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.gcc.android.ndk link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -227,7 +226,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.gcc.milepost link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -242,7 +241,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.gfortran link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -257,7 +256,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.icc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -272,7 +271,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.java link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -287,7 +286,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.julia link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -302,7 +301,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android,windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.llvm link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -317,7 +316,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.microsoft link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -332,7 +331,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.open64 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -347,7 +346,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.pencilcc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -362,7 +361,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.pgi link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -377,7 +376,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.php link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -392,7 +391,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.pluto link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -407,7 +406,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.pocc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -422,7 +421,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.ppcg link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -437,7 +436,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,android,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.python link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -452,7 +451,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.xsb link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -467,7 +466,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.imagenet.aux link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
@@ -482,7 +481,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.imagenet.val link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
@@ -497,7 +496,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.imagenet.val.lmdb link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
@@ -512,7 +511,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.android.aux link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -527,7 +526,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.boost link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -542,7 +541,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/lib.caffe link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
@@ -557,7 +556,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cjson link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -572,7 +571,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.clblas link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -587,7 +586,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.clblast link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -602,7 +601,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cloog link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -617,7 +616,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.commons-io link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -632,7 +631,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cublas link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -647,7 +646,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cudnn link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -662,7 +661,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cufft link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -677,7 +676,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.freeglut link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -692,7 +691,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.gflags link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -707,7 +706,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.glew link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -722,7 +721,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.glog link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -737,7 +736,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.gmp link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -752,7 +751,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.hdf5 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -767,7 +766,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.isl link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -782,7 +781,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.junit link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -797,7 +796,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.lapack link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -812,7 +811,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.lmdb link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -827,7 +826,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.mpc link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -842,7 +841,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.mpfr link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -857,7 +856,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.openblas link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -872,7 +871,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.opencl link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -887,7 +886,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.opencv link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -902,7 +901,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.openme link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -917,7 +916,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.openme.java link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -932,7 +931,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.ppl link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -947,7 +946,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.protobuf link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -962,7 +961,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.protobuf.host link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -977,7 +976,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.rtl.milepost.codelet link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -992,7 +991,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.rtl.polybench link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1007,7 +1006,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.rtl.xopenme link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1022,7 +1021,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.tbb link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1037,7 +1036,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/ck-tensorflow link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/lib.tensorflow link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
@@ -1052,7 +1051,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-tiny-dnn/tree/master/soft/ck-tiny-dnn link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-tiny-dnn/tree/master/soft/lib.tiny-dnn link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tiny-dnn ck-tiny-dnn]
 <br>How to get: <i>ck pull repo:ck-tiny-dnn</i>
@@ -1067,7 +1066,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.toon link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1082,7 +1081,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.viennacl link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1097,7 +1096,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.viennacl.src link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1112,7 +1111,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/math.orange link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1127,7 +1126,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/math.r link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1142,7 +1141,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/model.caffe link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
@@ -1157,7 +1156,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/ck-tensorflow link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/model.tensorflow link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
@@ -1172,7 +1171,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/perf.likwid link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1187,7 +1186,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/perf.vtune link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1202,7 +1201,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/plugin.milepost.ctuning link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1217,7 +1216,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/plugin.openme.ctuning link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1232,7 +1231,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/script.ck link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1247,7 +1246,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/sdk.microsoft link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1262,7 +1261,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.adb link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1277,7 +1276,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.antlr link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1292,7 +1291,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux,android</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-wa/tree/master/soft/ck-wa link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-wa/tree/master/soft/tool.arm.wa link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-wa ck-wa]
 <br>How to get: <i>ck pull repo:ck-wa</i>
@@ -1307,7 +1306,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.bazel link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1322,7 +1321,7 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.cere link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1337,7 +1336,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.cmake link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1352,7 +1351,7 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.codelet-finder link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1367,7 +1366,7 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.dvdt.prof link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1382,7 +1381,7 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.glslangvalidator link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1397,7 +1396,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.icl.ogl.testing link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1412,7 +1411,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.show-cuda-devices link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1427,7 +1426,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.show-opencl-devices link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1442,7 +1441,7 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.texinfo link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
@@ -1457,7 +1456,7 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.thrift link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
