@@ -17,7 +17,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:android.sdk (--target_os={CK OS UOA})</i>
@@ -30,7 +32,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:autotuning.ccc (--target_os={CK OS UOA})</i>
@@ -43,7 +47,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:autotuning.cltune (--target_os={CK OS UOA})</i>
@@ -56,7 +62,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:autotuning.fco (--target_os={CK OS UOA})</i>
@@ -69,7 +77,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:bench.pencil (--target_os={CK OS UOA})</i>
@@ -82,7 +92,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:bench.slambench (--target_os={CK OS UOA})</i>
@@ -95,7 +107,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:bench.spec.cpu2000 (--target_os={CK OS UOA})</i>
@@ -108,7 +122,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:bench.spec.cpu2006 (--target_os={CK OS UOA})</i>
@@ -121,7 +137,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:bench.spec.cpu95 (--target_os={CK OS UOA})</i>
@@ -134,7 +152,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.computecpp (--target_os={CK OS UOA})</i>
@@ -147,7 +167,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.ctuning-cc (--target_os={CK OS UOA})</i>
@@ -160,7 +182,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.cuda (--target_os={CK OS UOA})</i>
@@ -173,7 +197,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.gcc (--target_os={CK OS UOA})</i>
@@ -186,7 +212,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.gcc.android.ndk (--target_os={CK OS UOA})</i>
@@ -199,7 +227,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.gcc.milepost (--target_os={CK OS UOA})</i>
@@ -212,7 +242,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.gfortran (--target_os={CK OS UOA})</i>
@@ -225,7 +257,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.icc (--target_os={CK OS UOA})</i>
@@ -238,7 +272,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.java (--target_os={CK OS UOA})</i>
@@ -251,7 +287,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.julia (--target_os={CK OS UOA})</i>
@@ -264,7 +302,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android,windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.llvm (--target_os={CK OS UOA})</i>
@@ -277,7 +317,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.microsoft (--target_os={CK OS UOA})</i>
@@ -290,7 +332,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.open64 (--target_os={CK OS UOA})</i>
@@ -303,7 +347,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.pencilcc (--target_os={CK OS UOA})</i>
@@ -316,7 +362,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.pgi (--target_os={CK OS UOA})</i>
@@ -329,7 +377,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.php (--target_os={CK OS UOA})</i>
@@ -342,7 +392,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.pluto (--target_os={CK OS UOA})</i>
@@ -355,7 +407,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.pocc (--target_os={CK OS UOA})</i>
@@ -368,7 +422,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.ppcg (--target_os={CK OS UOA})</i>
@@ -381,7 +437,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,android,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.python (--target_os={CK OS UOA})</i>
@@ -394,7 +452,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:compiler.xsb (--target_os={CK OS UOA})</i>
@@ -407,7 +467,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe ck-caffe]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <i>ck detect soft:dataset.imagenet.aux (--target_os={CK OS UOA})</i>
@@ -420,7 +482,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe ck-caffe]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <i>ck detect soft:dataset.imagenet.val (--target_os={CK OS UOA})</i>
@@ -433,7 +497,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe ck-caffe]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <i>ck detect soft:dataset.imagenet.val.lmdb (--target_os={CK OS UOA})</i>
@@ -446,7 +512,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.android.aux (--target_os={CK OS UOA})</i>
@@ -459,7 +527,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.boost (--target_os={CK OS UOA})</i>
@@ -472,7 +542,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe ck-caffe]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <i>ck detect soft:lib.caffe (--target_os={CK OS UOA})</i>
@@ -485,7 +557,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.cjson (--target_os={CK OS UOA})</i>
@@ -498,7 +572,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.clblas (--target_os={CK OS UOA})</i>
@@ -511,7 +587,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.clblast (--target_os={CK OS UOA})</i>
@@ -524,7 +602,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.cloog (--target_os={CK OS UOA})</i>
@@ -537,7 +617,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.commons-io (--target_os={CK OS UOA})</i>
@@ -550,7 +632,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.cublas (--target_os={CK OS UOA})</i>
@@ -563,7 +647,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.cudnn (--target_os={CK OS UOA})</i>
@@ -576,7 +662,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.cufft (--target_os={CK OS UOA})</i>
@@ -589,7 +677,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.freeglut (--target_os={CK OS UOA})</i>
@@ -602,7 +692,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.gflags (--target_os={CK OS UOA})</i>
@@ -615,7 +707,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.glew (--target_os={CK OS UOA})</i>
@@ -628,7 +722,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.glog (--target_os={CK OS UOA})</i>
@@ -641,7 +737,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.gmp (--target_os={CK OS UOA})</i>
@@ -654,7 +752,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.hdf5 (--target_os={CK OS UOA})</i>
@@ -667,7 +767,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.isl (--target_os={CK OS UOA})</i>
@@ -680,7 +782,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.junit (--target_os={CK OS UOA})</i>
@@ -693,7 +797,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.lapack (--target_os={CK OS UOA})</i>
@@ -706,7 +812,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.lmdb (--target_os={CK OS UOA})</i>
@@ -719,7 +827,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.mpc (--target_os={CK OS UOA})</i>
@@ -732,7 +842,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.mpfr (--target_os={CK OS UOA})</i>
@@ -745,7 +857,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.openblas (--target_os={CK OS UOA})</i>
@@ -758,7 +872,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.opencl (--target_os={CK OS UOA})</i>
@@ -771,7 +887,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.opencv (--target_os={CK OS UOA})</i>
@@ -784,7 +902,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.openme (--target_os={CK OS UOA})</i>
@@ -797,7 +917,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.openme.java (--target_os={CK OS UOA})</i>
@@ -810,7 +932,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.ppl (--target_os={CK OS UOA})</i>
@@ -823,7 +947,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.protobuf (--target_os={CK OS UOA})</i>
@@ -836,7 +962,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.protobuf.host (--target_os={CK OS UOA})</i>
@@ -849,7 +977,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.rtl.milepost.codelet (--target_os={CK OS UOA})</i>
@@ -862,7 +992,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.rtl.polybench (--target_os={CK OS UOA})</i>
@@ -875,7 +1007,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.rtl.xopenme (--target_os={CK OS UOA})</i>
@@ -888,7 +1022,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.tbb (--target_os={CK OS UOA})</i>
@@ -901,7 +1037,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/ck-tensorflow ck-tensorflow]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <i>ck detect soft:lib.tensorflow (--target_os={CK OS UOA})</i>
@@ -914,7 +1052,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-tiny-dnn ck-tiny-dnn]
+Software entry with meta: <i>[https://github.com/ctuning/ck-tiny-dnn/tree/master/soft/ck-tiny-dnn ck-tiny-dnn]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tiny-dnn ck-tiny-dnn]
 <br>How to get: <i>ck pull repo:ck-tiny-dnn</i>
 
 How to detect: <i>ck detect soft:lib.tiny-dnn (--target_os={CK OS UOA})</i>
@@ -927,7 +1067,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.toon (--target_os={CK OS UOA})</i>
@@ -940,7 +1082,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.viennacl (--target_os={CK OS UOA})</i>
@@ -953,7 +1097,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:lib.viennacl.src (--target_os={CK OS UOA})</i>
@@ -966,7 +1112,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:math.orange (--target_os={CK OS UOA})</i>
@@ -979,7 +1127,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:math.r (--target_os={CK OS UOA})</i>
@@ -992,7 +1142,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/ck-caffe ck-caffe]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <i>ck detect soft:model.caffe (--target_os={CK OS UOA})</i>
@@ -1005,7 +1157,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/ck-tensorflow ck-tensorflow]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <i>ck detect soft:model.tensorflow (--target_os={CK OS UOA})</i>
@@ -1018,7 +1172,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:perf.likwid (--target_os={CK OS UOA})</i>
@@ -1031,7 +1187,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:perf.vtune (--target_os={CK OS UOA})</i>
@@ -1044,7 +1202,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:plugin.milepost.ctuning (--target_os={CK OS UOA})</i>
@@ -1057,7 +1217,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:plugin.openme.ctuning (--target_os={CK OS UOA})</i>
@@ -1070,7 +1232,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:script.ck (--target_os={CK OS UOA})</i>
@@ -1083,7 +1247,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:sdk.microsoft (--target_os={CK OS UOA})</i>
@@ -1096,7 +1262,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.adb (--target_os={CK OS UOA})</i>
@@ -1109,7 +1277,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.antlr (--target_os={CK OS UOA})</i>
@@ -1122,7 +1292,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux,android</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-wa ck-wa]
+Software entry with meta: <i>[https://github.com/ctuning/ck-wa/tree/master/soft/ck-wa ck-wa]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-wa ck-wa]
 <br>How to get: <i>ck pull repo:ck-wa</i>
 
 How to detect: <i>ck detect soft:tool.arm.wa (--target_os={CK OS UOA})</i>
@@ -1135,7 +1307,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.bazel (--target_os={CK OS UOA})</i>
@@ -1148,7 +1322,9 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.cere (--target_os={CK OS UOA})</i>
@@ -1161,7 +1337,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.cmake (--target_os={CK OS UOA})</i>
@@ -1174,7 +1352,9 @@ Name:
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.codelet-finder (--target_os={CK OS UOA})</i>
@@ -1187,7 +1367,9 @@ Name:
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.dvdt.prof (--target_os={CK OS UOA})</i>
@@ -1200,7 +1382,9 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.glslangvalidator (--target_os={CK OS UOA})</i>
@@ -1213,7 +1397,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.icl.ogl.testing (--target_os={CK OS UOA})</i>
@@ -1226,7 +1412,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.show-cuda-devices (--target_os={CK OS UOA})</i>
@@ -1239,7 +1427,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.show-opencl-devices (--target_os={CK OS UOA})</i>
@@ -1252,7 +1442,9 @@ Name:
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>linux</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.texinfo (--target_os={CK OS UOA})</i>
@@ -1265,7 +1457,9 @@ Name:
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
 
-<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/ck-env ck-env]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <i>ck detect soft:tool.thrift (--target_os={CK OS UOA})</i>
