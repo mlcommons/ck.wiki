@@ -35,6 +35,7 @@ and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/4
 In the mean time, you can add your modules manually at the end of this list.
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
