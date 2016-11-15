@@ -9,9 +9,12 @@ and python detection script in [https://github.com/ctuning/ck-env/tree/master/so
 Please, feel free to add new or improve existing entries while supporting Linux, MacOS, Windows and Android.
 
 
+
 === android.sdk (Android SDK) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_ANDROID_SDK</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -27,6 +30,8 @@ How to detect: <i>ck detect soft:android.sdk (--target_os={CK OS UOA})</i>
 === autotuning.ccc (Continuous Collective Compilation (autotuning) tool (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_AUTOTUNING_CCC</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
@@ -42,6 +47,8 @@ How to detect: <i>ck detect soft:autotuning.ccc (--target_os={CK OS UOA})</i>
 === autotuning.cltune (CLTune (OpenCL autotuning tool)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CLTUNE</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -57,6 +64,8 @@ How to detect: <i>ck detect soft:autotuning.cltune (--target_os={CK OS UOA})</i>
 === autotuning.fco (Fursin Continuous Optimization (crowd-tuning) framework (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_AUTOTUNING_FCO</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
@@ -72,6 +81,8 @@ How to detect: <i>ck detect soft:autotuning.fco (--target_os={CK OS UOA})</i>
 === bench.pencil (Pencil benchmark) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_BENCH_PENCIL</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i></i>
@@ -87,6 +98,8 @@ How to detect: <i>ck detect soft:bench.pencil (--target_os={CK OS UOA})</i>
 === bench.slambench (SLAMBench) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_BENCH_SLAMBENCH</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -102,6 +115,8 @@ How to detect: <i>ck detect soft:bench.slambench (--target_os={CK OS UOA})</i>
 === bench.spec.cpu2000 (SPEC CPU2000 benchmark) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_BENCH_SPEC_CPU2000</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -117,6 +132,8 @@ How to detect: <i>ck detect soft:bench.spec.cpu2000 (--target_os={CK OS UOA})</i
 === bench.spec.cpu2006 (SPEC CPU2006 benchmark) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_BENCH_SPEC_CPU2006</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -132,6 +149,8 @@ How to detect: <i>ck detect soft:bench.spec.cpu2006 (--target_os={CK OS UOA})</i
 === bench.spec.cpu95 (SPEC CPU95 benchmark) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_BENCH_SPEC_CPU95</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -147,6 +166,8 @@ How to detect: <i>ck detect soft:bench.spec.cpu95 (--target_os={CK OS UOA})</i>
 === compiler.computecpp (ComputeCPP compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_COMPUTECPP</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
@@ -162,6 +183,8 @@ How to detect: <i>ck detect soft:compiler.computecpp (--target_os={CK OS UOA})</
 === compiler.ctuning-cc (cTuning CC compiler (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_CTUNING_CC</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -177,6 +200,8 @@ How to detect: <i>ck detect soft:compiler.ctuning-cc (--target_os={CK OS UOA})</
 === compiler.cuda (Nvidia CUDA Compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_CUDA</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
@@ -192,6 +217,8 @@ How to detect: <i>ck detect soft:compiler.cuda (--target_os={CK OS UOA})</i>
 === compiler.gcc (GNU C compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_GCC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
@@ -207,6 +234,8 @@ How to detect: <i>ck detect soft:compiler.gcc (--target_os={CK OS UOA})</i>
 === compiler.gcc.android.ndk (Android NDK GCC compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_GCC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
@@ -222,6 +251,8 @@ How to detect: <i>ck detect soft:compiler.gcc.android.ndk (--target_os={CK OS UO
 === compiler.gcc.milepost (Milepost ML-based self-tuning research GCC compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_GCC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux</i>
@@ -237,6 +268,8 @@ How to detect: <i>ck detect soft:compiler.gcc.milepost (--target_os={CK OS UOA})
 === compiler.gfortran (GNU Fortran compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_GFORTRAN</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>mingw,linux</i>
@@ -252,6 +285,8 @@ How to detect: <i>ck detect soft:compiler.gfortran (--target_os={CK OS UOA})</i>
 === compiler.icc (Intel compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_ICC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
@@ -267,6 +302,8 @@ How to detect: <i>ck detect soft:compiler.icc (--target_os={CK OS UOA})</i>
 === compiler.java (java compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_JAVA</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -282,6 +319,8 @@ How to detect: <i>ck detect soft:compiler.java (--target_os={CK OS UOA})</i>
 === compiler.julia (julia compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_JULIA</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -297,6 +336,8 @@ How to detect: <i>ck detect soft:compiler.julia (--target_os={CK OS UOA})</i>
 === compiler.llvm (LLVM compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_LLVM</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android,windows,linux</i>
@@ -312,6 +353,8 @@ How to detect: <i>ck detect soft:compiler.llvm (--target_os={CK OS UOA})</i>
 === compiler.microsoft (Microsoft C compiler) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_MVSC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
@@ -327,6 +370,8 @@ How to detect: <i>ck detect soft:compiler.microsoft (--target_os={CK OS UOA})</i
 === compiler.open64 (Open64 compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_OPEN64</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -342,6 +387,8 @@ How to detect: <i>ck detect soft:compiler.open64 (--target_os={CK OS UOA})</i>
 === compiler.pencilcc (PENCIL C compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PENCIL</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -357,6 +404,8 @@ How to detect: <i>ck detect soft:compiler.pencilcc (--target_os={CK OS UOA})</i>
 === compiler.pgi (PGI compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PGI</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -372,6 +421,8 @@ How to detect: <i>ck detect soft:compiler.pgi (--target_os={CK OS UOA})</i>
 === compiler.php (PHP compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PHP</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -387,6 +438,8 @@ How to detect: <i>ck detect soft:compiler.php (--target_os={CK OS UOA})</i>
 === compiler.pluto (PLUTO polyhedral tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PLUTO</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -402,6 +455,8 @@ How to detect: <i>ck detect soft:compiler.pluto (--target_os={CK OS UOA})</i>
 === compiler.pocc (POCC compiler (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_POCC</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -417,6 +472,8 @@ How to detect: <i>ck detect soft:compiler.pocc (--target_os={CK OS UOA})</i>
 === compiler.ppcg (PPCG compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PPCG</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -432,6 +489,8 @@ How to detect: <i>ck detect soft:compiler.ppcg (--target_os={CK OS UOA})</i>
 === compiler.python (python) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_PYTHON</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,android,linux</i>
@@ -447,6 +506,8 @@ How to detect: <i>ck detect soft:compiler.python (--target_os={CK OS UOA})</i>
 === compiler.xsb (XSB compiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_PROLOG</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -462,6 +523,8 @@ How to detect: <i>ck detect soft:compiler.xsb (--target_os={CK OS UOA})</i>
 === dataset.imagenet.aux (ImageNet dataset (aux)) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_IMAGENET_AUX</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -477,6 +540,8 @@ How to detect: <i>ck detect soft:dataset.imagenet.aux (--target_os={CK OS UOA})<
 === dataset.imagenet.val (ImageNet dataset (validation)) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_IMAGENET_VAL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -492,6 +557,8 @@ How to detect: <i>ck detect soft:dataset.imagenet.val (--target_os={CK OS UOA})<
 === dataset.imagenet.val.lmdb (ImageNet dataset (validation, LMDB)) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_IMAGENET_VAL_LMDB</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -507,6 +574,8 @@ How to detect: <i>ck detect soft:dataset.imagenet.val.lmdb (--target_os={CK OS U
 === lib.android.aux (Android auxilary libraries and tools (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_ANDROID_AUX</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>android</i>
@@ -522,6 +591,8 @@ How to detect: <i>ck detect soft:lib.android.aux (--target_os={CK OS UOA})</i>
 === lib.boost (Boost library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_BOOST</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -537,6 +608,8 @@ How to detect: <i>ck detect soft:lib.boost (--target_os={CK OS UOA})</i>
 === lib.caffe (BVLC Caffe framework) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CAFFE</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -552,6 +625,8 @@ How to detect: <i>ck detect soft:lib.caffe (--target_os={CK OS UOA})</i>
 === lib.cjson (cJSON library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_CJSON</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -567,6 +642,8 @@ How to detect: <i>ck detect soft:lib.cjson (--target_os={CK OS UOA})</i>
 === lib.clblas (clBLAS library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CLBLAS</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -582,6 +659,8 @@ How to detect: <i>ck detect soft:lib.clblas (--target_os={CK OS UOA})</i>
 === lib.clblast (CLBlast library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CLBLAST</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -597,6 +676,8 @@ How to detect: <i>ck detect soft:lib.clblast (--target_os={CK OS UOA})</i>
 === lib.cloog (CLOOG library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CLOOG</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -612,6 +693,8 @@ How to detect: <i>ck detect soft:lib.cloog (--target_os={CK OS UOA})</i>
 === lib.commons-io (Commons-IO library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_LIB_COMMONS_IO</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -627,6 +710,8 @@ How to detect: <i>ck detect soft:lib.commons-io (--target_os={CK OS UOA})</i>
 === lib.cublas (cuBLAS library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CUBLAS</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -642,6 +727,8 @@ How to detect: <i>ck detect soft:lib.cublas (--target_os={CK OS UOA})</i>
 === lib.cudnn (cuDNN library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CUDNN</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -657,6 +744,8 @@ How to detect: <i>ck detect soft:lib.cudnn (--target_os={CK OS UOA})</i>
 === lib.cufft (cuFFT library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CUFFT</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -672,6 +761,8 @@ How to detect: <i>ck detect soft:lib.cufft (--target_os={CK OS UOA})</i>
 === lib.freeglut (FreeGLUT library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_FREEGLUT</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
@@ -687,6 +778,8 @@ How to detect: <i>ck detect soft:lib.freeglut (--target_os={CK OS UOA})</i>
 === lib.gflags (GFlags library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_GFLAGS</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -702,6 +795,8 @@ How to detect: <i>ck detect soft:lib.gflags (--target_os={CK OS UOA})</i>
 === lib.glew (GLEW library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_GLEW</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
@@ -717,6 +812,8 @@ How to detect: <i>ck detect soft:lib.glew (--target_os={CK OS UOA})</i>
 === lib.glog (GLog library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_GLOG</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -732,6 +829,8 @@ How to detect: <i>ck detect soft:lib.glog (--target_os={CK OS UOA})</i>
 === lib.gmp (GMP library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_GMP</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -747,6 +846,8 @@ How to detect: <i>ck detect soft:lib.gmp (--target_os={CK OS UOA})</i>
 === lib.hdf5 (HDF5 library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_HDF5</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -762,6 +863,8 @@ How to detect: <i>ck detect soft:lib.hdf5 (--target_os={CK OS UOA})</i>
 === lib.isl (ISL library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_ISL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -777,6 +880,8 @@ How to detect: <i>ck detect soft:lib.isl (--target_os={CK OS UOA})</i>
 === lib.junit (JUNIT library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_LIB_JUNIT</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -792,6 +897,8 @@ How to detect: <i>ck detect soft:lib.junit (--target_os={CK OS UOA})</i>
 === lib.lapack (LAPACK library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_LAPACK</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -807,6 +914,8 @@ How to detect: <i>ck detect soft:lib.lapack (--target_os={CK OS UOA})</i>
 === lib.lmdb (LMDB library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_LMDB</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -822,6 +931,8 @@ How to detect: <i>ck detect soft:lib.lmdb (--target_os={CK OS UOA})</i>
 === lib.mpc (MPC library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_MPC</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -837,6 +948,8 @@ How to detect: <i>ck detect soft:lib.mpc (--target_os={CK OS UOA})</i>
 === lib.mpfr (MPFR library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_MPFR</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -852,6 +965,8 @@ How to detect: <i>ck detect soft:lib.mpfr (--target_os={CK OS UOA})</i>
 === lib.openblas (OpenBLAS library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_OPENBLAS</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -867,6 +982,8 @@ How to detect: <i>ck detect soft:lib.openblas (--target_os={CK OS UOA})</i>
 === lib.opencl (OpenCL library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_OPENCL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -882,6 +999,8 @@ How to detect: <i>ck detect soft:lib.opencl (--target_os={CK OS UOA})</i>
 === lib.opencv (OpenCV library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_OPENCV</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -897,6 +1016,8 @@ How to detect: <i>ck detect soft:lib.opencv (--target_os={CK OS UOA})</i>
 === lib.openme (OpenME library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_OPENME</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -912,6 +1033,8 @@ How to detect: <i>ck detect soft:lib.openme (--target_os={CK OS UOA})</i>
 === lib.openme.java (OpenME library for Java) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_OPENME</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -927,6 +1050,8 @@ How to detect: <i>ck detect soft:lib.openme.java (--target_os={CK OS UOA})</i>
 === lib.ppl (PPL library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_PPL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -942,6 +1067,8 @@ How to detect: <i>ck detect soft:lib.ppl (--target_os={CK OS UOA})</i>
 === lib.protobuf (ProtoBuf library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_PROTOBUF</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -957,6 +1084,8 @@ How to detect: <i>ck detect soft:lib.protobuf (--target_os={CK OS UOA})</i>
 === lib.protobuf.host (ProtoBuf host library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_PROTOBUF_HOST</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -972,6 +1101,8 @@ How to detect: <i>ck detect soft:lib.protobuf.host (--target_os={CK OS UOA})</i>
 === lib.rtl.milepost.codelet (MILEPOST codelet run-time library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_RTL_MILEPOST_CODELET</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -987,6 +1118,8 @@ How to detect: <i>ck detect soft:lib.rtl.milepost.codelet (--target_os={CK OS UO
 === lib.rtl.polybench (Polybench run-time library (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_RTL_POLYBENCH</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1002,6 +1135,8 @@ How to detect: <i>ck detect soft:lib.rtl.polybench (--target_os={CK OS UOA})</i>
 === lib.rtl.xopenme (xOpenME run-time library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_RTL_XOPENME</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1017,6 +1152,8 @@ How to detect: <i>ck detect soft:lib.rtl.xopenme (--target_os={CK OS UOA})</i>
 === lib.tbb (Intel TBB library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TBB</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1032,6 +1169,8 @@ How to detect: <i>ck detect soft:lib.tbb (--target_os={CK OS UOA})</i>
 === lib.tensorflow (TensorFlow library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TF</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1047,6 +1186,8 @@ How to detect: <i>ck detect soft:lib.tensorflow (--target_os={CK OS UOA})</i>
 === lib.tiny-dnn (Tiny DNN library) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TINY_DNN</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1062,6 +1203,8 @@ How to detect: <i>ck detect soft:lib.tiny-dnn (--target_os={CK OS UOA})</i>
 === lib.toon (TooN library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_TOON</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1077,6 +1220,8 @@ How to detect: <i>ck detect soft:lib.toon (--target_os={CK OS UOA})</i>
 === lib.viennacl (ViennaCL library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_VIENNACL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1092,6 +1237,8 @@ How to detect: <i>ck detect soft:lib.viennacl (--target_os={CK OS UOA})</i>
 === lib.viennacl.src (ViennaCL library) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_VIENNACL</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1107,6 +1254,8 @@ How to detect: <i>ck detect soft:lib.viennacl.src (--target_os={CK OS UOA})</i>
 === math.orange (Orange analytics) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_MATH_ORANGE</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -1122,6 +1271,8 @@ How to detect: <i>ck detect soft:math.orange (--target_os={CK OS UOA})</i>
 === math.r (R language) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_COMPILER_R</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -1137,6 +1288,8 @@ How to detect: <i>ck detect soft:math.r (--target_os={CK OS UOA})</i>
 === model.caffe (Caffe model (net and weights)) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MODEL_CAFFE</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1152,6 +1305,8 @@ How to detect: <i>ck detect soft:model.caffe (--target_os={CK OS UOA})</i>
 === model.tensorflow (TensorFlow model (net and weights)) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MODEL_TENSORFLOW</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1167,6 +1322,8 @@ How to detect: <i>ck detect soft:model.tensorflow (--target_os={CK OS UOA})</i>
 === perf.likwid (Likwid tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_PERF_LIKWID</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -1182,6 +1339,8 @@ How to detect: <i>ck detect soft:perf.likwid (--target_os={CK OS UOA})</i>
 === perf.vtune (Intel VTune) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_PERF_VTUNE</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>linux,windows</i>
@@ -1197,6 +1356,8 @@ How to detect: <i>ck detect soft:perf.vtune (--target_os={CK OS UOA})</i>
 === plugin.milepost.ctuning (MILEPOST cTuning plugin) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_PLUGIN_MILEPOST_CTUNING</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1212,6 +1373,8 @@ How to detect: <i>ck detect soft:plugin.milepost.ctuning (--target_os={CK OS UOA
 === plugin.openme.ctuning (cTuning OpenME plugin) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_PLUGIN_OPENME_CTUNING</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1227,6 +1390,8 @@ How to detect: <i>ck detect soft:plugin.openme.ctuning (--target_os={CK OS UOA})
 === script.ck (CK misc script (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_SCRIPT_CK</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1242,6 +1407,8 @@ How to detect: <i>ck detect soft:script.ck (--target_os={CK OS UOA})</i>
 === sdk.microsoft (Microsoft SDK) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MICROSOFT_SDK</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i>windows</i>
@@ -1257,6 +1424,8 @@ How to detect: <i>ck detect soft:sdk.microsoft (--target_os={CK OS UOA})</i>
 === tool.adb (adb) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_ADB</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -1272,6 +1441,8 @@ How to detect: <i>ck detect soft:tool.adb (--target_os={CK OS UOA})</i>
 === tool.antlr (ANTLR tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_ANTLR</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -1287,6 +1458,8 @@ How to detect: <i>ck detect soft:tool.antlr (--target_os={CK OS UOA})</i>
 === tool.arm.wa (ARM workload automation tool) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_ARM_WA</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux,android</i>
@@ -1302,6 +1475,8 @@ How to detect: <i>ck detect soft:tool.arm.wa (--target_os={CK OS UOA})</i>
 === tool.bazel (bazel) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_BAZEL</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -1317,6 +1492,8 @@ How to detect: <i>ck detect soft:tool.bazel (--target_os={CK OS UOA})</i>
 === tool.cere (CERE Tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CERE</b>
 
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
@@ -1332,6 +1509,8 @@ How to detect: <i>ck detect soft:tool.cere (--target_os={CK OS UOA})</i>
 === tool.cmake (cmake) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_CMAKE</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -1347,6 +1526,8 @@ How to detect: <i>ck detect soft:tool.cmake (--target_os={CK OS UOA})</i>
 === tool.codelet-finder (Codelet Finder tool (outdated)) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CODELET_FINDER</b>
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -1362,6 +1543,8 @@ How to detect: <i>ck detect soft:tool.codelet-finder (--target_os={CK OS UOA})</
 === tool.dvdt.prof (dividiti's OpenCL API profiler) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_DVDT_PROF</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
@@ -1377,6 +1560,8 @@ How to detect: <i>ck detect soft:tool.dvdt.prof (--target_os={CK OS UOA})</i>
 === tool.glslangvalidator (GLS Lang Validator Tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_GLSLANGVALIDATOR</b>
 
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
@@ -1392,6 +1577,8 @@ How to detect: <i>ck detect soft:tool.glslangvalidator (--target_os={CK OS UOA})
 === tool.icl.ogl.testing (ICL OGL testing tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_ICL_OGL_TESTING</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>windows,linux</i>
@@ -1407,6 +1594,8 @@ How to detect: <i>ck detect soft:tool.icl.ogl.testing (--target_os={CK OS UOA})<
 === tool.show-cuda-devices (show-cuda-devices) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SHOW_CUDA_DEVICES</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -1422,6 +1611,8 @@ How to detect: <i>ck detect soft:tool.show-cuda-devices (--target_os={CK OS UOA}
 === tool.show-opencl-devices (show-opencl-devices) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SHOW_OPENCL_DEVICES</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i></i>
@@ -1437,6 +1628,8 @@ How to detect: <i>ck detect soft:tool.show-opencl-devices (--target_os={CK OS UO
 === tool.texinfo (texinfo) ===
 
 Name: 
+<br>Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_TEXINFO</b>
 
 Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>linux</i>
@@ -1452,6 +1645,8 @@ How to detect: <i>ck detect soft:tool.texinfo (--target_os={CK OS UOA})</i>
 === tool.thrift (Thrift Tool) ===
 
 Name: 
+<br>Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_THRIFT</b>
 
 Host OS tags: <i>windows</i>
 <br>Target OS tags: <i>windows</i>
