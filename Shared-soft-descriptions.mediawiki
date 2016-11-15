@@ -9,3 +9,1264 @@ and python detection script in [https://github.com/ctuning/ck-env/tree/master/so
 Please, feel free to add new or improve existing entries while supporting Linux, MacOS, Windows and Android.
 
 
+
+=== android.sdk (Android SDK) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:android.sdk (--target_os={CK OS UOA})</i>
+
+
+=== autotuning.ccc (Continuous Collective Compilation (autotuning) tool (outdated)) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:autotuning.ccc (--target_os={CK OS UOA})</i>
+
+
+=== autotuning.cltune (CLTune (OpenCL autotuning tool)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:autotuning.cltune (--target_os={CK OS UOA})</i>
+
+
+=== autotuning.fco (Fursin Continuous Optimization (crowd-tuning) framework (outdated)) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:autotuning.fco (--target_os={CK OS UOA})</i>
+
+
+=== bench.pencil (Pencil benchmark) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:bench.pencil (--target_os={CK OS UOA})</i>
+
+
+=== bench.slambench (SLAMBench) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:bench.slambench (--target_os={CK OS UOA})</i>
+
+
+=== bench.spec.cpu2000 (SPEC CPU2000 benchmark) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:bench.spec.cpu2000 (--target_os={CK OS UOA})</i>
+
+
+=== bench.spec.cpu2006 (SPEC CPU2006 benchmark) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:bench.spec.cpu2006 (--target_os={CK OS UOA})</i>
+
+
+=== bench.spec.cpu95 (SPEC CPU95 benchmark) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:bench.spec.cpu95 (--target_os={CK OS UOA})</i>
+
+
+=== compiler.computecpp (ComputeCPP compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.computecpp (--target_os={CK OS UOA})</i>
+
+
+=== compiler.ctuning-cc (cTuning CC compiler (outdated)) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.ctuning-cc (--target_os={CK OS UOA})</i>
+
+
+=== compiler.cuda (Nvidia CUDA Compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux,windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.cuda (--target_os={CK OS UOA})</i>
+
+
+=== compiler.gcc (GNU C compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>mingw,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.gcc (--target_os={CK OS UOA})</i>
+
+
+=== compiler.gcc.android.ndk (Android NDK GCC compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>android</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.gcc.android.ndk (--target_os={CK OS UOA})</i>
+
+
+=== compiler.gcc.milepost (Milepost ML-based self-tuning research GCC compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.gcc.milepost (--target_os={CK OS UOA})</i>
+
+
+=== compiler.gfortran (GNU Fortran compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>mingw,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.gfortran (--target_os={CK OS UOA})</i>
+
+
+=== compiler.icc (Intel compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux,windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.icc (--target_os={CK OS UOA})</i>
+
+
+=== compiler.java (java compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.java (--target_os={CK OS UOA})</i>
+
+
+=== compiler.julia (julia compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.julia (--target_os={CK OS UOA})</i>
+
+
+=== compiler.llvm (LLVM compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>android,windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.llvm (--target_os={CK OS UOA})</i>
+
+
+=== compiler.microsoft (Microsoft C compiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.microsoft (--target_os={CK OS UOA})</i>
+
+
+=== compiler.open64 (Open64 compiler) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.open64 (--target_os={CK OS UOA})</i>
+
+
+=== compiler.pencilcc (PENCIL C compiler) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.pencilcc (--target_os={CK OS UOA})</i>
+
+
+=== compiler.pgi (PGI compiler) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.pgi (--target_os={CK OS UOA})</i>
+
+
+=== compiler.php (PHP compiler) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.php (--target_os={CK OS UOA})</i>
+
+
+=== compiler.pluto (PLUTO polyhedral tool) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.pluto (--target_os={CK OS UOA})</i>
+
+
+=== compiler.pocc (POCC compiler (outdated)) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.pocc (--target_os={CK OS UOA})</i>
+
+
+=== compiler.ppcg (PPCG compiler) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.ppcg (--target_os={CK OS UOA})</i>
+
+
+=== compiler.python (python) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,android,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.python (--target_os={CK OS UOA})</i>
+
+
+=== compiler.xsb (XSB compiler) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:compiler.xsb (--target_os={CK OS UOA})</i>
+
+
+=== dataset.imagenet.aux (ImageNet dataset (aux)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <i>ck detect soft:dataset.imagenet.aux (--target_os={CK OS UOA})</i>
+
+
+=== dataset.imagenet.val (ImageNet dataset (validation)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <i>ck detect soft:dataset.imagenet.val (--target_os={CK OS UOA})</i>
+
+
+=== dataset.imagenet.val.lmdb (ImageNet dataset (validation, LMDB)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <i>ck detect soft:dataset.imagenet.val.lmdb (--target_os={CK OS UOA})</i>
+
+
+=== lib.android.aux (Android auxilary libraries and tools (outdated)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>android</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.android.aux (--target_os={CK OS UOA})</i>
+
+
+=== lib.boost (Boost library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.boost (--target_os={CK OS UOA})</i>
+
+
+=== lib.caffe (BVLC Caffe framework) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <i>ck detect soft:lib.caffe (--target_os={CK OS UOA})</i>
+
+
+=== lib.cjson (cJSON library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.cjson (--target_os={CK OS UOA})</i>
+
+
+=== lib.clblas (clBLAS library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.clblas (--target_os={CK OS UOA})</i>
+
+
+=== lib.clblast (CLBlast library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.clblast (--target_os={CK OS UOA})</i>
+
+
+=== lib.cloog (CLOOG library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.cloog (--target_os={CK OS UOA})</i>
+
+
+=== lib.commons-io (Commons-IO library) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.commons-io (--target_os={CK OS UOA})</i>
+
+
+=== lib.cublas (cuBLAS library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.cublas (--target_os={CK OS UOA})</i>
+
+
+=== lib.cudnn (cuDNN library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.cudnn (--target_os={CK OS UOA})</i>
+
+
+=== lib.cufft (cuFFT library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.cufft (--target_os={CK OS UOA})</i>
+
+
+=== lib.freeglut (FreeGLUT library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux,windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.freeglut (--target_os={CK OS UOA})</i>
+
+
+=== lib.gflags (GFlags library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.gflags (--target_os={CK OS UOA})</i>
+
+
+=== lib.glew (GLEW library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux,windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.glew (--target_os={CK OS UOA})</i>
+
+
+=== lib.glog (GLog library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.glog (--target_os={CK OS UOA})</i>
+
+
+=== lib.gmp (GMP library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.gmp (--target_os={CK OS UOA})</i>
+
+
+=== lib.hdf5 (HDF5 library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.hdf5 (--target_os={CK OS UOA})</i>
+
+
+=== lib.isl (ISL library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.isl (--target_os={CK OS UOA})</i>
+
+
+=== lib.junit (JUNIT library) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.junit (--target_os={CK OS UOA})</i>
+
+
+=== lib.lapack (LAPACK library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.lapack (--target_os={CK OS UOA})</i>
+
+
+=== lib.lmdb (LMDB library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.lmdb (--target_os={CK OS UOA})</i>
+
+
+=== lib.mpc (MPC library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.mpc (--target_os={CK OS UOA})</i>
+
+
+=== lib.mpfr (MPFR library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.mpfr (--target_os={CK OS UOA})</i>
+
+
+=== lib.openblas (OpenBLAS library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.openblas (--target_os={CK OS UOA})</i>
+
+
+=== lib.opencl (OpenCL library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.opencl (--target_os={CK OS UOA})</i>
+
+
+=== lib.opencv (OpenCV library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.opencv (--target_os={CK OS UOA})</i>
+
+
+=== lib.openme (OpenME library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.openme (--target_os={CK OS UOA})</i>
+
+
+=== lib.openme.java (OpenME library for Java) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.openme.java (--target_os={CK OS UOA})</i>
+
+
+=== lib.ppl (PPL library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.ppl (--target_os={CK OS UOA})</i>
+
+
+=== lib.protobuf (ProtoBuf library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.protobuf (--target_os={CK OS UOA})</i>
+
+
+=== lib.protobuf.host (ProtoBuf host library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.protobuf.host (--target_os={CK OS UOA})</i>
+
+
+=== lib.rtl.milepost.codelet (MILEPOST codelet run-time library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.rtl.milepost.codelet (--target_os={CK OS UOA})</i>
+
+
+=== lib.rtl.polybench (Polybench run-time library (outdated)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.rtl.polybench (--target_os={CK OS UOA})</i>
+
+
+=== lib.rtl.xopenme (xOpenME run-time library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.rtl.xopenme (--target_os={CK OS UOA})</i>
+
+
+=== lib.tbb (Intel TBB library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.tbb (--target_os={CK OS UOA})</i>
+
+
+=== lib.tensorflow (TensorFlow library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <i>ck detect soft:lib.tensorflow (--target_os={CK OS UOA})</i>
+
+
+=== lib.tiny-dnn (Tiny DNN library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-tiny-dnn ck-tiny-dnn]
+<br>How to get: <i>ck pull repo:ck-tiny-dnn</i>
+
+How to detect: <i>ck detect soft:lib.tiny-dnn (--target_os={CK OS UOA})</i>
+
+
+=== lib.toon (TooN library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.toon (--target_os={CK OS UOA})</i>
+
+
+=== lib.viennacl (ViennaCL library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.viennacl (--target_os={CK OS UOA})</i>
+
+
+=== lib.viennacl.src (ViennaCL library) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:lib.viennacl.src (--target_os={CK OS UOA})</i>
+
+
+=== math.orange (Orange analytics) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:math.orange (--target_os={CK OS UOA})</i>
+
+
+=== math.r (R language) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:math.r (--target_os={CK OS UOA})</i>
+
+
+=== model.caffe (Caffe model (net and weights)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <i>ck detect soft:model.caffe (--target_os={CK OS UOA})</i>
+
+
+=== model.tensorflow (TensorFlow model (net and weights)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <i>ck detect soft:model.tensorflow (--target_os={CK OS UOA})</i>
+
+
+=== perf.likwid (Likwid tool) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:perf.likwid (--target_os={CK OS UOA})</i>
+
+
+=== perf.vtune (Intel VTune) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>linux,windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:perf.vtune (--target_os={CK OS UOA})</i>
+
+
+=== plugin.milepost.ctuning (MILEPOST cTuning plugin) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:plugin.milepost.ctuning (--target_os={CK OS UOA})</i>
+
+
+=== plugin.openme.ctuning (cTuning OpenME plugin) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:plugin.openme.ctuning (--target_os={CK OS UOA})</i>
+
+
+=== script.ck (CK misc script (outdated)) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:script.ck (--target_os={CK OS UOA})</i>
+
+
+=== sdk.microsoft (Microsoft SDK) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:sdk.microsoft (--target_os={CK OS UOA})</i>
+
+
+=== tool.adb (adb) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.adb (--target_os={CK OS UOA})</i>
+
+
+=== tool.antlr (ANTLR tool) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.antlr (--target_os={CK OS UOA})</i>
+
+
+=== tool.arm.wa (ARM workload automation tool) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux,android</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: <i>ck pull repo:ck-wa</i>
+
+How to detect: <i>ck detect soft:tool.arm.wa (--target_os={CK OS UOA})</i>
+
+
+=== tool.bazel (bazel) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.bazel (--target_os={CK OS UOA})</i>
+
+
+=== tool.cere (CERE Tool) ===
+
+Name: 
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.cere (--target_os={CK OS UOA})</i>
+
+
+=== tool.cmake (cmake) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.cmake (--target_os={CK OS UOA})</i>
+
+
+=== tool.codelet-finder (Codelet Finder tool (outdated)) ===
+
+Name: 
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.codelet-finder (--target_os={CK OS UOA})</i>
+
+
+=== tool.dvdt.prof (dividiti's OpenCL API profiler) ===
+
+Name: 
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.dvdt.prof (--target_os={CK OS UOA})</i>
+
+
+=== tool.glslangvalidator (GLS Lang Validator Tool) ===
+
+Name: 
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.glslangvalidator (--target_os={CK OS UOA})</i>
+
+
+=== tool.icl.ogl.testing (ICL OGL testing tool) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.icl.ogl.testing (--target_os={CK OS UOA})</i>
+
+
+=== tool.show-cuda-devices (show-cuda-devices) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.show-cuda-devices (--target_os={CK OS UOA})</i>
+
+
+=== tool.show-opencl-devices (show-opencl-devices) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.show-opencl-devices (--target_os={CK OS UOA})</i>
+
+
+=== tool.texinfo (texinfo) ===
+
+Name: 
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>linux</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.texinfo (--target_os={CK OS UOA})</i>
+
+
+=== tool.thrift (Thrift Tool) ===
+
+Name: 
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+<br>Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <i>ck detect soft:tool.thrift (--target_os={CK OS UOA})</i>
+
