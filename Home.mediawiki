@@ -21,8 +21,9 @@
 
 * Index of artifacts (code and data) shared by the community in the CK format
 ** '''[[Shared-modules|All CK modules and their actions]]'''
-** '''[[Shared-soft-descriptions|All software descriptions (to automatically adapt portable workflows)]]'''
 ** '''[[Shared-repos|All CK-powered repositories]]'''
+** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
+** '''[[Shared-packages|All available packages (to help rebuild experimental setup)]]'''
 
 
 * Practical use cases enabled by CK
