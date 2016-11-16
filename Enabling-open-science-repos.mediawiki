@@ -40,7 +40,7 @@
 *[http://www.crossref.org CrossRef]
 *[http://www.knowledge-exchange.info Knowledge Exchange]
 *[http://www.doi.org International DOI Foundation]
-*[http://www.occamportal.org OCCAM project] - open curation for computer architecture modeling
+*[https://occam.cs.pitt.edu OCCAM project] - open curation for computer architecture modeling
 
 === Archive ===
 *[http://c-mind.org/repo Collective Mind pilot live repository] (deprecated in 2014 for [http://cknowledge.org/repo Collective Knowledge])

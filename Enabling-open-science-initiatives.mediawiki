@@ -18,7 +18,7 @@
 * [https://docs.google.com/document/d/1pqzPtLVIvwLwJsZwCb2r7yzWMaifudHe1Xvn42T4CcA/edit HOWTO for AEC Submitters]
 * [http://www.structured-commons.org Structured Commons initiative]
 * [http://wssspe.researchcomputing.org.uk Working towards Sustainable Software for Science: Practice and Experiences]
-* [http://www.occamportal.org OCCAM project for reproducible computer architecture simulation]
+* [https://occam.cs.pitt.edu OCCAM project for reproducible computer architecture simulation]
 * [http://Splashcon.org/2013/cfp/665 Artifact evaluation at OOSPLA'13]
 * [http://pldi14-aec.cs.brown.edu/ Artifact evaluation at PLDI'14]
 * [http://evaluate.inf.usi.ch Evaluate project]
@@ -32,7 +32,6 @@
 * [http://recodeproject.eu/events/upcoming-events EU Recode project]
 * [http://opendata.cern.ch CERN: opendata]
 * [https://rd-alliance.org Research Data Alliance]
-* [http://www.occamportal.org OCCAM project (Open Curation for Computer Architecture Modeling)]
 * [http://opendatainstitute.org Open Data institute]
 
 

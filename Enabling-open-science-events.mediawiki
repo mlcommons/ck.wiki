@@ -29,13 +29,12 @@
 *2015.Jan.: [http://www.sigops.org/osr.html ACM SIGOPS Operating Systems Review . Special Issue on Repeatability and Sharing of Experimental Artifacts]
 *2015.Jan.: [http://adapt-workshop.org ADAPT'15] - workshop on adaptive self-tuning computer systems. 
 *2014.Oct.27-30: [http://bigscientificdata.org/cask14 "1st International Workshop on Collaborative methodologies to Accelerate Scientific Knowledge discovery in big data (CASK) 2014"]
-*[http://www.occamportal.org/images/reproduce/TETC-SI-REPRODUCE.pdf Special journal issue] on Reproducible &nbsp;Research &nbsp;Methodologies at IEEE TETC
 *[http://wssspe.researchcomputing.org.uk/wssspe2 2nd Workshop on Sustainable Software for Science: Practice and Experiences (WSSSPE2)] to be held in conjunction with SC14, Sunday, 16 November 2014, New Orleans, LA, USA
 *[https://www.xsede.org/web/reproducibility Reproducibility @ XSEDE: An XSEDE14 workshop (July, 2014)]
 *[http://adapt-workshop.org/2014 ADAPT'14] - workshop on adaptive self-tuning computer systems [ [http://adapt-workshop.org/2014/program.htm program and publications] ]
 *[http://c-mind.org/events/trust2014 ACM SIGPLAN TRUST'14] @ PLDI'14
 *[http://www.software.ac.uk/cw14 Collaborative Workshop 2014 (CW14) - software in your reproducible research]
-*[http://www.occamportal.org/reproduce REPRODUCE'14] @ HPCA'14
+* REPRODUCE'14 @ HPCA'14
 *[http://www.adapt-workshop.org/2014/program.htm ADAPT'14 panel] @ HiPEAC'14
 *[https://icerm.brown.edu/tw14-5-cemc Challenges in 21st Century Experimental Mathematical Computation] July 21-25, 2014
 *[http://www.eecg.toronto.edu/%7Eenright/wddd WDDD (Workshop on Duplicating, Deconstructing, and Debunking)]

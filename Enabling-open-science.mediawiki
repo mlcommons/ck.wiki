@@ -88,9 +88,9 @@ software and hardware:
 * [http://ctuning.org/event/ae-cgo2015 CGO'15 artifact evaluation]
 * [http://adapt-workshop.org/2015 ADAPT'15] @ HiPEAC'15 - workshop on adaptive self-tuning computer systems
 * [http://adapt-workshop.org/2014 ADAPT'14] @ HiPEAC'14 - workshop on adaptive self-tuning computer systems [ [http://adapt-workshop.org/2014/program.htm program and publications] ]
-* [http://www.occamportal.org/images/reproduce/TETC-SI-REPRODUCE.pdf Special journal issue] on Reproducible &nbsp;Research &nbsp;Methodologies at IEEE TETC
+* Special journal issue on Reproducible &nbsp;Research &nbsp;Methodologies at IEEE TETC
 * [http://c-mind.org/events/trust2014 ACM SIGPLAN TRUST'14] @ PLDI'14
-* [http://www.occamportal.org/reproduce REPRODUCE'14] @ HPCA'14
+* REPRODUCE'14 @ HPCA'14
 * [http://www.adapt-workshop.org/2014/program.htm ADAPT'14 panel] @ HiPEAC'14
 * [http://ctuning.org/making-computer-engineering-a-science-2013 HiPEAC'13 CSW thematic session] @ ACM ECRC "Making computer engineering a science"
 * [http://ctuning.org/hipeac3-thematic-session-2012-04 HiPEAC'12 CSW thematic session]
