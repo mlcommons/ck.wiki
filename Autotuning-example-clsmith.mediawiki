@@ -338,7 +338,7 @@ in CK with automatic search for required tools, libraries and data sets):
         "post_process_cmds": [
           "python $#src_path_local#$ck_postprocess.py"
         ],
-        "run_cmd_main": "$#BIN_FILE#$ -f $#dataset_path#$$#dataset_filename#$ -p $<<PLATFORM_ID>>$ -d $<<DEVICE_ID>>$ -i $#src_path#$ ---debug", 
+        "run_cmd_main": "$#BIN_FILE#$ -f $#dataset_path#$$#dataset_filename#$ -p $<<CK_COMPUTE_PLATFORM_ID>>$ -d $<<CK_COMPUTE_DEVICE_ID>>$ -i $#src_path#$ -o tmp-output.txt ---debug", 
         "run_cmd_out1": "",
         "run_cmd_out2": "",
         "run_correctness_output_files": [],
@@ -351,10 +351,6 @@ in CK with automatic search for required tools, libraries and data sets):
         ]
       }
     } 
-  }, 
-  "run_vars": {
-   "PLATFORM_ID":0,
-   "DEVICE_ID":0
   }, 
   "source_files": [
     "cl_launcher.c"
@@ -423,7 +419,7 @@ Next you can find the same JSON with explanations (do not copy/paste it):
         ],
         # next is the command line to run program ($#dataset_path#$ and $#dataset_filename#$ 
         # will be automatically substituted with the CK entry info
-        # PLATFORM_ID and DEVICE_ID will be taken from the environment variables
+        # CK_COMPUTE_PLATFORM_ID and CK_COMPUTE_DEVICE_ID will be selected by 'ck detect platform.gpgpu --opencl' and substituted via env variables
         # ($<< and >>$ will be automatically substituted with the OS specific characters
         #   such as ${ and } on Linux and % on Windows)
         # $#src_path#$ will point to CK program entry thus allowing us to provide include path
