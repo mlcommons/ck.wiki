@@ -17,7 +17,7 @@
 * We have moved Open Science resources [here](http://github.com/ctuning/ck/wiki/Enabling-Open-Science);
 * We have added continuous integration;
 * Collective Knowledge Summer'16 digest is available: [blog](http://cknowledge.org/blog-2016-09-15-summer-CK-digest)
-* CK is in [Wikipedia)[https://en.wikipedia.org/wiki/Collective_Knowledge_(software)]
+* CK is in [Wikipedia](https://en.wikipedia.org/wiki/Collective_Knowledge_(software))
 * CK is used in ACM pilot study: [PDF](http://ceur-ws.org/Vol-1686/WSSSPE4_paper_8.pdf)
 
 # 2016.August
