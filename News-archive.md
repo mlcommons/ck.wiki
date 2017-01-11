@@ -11,7 +11,7 @@
 * ARM uses CK as a front-end for systematic and reproducible benchmarking and tuning of real workloads: [link](https://github.com/ctuning/ck-wa); 
 
 # 2016.September
-* Summer'16 digest on reproducible research and open science is available: [[Enabling-open-science-blog-20160919|wiki]]
+* Summer'16 digest on reproducible research and open science is available: [[Enabling-open-science-blog-20160919]]
 * General Motors and dividiti shared CK workflow to crowd-benchmark and crowd-tune CAFFE (DNN framework) [here](https://github.com/dividiti/ck-caffe);
 * Fully updated documentation is now [available](http://github.com/ctuning/ck/wiki);
 * We have moved Open Science resources [here](http://github.com/ctuning/ck/wiki/Enabling-Open-Science);
