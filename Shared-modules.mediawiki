@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+''We strongly suggest you to read about [https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer] before using CK!''
+
 == CK modules ==
 
 CK modules (sometimes also called wrappers or containers) are intended to unify 

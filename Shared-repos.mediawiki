@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+''We strongly suggest you to read about [https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer] before using CK!''
+
 === Brief installation notes ===
 
 Here you can find a manually updated list of shared CK repositories. 
@@ -43,20 +45,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
  $ ck add repo:[repo_name] --zip=[zip archive name or full URL if not at github.com/ctuning] --quiet
 </pre>
 
-=== CK-powered projects with whole experimental setups (artifacts and workflows) shared in CK format ===
-
-* '''[https://github.com/ctuning/ck-wa ck-wa]''' (''ck pull repo:ck-wa'') - CK front-end and experimental workflows for [https://github.com/ARM-software/workload-automation ARM workload automation framework] to crowdsource benchmarking and auto-tuning of realistic workloads using diverse hardware with latest environment (see [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation] and [http://bit.ly/ck-date16 DATE'16 paper]).
-* '''[https://github.com/dividiti/ck-caffe ck-caffe]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
-* '''[https://github.com/ctuning/ck-tensorflow ck-tensorflow]''' (''ck pull repo:ck-tensorflow') - CK-based crowd-benchmarking and crowd-tuning for TensorFlow DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
-* '''[https://github.com/dividiti/gemmbench gemmbench]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - Crowd-benchmarking, autotuning and crowd-tuning of various implementations of GEMM algorithm with multiple data sets shared by the community (see [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] for more details).
-* '''[https://github.com/gfursin/ck-dissemination ck-dissemination]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination'') - [http://fursin.net/research Grigori Fursin's] R&D notes in the CK format.
-* '''[https://github.com/ctuning/ck-clsmith ck-clsmith]''' (''ck pull repo:ck-clsmith'') - CLSmith tool from Imperial College to detect OpenCL bugs (originally published at PLDI'15). See [http://arxiv.org/abs/1511.02725 ADAPT'16 paper] for more details.
-* '''[https://github.com/ctuning/ck-tinydnn ck-tinydnn]''' (''ck pull repo:ck-tinydnn') - CK-based crowd-benchmarking and crowd-tuning for TinyDNN (on-going project to unify any workload crowd-benchmarking and crowd-tuning).
-
-* '''[https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]''' (''ck pull repo:reproduce-milepost-project'') - artifacts from our past MILEPOST project to extract program semantic features and reproduce machine-learning based compilation.
-* '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' (''ck pull repo:reproduce-carp-project'') - artifacts (code and data) from the EU FP7 CARP project (polyhedral optimization).
-* '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' (''ck pull repo:reproduce-pamela-project'') - artifacts (code and data) and autotuning workflows in the CK format for SLAMBench from the UK PAMELA project (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report]). '''''We gradually discontinue support for numerous ad-hoc benchmarks. Instead we have switched to a community-driven optimization of real applications such as DNN, CNN and BLAS together with General Motors ([https://github.com/dividiti/ck-caffe CK-Caffe]), ARM ([https://github.com/ctuning/ck-wa CK-WA project]) and others. Check [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], [http://bit.ly/ck-date16 2], [http://arxiv.org/abs/1506.06256 3] and [http://hal.inria.fr/hal-01054763 4] for our long-term vision. You are very welcome to join our community effort and participate in [[Research-and-development-challenges|open challenges]]!'''''
-* '''[https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper]''' (''ck pull repo:reproduce-ck-paper'') - misc artifacts from our [http://arxiv.org/abs/1506.06256 CPC'15] paper on performance- and cost-aware software engineering (not yet completed).
+Finally, you can find all shared modules from CK repositories [[Shared-modules|here]].
 
 === Main CK repositories for universal performance analysis, crowd-tuning and machine learning ===
 
@@ -72,7 +61,22 @@ and add them as supplementary material for ACM Digital Library, for example). Su
 
 * '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination-modules'')  - modules for artifact evaluation and knowledge dissemination.
 
-=== KDataSets from PLDI'10 paper to support computer systems research ===
+=== CK-powered projects with whole experimental setups (artifacts and workflows) shared in CK format ===
+
+* '''[https://github.com/ctuning/ck-wa ck-wa]''' (''ck pull repo:ck-wa'') - CK front-end and experimental workflows for [https://github.com/ARM-software/workload-automation ARM workload automation framework] to crowdsource benchmarking and auto-tuning of realistic workloads using diverse hardware with latest environment (see [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation] and [http://bit.ly/ck-date16 DATE'16 paper]).
+* '''[https://github.com/dividiti/ck-caffe ck-caffe]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
+* '''[https://github.com/ctuning/ck-tensorflow ck-tensorflow]''' (''ck pull repo:ck-tensorflow') - CK-based crowd-benchmarking and crowd-tuning for TensorFlow DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
+* '''[https://github.com/dividiti/gemmbench gemmbench]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - Crowd-benchmarking, autotuning and crowd-tuning of various implementations of GEMM algorithm with multiple data sets shared by the community (see [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] for more details).
+* '''[https://github.com/gfursin/ck-dissemination ck-dissemination]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination'') - [http://fursin.net/research Grigori Fursin's] R&D notes in the CK format.
+* '''[https://github.com/ctuning/ck-clsmith ck-clsmith]''' (''ck pull repo:ck-clsmith'') - CLSmith tool from Imperial College to detect OpenCL bugs (originally published at PLDI'15). See [http://arxiv.org/abs/1511.02725 ADAPT'16 paper] for more details.
+* '''[https://github.com/ctuning/ck-tinydnn ck-tinydnn]''' (''ck pull repo:ck-tinydnn') - CK-based crowd-benchmarking and crowd-tuning for TinyDNN (on-going project to unify any workload crowd-benchmarking and crowd-tuning).
+
+* '''[https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]''' (''ck pull repo:reproduce-milepost-project'') - artifacts from our past MILEPOST project to extract program semantic features and reproduce machine-learning based compilation.
+* '''[https://github.com/ctuning/reproduce-carp-project reproduce-carp-project]''' (''ck pull repo:reproduce-carp-project'') - artifacts (code and data) from the EU FP7 CARP project (polyhedral optimization).
+* '''[https://github.com/ctuning/reproduce-pamela-project reproduce-pamela-project]''' (''ck pull repo:reproduce-pamela-project'') - artifacts (code and data) and autotuning workflows in the CK format for SLAMBench from the UK PAMELA project (see [http://bit.ly/ck-date16 DATE'16 paper] and [http://cknowledge.org/interactive-report interactive autotuning report]). '''''We gradually discontinue support for numerous ad-hoc benchmarks. Instead we have switched to a community-driven optimization of real applications such as DNN, CNN and BLAS together with General Motors ([https://github.com/dividiti/ck-caffe CK-Caffe]), ARM ([https://github.com/ctuning/ck-wa CK-WA project]) and others. Check [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], [http://bit.ly/ck-date16 2], [http://arxiv.org/abs/1506.06256 3] and [http://hal.inria.fr/hal-01054763 4] for our long-term vision. You are very welcome to join our community effort and participate in [[Research-and-development-challenges|open challenges]]!'''''
+* '''[https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper]''' (''ck pull repo:reproduce-ck-paper'') - misc artifacts from our [http://arxiv.org/abs/1506.06256 CPC'15] paper on performance- and cost-aware software engineering (not yet completed).
+
+=== KDataSets from our PLDI'10 paper to support computer systems research ===
 
 [http://fursin.net/research Grigori Fursin] shared all data sets from the PLDI'10 paper 
 [http://dl.acm.org/citation.cfm?id=1806647 "Evaluating iterative optimization across 1000 datasets"] 
