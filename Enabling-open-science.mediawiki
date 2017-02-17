@@ -27,8 +27,13 @@ and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reprodu
 
 == News and upcoming events ==
 
+* We received [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO test of time award]
+* CK-powered artifact received distinguished award at CGO'17 (Austin,TX): [http://cTuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub sources], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf CK interactive dashboard snapshot]
+* We discussed how to improve future Artifact Evaluation at the [http://dividiti.blogspot.fr/2017/01/artifact-evaluation-discussion-session.html joint CGO-PPoPP'17 AE panel] (Monday, 17:15-17:45, Austin, TX, USA)
 * We improved [Artifact Evaluation Appendices] now used at the [http://sc17.supercomputing.org/submitters/technical-papers/reproducibility-initiatives-for-technical-papers SuperComputing conference]
 * We are organizing [http://cTuning.org/ae/pact2017.html upcoming PACT'17 artifact evaluation]
+* Michel Steuwer (University of Edinburgh) blogged about [https://michel-steuwer.github.io/About-CK CK concepts]
+* Check out new [http://cKnowledge.org/ai CK-AI] initiative to provide common JSON API and web-services for popular DNN frameworks (Caffe, TensorFlow, TensorRT) and prepare them for collaborative optimization (code and models)
 * New version of our [http://cknowledge.org/repo open repository for collaborative and reproducible SW/HW optimization and co-design] is available!
 * New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android-based application for DNN crowd-benchmarking and crowd-tuning] has been released!
 * New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based application for experiment crowdsourcing] has been released!
