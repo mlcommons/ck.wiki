@@ -1,5 +1,17 @@
 &#91; [[Home|Home]] &#93;
 
+# 2017.February
+
+* We received [CGO test of time award](http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html);
+* CK-powered artifact received distinguished award at CGO'17 (Austin,TX): [paper with AE appendix and CK workflow](http://cTuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf), [GitHub sources](https://github.com/SamAinsworth/reproduce-cgo2017-paper), [CK interactive dashboard snapshot](https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf);
+* Michel Steuwer (University of Edinburgh) blogged about [CK concepts](https://michel-steuwer.github.io/About-CK);
+* We [discussed with the commnunity](http://dividiti.blogspot.fr/2017/01/artifact-evaluation-discussion-session.html) how to use CK to improve Artifact Evaluation for CGO,PPoPP,PACT,RTSS,SC;
+
+# 2017.January
+
+* Check out new [CK-AI](http://cKnowledge.org/ai) initiative to provide common JSON API and web-services for popular DNN frameworks (Caffe, TensorFlow, TensorRT) and prepare them for collaborative optimization (code and models);
+* Several exciting internships [are available at dividiti](https://dividiti.blogspot.com/2017/01/several-exciting-internships-about-dnn.html) (Cambridge, UK)
+
 # 2016.December
 * We released new version of our open-source Android application to crowdsource benchmarking and optimization of various DNN libraries and models (Dec.27). Grab it at [Google Play](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments); get sources from [GitHub](https://github.com/dividiti/crowdsource-video-experiments-on-android); see [crowd-results](http://cKnowledge.org/repo) (scenario "crowd-benchmark DNN libraries").
 * We presented our collaborative project with ARM to continuously learn and optimize behavior of real workloads across diverse hardware at [ARM TechCon'16](http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems) (Oct.27, Santa Clara, USA). See our related vision papers: [1](http://arxiv.org/abs/1506.06256), [2](http://tinyurl.com/zyupd5v), [3](http://hal.inria.fr/hal-01054763), [4](http://arxiv.org/abs/1406.4020).

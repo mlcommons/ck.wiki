@@ -27,12 +27,14 @@ and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reprodu
 
 == News and upcoming events ==
 
+* We improved [Artifact Evaluation Appendices] now used at the [http://sc17.supercomputing.org/submitters/technical-papers/reproducibility-initiatives-for-technical-papers SuperComputing conference]
+* We are organizing [http://cTuning.org/ae/pact2017.html upcoming PACT'17 artifact evaluation]
 * New version of our [http://cknowledge.org/repo open repository for collaborative and reproducible SW/HW optimization and co-design] is available!
 * New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based application for experiment crowdsourcing] has been released!
-* We are organizing [http://cTuning.org/ae/ppopp2017.html upcoming PPoPP'17 artifact evaluation]
-* We are organizing [http://cTuning.org/ae/cgo2017.html upcoming CGO'17 artifact evaluation]
+* We organized [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
+* We organized [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
 * [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Dagstuhl report on Artifact Evaluation] is online
-* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT
+* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT,RTSS,SC
 * [http://adapt-workshop.org ADAPT'16 @ HiPEAC'16] featured for the first time [http://dl.acm.org/citation.cfm?id=2618142 our open publication model with community-driven reviewing, public Reddit-based discussions and artifact evaluation]
 * [http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 Dagstuhl perspective workshop on artifact evaluation for conferences and journals]
 
