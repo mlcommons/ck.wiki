@@ -26,8 +26,8 @@
 * Summer'16 digest on reproducible research and open science is available: [[Enabling-open-science-blog-20160919]]
 * General Motors and dividiti shared CK workflow to crowd-benchmark and crowd-tune CAFFE (DNN framework) [here](https://github.com/dividiti/ck-caffe);
 * Fully updated documentation is now [available](http://github.com/ctuning/ck/wiki);
-* We have moved Open Science resources [here](http://github.com/ctuning/ck/wiki/Enabling-Open-Science);
-* We have added continuous integration;
+* We moved Open Science resources [here](http://github.com/ctuning/ck/wiki/Enabling-Open-Science);
+* We added continuous integration;
 * Collective Knowledge Summer'16 digest is available: [blog](http://cknowledge.org/blog-2016-09-15-summer-CK-digest)
 * CK is in [Wikipedia](https://en.wikipedia.org/wiki/Collective_Knowledge_(software))
 * CK is used in ACM pilot study: [PDF](http://ceur-ws.org/Vol-1686/WSSSPE4_paper_8.pdf)
@@ -38,17 +38,17 @@
 * [Artifact Evaluation](http://cTuning.org/ae) for [PACT'16](http://cTuning.org/ae/pact2016.html) was successfully completed!
 
 # 2016.July
-* Stable Collective Knowledge v1.7.2 has been released. See [release notes](https://github.com/ctuning/ck/releases/tag/V1.7.2).
+* Stable Collective Knowledge v1.7.2 was released. See [release notes](https://github.com/ctuning/ck/releases/tag/V1.7.2).
 * Congratulations to Abdul Memon (advised by [Grigori Fursin](http://fursin.net/research.html) from the [cTuning foundation](http://cTuning.org) for successfully defending his thesis "[Crowdtuning: Towards Practical and Reproducible Auto-tuning via Crowdsourcing and Predictive Analytics](https://arxiv.org/abs/1506.06256)" in the [University of Paris-Saclay](https://en.wikipedia.org/wiki/University_of_Paris-Saclay). Most of the software, data sets and experiments are not only reproducible but also shared as reusable and extensible components via Collective Mind and [CK](http://cknowledge.org/repo)!
 
 # 2016.June
 
-* Thanks to a one-year grant from [Microsoft](http://www.microsoft.com), we have moved [Collective Knowledge Repository](http://cknowledge.org/repo) to [Azure cloud](http://azure.microsoft.com)!
+* Thanks to a one-year grant from [Microsoft](http://www.microsoft.com), we moved [Collective Knowledge Repository](http://cknowledge.org/repo) to [Azure cloud](http://azure.microsoft.com)!
 * Our [Collective Knowledge approach](https://arxiv.org/abs/1506.06256) for collaborative and reproducible experimentation was presented at the [Smart Anything Everywhere Workshop: Enhancing digital transformation in European SMEs](https://ec.europa.eu/digital-single-market/en/news/smart-anything-everywhere-workshop-enhancing-digital-transformation-european-smes)!
 
 # 2016.May
 * We presented Collective Knowledge technology and Artifact Evaluation at the ACM, IBM and MIT!
-* We have released new CK version and Android app to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
+* We released new CK version and Android app to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
 
 # 2016.April
 * We presented CK concept to enable efficient and reliable computing and made several demos at [DATE'16](http://www.date-conference.com) ( [pdf](http://bit.ly/ck-date16 pdf) ).
@@ -62,7 +62,7 @@
 * We've organized [ADAPT workshop](http://adapt-workshop.org) with new publication module where artifacts and publications are reviewed by the community via Reddit! Several colleagues used CK for artifact sharing!
 
 # 2014.December
-* CK and ARM has received [HiPEAC technology transfer award](https://www.hipeac.net/research/technology-transfer-awards/2014).
+* CK and ARM received [HiPEAC technology transfer award](https://www.hipeac.net/research/technology-transfer-awards/2014).
 
 # 2014.November
 * [Grigori Fursin](http://twitter.com/grigori_fursin) started development of Collective Knowledge (open research framework) from scratch under BSD-license in the [cTuning foundation](http://cTuning.org) (non-profit research organization registered in France) funded by [EU TETRACOM project](http://tetracom.eu)!
