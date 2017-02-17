@@ -30,6 +30,7 @@ and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reprodu
 * We improved [Artifact Evaluation Appendices] now used at the [http://sc17.supercomputing.org/submitters/technical-papers/reproducibility-initiatives-for-technical-papers SuperComputing conference]
 * We are organizing [http://cTuning.org/ae/pact2017.html upcoming PACT'17 artifact evaluation]
 * New version of our [http://cknowledge.org/repo open repository for collaborative and reproducible SW/HW optimization and co-design] is available!
+* New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android-based application for DNN crowd-benchmarking and crowd-tuning] has been released!
 * New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based application for experiment crowdsourcing] has been released!
 * We organized [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
 * We organized [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
