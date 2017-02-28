@@ -2,57 +2,81 @@
 
 ''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
-=== Introduction ===
+=== Introduction: fighting SW/HW chaos ===
 
-Researchers and engineers often hardwire names, paths and versions
-of libraries, tools, benchmarks, data sets and experimental results 
-in their scripts for quick prototyping due to a constant lack of time.
+Researchers spend most of their time prototyping and validating ideas.
+At the same time, continuously changing software and hardware stack
+makes it very challenging and time consuming to implement 
+portable experimental workflows and reproduce results. 
 
-However, rapidly evolving software and hardware make such scripts 
-outdated and often useless very quickly. 
-Worse, sharing such scripts with the community, places
-extra burden on other users to adapt such scripts to
-a different environment.
+Furthermore, the need to validate techniques across multiple and 
+often co-existing versions of compilers, libraries, tools, benchmarks 
+and data sets particularly in programming languages, computer systems 
+and HPC places a huge burden on researchers nowadays. 
+
+As a result of this SW/HW chaos and constant lack of time, many researchers end up 
+developing their own ad-hoc scripts with hardwired names, paths and versions 
+of software dependencies and data sets. 
+
+Such "hacking" is enough to quickly validate a few ideas, 
+but can not support long-term, sustainable, collaborative 
+and reproducible research projects.
+
+We have been facing all these issues in our research 
+on collaborative benchmarking, universal multi-objective
+autotuning and machine learning based SW/HW optimization 
+for more than a decade ([https://hal.inria.fr/inria-00436029 GCC Summit'09],
+[https://arxiv.org/abs/1308.2410 ArXiv'13], 
+[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC JSC'14],
+[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16]). 
+
+We also see these problems now when setting up so-called artifact evaluation 
+at the leading computer systems' conferences including PPoPP, CGO, PACT and SC 
+(reproducing results of submitted papers) where reviewers 
+suffer to set up and reproduce experiments using all those
+numerous ad-hoc scripts, code and data
+([http://cTuning.org/ae Artifact Evaluation website], 
+[https://www.slideshare.net/GrigoriFursin/cgoppopp17-artifact-evaluation-discussion-enabling-open-and-reproducible-research Notes from CGO-PPoPP'17 AE]). 
 
 [https://www.docker.com Docker] and [https://www.virtualbox.org/wiki/Downloads Virtual Machines] 
-may partially solve this problem by providing a snapshot of all user tools and libraries.
-However, Docker can not help in cases when researchers want to 
-validate and improve shared techniques in their native environment,
+may partially solve this problem by creating an image (snapshot) of a user environment
+with all dependencies. 
+Such images can be shared in a workgroup to confirm
+research idea but they are hiding all the SW/HW mess underneath rather than cleaning it up.
+Furthermore, they become quickly outdated and do not support well HPC and computer systems'
+research where users need to validate and improve shared techniques in a latest native environment,
 with their own or latest tools, libraries, benchmarks and data sets, 
 and possibly even using a different OS and architecture.
 
 [http://cmake.org Cmake] can help users detect 
 software dependencies and build a project in a user
-environment. However, cmake tries to be smart by selecting
+environment. However, cmake tries to be too smart by selecting
 the most suitable version of a required software dependency
 and then produces a fixed Makefile for a given project
-which is vital for end-users. In contract, researchers
-often want a flexible project that can be tried with
-different versions of a given compiler (say GCC or LLVM),
-analytics tool (old R versus new R), or different libraries
-such as comparing cuBLAS vs OpenBLAS vs CLBlast, which may
-co-exist in parallel! Furthermore, the learning curve
-of cmake is quite steep and it is unlikely that researchers
-will use it for small prototypes.
+which is vital for end-users. 
 
-We and our colleagues have been facing similar problems
-in our computer systems' research (particularly
-on collaborative benchmarking, universal multi-objective
-autotuning and machine learning) for more than a decade.
-We have also been observing the suffering of reviewers
-during [http://cTuning.org/ae Artifact Evaluation] at major
-computer systems' conferences including PPoPP, CGO and
-PACT. 
+In contract, HPC and systems researchers need flexible experimental
+workflows to be able to easily plug in multiple and possibly
+co-existing software and their versions such as different and continuously
+evolving compilers (GCC, LLVM, ICC, PGI), analytics tools (scipy, old R versus new R), 
+libraries (CUDA, MKL, DNN frameworks, cuBLAS, OpenBLAS, CLBlas)! 
 
-Our solution to above problems is to use CK modules as platform independent
-templates with JSON API for any required software. Such modules 
-can detect whether a required software is installed, prepare environment scripts 
-for all available versions of this software (that may co-exist in parallel),
-invoke software with a correct environment, parse output, and
-embed it into unified JSON output. In such case, researchers
-can quickly prototype their software and hardware independent
-experimental workflows with unified API from shared or newly created modules
-simply as LEGO (TM). The following figure conceptually shows
+Eventually, we decided to solve these problems by providing 
+a portable package manager in the CK integrated with high-level
+abstract CK experimental workflows.
+Basically, we use CK modules as platform independent templates with JSON API for any required software. 
+Such modules can detect whether a required software is installed, prepare environment scripts 
+for all available versions of a given software (multiple software version 
+can now easily co-exist on a platform in a user or global environment)
+run software with a correct environment, parse output, and
+embed it into unified JSON output. 
+
+In such case, researchers can quickly create SW/HW independent
+(portable) experimental workflow with unified API simply as LEGO (TM). 
+Such workflows will automatically adapt to an underlying environment
+and will ask user to select specific version of a required software
+dependency in case multiple versions are detected!
+The following figure conceptually shows
 a CK module ''program'' that can compile and run a given program
 using any installed compiler.
 
@@ -66,11 +90,13 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 
 === Describing and detecting existing software ===
 
-'''Soft''' entries are used to describe how to detect whether a required 
-software is already installed in the system, automatically find all available 
+CK '''soft''' entries describe how to detect already installed software 
+already installed in the system, automatically find all available 
 versions, and generate a local script for each or selected version 
 to set up all required environment variables such as paths to binaries, 
-libraries, include files, scripts and auxiliary tools.
+libraries, include files, scripts and auxiliary tools. 
+We use combination of JSON meta information and individual python modules
+to implement this functionality.
 
 The community already shared many CK entries to detect various types
 of software in the ''ck-env'' repository. You can list all available 
