@@ -972,5 +972,21 @@ how to build next generation of efficient self-tuning computer systems
 while dramatically reducing development costs (see our [[Publications|publications]] for more details) -
 please join our collaborative effort!
 
+=== Related projects ===
+
+There are two very interesting and useful projects to rebuild HPC experimental setups 
+and support multiple software versions:
+* [https://hpcugent.github.io/easybuild EasyBuild]
+* [https://github.com/LLNL/spack Spack]
+
+CK also has some overlapping functionality but our main focus 
+is on artifact sharing and portable experimental workflows.
+Therefore, we may add support for above tools to be
+used in parallel with our own package manager. 
+We also think about arranging a common workshop with EasyBuild 
+and Spack developers to sync on future developments!
+
+=== Feedback ===
+
 ''If you have any questions, do not hesitate to contact [[Contacts|us]] 
 or ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
