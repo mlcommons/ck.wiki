@@ -77,6 +77,8 @@ Such workflows will automatically adapt to an underlying environment
 and will ask user to select specific version of a required software
 dependency in case multiple versions are detected!
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+
 For example, see a CK-powered portable workflow from the CGO'17 distinguished artifact
 which can run on Linux and Android while automatically downloading, installing
 and rebuilding all software dependencies (including LLVM compiler):: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
