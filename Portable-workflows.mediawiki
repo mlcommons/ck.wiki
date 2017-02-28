@@ -65,8 +65,8 @@ Eventually, we decided to solve these problems by providing
 a portable package manager in the CK integrated with high-level
 abstract CK experimental workflows.
 Basically, we use CK modules as platform independent templates with JSON API for any required software. 
-Such modules can detect whether a required software is installed, prepare environment scripts 
-for all available versions of a given software (multiple software version 
+Such modules can detect whether a required software is installed or download and even build a specific version, 
+prepare environment scripts for all available versions of a given software (multiple software version 
 can now easily co-exist on a platform in a user or global environment)
 run software with a correct environment, parse output, and
 embed it into unified JSON output. 
@@ -76,6 +76,13 @@ In such case, researchers can quickly create SW/HW independent
 Such workflows will automatically adapt to an underlying environment
 and will ask user to select specific version of a required software
 dependency in case multiple versions are detected!
+
+For example, see a CK-powered portable workflow from the CGO'17 distinguished artifact
+which can run on Linux and Android while automatically downloading, installing
+and rebuilding all software dependencies (including LLVM compiler):: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
+[http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], 
+[https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
+
 The following figure conceptually shows
 a CK module ''program'' that can compile and run a given program
 using any installed compiler.
@@ -980,7 +987,13 @@ and support multiple software versions:
 * [https://github.com/LLNL/spack Spack]
 
 CK also has some overlapping functionality but our main focus 
-is on artifact sharing and portable experimental workflows.
+is on sharing artifacts with a common API/meta and on implementing 
+portable, customizable and high-level experimental workflows
+with interactive reports: see CGO'17 distinguished artifact
+implemented using CK: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
+[http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], 
+[https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
+
 Therefore, we may add support for above tools to be
 used in parallel with our own package manager. 
 We also think about arranging a common workshop with EasyBuild 
