@@ -38,6 +38,7 @@ In the mean time, you can add your modules manually at the end of this list.
 
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
@@ -333,6 +334,16 @@ Desc: dissemination: workhsop titles
 <br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
 
 
+=== dnn-desktop-demo (crowdsource-video-experiments-on-desktop) ===
+
+Desc: CK front-end for DNN desktop demo
+<br>CK Repo URL: [https://github.com/dividiti/crowdsource-video-experiments-on-desktop crowdsource-video-experiments-on-desktop]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/crowdsource-video-experiments-on-desktop</i>
+
+Actions (functions):
+
+* ''run'' - run desktop demo
+
 === docker (ck-docker) ===
 
 Desc: abstracting docker
@@ -354,6 +365,8 @@ Desc: software environments (to abstract multiple tools and their versions)
 
 Actions (functions):
 
+* ''clean'' - remote env entry and installed package
+* ''prune_search_list'' - prune search list by no_tags
 * ''refresh'' - refresh environment setup (re-setup related software version)
 * ''resolve'' - resolve all dependencies for a given software
 * ''set'' - prepare and set environment for a given software
@@ -368,6 +381,7 @@ Desc: universal experiment entries
 Actions (functions):
 
 * ''add'' - process and add experiment
+* ''browse'' - open browser and view experiment details
 * ''convert_table_to_csv'' - Convert experiment table to CSV
 * ''crowdsource'' - crowdsource experiments
 * ''delete_points'' - delete multiple points from multiple entries
@@ -408,6 +422,7 @@ Desc: crowd-benchmark Caffe library using mobile devices
 
 Actions (functions):
 
+* ''generate'' - generate scenario to crowdsource benchmarking/optimization of Caffe on Android devices
 * ''process'' - process raw results from mobile devices
 * ''process_unexpected_behavior'' - record unexpected behavior
 * ''show'' - show results
@@ -518,7 +533,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags (ck-crowdtuning) ===
 
-Desc: crowdtune compiler flags (exploration)
+Desc: explore compiler flags
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -529,7 +544,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (exploration)
+Desc: explore GCC compiler flags
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -542,7 +557,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc.e (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (minimize execution time)
+Desc: auto/crowd-tune GCC compiler flags (minimize execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -555,7 +570,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc.e.x (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (minimize execution time, do not degrade code size)
+Desc: auto/crowd-tune GCC compiler flags (minimize execution time, do not degrade code size)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -568,7 +583,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc.es (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (minimize execution time and code size)
+Desc: auto/crowd-tune GCC compiler flags (minimize execution time and code size)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -581,7 +596,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc.s (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (minimize code size, do not degrade execution time)
+Desc: auto/crowd-tune GCC compiler flags (minimize code size, do not degrade execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -594,7 +609,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.gcc.x (ck-crowdtuning) ===
 
-Desc: crowdtune GCC compiler flags (do not degrade execution time, do not degrade code size)
+Desc: auto/crowd-tune GCC compiler flags (do not degrade execution time, do not degrade code size)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -607,7 +622,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.llvm (ck-crowdtuning) ===
 
-Desc: crowdtune LLVM compiler flags (exploration)
+Desc: explore LLVM compiler flags
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -620,7 +635,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.llvm.e (ck-crowdtuning) ===
 
-Desc: crowdtune LLVM compiler flags (minimize execution time)
+Desc: auto/crowd-tune LLVM compiler flags (minimize execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -633,7 +648,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.llvm.e.x (ck-crowdtuning) ===
 
-Desc: crowdtune LLVM compiler flags (minimize execution time, do not degrade code size)
+Desc: auto/crowd-tune LLVM compiler flags (minimize execution time, do not degrade code size)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -646,7 +661,7 @@ Actions (functions):
 
 === experiment.tune.compiler.flags.llvm.x (ck-crowdtuning) ===
 
-Desc: crowdtune LLVM compiler flags (do not degrade execution time, do not degrade code size)
+Desc: auto/crowd-tune LLVM compiler flags (do not degrade execution time, do not degrade code size)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -659,7 +674,7 @@ Actions (functions):
 
 === experiment.tune.cuda.ws.e (ck-crowdtuning) ===
 
-Desc: crowdtune CUDA work size (execution time)
+Desc: auto/crowd-tune CUDA work size (execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -672,7 +687,7 @@ Actions (functions):
 
 === experiment.tune.opencl.lws.e (ck-crowdtuning) ===
 
-Desc: crowdtune OpenCL local work size (execution time)
+Desc: auto/crowd-tune OpenCL local work size (execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -685,7 +700,7 @@ Actions (functions):
 
 === experiment.tune.opencl.lws.ep (ck-crowdtuning) ===
 
-Desc: crowdtune OpenCL local work size (execution time/FPS vs energy)
+Desc: auto/crowd-tune OpenCL local work size (execution time/FPS vs energy)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -886,6 +901,28 @@ Actions (functions):
 * ''add'' - add new module (aka plugin, wrapper, container) with a dummy python code
 * ''show'' - list all modules with their actions (txt, html, mediawiki)
 
+=== ogl-bug (shader-compiler-bugs) ===
+
+Desc: CK wrapper for OpenGL bug reports from Imperial
+<br>CK Repo URL: [https://github.com/dividiti/shader-compiler-bugs shader-compiler-bugs]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/shader-compiler-bugs</i>
+
+Actions (functions):
+
+* ''dashboard'' - show OpenCL bugs dashboard
+* ''show'' - show bugs
+
+=== opencl-bug (ck-clsmith) ===
+
+Desc: CK wrapper for OpenCL bug reports from Imperial
+<br>CK Repo URL: [https://github.com/ctuning/ck-clsmith ck-clsmith]
+<br>How to get: <i>ck pull repo:ck-clsmith</i>
+
+Actions (functions):
+
+* ''dashboard'' - show bugs
+* ''show'' - show bugs
+
 === organization (ck-dissemination-modules) ===
 
 Desc: dissemination: organizations
@@ -901,7 +938,10 @@ Desc: description of operating systems (OS)
 
 Actions (functions):
 
+* ''convert_to_cygwin_path'' - convert win path to cygwin path
+* ''convert_uid_to_alias'' - convert UID to alias (UID) for user-friendly printing
 * ''find_close'' - find the most close description for the host OS
+* ''lib_path_export_script'' - generates shell script for exporting library path variables for the given platform
 * ''shell'' - shell in OS
 
 === package (ck-env) ===
@@ -913,8 +953,10 @@ Desc: managing software packages (installing tools, registering in CK environmen
 Actions (functions):
 
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
+* ''prepare_install_path'' - prepare install path for packages
 * ''rebuild_deps'' - rebuild dependencies using packages
 * ''setup'' - setup package (only register environment but do not install it)
+* ''show'' - show packages
 
 === person (ck-dissemination-modules) ===
 
@@ -1051,9 +1093,11 @@ Desc: program compilation and execution workflow (pipeline)
 Actions (functions):
 
 * ''autotune'' - universal, multi-objective, multi-dimensional software/hardware autotuning
+* ''benchmark'' - benchmark program (run autotune with 1 iteration and full environment setup)
 * ''clean'' - clean temporal files and directories of a given program
 * ''clean_tmp'' - clean all tmp directories
 * ''compile'' - compile a given program
+* ''copy'' - copy program
 * ''cp'' - copy program
 * ''crowdtune'' - crowdtune program
 * ''pipeline'' - universal program compilation and execution pipeline (workflow)
@@ -1135,9 +1179,6 @@ Desc: check program output
 <br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
-Actions (functions):
-
-* ''check'' - check program output
 
 === program.species (ck-autotuning) ===
 
@@ -1208,6 +1249,13 @@ Actions (functions):
 Desc: systematizing research topics
 <br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 <br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
+
+
+=== result (ck-env) ===
+
+Desc: container for any result
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
 
 
 === script (ck-env) ===
@@ -1372,3 +1420,15 @@ Actions (functions):
 * ''start_form'' - start html form
 * ''view_page'' - view a given CK page
 * ''webadd'' - add/update CK entries via html
+
+=== workflow-from-cgo2017-paper (reproduce-cgo2017-paper) ===
+
+Desc: Experiment workflow from CGO2017 paper
+<br>CK Repo URL: [https://github.com/SamAinsworth/reproduce-cgo2017-paper reproduce-cgo2017-paper]
+<br>How to get: <i>ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper</i>
+
+Actions (functions):
+
+* ''dashboard'' - show experiment dashboard
+* ''run'' - run workflow
+* ''show'' - show experiment dashboard

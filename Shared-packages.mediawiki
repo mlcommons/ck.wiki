@@ -5,6 +5,7 @@ CK can automatically rebuild expeirmental setups (environment).
 Below is the automatically generated list of all shared packages:
 
 
+
 === arm-wa-github (trunk) ===
 
 Host OS tags: <i>linux,windows</i>
@@ -72,8 +73,8 @@ How to install: <i>ck install package:benchmark-pencil-trunk-dividiti (--target_
 
 === caffemodel-bvlc-alexnet (trunk) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
 
 Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-bvlc-alexnet link]</i>
 
@@ -83,10 +84,23 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:caffemodel-bvlc-alexnet (--target_os={CK OS UOA})</i>
 
 
+=== caffemodel-bvlc-alexnet-fast-mirror (trunk) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-bvlc-alexnet-fast-mirror link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:caffemodel-bvlc-alexnet-fast-mirror (--target_os={CK OS UOA})</i>
+
+
 === caffemodel-bvlc-googlenet (trunk) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
 
 Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-bvlc-googlenet link]</i>
 
@@ -96,10 +110,23 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:caffemodel-bvlc-googlenet (--target_os={CK OS UOA})</i>
 
 
+=== caffemodel-bvlc-googlenet-fast-mirror (trunk) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-bvlc-googlenet-fast-mirror link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:caffemodel-bvlc-googlenet-fast-mirror (--target_os={CK OS UOA})</i>
+
+
 === caffemodel-deepscale-squeezenet-1.0 (1.0) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
 
 Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-deepscale-squeezenet-1.0 link]</i>
 
@@ -109,10 +136,23 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:caffemodel-deepscale-squeezenet-1.0 (--target_os={CK OS UOA})</i>
 
 
+=== caffemodel-deepscale-squeezenet-1.0-explicit-window-global-pooling (1.0) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-tensorrt/tree/master/package/caffemodel-deepscale-squeezenet-1.0-explicit-window-global-pooling link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-tensorrt ck-tensorrt]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-tensorrt</i>
+
+How to install: <i>ck install package:caffemodel-deepscale-squeezenet-1.0-explicit-window-global-pooling (--target_os={CK OS UOA})</i>
+
+
 === caffemodel-deepscale-squeezenet-1.1 (1.1) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
 
 Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-deepscale-squeezenet-1.1 link]</i>
 
@@ -120,6 +160,19 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to install: <i>ck install package:caffemodel-deepscale-squeezenet-1.1 (--target_os={CK OS UOA})</i>
+
+
+=== caffemodel-deepscale-squeezenet-1.1-explicit-window-global-pooling (1.1) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-tensorrt/tree/master/package/caffemodel-deepscale-squeezenet-1.1-explicit-window-global-pooling link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-tensorrt ck-tensorrt]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-tensorrt</i>
+
+How to install: <i>ck install package:caffemodel-deepscale-squeezenet-1.1-explicit-window-global-pooling (--target_os={CK OS UOA})</i>
 
 
 === cmake-3.5.2-src (3.5.2) ===
@@ -278,6 +331,45 @@ Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 How to install: <i>ck install package:compiler-llvm-3.8.0-win64-download (--target_os={CK OS UOA})</i>
 
 
+=== compiler-llvm-3.8.1-linux-download () ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/compiler-llvm-3.8.1-linux-download link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:compiler-llvm-3.8.1-linux-download (--target_os={CK OS UOA})</i>
+
+
+=== compiler-llvm-3.9.0-linux-download () ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/compiler-llvm-3.9.0-linux-download link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:compiler-llvm-3.9.0-linux-download (--target_os={CK OS UOA})</i>
+
+
+=== compiler-llvm-3.9.0-src-linux () ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-dev-compilers/tree/master/package/compiler-llvm-3.9.0-src-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
+<br>How to get: <i>ck pull repo:ck-dev-compilers</i>
+
+How to install: <i>ck install package:compiler-llvm-3.9.0-src-linux (--target_os={CK OS UOA})</i>
+
+
 === compiler-llvm-trunk-linux (trunk) ===
 
 Host OS tags: <i>linux</i>
@@ -315,6 +407,19 @@ Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
 How to install: <i>ck install package:compiler-mingw-gcc-download (--target_os={CK OS UOA})</i>
+
+
+=== compiler-mingw-w64-gcc-download () ===
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/compiler-mingw-w64-gcc-download link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:compiler-mingw-w64-gcc-download (--target_os={CK OS UOA})</i>
 
 
 === compiler-open64-5.0-openme-src-linux-problems (5.0) ===
@@ -421,6 +526,58 @@ Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-
 How to install: <i>ck install package:compiler-xsb-3.2-src-linux (--target_os={CK OS UOA})</i>
 
 
+=== dataset-KITTI () ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/dataset-KITTI link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:dataset-KITTI (--target_os={CK OS UOA})</i>
+
+
+=== dnn-proxy-caffe-cpu (0.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/dnn-proxy-caffe-cpu link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:dnn-proxy-caffe-cpu (--target_os={CK OS UOA})</i>
+
+
+=== dnn-proxy-caffe-cuda (0.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/dnn-proxy-caffe-cuda link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:dnn-proxy-caffe-cuda (--target_os={CK OS UOA})</i>
+
+
+=== dnn-proxy-caffe-opencl (0.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/dnn-proxy-caffe-opencl link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:dnn-proxy-caffe-opencl (--target_os={CK OS UOA})</i>
+
+
 === imagenet-2012-aux (2012) ===
 
 Host OS tags: <i></i>
@@ -486,17 +643,17 @@ Which CK repo: [https://github.com/ctuning/reproduce-ck-paper reproduce-ck-paper
 How to install: <i>ck install package:lib-android-aux (--target_os={CK OS UOA})</i>
 
 
-=== lib-boost-1.62.0-min-android (1.62.0) ===
+=== lib-boost-1.62.0 (1.62.0) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-boost-1.62.0-min-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-boost-1.62.0 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-boost-1.62.0-min-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-boost-1.62.0 (--target_os={CK OS UOA})</i>
 
 
 === lib-caffe-bvlc-master-cpu (trunk) ===
@@ -512,17 +669,17 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:lib-caffe-bvlc-master-cpu (--target_os={CK OS UOA})</i>
 
 
-=== lib-caffe-bvlc-master-cpu-android (trunk) ===
+=== lib-caffe-bvlc-master-cpu-universal (trunk) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-master-cpu-android link]</i>
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-master-cpu-universal link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
-How to install: <i>ck install package:lib-caffe-bvlc-master-cpu-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-caffe-bvlc-master-cpu-universal (--target_os={CK OS UOA})</i>
 
 
 === lib-caffe-bvlc-master-cuda (trunk) ===
@@ -538,6 +695,19 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:lib-caffe-bvlc-master-cuda (--target_os={CK OS UOA})</i>
 
 
+=== lib-caffe-bvlc-master-cuda-universal (trunk) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-master-cuda-universal link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-bvlc-master-cuda-universal (--target_os={CK OS UOA})</i>
+
+
 === lib-caffe-bvlc-master-cudnn (trunk) ===
 
 Host OS tags: <i>linux</i>
@@ -549,6 +719,19 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to install: <i>ck install package:lib-caffe-bvlc-master-cudnn (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-bvlc-master-cudnn-universal (trunk) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-master-cudnn-universal link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-bvlc-master-cudnn-universal (--target_os={CK OS UOA})</i>
 
 
 === lib-caffe-bvlc-opencl-clblas (trunk) ===
@@ -577,17 +760,17 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:lib-caffe-bvlc-opencl-clblast (--target_os={CK OS UOA})</i>
 
 
-=== lib-caffe-bvlc-opencl-clblast-android (trunk) ===
+=== lib-caffe-bvlc-opencl-clblast-universal (trunk) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-opencl-clblast-android link]</i>
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-opencl-clblast-universal link]</i>
 
 Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
-How to install: <i>ck install package:lib-caffe-bvlc-opencl-clblast-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-caffe-bvlc-opencl-clblast-universal (--target_os={CK OS UOA})</i>
 
 
 === lib-caffe-bvlc-opencl-libdnn-clblas (trunk) ===
@@ -616,6 +799,19 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:lib-caffe-bvlc-opencl-libdnn-clblast (--target_os={CK OS UOA})</i>
 
 
+=== lib-caffe-bvlc-opencl-libdnn-clblast-universal (trunk) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>linux,windows,android</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-opencl-libdnn-clblast-universal link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-bvlc-opencl-libdnn-clblast-universal (--target_os={CK OS UOA})</i>
+
+
 === lib-caffe-bvlc-opencl-libdnn-cuda (trunk) ===
 
 Host OS tags: <i>linux</i>
@@ -642,6 +838,19 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to install: <i>ck install package:lib-caffe-bvlc-opencl-libdnn-viennacl (--target_os={CK OS UOA})</i>
 
 
+=== lib-caffe-bvlc-opencl-libdnn-viennacl-universal (master) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-opencl-libdnn-viennacl-universal link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-bvlc-opencl-libdnn-viennacl-universal (--target_os={CK OS UOA})</i>
+
+
 === lib-caffe-bvlc-opencl-viennacl (trunk) ===
 
 Host OS tags: <i>linux</i>
@@ -653,6 +862,71 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to install: <i>ck install package:lib-caffe-bvlc-opencl-viennacl (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-bvlc-opencl-viennacl-universal (master) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-opencl-viennacl-universal link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-bvlc-opencl-viennacl-universal (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-nvidia-0.15-cuda (0.15) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-nvidia-0.15-cuda link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-nvidia-0.15-cuda (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-nvidia-0.15-cudnn (0.15) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-nvidia-0.15-cudnn link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-nvidia-0.15-cudnn (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-nvidia-fp16-cuda (fp16) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-nvidia-fp16-cuda link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-nvidia-fp16-cuda (--target_os={CK OS UOA})</i>
+
+
+=== lib-caffe-nvidia-fp16-cudnn (fp16) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-nvidia-fp16-cudnn link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-caffe-nvidia-fp16-cudnn (--target_os={CK OS UOA})</i>
 
 
 === lib-cjson-2013 (2013) ===
@@ -694,30 +968,30 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 How to install: <i>ck install package:lib-clblas-2.4 (--target_os={CK OS UOA})</i>
 
 
-=== lib-clblas-trunk (trunk) ===
+=== lib-clblas-master-universal (master) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblas-trunk link]</i>
-
-Which CK repo: [https://github.com/ctuning/ck-math ck-math]
-<br>How to get: <i>ck pull repo:ck-math</i>
-
-How to install: <i>ck install package:lib-clblas-trunk (--target_os={CK OS UOA})</i>
-
-
-=== lib-clblas-trunk-android (trunk) ===
-
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
-
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblas-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblas-master-universal link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-clblas-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-clblas-master-universal (--target_os={CK OS UOA})</i>
+
+
+=== lib-clblast-0.10.0 (0.10.0) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblast-0.10.0 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-clblast-0.10.0 (--target_os={CK OS UOA})</i>
 
 
 === lib-clblast-0.7.1 (0.7.1) ===
@@ -772,6 +1046,19 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 How to install: <i>ck install package:lib-clblast-mali-overlay (--target_os={CK OS UOA})</i>
 
 
+=== lib-clblast-master-universal (development) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblast-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-clblast-master-universal (--target_os={CK OS UOA})</i>
+
+
 === lib-clblast-trunk (development) ===
 
 Host OS tags: <i>windows,linux</i>
@@ -783,19 +1070,6 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
 How to install: <i>ck install package:lib-clblast-trunk (--target_os={CK OS UOA})</i>
-
-
-=== lib-clblast-trunk-android (development) ===
-
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
-
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblast-trunk-android link]</i>
-
-Which CK repo: [https://github.com/ctuning/ck-math ck-math]
-<br>How to get: <i>ck pull repo:ck-math</i>
-
-How to install: <i>ck install package:lib-clblast-trunk-android (--target_os={CK OS UOA})</i>
 
 
 === lib-clblast-trunk-test-vs-clblas (development) ===
@@ -822,6 +1096,19 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
 How to install: <i>ck install package:lib-clblast-trunk-test-vs-openblas (--target_os={CK OS UOA})</i>
+
+
+=== lib-clblast-trunk-tune (development) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-clblast-trunk-tune link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-clblast-trunk-tune (--target_os={CK OS UOA})</i>
 
 
 === lib-cloog-0.16.2-isl (0.16.2) ===
@@ -863,30 +1150,43 @@ Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-
 How to install: <i>ck install package:lib-cloog-0.17.0-isl-copy (--target_os={CK OS UOA})</i>
 
 
-=== lib-gflags-trunk-android (development) ===
+=== lib-gflags-2.2.0 (2.2.0) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-gflags-trunk-android link]</i>
-
-Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
-<br>How to get: <i>ck pull repo:ck-autotuning</i>
-
-How to install: <i>ck install package:lib-gflags-trunk-android (--target_os={CK OS UOA})</i>
-
-
-=== lib-glog-trunk-android (development) ===
-
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
-
-Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-glog-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-gflags-2.2.0 link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
-How to install: <i>ck install package:lib-glog-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-gflags-2.2.0 (--target_os={CK OS UOA})</i>
+
+
+=== lib-gflags-trunk (development) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-gflags-trunk link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-gflags-trunk (--target_os={CK OS UOA})</i>
+
+
+=== lib-glog-trunk (development) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-glog-trunk link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-glog-trunk (--target_os={CK OS UOA})</i>
 
 
 === lib-gmp-5.0.2-linux (5.0.2) ===
@@ -928,6 +1228,45 @@ Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
 How to install: <i>ck install package:lib-gmp-6.0.0-linux (--target_os={CK OS UOA})</i>
 
 
+=== lib-gmp-6.1.1-linux (6.1.1) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-dev-compilers/tree/master/package/lib-gmp-6.1.1-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
+<br>How to get: <i>ck pull repo:ck-dev-compilers</i>
+
+How to install: <i>ck install package:lib-gmp-6.1.1-linux (--target_os={CK OS UOA})</i>
+
+
+=== lib-hdf5-1.10.0-src (1.10.0) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/package/lib-hdf5-1.10.0-src link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to install: <i>ck install package:lib-hdf5-1.10.0-src (--target_os={CK OS UOA})</i>
+
+
+=== lib-isaac-opencl-master-universal (master) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-isaac-opencl-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-isaac-opencl-master-universal (--target_os={CK OS UOA})</i>
+
+
 === lib-isl-0.10 (0.10) ===
 
 Host OS tags: <i>linux</i>
@@ -954,6 +1293,32 @@ Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
 How to install: <i>ck install package:lib-isl-0.16 (--target_os={CK OS UOA})</i>
 
 
+=== lib-jetson-inference-dividiti-master-cuda (trunk) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-tensorrt/tree/master/package/lib-jetson-inference-dividiti-master-cuda link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-tensorrt ck-tensorrt]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-tensorrt</i>
+
+How to install: <i>ck install package:lib-jetson-inference-dividiti-master-cuda (--target_os={CK OS UOA})</i>
+
+
+=== lib-jetson-inference-dusty-nv-master-cuda (trunk) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-tensorrt/tree/master/package/lib-jetson-inference-dusty-nv-master-cuda link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-tensorrt ck-tensorrt]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-tensorrt</i>
+
+How to install: <i>ck install package:lib-jetson-inference-dusty-nv-master-cuda (--target_os={CK OS UOA})</i>
+
+
 === lib-lapack-3.4.2 (3.4.2) ===
 
 Host OS tags: <i>linux</i>
@@ -965,6 +1330,19 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
 How to install: <i>ck install package:lib-lapack-3.4.2 (--target_os={CK OS UOA})</i>
+
+
+=== lib-libdnn-opencl-master-universal (master) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-libdnn-opencl-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-libdnn-opencl-master-universal (--target_os={CK OS UOA})</i>
 
 
 === lib-lmdb-trunk-android (development) ===
@@ -1032,10 +1410,23 @@ Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
 How to install: <i>ck install package:lib-mpfr-3.1.2-linux (--target_os={CK OS UOA})</i>
 
 
+=== lib-ncurses-6.0-root (6.0) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-ncurses-6.0-root link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-ncurses-6.0-root (--target_os={CK OS UOA})</i>
+
+
 === lib-openblas-0.2.18 (0.2.18) ===
 
 Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux,android</i>
+<br>Target OS tags: <i>linux</i>
 
 Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-openblas-0.2.18 link]</i>
 
@@ -1048,7 +1439,7 @@ How to install: <i>ck install package:lib-openblas-0.2.18 (--target_os={CK OS UO
 === lib-openblas-0.2.19 (0.2.19) ===
 
 Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux,android</i>
+<br>Target OS tags: <i>linux</i>
 
 Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-openblas-0.2.19 link]</i>
 
@@ -1058,17 +1449,17 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 How to install: <i>ck install package:lib-openblas-0.2.19 (--target_os={CK OS UOA})</i>
 
 
-=== lib-openblas-trunk-android (development) ===
+=== lib-openblas-0.2.19-universal (0.2.19) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-openblas-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-openblas-0.2.19-universal link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-openblas-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-openblas-0.2.19-universal (--target_os={CK OS UOA})</i>
 
 
 === lib-opencl-1.2-stubs-android (1.2) ===
@@ -1084,17 +1475,17 @@ Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 How to install: <i>ck install package:lib-opencl-1.2-stubs-android (--target_os={CK OS UOA})</i>
 
 
-=== lib-opencv-trunk-android (development) ===
+=== lib-opencv-trunk (development) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-opencv-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-opencv-trunk link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-opencv-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-opencv-trunk (--target_os={CK OS UOA})</i>
 
 
 === lib-openme (2015) ===
@@ -1149,22 +1540,61 @@ Which CK repo: [https://github.com/ctuning/ck-dev-compilers ck-dev-compilers]
 How to install: <i>ck install package:lib-ppl-1.1-linux (--target_os={CK OS UOA})</i>
 
 
-=== lib-protobuf-trunk (development) ===
+=== lib-protobuf-3.0.0-android (3.0.0) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-trunk link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-3.0.0-android link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
-How to install: <i>ck install package:lib-protobuf-trunk (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-protobuf-3.0.0-android (--target_os={CK OS UOA})</i>
+
+
+=== lib-protobuf-3.0.0-host (3.0.0) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-3.0.0-host link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-protobuf-3.0.0-host (--target_os={CK OS UOA})</i>
+
+
+=== lib-protobuf-3.1.0-android (3.1.0) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-3.1.0-android link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-protobuf-3.1.0-android (--target_os={CK OS UOA})</i>
+
+
+=== lib-protobuf-3.1.0-host (3.1.0) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-3.1.0-host link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-protobuf-3.1.0-host (--target_os={CK OS UOA})</i>
 
 
 === lib-protobuf-trunk-android (development) ===
 
-Host OS tags: <i>linux</i>
+Host OS tags: <i>windows,linux</i>
 <br>Target OS tags: <i>android</i>
 
 Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-trunk-android link]</i>
@@ -1173,6 +1603,19 @@ Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
 How to install: <i>ck install package:lib-protobuf-trunk-android (--target_os={CK OS UOA})</i>
+
+
+=== lib-protobuf-trunk-host (development) ===
+
+Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-autotuning/tree/master/package/lib-protobuf-trunk-host link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
+<br>How to get: <i>ck pull repo:ck-autotuning</i>
+
+How to install: <i>ck install package:lib-protobuf-trunk-host (--target_os={CK OS UOA})</i>
 
 
 === lib-rtl-milepost-codelets (2009) ===
@@ -1214,30 +1657,30 @@ Which CK repo: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 How to install: <i>ck install package:lib-rtl-xopenme (--target_os={CK OS UOA})</i>
 
 
-=== lib-tensorflow-0.11.0rc2-cpu (0.11.0rc2) ===
+=== lib-tensorflow-1.0.0-cpu (1.0.0) ===
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-0.11.0rc2-cpu link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-1.0.0-cpu link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
-How to install: <i>ck install package:lib-tensorflow-0.11.0rc2-cpu (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-tensorflow-1.0.0-cpu (--target_os={CK OS UOA})</i>
 
 
-=== lib-tensorflow-0.11.0rc2-cuda (0.11.0rc2) ===
+=== lib-tensorflow-1.0.0-cuda (1.0.0) ===
 
 Host OS tags: <i>linux</i>
 <br>Target OS tags: <i>linux</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-0.11.0rc2-cuda link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-1.0.0-cuda link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
-How to install: <i>ck install package:lib-tensorflow-0.11.0rc2-cuda (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-tensorflow-1.0.0-cuda (--target_os={CK OS UOA})</i>
 
 
 === lib-tensorflow-cpu (master) ===
@@ -1279,17 +1722,17 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 How to install: <i>ck install package:lib-tensorflow-opencl (--target_os={CK OS UOA})</i>
 
 
-=== lib-tiny-dnn (trunk) ===
+=== lib-tiny-dnn-master (master) ===
 
 Host OS tags: <i>linux,windows</i>
 <br>Target OS tags: <i>linux,android,windows</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-tiny-dnn/tree/master/package/lib-tiny-dnn link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-tiny-dnn-master link]</i>
 
-Which CK repo: [https://github.com/ctuning/ck-tiny-dnn ck-tiny-dnn]
-<br>How to get: <i>ck pull repo:ck-tiny-dnn</i>
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-tiny-dnn (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-tiny-dnn-master (--target_os={CK OS UOA})</i>
 
 
 === lib-toon-2.2 (2.2) ===
@@ -1331,56 +1774,56 @@ Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 How to install: <i>ck install package:lib-viennacl-1.7.1-src (--target_os={CK OS UOA})</i>
 
 
-=== lib-viennacl-opencl-trunk (trunk) ===
+=== lib-viennacl-dvdt-src (dvdt-master) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-opencl-trunk link]</i>
-
-Which CK repo: [https://github.com/ctuning/ck-math ck-math]
-<br>How to get: <i>ck pull repo:ck-math</i>
-
-How to install: <i>ck install package:lib-viennacl-opencl-trunk (--target_os={CK OS UOA})</i>
-
-
-=== lib-viennacl-opencl-trunk-android (trunk) ===
-
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
-
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-opencl-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-dvdt-src link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-viennacl-opencl-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-viennacl-dvdt-src (--target_os={CK OS UOA})</i>
 
 
-=== lib-viennacl-trunk (trunk) ===
+=== lib-viennacl-master-src (master) ===
 
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>linux</i>
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-trunk link]</i>
-
-Which CK repo: [https://github.com/ctuning/ck-math ck-math]
-<br>How to get: <i>ck pull repo:ck-math</i>
-
-How to install: <i>ck install package:lib-viennacl-trunk (--target_os={CK OS UOA})</i>
-
-
-=== lib-viennacl-trunk-android (trunk) ===
-
-Host OS tags: <i>linux</i>
-<br>Target OS tags: <i>android</i>
-
-Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-trunk-android link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-master-src link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-math ck-math]
 <br>How to get: <i>ck pull repo:ck-math</i>
 
-How to install: <i>ck install package:lib-viennacl-trunk-android (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:lib-viennacl-master-src (--target_os={CK OS UOA})</i>
+
+
+=== lib-viennacl-master-universal (master) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-viennacl-master-universal (--target_os={CK OS UOA})</i>
+
+
+=== lib-viennacl-opencl-master-universal (master) ===
+
+Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/lib-viennacl-opencl-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:lib-viennacl-opencl-master-universal (--target_os={CK OS UOA})</i>
 
 
 === perf-likwid-2.3.0 (2.3.0) ===
@@ -1407,6 +1850,32 @@ Which CK repo: [https://github.com/ctuning/reproduce-fgg-2010 reproduce-fgg-2010
 <br>How to get: <i>ck pull repo:reproduce-fgg-2010</i>
 
 How to install: <i>ck install package:perf-likwid-3.1.3 (--target_os={CK OS UOA})</i>
+
+
+=== plugin-llvm-sw-prefetch-no-strides-pass (0.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/SamAinsworth/reproduce-cgo2017-paper/tree/master/package/plugin-llvm-sw-prefetch-no-strides-pass link]</i>
+
+Which CK repo: [https://github.com/SamAinsworth/reproduce-cgo2017-paper reproduce-cgo2017-paper]
+<br>How to get: <i>ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper</i>
+
+How to install: <i>ck install package:plugin-llvm-sw-prefetch-no-strides-pass (--target_os={CK OS UOA})</i>
+
+
+=== plugin-llvm-sw-prefetch-pass (0.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/SamAinsworth/reproduce-cgo2017-paper/tree/master/package/plugin-llvm-sw-prefetch-pass link]</i>
+
+Which CK repo: [https://github.com/SamAinsworth/reproduce-cgo2017-paper reproduce-cgo2017-paper]
+<br>How to get: <i>ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper</i>
+
+How to install: <i>ck install package:plugin-llvm-sw-prefetch-pass (--target_os={CK OS UOA})</i>
 
 
 === plugin-openme-ctuning-1.5 (1.5) ===
@@ -1461,17 +1930,30 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 How to install: <i>ck install package:tensorflow-model-imagenet-inception-20151205 (--target_os={CK OS UOA})</i>
 
 
-=== tool-bazel (master) ===
+=== tensorflowmodel-squeezedet (master) ===
 
-Host OS tags: <i></i>
-<br>Target OS tags: <i></i>
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
 
-Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tool-bazel link]</i>
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-squeezedet link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
-How to install: <i>ck install package:tool-bazel (--target_os={CK OS UOA})</i>
+How to install: <i>ck install package:tensorflowmodel-squeezedet (--target_os={CK OS UOA})</i>
+
+
+=== tool-bazel-0.4.1 (0.4.1) ===
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tool-bazel-0.4.1 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tool-bazel-0.4.1 (--target_os={CK OS UOA})</i>
 
 
 === tool-cere-trunk (trunk) ===
@@ -1485,6 +1967,19 @@ Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-
 <br>How to get: <i>ck pull repo:reproduce-milepost-project</i>
 
 How to install: <i>ck install package:tool-cere-trunk (--target_os={CK OS UOA})</i>
+
+
+=== tool-cltune-trunk (development) ===
+
+Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/tool-cltune-trunk link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:tool-cltune-trunk (--target_os={CK OS UOA})</i>
 
 
 === tool-dvdt-prof (trunk) ===
@@ -1552,5 +2047,15 @@ Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-
 How to install: <i>ck install package:tool-texinfo-4.13a (--target_os={CK OS UOA})</i>
 
 
+=== webgl-viewer () ===
 
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/shader-compiler-bugs/tree/master/package/webgl-viewer link]</i>
+
+Which CK repo: [https://github.com/dividiti/shader-compiler-bugs shader-compiler-bugs]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/shader-compiler-bugs</i>
+
+How to install: <i>ck install package:webgl-viewer (--target_os={CK OS UOA})</i>
 
