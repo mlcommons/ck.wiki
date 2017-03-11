@@ -1,0 +1,14 @@
+&#91; [[Home|Home]] &#93;
+
+== Introduction ==
+
+During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh on introducing students to compiler flag autotuning techniques. The consensus was that it is hard because the topic is still too abstract, despite autotuning being a buzzword for a couple of decades!
+
+To make it more concrete, students need hands-on experience of performing compiler flag exploration on their computers/gadgets with the latest OS, compilers, applications and datasets, visualizing the results and genuinely getting excited about the achieved performance improvements! Sadly, no simple “one-click” autotuning tools even for this “classical” case of autotuning (leave alone even more exciting cases such as algorithmic tuning of BLAS libraries and DNN applications).
+
+The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a CGO Test of Time award), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
+
+To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] [#ref1 1], a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
+
+
+CK also allows researchers to implement portable, customizable and reusable experimental workflows from shared artifacts akin to playing with LEGO(R) bricks. Such workflows can automatically adapt to the changing software/hardware stack. For this purpose, CK  uses a [[Portable-workflows|simple package manager]] for automatically detecting or installing multiple versions of required software (compilers, libraries, benchmarks, datasets) across diverse hardware (CPUs, GPUs, DSPs) and operating systems (Linux, Windows, MacOS and Android).
