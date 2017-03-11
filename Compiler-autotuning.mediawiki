@@ -306,7 +306,7 @@ That is why we are developing a [http://cKnowledge.org/ai set of open-source too
 
 [[http://cknowledge.org/images/image-ck-ai.png]]
 
-The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective DNN/BLAS autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref7|7]] ).
+The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective DNN/BLAS autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref8|8]] ).
 
 Another such tool is our engaging [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android DNN optimization app] letting user apply different engines (trained models, math libraries, etc.) to classify objects in images and report misclassifications along with a correct category and even possible bugs. At the same time, various characteristics (execution time, memory usage, energy, accuracy) are aggregated in an [http://cKnowledge.org/repo open repository] and can be viewed by models, platforms, processors and so on.
 
@@ -342,8 +342,8 @@ We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Moto
 # <a name="ref4"></a>CK repository with customizable workflow for multi-objective and multi-dimensional autotuning: https://github.com/ctuning/ck-autotuning
 # <a name="ref5"></a>"[http://arxiv.org/abs/1506.06256 Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science]", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, 2014
 # <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]”, TRUST@PLDI, Edinburgh, UK, 2014
-# <a name="ref7"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]”, Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
-# <a name="ref8"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]”, HiPEAC, Barcelona, Spain, 2005 
+# <a name="ref7"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]”, HiPEAC, Barcelona, Spain, 2005 
+# <a name="ref8"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]”, Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
 
 <br>
 <br>
