@@ -14,7 +14,7 @@ During my last trip to CGO’17 in Austin, I had a very interesting discussion w
 
 The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO Test of Time award]), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
 
-To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] [ [[Compiler-autotuning#Ref1|Ref1]] ], a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
+To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] ( [[Compiler-autotuning#ref3|3]] ), a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-artifact-evaluation.png]]
 
@@ -72,8 +72,9 @@ $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 
 == References ==
 
-# <a name="ref1"></a>“Collective Tuning Initiative: automating and accelerating development and optimization of computing systems”, GCC Developers Summit, Montreal, Canada, 2009
+# <a name="ref1"></a>“[https://hal.inria.fr/inria-00436029v2 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]”, GCC Developers Summit, Montreal, Canada, 2009
 # <a name="ref2"></a>“[https://hal.inria.fr/hal-01054763 Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
+# <a name="ref3"></a>“[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Collective Knowledge: towards R&D sustainability]”, Proceedings of the Conference on Design, Automation and Test in Europe (DATE), 2016
 
 
 <br>
