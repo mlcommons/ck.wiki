@@ -182,6 +182,7 @@ $ ck rm experiment:my-first-ck-experiment
 === Autotuning GCC flags ===
 
 CK workflow and portable package manager helps us abstract autotuning from underlying compiler and other software. Therefore, retargetting autotuning to another compiler is straightforward - you just need to specify flag ''--gcc'' to let CK automatically detect all installed GCC compilers and tune their flags on your machine:
+
 <pre>
 $ ck autotune program:cbench-automotive-susan --gcc
 </pre>
