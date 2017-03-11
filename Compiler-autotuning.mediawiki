@@ -96,7 +96,7 @@ You can now compile any given program, for example, [http://cknowledge.org/repo/
 $ ck compile program:cbench-automotive-susan --speed
 </pre>
 
-::: ''NB:'' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the “local” repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
+::: '''NB:''' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the “local” repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
 ::: <pre>$ ck show env --tags=compiler</pre>
 
 ::: If only one compiler is detected, CK will compile this program using the detected compiler. If more than one compiler is detected, CK will prompt the user to select the compiler to use. If no compilers are detected, CK will attempt to install compilers on your machine using shared packages. You can see available packages for compilers as following:
