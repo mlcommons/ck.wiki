@@ -207,7 +207,25 @@ You can also view the autotuning results in a web browser as follows:
 $ ck browse experiment:my-first-ck-experiment
 </pre>
 
-Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
+Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get more than 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
+
+=== Packing and sharing experimental results ===
+
+Since we use native file system for CK repositories and unique IDs for all entries, it is easy to exchange experiments in a workgroup or with a community. For example, a student may pack experimental results simply as following:
+
+<pre>
+$ ck zip experiment:my-first-ck-experiment
+</pre>
+
+and then send created ckr.zip file to his or her advisor, preserve in a Digital Library and add it to a personal web page. Other users may then easily unpack these experiments on their machines simply as following:
+
+<pre>
+$ ck unzip repo --zip=ckr.zip
+</pre>
+
+This, in turn, allows them to visualize and analyze these results on their machine as was already described above. 
+
+
 
 == Feedback ==
 
