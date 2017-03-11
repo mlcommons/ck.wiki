@@ -212,7 +212,7 @@ You can also view the autotuning results in a web browser as follows:
 $ ck browse experiment:my-first-ck-experiment
 </pre>
 
-Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get more than 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources such as mobile phones, [https://en.wikipedia.org/wiki/Internet_of_things IoT] and [https://www.raspberrypi.org Raspberry Pi] (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
+Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get more than 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources such as mobile phones, [https://en.wikipedia.org/wiki/Internet_of_things IoT] and [https://www.raspberrypi.org Raspberry Pi] (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365. Furthermore, you can see live results even with 5-10x speedups for some commonly used kernels across diverse hardware during collaborative autotuning in the [http://cKnowledge.org/repo CK live repository].
 
 === Packing and sharing experimental results ===
 
@@ -273,9 +273,7 @@ $ ck list os | sort
 $ ck list os:android* | sort
 </pre>
 
-
-
-interactive graph
+You can see an example of a CK-powered interactive graphs with GCC and LLVM autotuning results on ARM-based Samsung Chromebook and x86-based Windows Lenovo laptop here: http://cknowledge.org/repo/web.php?wcid=1e348bd6ab43ce8a:d6e73da144db3899
 
 === Autotuning large applications ===
 
