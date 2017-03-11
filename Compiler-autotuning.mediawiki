@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+'''Introducing compiler autotuning to students'''
+
 == Introduction ==
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-powered-by-ck.png]]
