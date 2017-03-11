@@ -37,7 +37,7 @@ On Ubuntu, you can install these dependencies via:
  $ apt-get install -y python python-pip git
 </pre>
 
-'''(Here and in what follows, you may need to prefix your commands with "sudo".)'''
+''(Here and in what follows, you may need to prefix your commands with "sudo".)''
 
 On Windows, you can download and install these tools from the following sites:
 * Git: https://git-for-windows.github.io
@@ -141,7 +141,7 @@ When prompted to select a command line option and a data set to be used during a
 * edges ($#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -e)
 * image-pgm-0001 (b2130844c38e4a56)
 
-CK will then attempt to detect your compiler version, find the closest compiler CK entry with optimization flags (see '''ck list compiler'''), and perform 30 autotuning iterations (empirical experiments) by compiling the given program with a random selection of compiler flags (with a 0.5% probability to select a given flag), executing it and measuring various dynamic characteristics. Each experiment will be repeated 4 times to measure statistical variation. You can change the number of autotuning iterations and statistical repetitions using the `--iterations` and `--repetitions` options respectively from the command line e.g.
+CK will then attempt to detect your compiler version, find the closest compiler CK entry with optimization flags (see ''ck list compiler''), and perform 30 autotuning iterations (empirical experiments) by compiling the given program with a random selection of compiler flags (with a 0.5% probability to select a given flag), executing it and measuring various dynamic characteristics. Each experiment will be repeated 4 times to measure statistical variation. You can change the number of autotuning iterations and statistical repetitions using the `--iterations` and `--repetitions` options respectively from the command line e.g.
 
 <pre>
 $ ck autotune program:cbench-automotive-susan --llvm --iterations=100 --repetitions=10
@@ -164,7 +164,7 @@ Note that you can:
   * view these experiments in a browser via "ck browse experiment:44553ab72b1b25a1"
 </pre>
 
-This means that CK has recorded all the autotuning results in a newly created CK entry '''experiment:44553ab72b1b25a1''' for further analysis and visualization. However you also specified “my-first-ck-experiment” as an alias and hence you can find where this entry is stored in your “local” CK repository using:
+This means that CK has recorded all the autotuning results in a newly created CK entry ''experiment:44553ab72b1b25a1'' for further analysis and visualization. However you also specified “my-first-ck-experiment” as an alias and hence you can find where this entry is stored in your “local” CK repository using:
 
 <pre>
 $ ck find experiment:my-first-ck-experiment
