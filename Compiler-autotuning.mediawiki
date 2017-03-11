@@ -90,7 +90,7 @@ If you have any questions or encounter problems feel free to open tickets at the
 
 == Acknowledgements ==
 
-We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh] and the community for their feedback about [https://cKnowledge.org CK] and support!
+We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [https://www.raspberrypi.org Raspberry Pi Foundation], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh] and the community for their feedback about [https://cKnowledge.org CK] and support!
 
 == References ==
 
