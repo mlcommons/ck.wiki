@@ -211,7 +211,7 @@ You can also view the autotuning results in a web browser as follows:
 $ ck browse experiment:my-first-ck-experiment
 </pre>
 
-Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get more than 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
+Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get more than 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources such as mobile phones, [https://en.wikipedia.org/wiki/Internet_of_things IoT] and [https://www.raspberrypi.org Raspberry Pi] (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
 
 === Packing and sharing experimental results ===
 
@@ -305,7 +305,7 @@ That is why we are developing a [http://cKnowledge.org/ai set of open-source too
 
 [[http://cknowledge.org/images/image-ck-ai.png]]
 
-The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data.
+The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective DNN/BLAS autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data.
 
 Another such tool is our engaging [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android DNN optimization app] letting user apply different engines (trained models, math libraries, etc.) to classify objects in images and report misclassifications along with a correct category and even possible bugs. At the same time, various characteristics (execution time, memory usage, energy, accuracy) are aggregated in an [http://cKnowledge.org/repo open repository] and can be viewed by models, platforms, processors and so on.
 
