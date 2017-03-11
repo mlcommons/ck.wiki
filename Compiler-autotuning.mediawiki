@@ -297,7 +297,11 @@ We now use this collaborative approach to crowdsource optimization of realistic 
 
 Deep learning is the hottest research topic today thanks to many artificial intelligence and computer vision applications. Still, designing and optimizing deep learning applications is a dark art, mainly because of lack of effective mechanisms for knowledge sharing: in spite of millions of individuals active in this area, the community is not necessarily becoming any wiser! This is because, like the blind men touching the elephant in the famous parable, individual observations do not easily add up to a coherent and comprehensive view of deep learning.
 
+[[http://cknowledge.org/images/ai-cloud.png]]
+
 That is why we are developing a [http://cKnowledge.org/ai set of open-source tools and public repository of knowledge] based on Collective Knowledge and leveraging capabilities of billions of available mobile and IoT devices to collaboratively benchmark and optimize deep learning (algorithms, libraries, models, data sets) to meet the performance, prediction accuracy and cost requirements for a wide range of applications and for deployment on a wide range of form factors – from IoT to self-driving cars.
+
+[[http://cknowledge.org/images/image-ck-ai.png]]
 
 The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data.
 
