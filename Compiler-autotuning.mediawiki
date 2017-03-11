@@ -1,5 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-powered-by-ck.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
+[[https://img.shields.io/badge/License-BSD%203--Clause-blue.svg]]
+
 == Introduction ==
 
 Many software developers still believe that to get the best possible code out of their
@@ -249,6 +253,20 @@ As a result, CK workflow to compile and run a given program has been considerabl
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 This approach now helps describe [http://ctuning.org/ae/submission_extra.html submitted artifacts and workflows] at [http://cTuning.org/ae CGO,PPoPP,PACT,SC] and other conferences.
+
+=== Using other platforms (Windows, Android) ===
+
+It is possible to perform all above experiments on Windows in a same way as on Linux or MacOS. However, you currently need free Visual Studio Community Edition with Microsoft SDK to be able to use LLVM. CK will then automatically detect installed Microsoft SDK, Visual Studio C compilers and LLVM.
+
+It is also possible to compile shared programs for Android devices and run them via adb tool. You will just need to download and install Android NDK and Android SDK for your host (Linux, Windows, MacOS) and add option --target_os=android21-arm64 to above examples for Android 21 with ARM64-based processor, i.e.:
+
+$ ck compile program:cbench-automotive-susan --speed --target_os=android21-arm64
+$ ck run program:cbench-automotive-susan --target_os=android21-arm64
+$ ck autotune program:cbench-automotive-susan --target_os=android21-arm64
+
+You can view other available targets using the following CK command:
+$ ck list os | sort
+$ ck list os:android* | sort
 
 == Feedback ==
 
