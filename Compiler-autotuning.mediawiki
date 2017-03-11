@@ -207,6 +207,7 @@ You can also view the autotuning results in a web browser as follows:
 $ ck browse experiment:my-first-ck-experiment
 </pre>
 
+Execution time and code size for ''-O3'' is highlighted by red color. You can see that it is possible to get 10% execution time and code size improvements simply by exploring random combinations of compiler flags. It can also be used to test compiler and automatically find bugs. Though such improvements may not sound impressive at first glance, they are critical for embedded devices with limited resources (for example to optimize [https://www.google.com/chrome Chrome]/[http://mozilla.org/firefox Firefox] browsers or [http://cKnowledge.org/ai deep learning]) and for data centers to save energy and money for workloads running 24/7/365.
 
 == Feedback ==
 
