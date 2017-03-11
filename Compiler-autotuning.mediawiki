@@ -280,7 +280,7 @@ interactive graph
 
 kernels
 
-== '''Crowd-tuning applications''' ==
+== '''Enabling open computer systems' research''' ==
 
 === Participating in collaborative LLVM optimization and testing (crowd-tuning) ===
 
