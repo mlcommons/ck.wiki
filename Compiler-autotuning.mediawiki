@@ -10,7 +10,9 @@ Consequently, it is often possible to automatically find a combination of compil
 that makes the compiler generate code that is much faster and considerably 
 smaller than with the "best optimisation" flag ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref2|2]] ). 
 
-During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about many challenges when introducing students to compiler flag autotuning techniques. To make it more concrete, students need hands-on experience of performing compiler flag exploration on their computers/gadgets with the latest OS, compilers, applications and datasets, visualizing empirical results, realizing the complexity of the design and optimization spaces, and finding optimal solutions that balance code size, execution time and other important characteristics! However, despite autotuning being a buzzword for a couple of decades, there is a lack of simple “one-click” autotuning tools even for this “classical” case of autotuning (leave alone even more exciting cases such as algorithmic tuning of BLAS libraries and DNN applications).
+During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about many challenges when introducing students to compiler flag autotuning techniques. Furthermore, students really need simple hands-on experience of performing compiler flag exploration on their computers/gadgets with the latest OS, compilers, applications and datasets, visualizing empirical results, realizing the complexity of the design and optimization spaces, and finding optimal solutions that balance code size, execution time and other important characteristics on a Pareto frontier! 
+
+However, in spite of autotuning being a buzzword for a couple of decades, there is still a lack of simple “one-click” autotuning tools even for this “classical” case of autotuning (leave alone even more exciting cases such as algorithmic tuning of BLAS/DNN libraries and models).
 
 The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO Test of Time award]), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
 
@@ -66,16 +68,22 @@ $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 
 
 
+== Feedback ==
 
+If you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
 
 == Acknowledgements ==
+
+We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh] and the community for their feedback about [https://cKnowledge.org CK] and support!
 
 == References ==
 
 # <a name="ref1"></a>“[https://hal.inria.fr/inria-00436029v2 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]”, GCC Developers Summit, Montreal, Canada, 2009
 # <a name="ref2"></a>“[https://hal.inria.fr/hal-01054763 Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
 # <a name="ref3"></a>“[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Collective Knowledge: towards R&D sustainability]”, Proceedings of the Conference on Design, Automation and Test in Europe (DATE), 2016
-
+# <a name="ref4"></a>CK repository with customizable workflow for multi-objective and multi-dimensional autotuning: https://github.com/ctuning/ck-autotuning
+# <a name="ref5"></a>"[http://arxiv.org/abs/1506.06256 Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science]", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, 2014
+# <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]”, TRUST@PLDI, Edinburgh, UK, 2014
 
 <br>
 <br>
