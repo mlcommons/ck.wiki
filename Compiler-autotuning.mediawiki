@@ -8,7 +8,7 @@ Unfortunately, compilers are very complex pieces of software manually
 tuned on a very limited set of programs, inputs (benchmarks) and platforms. 
 Consequently, it is often possible to automatically find a combination of compiler flags 
 that makes the compiler generate code that is much faster and considerably 
-smaller than with the "best optimisation" flag [ [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref2|2]] ]. 
+smaller than with the "best optimisation" flag ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref2|2]] ). 
 
 During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about various difficulties when introducing students to compiler flag autotuning techniques. Even though autotuning is a buzzword for a couple of decades, there is still a lack of 
 
