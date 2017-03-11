@@ -66,6 +66,22 @@ $ export PATH=$PWD/ck/bin:$PATH
 $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 </pre>
 
+=== Installing CK repositories for autotuning ===
+
+You can install all CK repositories required for autotuning in one go as follows:
+<pre>
+$ ck pull repo:ck-crowdtuning
+</pre>
+
+CK will then automatically install all the dependent repositories  required for autotuning:
+* [https://github.com/ctuning/ck-env ck-env] - portable package and environment manager
+* [https://github.com/ctuning/ck-autotuning ck-autotuning] - customizable, multi-objective and multi-dimensional autotuning
+* [https://github.com/ctuning/ck-analytics ck-analytics] - statistical analysis and predictive analytics
+* [https://github.com/ctuning/ck-web ck-web] - visualization of experimental results and interactive articles
+* [https://github.com/ctuning/ctuning-programs ctuning-programs] - shared benchmarks and kernels
+* [https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min] - shared datasets for the above programs
+* [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning] - crowd-benchmarking and crowd-tuning scenarios for shared workloads
+
 
 
 == Feedback ==
