@@ -8,11 +8,59 @@ To make it more concrete, students need hands-on experience of performing compil
 
 The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a CGO Test of Time award), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
 
-To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] [ [[Compiler-autotuning#Ref1|1]] ], a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
+To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] [ [[Compiler-autotuning#Ref1|Ref1]] ], a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-artifact-evaluation.png]]
 
 CK also allows researchers to implement portable, customizable and reusable experimental workflows from shared artifacts akin to playing with LEGO(R) bricks. Such workflows can automatically adapt to the changing software/hardware stack. For this purpose, CK  uses a [[Portable-workflows|simple package manager]] for automatically detecting or installing multiple versions of required software (compilers, libraries, benchmarks, datasets) across diverse hardware (CPUs, GPUs, DSPs) and operating systems (Linux, Windows, MacOS and Android).
+
+== Using Collective Knowledge Framework for compiling, running and autotuning shared programs ==
+
+=== Installing CK ===
+
+The minimal installation requires:
+* Python 2.7 or 3.3+ (this requirement is mainly due to unit-tests; CK should work with earlier versions too);
+* Python pip packaging system (if you would like to install CK via pip)
+* Git command line client.
+
+On Ubuntu, you can install these dependencies via:
+
+<pre>
+ $ apt-get install -y python python-pip git
+</pre>
+
+'''(Here and in what follows, you may need to prefix your commands with "sudo".)'''
+
+On Windows, you can download and install these tools from the following sites:
+* Git: https://git-for-windows.github.io
+* Minimal Python: https://www.python.org/downloads/windows
+* Anaconda scientific Python with all packages: https://www.continuum.io/downloads#_windows
+
+You can now install the latest stable CK release via pip:
+<pre>
+$ pip install ck
+</pre>
+
+Alternatively, you can install CK in your local user space via Git:
+<pre>
+$ git clone https://github.com/ctuning/ck.git ck
+</pre>
+
+If you install via Git, you should also add CK to your system path:
+
+- On Linux:
+<pre>
+$ export PATH=$PWD/ck/bin:$PATH
+</pre>
+
+- On Windows:
+<pre>
+$ set PATH={CURRENT PATH}\ck\bin;%PATH%
+</pre>
+
+
+
+
 
 == Acknowledgements ==
 
@@ -21,3 +69,10 @@ CK also allows researchers to implement portable, customizable and reusable expe
 === Ref1 ===
 === Ref2 ===
 === Ref3 ===
+
+
+
+
+
+
+
