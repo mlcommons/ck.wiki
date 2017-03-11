@@ -14,9 +14,9 @@ Consequently, it is often possible to automatically find a combination of compil
 that makes the compiler generate code that is much faster and considerably 
 smaller than with the "best optimisation" flag ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref2|2]] ). 
 
-During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about many challenges when introducing students to compiler flag autotuning techniques. Furthermore, students really need simple hands-on experience of performing compiler flag exploration on their computers/gadgets with the latest OS, compilers, applications and datasets, visualizing empirical results, realizing the complexity of the design and optimization spaces, and finding optimal solutions that balance code size, execution time and other important characteristics on a Pareto frontier! 
+During my last trip to CGO'17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about many challenges when introducing students to compiler flag autotuning techniques. Furthermore, students really need simple hands-on experience of performing compiler flag exploration on their computers/gadgets with the latest OS, compilers, applications and datasets, visualizing empirical results, realizing the complexity of the design and optimization spaces, and finding optimal solutions that balance code size, execution time and other important characteristics on a Pareto frontier! 
 
-However, in spite of autotuning being a buzzword for a couple of decades, there is still a lack of simple “one-click” autotuning tools even for this “classical” case of autotuning (leave alone even more exciting cases such as algorithmic tuning of BLAS/DNN libraries and models).
+However, in spite of autotuning being a buzzword for a couple of decades, there is still a lack of simple "one-click" autotuning tools even for this "classical" case of autotuning (leave alone even more exciting cases such as algorithmic tuning of BLAS/DNN libraries and models).
 
 The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO Test of Time award]), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
 
@@ -100,7 +100,7 @@ You can now compile any given program, for example, [http://cknowledge.org/repo/
 $ ck compile program:cbench-automotive-susan --speed
 </pre>
 
-::: '''NB:''' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the “local” repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
+::: '''NB:''' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the "local" repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
 ::: <pre>$ ck show env --tags=compiler</pre>
 
 ::: If only one compiler is detected, CK will compile this program using the detected compiler. If more than one compiler is detected, CK will prompt the user to select the compiler to use. If no compilers are detected, CK will attempt to install compilers on your machine using shared packages. You can see available packages for compilers as following:
@@ -114,7 +114,7 @@ Once compilation succeeds, you can run the program as follows:
 $ ck run program:cbench-automotive-susan
 </pre>
 
-CK will prompt you to select a suitable dataset (if multiple are found by tags) and command line option (if multiple options are described in the program’s metadata).
+CK will prompt you to select a suitable dataset (if multiple are found by tags) and command line option (if multiple options are described in the program's metadata).
 
 You can find the program binary and output inside the ''tmp'' sub-directory of the CK program entry which can be found as follows:
 <pre>
@@ -139,7 +139,7 @@ For example, you can autotune LLVM compiler flags for the cbench-automotive-susa
 $ ck autotune program:cbench-automotive-susan --llvm --record_uoa=my-first-ck-experiment
 </pre>
 
-You will be prompted to select one of the shared autotuning scenarios for LLVM such as random exploration of compiler flags or search for the best compiler flag combination to minimize execution time, code size, compilation time, energy and other characteristics on a Pareto frontier. Let’s first try the scenario “explore LLVM compiler flags (3b94ae3c43fc89ad)”. 
+You will be prompted to select one of the shared autotuning scenarios for LLVM such as random exploration of compiler flags or search for the best compiler flag combination to minimize execution time, code size, compilation time, energy and other characteristics on a Pareto frontier. Let's first try the scenario "explore LLVM compiler flags (3b94ae3c43fc89ad)". 
 
 When prompted to select a command line option and a data set to be used during autotuning, select the following:
 * edges ($#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -e)
@@ -168,7 +168,7 @@ Note that you can:
   * view these experiments in a browser via "ck browse experiment:44553ab72b1b25a1"
 </pre>
 
-This means that CK has recorded all the autotuning results in a newly created CK entry ''experiment:44553ab72b1b25a1'' for further analysis and visualization. However you also specified “my-first-ck-experiment” as an alias and hence you can find where this entry is stored in your “local” CK repository using:
+This means that CK has recorded all the autotuning results in a newly created CK entry ''experiment:44553ab72b1b25a1'' for further analysis and visualization. However you also specified "my-first-ck-experiment" as an alias and hence you can find where this entry is stored in your "local" CK repository using:
 
 <pre>
 $ ck find experiment:my-first-ck-experiment
@@ -181,7 +181,7 @@ $ ck rm experiment:my-first-ck-experiment
 
 === Autotuning GCC flags ===
 
-CK workflow and portable package manager helps us abstract autotuning from underlying compiler and other software. Therefore, retargetting autotuning to another compiler is straightforward - you just need to specify flag ''--gcc'' to let CK automatically detect all installed GCC compilers and tune their flags on your machine:
+CK workflow and portable package manager helps us abstract autotuning from underlying compiler and other software. Therefore, targeting autotuning to another compiler is straightforward - you just need to specify flag ''--gcc'' to let CK automatically detect all installed GCC compilers and tune their flags on your machine:
 
 <pre>
 $ ck autotune program:cbench-automotive-susan --gcc
@@ -222,7 +222,7 @@ Since we use native file system for CK repositories and unique IDs for all entri
 $ ck zip experiment:my-first-ck-experiment
 </pre>
 
-and then send created ckr.zip file to his or her advisor, preserve in a Digital Library and add it to a personal web page. Other users may then easily unpack these experiments on their machines simply as following:
+and then send created ckr.zip file to his or her adviser, preserve in a Digital Library and add it to a personal web page. Other users may then easily unpack these experiments on their machines simply as following:
 
 <pre>
 $ ck unzip repo --zip=ckr.zip
@@ -232,14 +232,14 @@ This, in turn, allows them to visualize and analyze these results on their machi
 
 === Replicating and reproducing experiments ===
 
-Though CK repositories can be packed inside [https://www.docker.com Docker images] to replicate exactly the same experiment, computer systems’ researchers are more interested to validate research techniques on a latest platform with a latest environment, libraries, tools and compilers. [[Portable-workflows|Portable CK package manager]] helps reproduce empirical experiments while adapting to underlying software and hardware. 
+Though CK repositories can be packed inside [https://www.docker.com Docker images] to replicate exactly the same experiment, computer systems' researchers are more interested to validate research techniques on a latest platform with a latest environment, libraries, tools and compilers. [[Portable-workflows|Portable CK package manager]] helps reproduce empirical experiments while adapting to underlying software and hardware. 
 
 It is possible to replay a given autotuning experiment as following:
 <pre>
 $ ck replay experiment:my-first-ck-experiment
 </pre>
 
-You will see a list of available “points” (autotuning iterations) in this CK entry with their unique IDs. You can then replay a specific iteration as following:
+You will see a list of available "points" (autotuning iterations) in this CK entry with their unique IDs. You can then replay a specific iteration as following:
 
 <pre>
 $ ck replay experiment:my-first-ck-experiment --point={available point UID}
@@ -312,11 +312,11 @@ Another such tool is our engaging [https://play.google.com/store/apps/details?id
 
 We hope that CK will help students, scientists and engineers avoid wasting time on reinventing their own ad-hoc setups and autotuning tools, and focus on knowledge sharing when optimizing realistic workloads and deep learning – from low-level building blocks such as kernels and libraries to high-level blocks such as layer and network designs.
 
-=== Enabling open research and building upon others’ artifacts ===
+=== Enabling open research and building upon others' artifacts ===
 
-As you may now see, Collective Knowledge approach supports our long-term vision for open, collaborative and reproducible computer systems’ research ( [[Compiler-autotuning#ref6|6]] , [[Compiler-autotuning#ref2|2]] ). 
+As you may now see, Collective Knowledge approach supports our long-term vision for open, collaborative and reproducible computer systems' research ( [[Compiler-autotuning#ref6|6]] , [[Compiler-autotuning#ref2|2]] ). 
 
-We are now glad to see that researchers started sharing their customizable and portable experimental setups in the CK format for [http://cTuning.org/ae Artifact Evaluation] at the premier ACM conferences on parallel programming, architecture and code generation (CGO, PPoPP, PACT and SC). For example, the distinguished artifact winner at CGO’17 was shared using Collective Knowledge Framework! In contrast with Docker images, it is now possible to run this CK workflow with the latest software, reuse and customize individual artifacts and easily build upon them simply by pulling this repository as following:
+We are now glad to see that researchers started sharing their customizable and portable experimental setups in the CK format for [http://cTuning.org/ae Artifact Evaluation] at the premier ACM conferences on parallel programming, architecture and code generation (CGO, PPoPP, PACT and SC). For example, the distinguished artifact winner at CGO'17 was shared using Collective Knowledge Framework! In contrast with Docker images, it is now possible to run this CK workflow with the latest software, reuse and customize individual artifacts and easily build upon them simply by pulling this repository as following:
 
 <pre>
 $ ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper
@@ -330,20 +330,20 @@ The community will then be able to run LLVM on ARM-based Linux platforms (such a
 
 Collective Knowledge is an on-going and heavily evolving open project - if you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
 
-== Acknowledgements ==
+== Acknowledgments ==
 
 We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [https://www.raspberrypi.org Raspberry Pi Foundation], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh], [https://en.wikipedia.org/wiki/Hartree Hartree HPC center] and the community for the fruitful collaboration and feedback!
 
 == References ==
 
-# <a name="ref1"></a>“[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
-# <a name="ref2"></a>“[https://hal.inria.fr/inria-00436029v2 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]”, GCC Developers Summit, Montreal, Canada, 2009
-# <a name="ref3"></a>“[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Collective Knowledge: towards R&D sustainability]”, Proceedings of the Conference on Design, Automation and Test in Europe (DATE), 2016
+# <a name="ref1"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
+# <a name="ref2"></a>"[https://hal.inria.fr/inria-00436029v2 Collective Tuning Initiative: automating and accelerating development and optimization of computing systems]", GCC Developers Summit, Montreal, Canada, 2009
+# <a name="ref3"></a>"[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Collective Knowledge: towards R&D sustainability]", Proceedings of the Conference on Design, Automation and Test in Europe (DATE), 2016
 # <a name="ref4"></a>CK repository with customizable workflow for multi-objective and multi-dimensional autotuning: https://github.com/ctuning/ck-autotuning
 # <a name="ref5"></a>"[http://arxiv.org/abs/1506.06256 Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science]", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, 2014
-# <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]”, TRUST@PLDI, Edinburgh, UK, 2014
-# <a name="ref7"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]”, HiPEAC, Barcelona, Spain, 2005 
-# <a name="ref8"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]”, Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
+# <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]", TRUST@PLDI, Edinburgh, UK, 2014
+# <a name="ref7"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]", HiPEAC, Barcelona, Spain, 2005 
+# <a name="ref8"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]", Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
 
 <br>
 <br>
