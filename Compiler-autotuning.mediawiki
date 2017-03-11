@@ -122,6 +122,59 @@ You can also view the program output in the JSON format (including multiple char
 $ ck run program:cbench-automotive-susan --out=json
 </pre>
 
+=== Autotuning LLVM flags ===
+
+Multi-objective and multi-dimensional autotuning is implemented in a CK as an extensible workflow (pipeline) ( [[Compiler-autotuning#ref4|4]] ). Researchers assemble such pipelines by plugging in their programs, datasets, compilers, libraries and runtimes using flexible tags and unique identifiers:
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
+
+CK stores experimental results as free form files (such as logs and traces) and JSON meta information. Later, experimental results can be analyzed, visualized or included in interactive reports and articles via CK extensions (e.g. see http://cknowledge.org/repo/web.php?wcid=1e348bd6ab43ce8a:b0779e2a64c22907).
+
+For example, you can autotune LLVM compiler flags for the cbench-automotive-susan program by invoking the following CK command:
+<pre>
+$ ck autotune program:cbench-automotive-susan --llvm --record_uoa=my-first-ck-experiment
+</pre>
+
+You will be prompted to select one of the shared autotuning scenarios for LLVM such as random exploration of compiler flags or search for the best compiler flag combination to minimize execution time, code size, compilation time, energy and other characteristics on a Pareto frontier. Let’s first try the scenario “explore LLVM compiler flags (3b94ae3c43fc89ad)”. 
+
+When prompted to select a command line option and a data set to be used during autotuning, select the following:
+* edges ($#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -e)
+* image-pgm-0001 (b2130844c38e4a56)
+
+CK will then attempt to detect your compiler version, find the closest compiler CK entry with optimization flags (see '''ck list compiler'''), and perform 30 autotuning iterations (empirical experiments) by compiling the given program with a random selection of compiler flags (with a 0.5% probability to select a given flag), executing it and measuring various dynamic characteristics. Each experiment will be repeated 4 times to measure statistical variation. You can change the number of autotuning iterations and statistical repetitions using the `--iterations` and `--repetitions` options respectively from the command line e.g.
+
+<pre>
+$ ck autotune program:cbench-automotive-susan --llvm --iterations=100 --repetitions=10
+</pre>
+
+By default, the CK autotuning workflow will monitor any CPU/GPU frequency changes during the execution to improve reproducibility of results and may invalidate experiments on very unstable systems. For compiler flag autotuning, however, you may wish to turn off this check by using the `--no_state_check` option. 
+
+You can view other available autotuning options using:
+<pre>
+$ ck autotune program --help
+$ ck crowdsource program.optimization --help
+</pre>
+
+One autotuning succeeds, you should see the following message (the reported unique IDs will be different on your machine):
+
+::: <pre>
+Note that you can:
+  * replay above experiments via "ck replay experiment:44553ab72b1b25a1 (--point={above solution UID})"
+  * plot non-interactive graph for above experiments via "ck plot graph:44553ab72b1b25a1"
+  * view these experiments in a browser via "ck browse experiment:44553ab72b1b25a1"
+</pre>
+
+This means that CK has recorded all the autotuning results in a newly created CK entry '''experiment:44553ab72b1b25a1''' for further analysis and visualization. However you also specified “my-first-ck-experiment” as an alias and hence you can find where this entry is stored in your “local” CK repository using:
+
+<pre>
+$ ck find experiment:my-first-ck-experiment
+</pre>
+
+You can also remove this entry to re-run autotuning experiments as following:
+<pre>
+$ ck rm experiment:my-first-ck-experiment
+</pre>
+
 == Feedback ==
 
 If you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
