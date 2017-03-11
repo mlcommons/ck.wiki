@@ -16,7 +16,7 @@ However, in spite of autotuning being a buzzword for a couple of decades, there 
 
 The problem is actually more fundamental than it may seem at the first glance! Implementing portable and customizable autotuning scenarios is rather challenging due to the rapidly evolving software and hardware stack, coupled with highly stochastic behavior (variation and non-determinism). We have come to realize this through our own research into applying machine learning to compilation (which has recently received a [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO Test of Time award]), and eventually decided to tackle this problem in a completely different way - by enlisting the help of the community, or crowdsourcing in modern parlance!
 
-To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] ( [[Compiler-autotuning#ref3|3]] ), a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified JSON API and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
+To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] ( [[Compiler-autotuning#ref3|3]] ), a generic, portable and customizable open-source workflow framework for computer systems research written in Python. CK allows the community to share and cross-link various artifacts (such as programs, kernels, datasets, tools, scripts, experimental results, predictive models) as reusable components with a unique ID, unified [https://en.wikipedia.org/wiki/JSON JSON API] and JSON meta information. Such artifacts can be easily packed together and shared via any private or public repositories (e.g. GitHub, GitLab, Bitbucket).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-artifact-evaluation.png]]
 
@@ -82,7 +82,51 @@ CK will then automatically install all the dependent repositories  required for 
 * [https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min] - shared datasets for the above programs
 * [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning] - crowd-benchmarking and crowd-tuning scenarios for shared workloads
 
+=== Compiling and running shared programs via CK ===
 
+You can view shared programs and datasets compatible with the CK autotuning workflows as follows:
+
+<pre>
+$ ck list program | sort
+$ ck list dataset | sort
+</pre>
+
+You can now compile any given program, for example, [http://cknowledge.org/repo/web.php?wcid=program:cbench-automotive-susan cbench-automotive-susan], using any installed compiler on your host machine as follows:
+<pre>
+$ ck compile program:cbench-automotive-susan --speed
+</pre>
+
+: ''NB:'' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the “local” repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
+<pre>
+$ ck show env --tags=compiler
+</pre>
+
+: If only one compiler is detected, CK will compile this program using the detected compiler. If more than one compiler is detected, CK will prompt the user to select the compiler to use. If no compilers are detected, CK will attempt to install compilers on your machine using shared packages. You can see available packages for compilers as following:
+<pre>
+$ ck search package --tags=compiler
+</pre>
+
+: If no suitable compiler packages are available (i.e. not yet shared by the community), you can manually install the required compiler such as [http://releases.llvm.org/download.html LLVM] and request CK to automatically detect and register it as follows:
+<pre>
+$ ck detect soft:compiler.llvm
+</pre>
+
+Once compilation succeeds, you can run the program as follows:
+<pre>
+$ ck run program:cbench-automotive-susan
+</pre>
+
+CK will prompt you to select a suitable dataset (if multiple are found by tags) and command line option (if multiple options are described in the program’s metadata).
+
+You can find the program binary and output inside the ''tmp'' sub-directory of the CK program entry which can be found as follows:
+<pre>
+$ ck find program:cbench-automotive-susan
+</pre>
+
+You can also view the program output in the JSON format (including multiple characteristics and properties collected during the execution) by running the program as follows:
+<pre>
+$ ck run program:cbench-automotive-susan --out=json
+</pre>
 
 == Feedback ==
 
