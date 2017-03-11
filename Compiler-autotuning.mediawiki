@@ -295,7 +295,7 @@ $ ck crowdtune program --llvm --quiet
 
 We now use this collaborative approach to crowdsource optimization of realistic workloads across diverse platforms from mobile and IoT devices to data centers. For example, the community already helps us crowd-tune LLVM and GCC in Azure cloud or using numerous Android devices (mobile phones and tablets) provided by volunteers similar to [https://en.wikipedia.org/wiki/SETI@home SETI@HOME] via our small [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android application].
 
-=== CK workflow to collaboratively optimize deep learning ===
+=== Collaboratively optimizing deep learning via CK ===
 
 Deep learning is the hottest research topic today thanks to many artificial intelligence and computer vision applications. Still, designing and optimizing deep learning applications is a dark art, mainly because of lack of effective mechanisms for knowledge sharing: in spite of millions of individuals active in this area, the community is not necessarily becoming any wiser! This is because, like the blind men touching the elephant in the famous parable, individual observations do not easily add up to a coherent and comprehensive view of deep learning.
 
