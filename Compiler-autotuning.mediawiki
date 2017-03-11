@@ -277,8 +277,9 @@ You can see an example of a CK-powered interactive graphs with GCC and LLVM auto
 
 === Autotuning large applications ===
 
-Though it is possible to autotuning even large applications, it may be simply too time consuming to perform even a few iterations. For such cases we originally developed a method to statically clone hot-spots with different optimizations and then evaluate them at run-time during stable run-time phases ( ), 
+Though it is possible to autotuning even large applications, it may be simply too time consuming to perform even a few iterations. For such cases we originally developed a method to statically clone hot-spots with different optimizations and then evaluate them at run-time during stable run-time phases ( [[Compiler-autotuning#ref7|7]] ). This approach even enabled dynamic adaptation for statically compiled program. Furthermore, it motivated us to extract most time consuming kernels with representative data sets from various realistic application  and collaborative optimize them outside application ( [[Compiler-autotuning#ref5|5]] ). You can find such "computational species" in the CK format here: https://github.com/ctuning/ctuning-programs .
 
+::: '''NB:''' It is important to extract coarse-grain kernels to capture cache effects!
 
 == '''Enabling open computer systems' research''' ==
 
