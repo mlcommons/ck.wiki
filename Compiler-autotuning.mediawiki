@@ -196,7 +196,7 @@ $ ck plot graph:my-first-ck-experiment
 ::: <pre>$ sudo apt-get install python-numpy python-scipy python-matplotlib python-pandas</pre>
 
 You should normally see a graph that looks like this:
-
+[[https://github.com/ctuning/ck-guide-images/blob/master/autotuning-llvm.png]]
 
 The Y axis represents the program execution time (with statistical variation); while the X axis represents the program binary size.
 
