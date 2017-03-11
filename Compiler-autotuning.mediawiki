@@ -277,7 +277,8 @@ You can see an example of a CK-powered interactive graphs with GCC and LLVM auto
 
 === Autotuning large applications ===
 
-kernels
+Though it is possible to autotuning even large applications, it may be simply too time consuming to perform even a few iterations. For such cases we originally developed a method to statically clone hot-spots with different optimizations and then evaluate them at run-time during stable run-time phases ( ), 
+
 
 == '''Enabling open computer systems' research''' ==
 
@@ -341,6 +342,7 @@ We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Moto
 # <a name="ref5"></a>"[http://arxiv.org/abs/1506.06256 Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science]", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, 2014
 # <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]”, TRUST@PLDI, Edinburgh, UK, 2014
 # <a name="ref7"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]”, Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
+# <a name="ref8"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]”, HiPEAC, Barcelona, Spain, 2005 
 
 <br>
 <br>
