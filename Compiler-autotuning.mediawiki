@@ -8,7 +8,7 @@ Unfortunately, compilers are very complex pieces of software manually
 tuned on a very limited set of programs, inputs (benchmarks) and platforms. 
 Consequently, it is often possible to automatically find a combination of compiler flags 
 that makes the compiler generate code that is much faster and considerably 
-smaller than with the "best optimisation" flag [ [[Compiler-autotuning#xref1|Ref1]] ]. 
+smaller than with the "best optimisation" flag [ [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref2|2]] ]. 
 
 During my last trip to CGO’17 in Austin, I had a very interesting discussion with [https://www.linkedin.com/in/aaron-smith-539b92a Aaron Smith] from Microsoft and [http://homepages.inf.ed.ac.uk/msteuwer Michel Steuwer] from Edinburgh about various difficulties when introducing students to compiler flag autotuning techniques. Even though autotuning is a buzzword for a couple of decades, there is still a lack of 
 
@@ -82,19 +82,27 @@ $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 
 == References ==
 
-=== Ref1 ==
-<a name="xref1">1</a>
-“Collective Tuning Initiative: automating and accelerating development and optimization of computing systems”, GCC Developers Summit, Montreal, Canada, 2009
-=== Ref2 ===
-“[https://hal.inria.fr/hal-01054763 Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
-=== Ref2 ===
+# <a name="ref1"></a>“Collective Tuning Initiative: automating and accelerating development and optimization of computing systems”, GCC Developers Summit, Montreal, Canada, 2009
+# <a name="ref2"></a>“[https://hal.inria.fr/hal-01054763 Collective Mind: Towards practical and collaborative auto-tuning]", Journal of Scientific Programming 22 (4), 2014
 
 
-=== Ref3 ===
-
-
-
-
-
-
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
