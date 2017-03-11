@@ -278,6 +278,8 @@ interactive graph
 
 === Autotuning large applications ===
 
+kernels
+
 == Crowd-tuning applications ==
 
 === Participating in collaborative LLVM optimization and testing (crowd-tuning) ===
@@ -309,14 +311,27 @@ Another such tool is our engaging [https://play.google.com/store/apps/details?id
 
 We hope that CK will help students, scientists and engineers avoid wasting time on reinventing their own ad-hoc setups and autotuning tools, and focus on knowledge sharing when optimizing realistic workloads and deep learning – from low-level building blocks such as kernels and libraries to high-level blocks such as layer and network designs.
 
+=== Enabling open research and building upon others’ artifacts ===
+
+As you may now see, Collective Knowledge approach supports our long-term vision for open, collaborative and reproducible computer systems’ research ( [[Compiler-autotuning#ref6|6]] , [[Compiler-autotuning#ref2|2]] ). 
+
+We are now glad to see that researchers started sharing their customizable and portable experimental setups in the CK format for [http://cTuning.org/ae Artifact Evaluation] at the premier ACM conferences on parallel programming, architecture and code generation (CGO, PPoPP, PACT and SC). For example, the distinguished artifact winner at CGO’17 was shared using Collective Knowledge Framework! In contrast with Docker images, it is now possible to run this CK workflow with the latest software, reuse and customize individual artifacts and easily build upon them simply by pulling this repository as following:
+
+<pre>
+$ ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper
+</pre>
+
+The community will then be able to run LLVM on ARM-based Linux platforms (such as Odroid and Raspberry Pi), build plugins for LLVM, help authors validate their research techniques on different machines with different environments, and report back any unexpected behavior for further improvements. See [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the CK interactive report] , [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with AE appendix and CK workflow] and [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub sources] of this artifact for further details.
+
+[[https://github.com/ctuning/ck-guide-images/raw/master/logo-validated-by-the-community-simple.png]]
 
 == Feedback ==
 
-If you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
+Collective Knowledge is an on-going and heavily evolving open project - if you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
 
 == Acknowledgements ==
 
-We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [https://www.raspberrypi.org Raspberry Pi Foundation], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh] and the community for their feedback about [https://cKnowledge.org CK] and support!
+We would like to thank [http://www.arm.com ARM], [http://www.gm.com General Motors], [https://www.raspberrypi.org Raspberry Pi Foundation], [http://www.xored.com Xored], [http://www.tetracom.eu TETRACOM], [http://www.cam.ac.uk University of Cambridge], [http://www.ed.ac.uk University of Edinburgh], [https://en.wikipedia.org/wiki/Hartree Hartree HPC center] and the community for the fruitful collaboration and feedback!
 
 == References ==
 
