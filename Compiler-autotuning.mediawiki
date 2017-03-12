@@ -285,6 +285,8 @@ Though it is possible to autotuning even large applications, it may be simply to
 
 ::: '''NB:''' It is important to extract coarse-grain kernels to capture cache effects!
 
+CK approach allows the community to gradually expose more and more optimizations at different levels (algorithms, models, data sets, MPI, networks, schedulers, source-to-source transformations, compiler flags, compiler passes, instructions, frequency, hardware configurations, etc) via JSON API for SW/HW autotuning and co-design - do not hesitate to use and extend CK autotuning workflows for your own research projects.
+
 == '''Enabling open computer systems' research''' ==
 
 === Participating in collaborative LLVM optimization and testing (crowd-tuning) ===
