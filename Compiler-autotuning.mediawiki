@@ -26,7 +26,9 @@ To this end, we have created [http://cknowledge.org Collective Knowledge (CK)] (
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-artifact-evaluation.png]]
 
-CK also allows researchers to implement portable, customizable and reusable experimental workflows from shared artifacts akin to playing with LEGO(R) bricks. Such workflows can automatically adapt to the changing software/hardware stack. For this purpose, CK  uses a [[Portable-workflows|simple package manager]] for automatically detecting or installing multiple versions of required software (compilers, libraries, benchmarks, datasets) across diverse hardware (CPUs, GPUs, DSPs) and operating systems (Linux, Windows, MacOS and Android). As a result, autotuning becomes a relatively straightforward workflow for exploring compiler keys via JSON API while compiling and running shared programs on a user machine.
+CK also allows researchers to implement portable, customizable and reusable experimental workflows from shared artifacts akin to playing with LEGO(R) bricks. Such workflows can automatically adapt to the changing software/hardware stack. For this purpose, CK  uses a [[Portable-workflows|simple package manager]] for automatically detecting or installing multiple versions of required software (compilers, libraries, benchmarks, datasets) across diverse hardware (CPUs, GPUs, DSPs) and operating systems (Linux, Windows, MacOS and Android). 
+
+As a result, autotuning becomes a relatively straightforward and high-level workflow for exploring compiler flag keys via unified JSON API while CK takes care of low-level compilation and execution of shared programs on a user machine as well as statistical analysis of experimental results and data mining.
 
 == Using Collective Knowledge Framework for compiling, running and autotuning shared programs ==
 
