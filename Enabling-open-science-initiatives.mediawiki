@@ -3,7 +3,7 @@
 === Assorted related events and initiatives ===
 
 * ACM initiative to unify Artifact Evaluation badging: [http://www.acm.org/publications/policies/artifact-review-badging "Result and Artifact Review and Badging"]
-* [https://wilkie.github.io/reproducibility-site/rubric.html Overview of various reproducibility frameworks]
+* [ https://wilkie.github.io/reproducibility-site Overview of various reproducibility frameworks]
 * [http://ctuning.org/ae/ppopp2017.html Artifact evaluation for PPoPP'17]
 * [http://ctuning.org/ae/cgo2017.html Artifact evaluation for CGO'17]
 * [http://2016.rtss.org/artifact-evaluation-for-rtss Artifact evaluation for RTSS'16]

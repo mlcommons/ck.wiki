@@ -16,6 +16,7 @@
 **[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
 **[http://github.com/ctuning/ck/wiki Full documentation]
 
+* [https://github.com/llnl/spack - Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers]
 * [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
 * [https://www.softwareheritage.org Software Heritage - preserving software]
 * [http://www.prisma-statement.org PRISMA: transparent reporting of systematic reviews and meta-analyses]
