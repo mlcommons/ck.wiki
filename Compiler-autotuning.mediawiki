@@ -264,7 +264,7 @@ $ ck rm experiment:my-first-ck-experiment
 
 === Using other platforms (Windows, Android) ===
 
-It is possible to perform all above experiments on Windows in a same way as on Linux or MacOS. However, you currently need [https://www.visualstudio.com/downloads free Visual Studio Community Edition] with Microsoft SDK to be able to use LLVM. CK will then automatically detect installed Microsoft SDK, Visual Studio C compilers and LLVM.
+It is possible to perform all above experiments on Windows in a same way as on Linux or MacOS. However, you currently need [https://www.visualstudio.com/downloads free Visual Studio Community Edition] (do not forget to select "Desktop development with C++" option to install C++ compiler and other necessary CMD tools) to be able to use LLVM. CK will then automatically detect installed Microsoft SDK, Visual Studio C compilers and LLVM.
 
 It is also possible to compile shared programs for Android devices and run them via adb tool. You will just need to download and install [https://developer.android.com/ndk/index.html Android NDK] and [https://developer.android.com/studio/index.html Android SDK] for your host (Linux, Windows, MacOS) and add option ''--target_os=android21-arm64'' to above examples for Android 21 with ARM64-based processor, i.e.:
 
