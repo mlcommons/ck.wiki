@@ -178,11 +178,6 @@ This means that CK has recorded all the autotuning results in a newly created CK
 $ ck find experiment:my-first-ck-experiment
 </pre>
 
-You can also remove this entry to re-run autotuning experiments as following:
-<pre>
-$ ck rm experiment:my-first-ck-experiment
-</pre>
-
 === Autotuning GCC flags ===
 
 CK workflow and portable package manager helps us abstract autotuning from underlying compiler and other software. Therefore, targeting autotuning to another compiler is straightforward - you just need to specify flag ''--gcc'' to let CK automatically detect all installed GCC compilers and tune their flags on your machine:
@@ -258,6 +253,14 @@ As a result, CK workflow to compile and run a given program has been considerabl
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
 This approach now helps describe [http://ctuning.org/ae/submission_extra.html submitted artifacts and workflows] at [http://cTuning.org/ae CGO,PPoPP,PACT,SC] and other conferences.
+
+=== Rename or removing entries ===
+
+Note, that you can also rename or remove your local entry with experiments (for example to re-run autotuning experiments) as following:
+<pre>
+$ ck ren experiment:my-first-ck-experiment experiment:my-first-ck-experiment.arc
+$ ck rm experiment:my-first-ck-experiment
+</pre>
 
 === Using other platforms (Windows, Android) ===
 
