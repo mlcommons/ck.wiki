@@ -254,7 +254,7 @@ As a result, CK workflow to compile and run a given program has been considerabl
 
 This approach now helps describe [http://ctuning.org/ae/submission_extra.html submitted artifacts and workflows] at [http://cTuning.org/ae CGO,PPoPP,PACT,SC] and other conferences.
 
-=== Rename or removing entries ===
+=== Renaming or removing entries ===
 
 Note, that you can also rename or remove your local entry with experiments (for example to re-run autotuning experiments) as following:
 <pre>
