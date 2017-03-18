@@ -48,7 +48,7 @@ On Ubuntu, you can install these dependencies via:
 ''(Here and in what follows, you may need to prefix your commands with "sudo".)''
 
 On Windows, you can download and install these tools from the following sites:
-* Git: https://git-for-windows.github.io
+* Git: https://git-for-windows.github.io (click to install Unix tools - can be useful later for [https://github.com/dividiti/ck-caffe CK-powered DNN optimization])
 * Minimal Python: https://www.python.org/downloads/windows
 * Anaconda scientific Python with all packages: https://www.continuum.io/downloads#_windows
 
@@ -73,6 +73,24 @@ $ export PATH=$PWD/ck/bin:$PATH
 <pre>
 $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 </pre>
+
+=== Installing compilers ===
+
+==== Ubuntu ====
+
+<pre>
+ $ apt install build-essential make cmake gcc clang
+</pre>
+
+==== MacOS ====
+
+<pre>
+ $ xcode-select --install
+</pre>
+
+==== Windows ====
+
+Download and install [https://www.visualstudio.com/downloads free Visual Studio Community Edition]. Do not forget to select "Desktop development with C++" option to install C++ compiler and other necessary CMD tools to be able to use MVSC and LLVM. 
 
 === Installing CK repositories for autotuning ===
 
@@ -262,11 +280,9 @@ $ ck ren experiment:my-first-ck-experiment experiment:my-first-ck-experiment.arc
 $ ck rm experiment:my-first-ck-experiment
 </pre>
 
-=== Using other platforms (Windows, Android) ===
+=== Using other platforms: Android ===
 
-It is possible to perform all above experiments on Windows in a same way as on Linux or MacOS. However, you currently need [https://www.visualstudio.com/downloads free Visual Studio Community Edition] (do not forget to select "Desktop development with C++" option to install C++ compiler and other necessary CMD tools) to be able to use LLVM. CK will then automatically detect installed Microsoft SDK, Visual Studio C compilers and LLVM.
-
-It is also possible to compile shared programs for Android devices and run them via adb tool. You will just need to download and install [https://developer.android.com/ndk/index.html Android NDK] and [https://developer.android.com/studio/index.html Android SDK] for your host (Linux, Windows, MacOS) and add option ''--target_os=android21-arm64'' to above examples for Android 21 with ARM64-based processor, i.e.:
+It is also possible to compile shared programs for Android devices and run them via adb tool. You will just need to download and install [https://developer.android.com/ndk/index.html Android NDK] and [https://developer.android.com/studio/index.html Android SDK] for your host (Linux, Windows, MacOS) and add CK option ''--target_os=android21-arm64'' to above examples for Android 21 with ARM64-based processor, i.e.:
 
 <pre>
 $ ck compile program:cbench-automotive-susan --speed --target_os=android21-arm64
