@@ -53,7 +53,8 @@ add a CK entry ''machine:my-android-machine''.
 Note, if you have another Android device, you can add it using the same procedure
 (just name your target differently).
 
-We recently added support to let Windows-based machines participate in CK experiment crowdsourcing. You just need to download, compile and run our [https://github.com/ctuning/ck-crowdnode CK crowd-node] on a given Windows machine. This is a small application which will set up a server on a Windows machine similar to adb but with CK JSON API. When it is executed, it will print host IP, secret key and other information. You just need to copy secret key to a file on your host machine, and then add this machine to CK farm via 
+We recently added support to let Windows-based machines participate in CK experiment crowdsourcing. Simply download 
+[https://github.com/ctuning/ck-crowdnode CK crowd-node], install and run it on your target Windows device. This is a small application which will set up a server on a Windows machine similar to adb but with CK JSON API. When it is executed, it will print host IP, secret key and other information. You just need to copy secret key to a file on your host machine, and then add this machine to CK farm via 
 <pre> 
  $ ck add machine:my-windows-machine
 </pre>
