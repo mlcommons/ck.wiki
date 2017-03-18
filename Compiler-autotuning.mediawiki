@@ -136,6 +136,8 @@ Once compilation succeeds, you can run the program as follows:
 $ ck run program:cbench-automotive-susan
 </pre>
 
+Note that during the very first run of any program on your target platform, CK will ask you to select the most close platform description in the CK to reuse various tools and scripts that improve reproducibility (such as fixing or changing CPU and GPU frequency, etc) or enable SW/HW co-design.
+
 CK will prompt you to select a suitable dataset (if multiple are found by tags) and command line option (if multiple options are described in the program's metadata).
 
 You can find the program binary and output inside the ''tmp'' sub-directory of the CK program entry which can be found as follows:
