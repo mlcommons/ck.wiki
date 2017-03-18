@@ -90,7 +90,7 @@ $ set PATH={CURRENT PATH}\ck\bin;%PATH%
 
 ==== Windows ====
 
-Download and install [https://www.visualstudio.com/downloads free Visual Studio Community Edition]. Do not forget to select "Desktop development with C++" option to install C++ compiler and other necessary CMD tools to be able to use MVSC and LLVM. 
+Download and install [https://www.visualstudio.com/downloads free Visual Studio Community Edition] (we've tested 2015 and 2017). Do not forget to select "Desktop development with C++" option to install C++ compiler and other necessary CMD tools to be able to use MVSC and LLVM. 
 
 === Installing CK repositories for autotuning ===
 
