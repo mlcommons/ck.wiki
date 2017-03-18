@@ -285,8 +285,9 @@ $ ck rm experiment:my-first-ck-experiment
 CK allows you to easily compile shared programs for Android devices connected to host machine via adb tool. 
 
 You need to download and install the following tools for your host (Linux, Windows, MacOS):
-* [https://developer.android.com/ndk/index.html Android NDK] 
-* [https://developer.android.com/studio/index.html Android SDK]
+* [https://developer.android.com/ndk/index.html Android NDK] (just unzip it to CK-TOOLS in your home directory)
+* [https://java.com/en/download Java Run Time] (install it and it to PATH environment variable)
+* [https://developer.android.com/studio/index.html Android SDK]  (just unzip it to CK-TOOLS in your home directory; then run android/android.bat; update SDK and install Android SDK platform tools; add platform-tools path with adb to PATH environment variable)
 
 After that you can simply add CK option ''--target_os=android21-arm64'' to all above examples to compile and run programs via CK for Android 21 with ARM64-based processor, i.e.:
 
