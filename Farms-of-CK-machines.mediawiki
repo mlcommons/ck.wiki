@@ -45,7 +45,7 @@ Now you can describe this new machine as following (let's name it ''my-android-m
 </pre>
 
 You will be asked various questions about the type of this machine. In our case,
-you need to select ''1) CK: Android machine accessed via adb''. 
+you need to select ''CK: Android machine accessed via adb''. 
 CK will attempt to automatically detect various properties of your connected device
 including Android version, device ID, ABI, required SDK, etc, and will eventually 
 add a CK entry ''machine:my-android-machine''.
@@ -57,7 +57,7 @@ We recently added support to let Windows-based machines participate in CK experi
 <pre> 
  $ ck add machine:my-windows-machine
 </pre>
-You will then need to select "CK: remote Windows machine accessed via CK crowd node" and provide all requested information including path to the file with a secret key.
+You will then need to select ''CK: remote Windows machine accessed via CK crowd node'' and provide all requested information including path to the file with a secret key.
 
 === Checking status of a farm ===
 
