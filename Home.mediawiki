@@ -12,7 +12,7 @@
 ** '''[https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer]'''
 ** '''[[Getting-started-guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
 ** '''[[Portable-workflows|Getting Started Guide 2 (integrated portable package manager for SW/HW independent workflows)]]'''
-** '''[[Farms-of-CK-machines|Getting Started Guide 3 (farms of machines to crowdsource experiments)]]'''
+** '''[[Farms-of-CK-machines|Getting Started Guide 3 (farms of CK machines to crowdsource experiments)]]'''
 ** '''[[Compiler-autotuning|Getting Started Guide 4 (portable and customizable compiler autotuning)]]'''
 ** [[Motivation|Motivation and history]]
 ** [[Vision|Longer term vision]]
