@@ -280,7 +280,7 @@ $ ck ren experiment:my-first-ck-experiment experiment:my-first-ck-experiment.arc
 $ ck rm experiment:my-first-ck-experiment
 </pre>
 
-=== Using other platforms: Android ===
+=== Cross-autotuning for Android platforms ===
 
 It is also possible to compile shared programs for Android devices and run them via adb tool. You will just need to download and install [https://developer.android.com/ndk/index.html Android NDK] and [https://developer.android.com/studio/index.html Android SDK] for your host (Linux, Windows, MacOS) and add CK option ''--target_os=android21-arm64'' to above examples for Android 21 with ARM64-based processor, i.e.:
 
