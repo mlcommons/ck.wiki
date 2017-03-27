@@ -4,17 +4,17 @@
 
 === Acknowledgments ===
 
-[[http://91.68.209.9/bmi/cknowledge.org/images/logo-dividiti.png]]
-[[http://91.68.209.12/bmi/cknowledge.org/images/logo-gm_resize.png]]
-[[http://91.68.209.10/bmi/cknowledge.org/images/logo-arm.png]]
-[[http://91.68.209.8/bmi/cknowledge.org/images/stfc-logo.jpg]]
-[[http://91.68.209.10/bmi/cknowledge.org/images/logo-microsoft.png]]
-[[http://91.68.209.12/bmi/cknowledge.org/images/logo-university-of-cambridge2.png]]
-[[http://91.68.209.9/bmi/cknowledge.org/images/logo-pitt.png]]
-[[http://91.68.209.11/bmi/cknowledge.org/images/logo-imperial2.png]]
-[[http://91.68.209.8/bmi/cknowledge.org/images/logo-university-of-edinburgh2.png]]
-[[http://91.68.209.11/bmi/cknowledge.org/images/logo-xored.jpg]]
-[[http://91.68.209.9/bmi/cknowledge.org/images/CTuning_foundation_logo2.png]]
+[[http://cKnowledge.org/images/logo-dividiti.png]]
+[[http://cKnowledge.org/images/logo-gm_resize.png]]
+[[http://cKnowledge.org/images/logo-arm.png]]
+[[http://cKnowledge.org/images/stfc-logo.jpg]]
+[[http://cKnowledge.org/images/logo-microsoft.png]]
+[[http://cKnowledge.org/images/logo-university-of-cambridge2.png]]
+[[http://cKnowledge.org/images/logo-pitt.png]]
+[[http://cKnowledge.org/images/logo-imperial2.png]]
+[[http://cKnowledge.org/images/logo-university-of-edinburgh2.png]]
+[[http://cKnowledge.org/images/logo-xored.jpg]]
+[[http://cKnowledge.org/images/CTuning_foundation_logo2.png]]
 
 === Introduction: fighting SW/HW chaos ===
 
