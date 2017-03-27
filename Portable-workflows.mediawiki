@@ -4,7 +4,7 @@
 
 === Acknowledgments ===
 
-[[http://cKnowledge.org/images/logo-dividiti.png|50px|link=http://dividiti.com]]
+[http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
 [[http://cKnowledge.org/images/logo-gm_resize.png]]
 [[http://cKnowledge.org/images/logo-arm.png]]
 [[http://cKnowledge.org/images/stfc-logo.jpg]]
