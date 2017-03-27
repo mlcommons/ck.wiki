@@ -4,10 +4,10 @@
 
 === Acknowledgments ===
 
-[http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
 [http://gm.com [[http://cKnowledge.org/images/logo-gm_resize.png]]]
 [http://arm.com [[http://cKnowledge.org/images/logo-arm.png]]]
 [http://www.hartree.stfc.ac.uk [[http://cKnowledge.org/images/stfc-logo.jpg]]]
+[http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
 [https://www.microsoft.com/en-us/research [[http://cKnowledge.org/images/logo-microsoft.png]]]
 [https://www.cam.ac.uk [[http://cKnowledge.org/images/logo-university-of-cambridge2.png]]]
 [http://www.pitt.edu [[http://cKnowledge.org/images/logo-pitt.png]]]
