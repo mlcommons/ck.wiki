@@ -13,6 +13,8 @@
 [http://www.pitt.edu [[http://cKnowledge.org/images/logo-pitt.png]]]
 [https://www.imperial.ac.uk [[http://cKnowledge.org/images/logo-imperial2.png]]]
 [http://www.ed.ac.uk [[http://cKnowledge.org/images/logo-university-of-edinburgh2.png]]]
+[http://tetracom.eu [[http://cKnowledge.org/images/logo_tetracom_resized.png]]]
+[https://www.raspberrypi.org [[http://cKnowledge.org/images/logo-rpi.png]]]
 [http://xored.com [[http://cKnowledge.org/images/logo-xored.jpg]]]
 [http://cTuning.org [[http://cKnowledge.org/images/CTuning_foundation_logo2.png]]]
 

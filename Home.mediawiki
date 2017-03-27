@@ -4,6 +4,7 @@
 
 ''You can find ARM's testimonial about using CK to accelerate computer engineering [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf here] (page 17)''!
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
 * [http://cknowledge.org Collective Knowledge website (with latest news)]
 
@@ -61,5 +62,16 @@
 '''Acknowledgments:''' 
 ''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''
 
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
+[http://gm.com [[http://cKnowledge.org/images/logo-gm_resize.png]]]
+[http://arm.com [[http://cKnowledge.org/images/logo-arm.png]]]
+[http://www.hartree.stfc.ac.uk [[http://cKnowledge.org/images/stfc-logo.jpg]]]
+[http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
+[https://www.microsoft.com/en-us/research [[http://cKnowledge.org/images/logo-microsoft.png]]]
+[https://www.cam.ac.uk [[http://cKnowledge.org/images/logo-university-of-cambridge2.png]]]
+[http://www.pitt.edu [[http://cKnowledge.org/images/logo-pitt.png]]]
+[https://www.imperial.ac.uk [[http://cKnowledge.org/images/logo-imperial2.png]]]
+[http://www.ed.ac.uk [[http://cKnowledge.org/images/logo-university-of-edinburgh2.png]]]
+[http://tetracom.eu [[http://cKnowledge.org/images/logo_tetracom_resized.png]]]
+[https://www.raspberrypi.org [[http://cKnowledge.org/images/logo-rpi.png]]]
+[http://xored.com [[http://cKnowledge.org/images/logo-xored.jpg]]]
+[http://cTuning.org [[http://cKnowledge.org/images/CTuning_foundation_logo2.png]]]
