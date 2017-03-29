@@ -381,12 +381,12 @@ Collective Knowledge is an on-going and heavily evolving open project - if you h
 
 == Next steps ==
 
-We plan to provide more tutorials on CK-powered customizable autotuning for OpenCL and CUDA-based applications:
+We plan to provide further tutorials on CK-powered customizable autotuning for OpenCL and CUDA-based applications:
 
 * customized OpenCL autotuners (parameters and algorithms)
 * customized CUDA autotuners (parameters and algorithms)
 * Lift compiler tuning
-* Customized autotunin of [http://cKnowledge.org/ai deep learning engines and models] (Caffe, TensorFlow, libDNN) to optimize them at all levels (algorithms, models, data sets, libraries, compilers, run-time, hardware) in terms of execution time, accuracy, energy, memory usage and other costs across diverse [http://cTuning.org/crowdtuning-platforms SW/HW stacks] from supercomputers to constrained IoT devices. 
+* Customized autotuning of [http://cKnowledge.org/ai deep learning engines and models] (Caffe, TensorFlow, libDNN) to optimize them at all levels (algorithms, models, data sets, libraries, compilers, run-time, hardware) in terms of execution time, accuracy, energy, memory usage and other costs across diverse [http://cTuning.org/crowdtuning-platforms SW/HW stacks] from supercomputers to constrained IoT devices. 
 
 Please, stay tuned ;) !
 
