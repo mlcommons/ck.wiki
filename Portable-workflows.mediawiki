@@ -944,7 +944,7 @@ algorithms including recent DNN frameworks ([http://github.com/dividiti/ck-caffe
 in a unified way via CK web services with JSON API, and can be easily
 integrated with your own AI-based projects.
 
-=== Implementing portable crowdsourcing of experiments ===
+=== Implementing portable experiment crowdsourcing ===
 
 Integrated CK web-service with JSON API, also makes it relatively straightforward
 to record benchmarking and autotuning results in some remote server rather than 
@@ -999,11 +999,16 @@ please join our collaborative effort!
 
 == Installing packages to env entries rather than CK_TOOLS ==
 
-There is an experimental mode to install packages directly to CK "env" entries 
-rather than to CK_TOOLS directories. This simplify removal
-of packages - whenever you remove a given env, package will be also automatically removed.
+By default, CK installs packages in the {USER dir}/CK_TOOLS directory,
+while creating an associate "env" entry in the CK "local" repository.
 
-You can turn on this mode simply via
+However, we realized that it is actually possible to install packages
+directly in their CK "env" entries. In such case it is very easy to remove
+unused or outdated entries immediately with their installed packages!
+
+Therefore, we added such an experimental mode to install packages directly 
+to CK "env" entries rather than to CK_TOOLS directories. You can turn it on
+via 
 ```
  $ ck setup kernel --var.install_to_env=yes
 ```
@@ -1020,8 +1025,6 @@ be easily deleted via
 ```
  $ ck rm env:* --tags=tmp -f
 ```
-
-
 
 === Related projects ===
 
