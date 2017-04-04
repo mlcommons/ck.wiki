@@ -51,6 +51,30 @@ so on.
 You can turn on and off transparent indexing of JSON meta information of CK entries 
 via third-party ElasticSearch as described [[Indexing-entries|here]].
 
+== Installing packages to env entries rather than CK_TOOLS ==
+
+There is an experimental mode to install packages directly to CK "env" entries 
+rather than to CK_TOOLS directories. This simplify removal
+of packages - whenever you remove a given env, package will be also automatically removed.
+
+You can turn on this mode simply via
+```
+ $ ck setup kernel --var.install_to_env=yes
+```
+
+You can turn it off via
+```
+ $ ck setup kernel --var.install_to_env=no
+```
+
+Note that when package installation starts (and not yet completed), 
+CK adds 'tmp' tag to a newly created entry. This means that if package 
+installation failed, you will still have a temporal env entry which can
+be easily deleted via
+```
+ $ ck rm env:* --tags=tmp -f
+```
+
 == Questions ==
 
 ''If you have further questions, do not hesitate to ask the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list].''
