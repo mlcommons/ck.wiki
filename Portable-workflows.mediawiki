@@ -997,25 +997,58 @@ how to build next generation of efficient self-tuning computer systems
 while dramatically reducing development costs (see our [[Publications|publications]] for more details) -
 please join our collaborative effort!
 
+== Installing packages to env entries rather than CK_TOOLS ==
+
+There is an experimental mode to install packages directly to CK "env" entries 
+rather than to CK_TOOLS directories. This simplify removal
+of packages - whenever you remove a given env, package will be also automatically removed.
+
+You can turn on this mode simply via
+```
+ $ ck setup kernel --var.install_to_env=yes
+```
+
+You can turn it off via
+```
+ $ ck setup kernel --var.install_to_env=no
+```
+
+Note that when package installation starts (and not yet completed), 
+CK adds 'tmp' tag to a newly created entry. This means that if package 
+installation failed, you will still have a temporal env entry which can
+be easily deleted via
+```
+ $ ck rm env:* --tags=tmp -f
+```
+
+
+
 === Related projects ===
 
 There are two very interesting and useful projects to rebuild HPC experimental setups 
 and support multiple software versions:
 * [https://hpcugent.github.io/easybuild EasyBuild]
 * [https://github.com/LLNL/spack Spack]
+* [http://scons.org Scons]
 
-CK also has some overlapping functionality but our main focus 
-is on sharing artifacts with a common API/meta and on implementing 
-portable, customizable and high-level experimental workflows
-with interactive reports: see CGO'17 distinguished artifact
-implemented using CK: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
+CK package manger also has some overlapping functionality with these tools,
+but the main difference is our high-level JSON API and meta information allowing
+us to directly integrate this package manager with CK high-level experimental workflows!
+
+The community can also easily share software descriptions and packages as CK
+entries in their own public or private repositories in a decentralized way!
+
+We can also easily retarget our package manger to any OS (via CK "os" entries)
+and currently support different Linux flavours, Windows, MacOS and Android.
+
+See example of a portable and customizable CK workflow transparently using our
+package manager in the CGO'17 distinguished artifact: 
+[https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
 [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], 
 [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
-Therefore, we may add support for above tools to be
-used in parallel with our own package manager. 
-We also think about arranging a common workshop with EasyBuild 
-and Spack developers to sync on future developments!
+However, we may also add support for above tools to the CK
+to be used in parallel with the CK's own package manager. 
 
 === Feedback ===
 
