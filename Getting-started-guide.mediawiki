@@ -389,7 +389,8 @@ Now, you can create a text file `text1.txt`, for example, with the following tex
 <pre>
  This is my test
 </pre>
-and move it to the above entry - we will need it later to implement
+and move it to the CK my_dataset3 entry (i.e. to the directory of this entry on your local disk 
+which you can find via "ck find text:my_dataset3") - we will need it later to implement
 simple experimental scenario.
 
 === Referencing CK entries by a local identifier CID similar to DOI ===
