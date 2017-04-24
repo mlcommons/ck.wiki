@@ -11,7 +11,7 @@ community and the authors via [[Contacts|mailing lists, emails and IRC]].
 == Why Collective Knowledge (CK)? ==
 
 Let's imagine that we are working on some research project
-where we need to load some existing text data sets, 
+where we need to load some existing text files (data sets), 
 detect some patterns, record results and possibly 
 share them with our colleagues (internally in a workgroup
 or publicly) or receive a feedback from them.
@@ -278,8 +278,10 @@ You may also write notes about this module and its actions on the GitHub wiki vi
 
 === Converting data sets to CK format ===
 
-We would also like to add our text files to CK repository
-to be able to automatically find or reference them.
+We would like to find patterns in some hypothetical text files usually scattered
+in multiple directories in our user space. The idea is to place such files
+inside CK repository to be able to automatically find them either by CK UID, 
+alias or some tags rather than hard-wiring paths to them in scripts. 
 
 We can do it by creating a new abstraction in CK for a group 
 of similar files via a new CK module. For example, lets add
