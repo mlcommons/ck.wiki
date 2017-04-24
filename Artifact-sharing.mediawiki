@@ -8,8 +8,6 @@
 
 *  Michel Steuwer (University of Edinburgh) blogged about [https://michel-steuwer.github.io/About-CK CK concepts].
 
-
-
 == Introduction ==
 
 Since our first collaborative research projects started in 1998, we have been
@@ -669,6 +667,22 @@ and then take the most close to your project, copy it,
 update meta and and start building your own image in just a few clicks.
 However, unlike traditional Docker images, yours will have
 unified and reusable CK components with UIDs and JSON API!
+
+== Evaluating other's artifacts (light "virtualization") ==
+
+Note that you can install user repositories and dependencies 
+to a new CK space without mixing up your current installations
+(similar to virtual environment) as following (substitute "export" with "set" on Windows):
+
+```
+ $ export CK_REPOS={path to a new CK space with all repos and dependencies}
+ $ ck setup kernel --var.install_to_env=yes
+ $ ck pull repo --url={URL of the artifact repository}
+```
+
+When CK kernels variable "install_to_env" is set to "yes", CK will be installing 
+required packages inside CK space. In such case, when you stop evaluating artifacts,
+you can easily remove the whole CK space together with all installed packages.
 
 == CK-based open research and publication model ==
 
