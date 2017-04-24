@@ -11,7 +11,7 @@ community and the authors via [[Contacts|mailing lists, emails and IRC]].
 == Why Collective Knowledge (CK)? ==
 
 Let's imagine that we are working on some research project
-where we need to load some existing text data sets, 
+where we need to load some existing text files (data sets), 
 detect some patterns, record results and possibly 
 share them with our colleagues (internally in a workgroup
 or publicly) or receive a feedback from them.
@@ -212,19 +212,23 @@ Note, that after clean installation, you always have two repositories:
 * default - internal CK repository located in ''ck-master/ck/repo'';
 * local - temporal (scratch pad) repository created in a user space during the first CK invocation.
 
-=== Converting ad-hoc script to a unified CK module ===
+=== Converting ad-hoc shell script to a unified CK module ===
 
-Next, we create a new CK module inside this repository 
-with a unified invocation instead of "detect_patterns" 
+Next, we would like to gradually substitute numerous and commonly used 
+shell scripts with hard-wired paths and some ad-hoc command lines
+(for example, a hypothetical "detect_patterns" shell script
+mentioned in the intro) with reusable CK modules with a unified 
+command line and python JSON API.
+
+For this purpose, you can create a new CK module ''patterns''
+with an action ''detect'' inside ''my_cool_project'' CK repository
 simply as follows:
 
 <pre>
  $ ck add my_cool_project:module:patterns --func=detect --quiet
 </pre>
 
-Now you have a working dummy module ''patterns'' with an action ''detect''
-inside your project repository ''my_cool_project''. You can invoke it
-from command line as follows:
+Now you have a working dummy which can invoke from a command line as follows:
 
 <pre>
  $ ck detect patterns
@@ -274,8 +278,10 @@ You may also write notes about this module and its actions on the GitHub wiki vi
 
 === Converting data sets to CK format ===
 
-We would also like to add our text files to CK repository
-to be able to automatically find or reference them.
+We would like to find patterns in some hypothetical text files usually scattered
+in multiple directories in our user space. The idea is to place such files
+inside CK repository to be able to automatically find them either by CK UID, 
+alias or some tags rather than hard-wiring paths to them in scripts. 
 
 We can do it by creating a new abstraction in CK for a group 
 of similar files via a new CK module. For example, lets add
@@ -300,7 +306,7 @@ standard for any repository and similar to a natural language:
 * help - list module's actions (if description exists)
 
 Now, we can add ''text'' entries inside our project repository
-simply as follows:
+as follows:
 
 <pre>
  $ ck add my_cool_project:text:my_dataset1
