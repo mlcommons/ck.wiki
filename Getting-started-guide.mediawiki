@@ -215,8 +215,8 @@ Note, that after clean installation, you always have two repositories:
 === Converting ad-hoc script to a unified CK module ===
 
 Next, we create a new CK module inside this repository 
-with a unified invocation instead of "detect_patterns" 
-simply as follows:
+with a unified CK API (command line and python JSON API) 
+instead of ad-hoc "detect_patterns" as follows:
 
 <pre>
  $ ck add my_cool_project:module:patterns --func=detect --quiet
@@ -300,7 +300,7 @@ standard for any repository and similar to a natural language:
 * help - list module's actions (if description exists)
 
 Now, we can add ''text'' entries inside our project repository
-simply as follows:
+as follows:
 
 <pre>
  $ ck add my_cool_project:text:my_dataset1
