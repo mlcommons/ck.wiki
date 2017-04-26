@@ -321,17 +321,47 @@ This will be converted to function input dictionary ''i'' as follows:
  }
 </pre>
 
+A few more features of the command line:
+<pre>
+ $ ck detect patterns --out=json @@param5 -- a b c 
+</pre>
 
+CK will ask user to enter a dictionary from the command line 
+that will be added to ''i'' under ''param5'' key. At the same
+time, everything after -- will be converted to "unparsed" key.
+Finally, CK will print the output dictionary of the function (''r'')
+to console:
 
-@@param5
+<pre>
+ $ ck detect patterns --out=json @@param5 -- a b c 
 
+{"var1":"value1"}
 
-and CK will also ask user to enter a dictionary from the command line 
-that will be added to ''i'' under ''param5'' key.
+Command line:
 
+{
+  "cids": [],
+  "action": "abc",
+  "param5": {
+    "var1": "value1"
+  },
+  "out": "json",
+  "unparsed": [
+    "a",
+    "b",
+    "c"
+  ],
+  "cid": "xyz",
+  "module_uoa": "xyz",
+  "xcids": []
+}
+{
+  "return": 0
+}
+</pre>
 
-
-Also note, that you can list all available actions of any given module via:
+For user convenience, we also added possibility to list all available 
+actions of any given module via:
 <pre>
  $ ck help <module_uoa>
 </pre>
