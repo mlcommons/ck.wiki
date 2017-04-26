@@ -113,10 +113,10 @@ community to share more realistic workloads
 (benchmarks, codelets and data sets). If you are interested to join and/or sponsor this R&D,
 do not hesitate to [http://github.com/ctuning/ck/wiki/Contacts get in touch]! 
 
-== Prizes ==
+== Prizes and awards for collaborative optimization ==
 
 This is a community effort based on voluntary participation to help researchers collaboratively solve complex problems. 
-We would like to thank [http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] for providing some small prizes such as Google Play vouchers to the most active users (see [http://adapt-workshop.org ADAPT'16] for example). If you are interested to provide some prizes, please [http://github.com/ctuning/ck/wiki/Contacts get in touch]!
+We would like to thank [http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] for providing prizes to the most active users (see [http://ctuning.org/ae/cgo2017.html CGO'17], [http://ctuning.org/ae/ppopp2017.html PPoPP'17], [http://ctuning.org/ae/cgo2016.html CGO'16], [http://ctuning.org/ae/ppopp2016.html PPoPP'16], [http://adapt-workshop.org ADAPT'16]). If you are interested to sponsor this activity, [http://github.com/ctuning/ck/wiki/Contacts get in touch]!
 
 == Related publications (long-term vision) ==
 * '''[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib All in BibTex]'''
