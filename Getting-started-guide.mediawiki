@@ -17,11 +17,24 @@ share them with our colleagues (internally in a workgroup
 or publicly) or receive a feedback from them.
 
 First, we would create a directory with the name of the project 
-''my_cool_project''. Then we usually create a bash, batch or 
-Python script ''detect_patterns'' where we will most likely hardwire
+''my_cool_project''. Then we usually create a shell (or python) 
+script ''detect_patterns'' where we will most likely hardwire
 path to existing local data sets (often wrongly thinking that 
 we could always "clean it up" later). This script will then 
-iterate over files, load them, search for pattern and save results. 
+iterate over files, load them, search for pattern and save results:
+
+<pre>
+(Example of a hypothetical ad-hoc shell script on Linux):
+$ cat detect_patterns
+
+#! /bin/bash
+
+rm -f output.txt
+for f in "datasets/*.txt"
+do
+  grep "some pattern" $f >> output.txt
+done
+</pre>
 
 Later, we may also provide extra functionality to customize
 this process via command line keys, record results in SQL 
@@ -175,10 +188,9 @@ You can also try CK without installing it using the following Docker
 image (if you need to install Docker on Linux or Windows, 
 please check our guide here: http://github.com/ctuning/ck-docker):
 
-```
+<pre>
  $ docker run -it ctuning/ck
-```
-
+</pre>
 However remember that the main purpose of CK is to help you
 clean up and systematize your local files while rebuilding and sharing
 native experimental workflows, and taking the advantage of the latest 
@@ -259,10 +271,65 @@ and properly finish HTML pages when errors occur. That's why
 we use internal Python exceptions only in the last resort 
 when there is a critical mistake that has to be immediately fixed!
 
-You can now hopefully notice the CK command line standard:
+You can now notice the CK command line standard:
 <pre>
  $ ck [action] [module alias] options
 </pre>
+
+Note, that CK unified command line parameters and converts them to an input dictionary.
+For example, the following command line
+<pre>
+ $ ck detect patterns param1=value1 -param2=value2 --param3=value3 --param4
+</pre>
+is converted to function input dictionary ''i'' as follows:
+<pre>
+ {
+  'action':'detect',
+  'module_uoa':'patterns',
+  'param1':'value1',
+  'param2':'value2',
+  'param3':'value3',
+  'param4':'yes'
+ }
+</pre>
+
+You can also add different json files to your input. For example, you can add
+the following two input files ''input1.json'' and ''input2.json''
+<pre>
+$ cat input1.json
+{
+  "input_params1":{"xyz":1}
+}
+
+$ cat input2.json
+{
+  "input_params2":[10,20,30]
+}
+</pre>
+to the input of your function as following:
+<pre>
+ $ ck detect patterns @input1.json @input2.json
+</pre>
+
+This will be converted to function input dictionary ''i'' as follows:
+<pre>
+ {
+  'action':'detect',
+  'module_uoa':'patterns',
+  'input_params1':{'xyz':1},
+  'input_params2':[10,20,30]
+ }
+</pre>
+
+
+
+@@param5
+
+
+and CK will also ask user to enter a dictionary from the command line 
+that will be added to ''i'' under ''param5'' key.
+
+
 
 Also note, that you can list all available actions of any given module via:
 <pre>
@@ -482,7 +549,6 @@ For example, entry ''text:my_dataset3'' has ''.cm\meta.json'' with the following
  }
 </pre>
 
-
 == Implementing simple experimental workflow ==
 
 Let's now re-implement our original and ad-hoc ''find_patterns''
@@ -554,27 +620,7 @@ Now you can run it simply via
 
 Normally, you should see information about all ''text'' entries.
 
-Note, that CK command line 
-<pre>
- $ ck detect patterns param1=value1 -param2=value2 --param3=value3 --param4 @input.json @@param5
-</pre>
-is converted to function input dictionary ''i'' as follows:
-<pre>
- {
-  'action':'detect',
-  'module_uoa':'patterns',
-  'param1':'value1',
-  'param2':'value2',
-  'param3':'value3',
-  'param4':'yes'
- }
-</pre>
-
-At the same time, input.json will be merged with the above array,
-and CK will also ask user to enter a dictionary from the command line 
-that will be added to ''i'' under ''param5'' key.
-
-Also note that when you specify repository alias and data alias in CK command line
+Note that when you specify repository alias and data alias in the CK command line
 as follows:
 <pre>
  $ ck detect my_cool_project:patterns:xyz -- anything else here
