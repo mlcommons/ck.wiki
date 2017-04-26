@@ -52,7 +52,7 @@ cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@h
 If you have an Android-based mobile device (mobile phone, tablet, etc), you can participate
 in collaborative optimization and machine learning using the following apps from Google Play:
 
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various AI engines (Caffe, TensorFlow, etc)] 
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various DNN engines (Caffe, TensorFlow, etc) and public models] 
 * [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] 
 
 Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. 
