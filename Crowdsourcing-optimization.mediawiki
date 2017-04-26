@@ -53,7 +53,7 @@ If you have an Android-based mobile device (mobile phone, tablet, etc), you can 
 in collaborative optimization and machine learning using the following apps from Google Play:
 
 * [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various AI engines (Caffe, TensorFlow, etc)] 
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments compiler crowd-tuning] 
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] 
 
 Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. 
 We also strongly suggest you to use unlimited Internet since this app will be downloading various randomly optimized 
