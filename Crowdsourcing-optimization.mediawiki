@@ -72,11 +72,17 @@ If you use Linux, Windows or MacOS, you can participate in basic experiment crow
 # Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm
 # Start non-interactive crowdtuning for GCC compilers: $ ck crowdtune program --quiet --gcc
 
-You can see public results for compile crowd-tuning here:
-* [GCC]
-* [LLVM]
+You can also participate in more complex collaborative experiments such as Deep Learning Engine 
+optimization across diverse models and hardware. See installation and usage details 
+[https://github.com/dividiti/ck-caffe#participating-in-collaborative-evaluation-and-optimization-of-various-caffe-engines-and-models-on-going-crowd-benchmarking here].
 
-These public results support our collaborative research on machine-learning based auto-tuning: [https://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/inria-00436029 1].
+You can see public results for compiler crowd-tuning shared by volunteers here:
+* [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=program.optimization&scenario=8289e0cf24346aa7 GCC]
+* [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=program.optimization&scenario=2aaed4c520956635 LLVM]
+* [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=program.optimization&scenario=4dcf435bb0d92fa6 DNN engines and models on mobile devices and IoT]
+* [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=program.optimization&scenario=1eb2f50d4620903e DNN engines and models on desktop and servers]
+
+These public results support our collaborative research on machine-learning based auto-tuning ([https://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/inria-00436029 2]).
 
 However, if you do not want to share results, it is also possible to autotune any shared program locally while still reproducing results, plotting graphs and so on, simply via
 
