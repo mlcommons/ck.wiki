@@ -18,7 +18,7 @@ requirements placed on performance, power consumption, size, reliability
 and cost, and lack of universal knowledge exchange.
 
 It is not uncommon to get 10x speedups, 2x size reduction 
-and 40% energy reductions for popular algorithms (DNN, vision, BLAS) 
+and 40% energy reductions for popular algorithms (DNN, BLAS, SLAM) 
 after manual or automatic multi-objective optimization on newest hardware 
 (see [http://cknowledge.org/interactive-report CK-based interactive report],
 [http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
@@ -43,18 +43,21 @@ bug detection, benchmarking)
 across spare mobile phones, tablets, PCs, HPC servers, data centers, 
 cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@home].
 
-''We would like to sincerely thank all participants for helping our community 
-collaboratively optimize computer systems to accelerate knowledge discovery, 
-boost innovation in science and technology, and eventually make our planet greener!''
+''We would like to sincerely thank all participants for helping our community collaboratively optimize computer systems to accelerate knowledge discovery, boost innovation in science and technology, and eventually make our planet greener!''
 
 == How to participate ==
 
 === Using Android-based mobile devices ===
 
 If you have an Android-based mobile device (mobile phone, tablet, etc), you can participate
-in collaborative optimization and machine learning by simply installing [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments this app] from Google Play and pressing Start button - that's all! Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. We also strongly suggest
-you to use unlimited Internet since this app will be downloading various randomly optimized 
-workloads that may be several megabytes of size. Finally, we suggest you to select mode "run crowd-tuning continuously" and leave this app running for several hours or for the whole night!
+in collaborative optimization and machine learning using the following apps from Google Play:
+
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various AI engines (Caffe, TensorFlow, etc)] 
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments compiler crowd-tuning] 
+
+Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. 
+We also strongly suggest you to use unlimited Internet since this app will be downloading various randomly optimized 
+workloads that may be several megabytes of size. 
 
 === Using Laptops, Desktops, Servers and Data Centers ===
 
