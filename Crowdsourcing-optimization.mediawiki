@@ -64,16 +64,21 @@ workloads that may be several megabytes of size.
 
 === Using Laptops, Desktops, Servers and Data Centers ===
 
-If you use Linux or Windows, you can participate in experiment crowdsourcing from CMD using several simple steps:
+If you use Linux, Windows or MacOS, you can participate in basic experiment crowdsourcing (GCC/LLVM compiler flags crowd-tuning) using several simple steps in your OS shell:
 # Check that you have Python >= 2.7 and Git installed
-# Download CK from [http://github.com/ctuning/ck GitHub]: $ git clone http://github.com/ctuning/ck ck-master
-# Point PATH variable to ck-master/bin: $ export PATH=$PWD/ck-master/bin:$PATH
+# Install CK via PIP: (sudo) pip install ck
 # Pull all repos for crowd-tuning (one of the examples of collaborative program optimization and machine learning): $ ck pull repo:ck-crowdtuning
 # Start interactive experiment crowdsourcing: $ ck crowdsource experiment
 # Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm
 # Start non-interactive crowdtuning for GCC compilers: $ ck crowdtune program --quiet --gcc
 
-By the way, it is possible to autotune any shared program locally, reproduce results, plot graphs, etc simply via
+You can see public results for compile crowd-tuning here:
+* [GCC]
+* [LLVM]
+
+These public results support our collaborative research on machine-learning based auto-tuning: [https://arxiv.org/abs/1506.06256 1], [https://hal.inria.fr/inria-00436029 1].
+
+However, if you do not want to share results, it is also possible to autotune any shared program locally while still reproducing results, plotting graphs and so on, simply via
 
 $ ck list program
 $ ck autotune program:{above program name}
