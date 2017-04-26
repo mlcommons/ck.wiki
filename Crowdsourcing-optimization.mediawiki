@@ -57,6 +57,7 @@ in collaborative optimization and machine learning using the following apps from
 
 You can see all public results from various collaborative CK-powered experimental scenarios [http://cKnowledge.org/repo here].
 
+
 Though not obligatory, we suggest you to connect your device to power supply to avoid frequency changes. 
 We also strongly suggest you to use unlimited Internet since this app will be downloading various randomly optimized 
 workloads that may be several megabytes of size. 
