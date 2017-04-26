@@ -2,10 +2,13 @@
 
 == Motivation ==
 
-We have been struggling with a lack of computational resources 
-and diverse workloads (benchmarks and data sets) and hardware 
+We have been struggling with a lack of computational resources, 
+diverse workloads (benchmarks and data sets) and diverse platforms
 for our own research to enable faster, smaller, more power efficient 
-reliable self-tuning software and hardware for more than a decade! 
+reliable self-tuning software and hardware via 
+machine learning based auto-tuning and run-time adaptation 
+for more than a decade ([https://hal.inria.fr/inria-00436029 1], 
+[http://dl.acm.org/citation.cfm?id=2618142 2])! 
 
 Indeed, co-designing, testing and optimizing software and hardware 
 has become intolerably complex, ad-hoc, time consuming and error prone 
