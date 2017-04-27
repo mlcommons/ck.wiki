@@ -360,6 +360,28 @@ Command line:
 }
 </pre>
 
+Unparsed key is useful when CK modules are used as wrappers 
+for existing tools such as GCC, LLVM, R, DNN while unifying their IO,
+detecting their version and ensuring compatibility and reproducibility 
+for experimental workflows (as described later in advanced CK tutorials).
+
+You can also specify repository alias and data alias in the CK command line
+at the same time as follows:
+<pre>
+ $ ck detect my_cool_project:patterns:xyz
+</pre>
+
+Such command line will be translated into the following input ''i'':
+<pre>
+ {
+  'action':'detect',
+  'module_uoa':'patterns',
+  'repo_uoa':'my_cool_project',
+  'data_uoa':'xyz',
+  'cid': 'my_cool_project:patterns:xyz'
+ }
+</pre>
+
 For user convenience, we also added possibility to list all available 
 actions of any given module via:
 <pre>
@@ -649,28 +671,6 @@ Now you can run it simply via
 </pre>
 
 Normally, you should see information about all ''text'' entries.
-
-Note that when you specify repository alias and data alias in the CK command line
-as follows:
-<pre>
- $ ck detect my_cool_project:patterns:xyz -- anything else here
-</pre>
-it will be translated into the following input ''i'':
-<pre>
- {
-  'action':'detect',
-  'module_uoa':'patterns',
-  'repo_uoa':'my_cool_project',
-  'data_uoa':'xyz',
-  'cid': 'my_cool_project:patterns:xyz', 
-  'unparsed': ['anything', 'else', 'here']
- }
-</pre>
-
-Unparsed key is useful when CK modules are used as wrappers 
-for existing tools such as GCC, LLVM, R, DNN while unifying their IO,
-detecting their version and ensuring compatibility and reproducibility 
-for experimental workflows (as described later in advanced CK tutorials).
 
 Now, we can make a slightly more sophisticated workflow where we
 specify a string in the command line to find it in the text files 
