@@ -31,6 +31,7 @@
 ** '''[[Enabling-open-science|Enabling collaborative, reproducible and open science]]'''
 *** '''[[Research-and-development-challenges|Our open challenges]]'''
 ** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
+** [[Unifying-AI-API| Unifying AI API]]'''
 ** '''[[Artifact-sharing|Sharing and reusing artifacts]]'''
 ** [[Unifying-experiments|Crowdsourcing and reproducing experiments]]
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
