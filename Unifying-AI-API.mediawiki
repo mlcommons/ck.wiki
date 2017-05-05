@@ -6,7 +6,6 @@ Numerous open-source DNN frameworks are nowadays available for the community:
 [https://www.tensorflow.org TensorFlow], [http://caffe.berkeleyvision.org Caffe],
 [https://caffe2.ai Caffe2], [http://torch.ch Torch], [http://deeplearning.net/software/theano Theano],
 [https://github.com/Microsoft/CNTK CNTK]. 
-
 Most of them are rapidly evolving, have different APIs and are incompatible with each other, 
 implemented in different languages, and dramatically differ in performance and usability.
 
@@ -22,17 +21,26 @@ and with required speed and accuracy.
 Having a background in physics, machine learning and computer engineering, 
 we decided to solve these problems by providing a simple high-level JSON API
 for multiple DNN engines added and [http://cKnowledge.org/ai collaboratively optimized by the community]
-across diverse hardware, models and inputs using [http://github.com/ctuning/ck Collective Knowlege workflow framework].
+across diverse hardware, models and inputs using 
+[http://github.com/ctuning/ck open-source Collective Knowledge workflow framework].
 
-At the same time, unexpected behavior as well as wrong predictions are also shared 
-to build collaborative and realistic training sets!
+We also let the community continuously share unexpected behavior as well as 
+wrong predictions to build collaborative and realistic training sets
+rather than using the same and quite outdated ones!
 
-Such API can be used completely locally (all information is kept on a user computer or in a workgroup)
+Collective Knowledge supports Python, C, C++, Java and Fortran interfaces and 
+can be used completely locally (all information is kept on a user computer or in a workgroup)
 or via [http://cKnowledge.org/repo public repository of knowledge].
 
-The community can extend these API and add other scenarios using CK modules.
+The community can extend CK APIs and add other AI scenarios using CK modules.
 
 You can see a public demo of such CK-powered AI services [http://cknowledge.org/repo/web.php?template=ck-ai-basic here].
+You can also check it locally as following:
+
+<pre>
+ $ ck pull repo:ck-analytics
+ $ ck browse advice
+</pre>
 
 == Examples of CK AI API ==
 
