@@ -18,7 +18,8 @@ and with required speed and accuracy.
 
 == Unifying AI API using Collective Knowledge Framework ==
 
-Having a background in physics, machine learning and computer engineering, 
+Having a background in physics, machine learning and computer engineering
+(see [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO test of time award for our interdisiplinary R&D]) 
 we decided to solve these problems by providing a simple high-level JSON API
 for multiple DNN engines added and [http://cKnowledge.org/ai collaboratively optimized by the community]
 across diverse hardware, models and inputs using 
