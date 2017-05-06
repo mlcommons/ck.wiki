@@ -51,6 +51,32 @@ You can find different demos of CK AI API in the CK entry "demo:ask-advice-via-c
 
 === DNN-based Image classification ===
 
+We provided a simple interface to our CK-powered DNN engines and models
+to a) hide all the underneath complexity, b) protect users from continuous 
+API changes, c) continuously optimize available DNN engines and models
+across diverse platforms d) create realistic training sets (see 
+[http://cKnowledge.org/ai cKnowledge.org/ai] for more details.
+
+As a proof-of-concept, we let users classify images either using
+our CK AI DNN engines in a cloud, or using local service from Python
+as following:
+<pre>
+import ck.kernel as ck
+
+image='use_dnn_to_classify_image.jpg'
+
+r=ck.access({'action':'ask',
+             'module_uoa':'advice',
+             'to':'classify_image',
+             'image':image})
+if r['return']>0: ck.err(r)
+</pre>
+
+We continue working with the community to a) improve API and provide more use cases
+b) optimize various models and Caffe/TensorFlow/Caffe2 engines
+in terms of accuracy, execution time, energy usage, memory utilization and so on across diverse
+platforms from IoT to supercomputers. If you are interested, [[Contacts|join]] this collaborative effort.
+
 
 === Machine learning based compiler optimizations ===
 
