@@ -5,8 +5,9 @@
 Collective Knowledge workflow framework let us abstract autotuning from
 underlying programs and continuously changing platforms 
 (see [[Compiler-autotuning|CK-powered compiler autotuning wiki]] and [[Portable-workflows|portable CK workflows]]).
-It also allows the community to share various multi-objective autotuning scenarios
-and crowdsource autotuning across diverse hardware provided by volunteers. 
+It also allows the community to share various multi-objective autotuning scenarios,
+crowdsource autotuning across diverse hardware provided by volunteers, and share 
+results in a unified and reusable way. 
 
 Based on requests from our colleagues and CK users, we implemented 
 CK autotuning and crowd-tuning scenario for [https://github.com/CNugteren/CLBlast CLBlast library] 
