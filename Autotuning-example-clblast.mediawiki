@@ -2,13 +2,76 @@
 
 == Introduction ==
 
+Collective Knowledge workflow framework let us abstract autotuning from
+underlying programs and continuously changing platforms 
+(see [[Compiler-autotuning|CK-powered compiler autotuning wiki]] and [[Portable-workflows|portable CK workflows]]).
+It also allows the community to share various multi-objective autotuning scenarios
+and crowdsource autotuning across diverse hardware provided by volunteers. 
 
+Based on requests from our colleagues and CK users, we implemented 
+CK autotuning and crowd-tuning scenario for [https://github.com/CNugteren/CLBlast CLBlast library] 
+(OpenCL-based BLAS library). 
 
+== Installation ==
 
+We expect that you have CK framework already installed on your Windows, Linux or MacOS-based machine.
 
-== The community ==
+You can install CK repository with CLBlast library and CK crowd-tuner as following:
+<pre>
+ $ ck pull repo:ck-math
+ $ ck pull repo:ck-crowdtuning
+</pre>
 
-''If you have any questions or suggestions, please feel free to get in touch
-with the community via this public
-[https://groups.google.com/forum/#!forum/collective-knowledge mailing list]
-or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+== Crowd-tuning ==
+
+You can invoke CLBlast crowd-tuning via CK (which will in turn download and build CLBlast 
+for your platform and run CK wrapper around internal CLBlast tuner) as following:
+
+<pre>
+ $ ck crowdtune clblast
+
+  or
+
+ $ ck crowdsource experiment.tune.opencl.clblast
+</pre>
+
+Depending on your platform, CLBlast tuner may run from several minutes to several hours so please be patient!
+
+Best results (optimization parameters and GFLOPs) for your platform will be shared at http://cKnowledge.org/repo .
+Just select "auto/crowd-tune OpenCL-based CLBlast (GFLOPs)". You can open web browser with these results as following:
+<pre>
+ ck browse experiment.tune.opencl.clblast
+</pre>
+
+Note that default size of matrices (M,N,K) is 512x512x512, however you can change it as following:
+<pre>
+ $ ck crowdtune clblast --m=1024 --n=1024 --k=1024
+</pre>
+
+You can also optimize CLBlast library for any OpenCL-enabled Android device as following:
+<pre>
+ $ ck crowdtune clblast --target_os=android21-arm64
+</pre>
+
+You will just need to have Android NDK and SDK installed on your machine. See [[Compiler-autotuning|CK-powered compiler autotuning]] for more details.
+
+You can see other available CK flags for crowdtuning as following:
+<pre>
+ $ ck crowdsource experiment.tune.opencl.clblast --help
+</pre>
+
+Finally, you can run local autotuning instead of crowd-tuning as following:
+<pre>
+ $ ck autotune clblast
+</pre>
+
+== Future work ==
+
+We are now working to convert internal CLBlast tuner to CK to let the community unify, customize 
+and improve optimization strategies across diverse data sets shared by volunteers and enable run-time adaptation
+similar to [https://scholar.google.com/citations?view_op=view_citation&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C P1],
+[http://arxiv.org/abs/1506.06256 P2] and [https://hal.inria.fr/hal-01054763 P3] - please stay tuned!
+
+== Engaging with the community ==
+
+''If you have any questions or suggestions, please feel free to get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''

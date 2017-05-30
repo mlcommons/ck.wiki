@@ -1115,7 +1115,4 @@ including CPU,OS,GPU,GPGPU,NN,etc. You can find further details [[Detecting-plat
 
 == Engaging with our community ==
 
-''If you have any questions or suggestions, please feel free to get in touch
-with the community via this public
-[https://groups.google.com/forum/#!forum/collective-knowledge mailing list]
-or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+''If you have any questions or suggestions, please feel free to get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
