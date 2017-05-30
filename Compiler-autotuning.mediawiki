@@ -324,7 +324,7 @@ You can now describe your own autotuning scenario in a simple JSON file, perform
 record results in the repository, plot and reproduce them with just a few simple CK commands.
 
 For example, you can explore some combinations of compiler flags for a given program by creating
-the following JSON file '''my-autotuning.json''':
+the following JSON file ''my-autotuning.json'':
 
 <pre>
 {
