@@ -32,7 +32,7 @@ with the community via this public
 [https://groups.google.com/forum/#!forum/collective-knowledge mailing list]
 or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
 
-== Autotuning examples ==
+== Examples of customizable autotuning workflows ==
 
 === Obtaining the workflow and autotuning plugins ===
 
@@ -42,9 +42,8 @@ shared via GitHub or any other Git repositories.
 
 For example, we have converted most public programs used in our
 [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK
-repository ''ctuning-programs'' available
-at https://github.com/ctuning/ctuning-programs. To install this repository,
-use:
+repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. 
+You can install this repository as following:
 
 <pre>
  $ ck pull repo:ctuning-programs
@@ -375,8 +374,8 @@ flat format to be able to immediately use predictive analytics.
 
 === Preparing program workflow (pipeline) for autotuning ===
 
-Above organization of experiments in pipelines with exposed characteristics, choices, 
-features and a state helped us unify, simplify and accelerated our own research on 
+Above organization of experiments in pipelines (research workflows) with exposed characteristics, choices, 
+features and a state helped us unify, simplify and accelerate our own research on 
 machine-learning based performance modeling, autotuning and run-time adaptation. 
 
 We can now develop higher-level modules to automatically explore available choices, 
@@ -386,18 +385,29 @@ as conceptually shown below.
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines.png]]
 
-This allows us to collaboratively explore large design and optimization spaces,
+This allows us to (collaboratively) explore large design and optimization spaces,
 model behaviour of various components of computer systems, correlate multiple 
 characteristics with choices and features, and predict better optimizations or hardware 
 designs when enough knowledge is collected (as described in [http://hal.inria.fr/hal-01054763 1] 
 and [http://arxiv.org/abs/1506.06256 2]).
 
-For this purpose, we developed a new CK module ''pipeline'' which currently has 2 functions:
+For this purpose, we developed a new CK module, ''pipeline'', which has 2 main functions:
 * ''run''
 * ''autotune''
 
-The first function allows to run any other module with a ''pipeline'' function, 
-i.e. you can compile and run program ''cbench-automotive-susan'' via:
+The first function serves as a high-level wrapper for any sub-module which also has ''pipeline'' function
+with a related API. This wrapper unifies input and output using special keys 
+such as "characteristics","choices","features","state", etc
+(see [http://hal.inria.fr/hal-01054763 1], [http://arxiv.org/abs/1506.06256 2] 
+and [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability 3] for more details).
+It also preset system to a given state (if needed), runs a given ''pipeline'' multiple times, 
+perform statistical analysis on empirical characteristics, report high discrepancies, report system changes
+during execution (such as CPU or GPU frequency), and so on, thus 
+serving as a unified experimental engine.
+
+That is why we added such ''pipeline'' function to ''program'' module to unify
+benchmarking and autotuning experiments, i.e. you can compile and run program ''cbench-automotive-susan'' multiple times
+using the following command:
 <pre>
  $ ck run pipeline:program program_uoa=cbench-automotive-susan --speed 
 </pre>
@@ -439,7 +449,7 @@ as following (as briefly described in [[|Portable-workflows|Getting Started Guid
  $ ck autotune program:cbench-automotive-susan
 </pre>
 
-However, here we want to provide lower-level details about how it works.
+However, here we want to provide lower-level details about JSON API.
 
 In order to use autotuning in CK, one needs to "set up" program experimental
 pipeline as JSON input, i.e. resolve all dependencies and prepare the default set of
@@ -1026,6 +1036,67 @@ Now you can record data to the remote repo as if it's any local CK repository:
  $ ck add my-remote-repo:test:xyz 
 </pre>
 
+== Customized autotuning: simplifying and automating all above steps ==
+
+Based on user feedback, we also provided functionality to simplify customized autotuning.
+You can now describe your own autotuning scenario in a simple JSON file, perform autotuning,
+record results in the repository, plot and reproduce them with just a few simple CK commands.
+
+For example, you can explore some combinations of compiler flags for a given program by creating
+the following JSON file '''my-autotuning.json''':
+
+<pre>
+{
+  "experiment_1_pipeline_update": {
+    "choices_order": [
+      [
+        "##compiler_flags#base_opt"
+      ]
+    ],
+    "choices_selection": [
+      {
+        "notags": "",
+        "choice": ["-Os","-O0","-O1","-O2","-O3"],
+        "default": "-O3",
+        "type": "loop"
+      }
+    ]
+  },
+
+  "repetitions": 1, 
+  "seed": 12345, 
+  "iterations": -1,
+  "sleep":0
+}
+</pre>
+
+and then invoking the following CK command (on Linux, MacOS or Windows):
+<pre>
+ $ ck autotune program:cbench-automotive-susan @my-autotuning.json --new --skip_collaborative --scenario=experiment.tune.compiler.flags --extra_tags=explore
+</pre>
+
+Furthermore, you can use CK customized autotuner on top of your own script (which may compile and run applications or do something else).
+You can find such example in the following CK entry:
+<pre>
+ $ ck find demo:customized-autotuning-via-external-cmd
+</pre>
+
+You can find other demos of customized autotuning such as OpenMP thread tuning or batch size tuning in DNN engines (Caffe, TensorFlow) 
+in the followin grepository:
+<pre>
+ $ ck pull repo --url=https://github.com/dividiti/ck-caffe
+ $ ck pull repo:ck-caffe2
+ $ ck pull repo:ck-tensorflow
+
+ $ ck list script:explore-batch-size-unified-and-customized --all
+</pre>
+
+You can also check shared and unified auto/crowd-tuning scenarios to tune OpenCL-based BLAS libraries such as CLBlast, OpenBLAS threads, batch sizes, etc by invoking 
+<pre>
+ $ ck autotune program
+</pre>
+and selecting appropriate autotuning scenario.
+
 == Adding new data sets and benchmarks for autotuning and crowd-benchmarking ==
 
 Please check out these [[Sharing-workloads|examples]]
@@ -1037,7 +1108,7 @@ We have also provided extensible modules to detect various properties
 of platforms (useful for machine learning based autotuning and workload characterization)
 including CPU,OS,GPU,GPGPU,NN,etc. You can find further details [[Detecting-platform-properties|here]]!
 
-== The community ==
+== Engaging with our community ==
 
 ''If you have any questions or suggestions, please feel free to get in touch
 with the community via this public

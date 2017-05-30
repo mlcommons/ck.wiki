@@ -317,6 +317,67 @@ Though it is possible to autotuning even large applications, it may be simply to
 
 CK approach allows the community to gradually expose more and more optimizations at different levels (algorithms, models, data sets, MPI, networks, schedulers, source-to-source transformations, compiler flags, compiler passes, instructions, frequency, hardware configurations, etc) via JSON API for SW/HW autotuning and co-design - do not hesitate to use and extend CK autotuning workflows for your own research projects ( [[Compiler-autotuning#ref1|1]] ).
 
+=== Customizing autotuning workflow ===
+
+Based on user feedback we also provided functionality to simplifying customized autotuning.
+You can now describe your own autotuning scenario in a simple JSON file, perform autotuning,
+record results in the repository, plot and reproduce them with just a few simple CK commands.
+
+For example, you can explore some combinations of compiler flags for a given program by creating
+the following JSON file '''my-autotuning.json''':
+
+<pre>
+{
+  "experiment_1_pipeline_update": {
+    "choices_order": [
+      [
+        "##compiler_flags#base_opt"
+      ]
+    ],
+    "choices_selection": [
+      {
+        "notags": "",
+        "choice": ["-Os","-O0","-O1","-O2","-O3"],
+        "default": "-O3",
+        "type": "loop"
+      }
+    ]
+  },
+
+  "repetitions": 1, 
+  "seed": 12345, 
+  "iterations": -1,
+  "sleep":0
+}
+</pre>
+
+and then invoking the following CK command (on Linux, MacOS or Windows):
+<pre>
+ $ ck autotune program:cbench-automotive-susan @my-autotuning.json --new --skip_collaborative --scenario=experiment.tune.compiler.flags --extra_tags=explore
+</pre>
+
+Furthermore, you can use CK customized autotuner on top of your own script (which may compile and run applications or do something else).
+You can find such example in the following CK entry:
+<pre>
+ $ ck find demo:customized-autotuning-via-external-cmd
+</pre>
+
+You can find other demos of customized autotuning such as OpenMP thread tuning or batch size tuning in DNN engines (Caffe, TensorFlow) 
+in the followin grepository:
+<pre>
+ $ ck pull repo --url=https://github.com/dividiti/ck-caffe
+ $ ck pull repo:ck-caffe2
+ $ ck pull repo:ck-tensorflow
+
+ $ ck list script:explore-batch-size-unified-and-customized --all
+</pre>
+
+You can also check shared and unified auto/crowd-tuning scenarios to tune OpenCL-based BLAS libraries such as CLBlast, OpenBLAS threads, batch sizes, etc by invoking 
+<pre>
+ $ ck autotune program
+</pre>
+and selecting appropriate autotuning scenario.
+
 == '''Enabling open computer systems' research''' ==
 
 === Participating in collaborative LLVM optimization and testing (crowd-tuning) ===
