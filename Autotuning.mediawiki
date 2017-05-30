@@ -2,16 +2,21 @@
 
 == Introduction ==
 
-Before using autotuning in CK you should first read [[Getting-started-guide|Getting Started Guide]]
-and how we implement [[Portable-workflows|Portable-workflows]]. The second link also has
-a high-level overview of autotuning opportunities. Basically, our idea is to decouple
-multi-objective autotuning, design exploration machine learning and run-time adaptation
-from compilers, hardware and programs, and just treat them as any physical object 
-(our original background was in physics, quantum electronics and AI) as described in
-[http://arxiv.org/abs/1506.06256 P1] and [https://hal.inria.fr/hal-01054763 P2].
-Furthermore, the community can share workloads, exploration tools, machine learning
-models, data sets, compilers, hardware descriptions as plugins with a unified JSON 
-API and JSON meta information! 
+Before using autotuning in CK you should first read [[Getting-started-guide|Getting Started Guide]],
+[[Portable-workflows|Portable-workflows]], and introduction to 
+[[Compiler-autotuning|CK-powered compiler flag autotuning]]. 
+
+The main idea of CK is to decouple multi-objective autotuning, design exploration machine learning 
+and run-time adaptation from underlying platform (compilers, libraries, OS, hardware) and programs, 
+and just treat them as some physical objects with unified API
+(our original background was in physics, quantum electronics and machine learning) as described in
+[http://arxiv.org/abs/1506.06256 P1], [https://hal.inria.fr/hal-01054763 P2]
+and [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P3].
+
+The community can share workloads, exploration tools, machine learning
+models, data sets, compilers, hardware descriptions as reusable components
+with a unified JSON API and JSON meta information, and then assemble various
+research workflows such as autotuning and predictive modeling as LEGO(tm)! 
 
 We have implemented this approach and successfully used it in many projects shared as 
 reproducible, reusable and extensible CK workflows via GitHub:
