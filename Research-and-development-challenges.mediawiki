@@ -16,7 +16,8 @@ for more than a decade ([https://hal.inria.fr/hal-01006563 new publication model
 [http://cTuning.org/history.html cTuning history]).
 
 Our idea was to enable continuous sharing of artifacts and results 
-along with publications to be validated and improved by the community.
+(such as multi-objective optimization of realistic workloads across diverse hardware
+on a Pareto frontier) along with publications to be validated and improved by the community.
 This would also let the community focus on innovation rather than
 wasting time rebuilding experimental setups from numerous articles.
 
@@ -54,7 +55,7 @@ Thus, researchers can now easily build upon others' work, quickly prototype new 
 validate them with the help of the community (see [http://cknowledge.org/repo public results]), 
 and share back improved artifacts via GitHub! 
 
-Finally, our approach has been backed up by [http://acm.org ACM] 
+Finally, our approach has been backed up by [http://dl.acm.org ACM] 
 and helped initiate and improve [http://cTunin.org/ae Artifact Evaluation] 
 for major computer systems' conferences including PPoPP,PACT and CGO.
 
