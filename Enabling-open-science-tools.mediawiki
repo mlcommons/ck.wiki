@@ -2,7 +2,7 @@
 
 === '''Assorted (offline and online) tools'''<br/> ===
 
-* [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
+* [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with unified JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
 **[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
 **[https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app connected to CK to crowdsource experiments via mobile phones and tablets]
@@ -16,7 +16,7 @@
 **[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
 **[http://github.com/ctuning/ck/wiki Full documentation]
 
-* [https://github.com/llnl/spack - Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers]
+* [https://github.com/llnl/spack Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers]
 * [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
 * [https://www.softwareheritage.org Software Heritage - preserving software]
 * [http://www.prisma-statement.org PRISMA: transparent reporting of systematic reviews and meta-analyses]
