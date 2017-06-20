@@ -18,6 +18,11 @@ and [https://scholar.google.com/citations?view_op=view_citation&citation_for_vie
 
 We expect that you have CK framework already installed on your Windows, Linux or MacOS-based machine.
 
+We suggest you to update already installed CK repositories via
+<pre>
+ $ ck pull all
+</pre>
+
 You can install CK repository with CLBlast library and CK crowd-tuner as following:
 <pre>
  $ ck pull repo:ck-math
