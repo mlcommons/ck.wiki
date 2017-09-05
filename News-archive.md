@@ -9,7 +9,7 @@
 
 # 2017.August 
 
-* [ARM presented CK-powered technology for deep learning co-design at the Embedded Vision Summit](http://dividiti.blogspot.com/2017/09/video-from-arm-presenting-our.html)
+* [ARM presented CK-powered technology for collaborative deep learning co-design at the Embedded Vision Summit](http://dividiti.blogspot.com/2017/09/video-from-arm-presenting-our.html)
 
 # 2017.June 
 
@@ -18,10 +18,12 @@
 # 2017.May 
 
 * [We released CK-powered open-source tools for collaborative SW/HW co-design of AI algorithms](http://cKnowledge.org/ai)
+* Demo of CK-powered AI API with collaboratively optimized DNN is now available [here](http://cknowledge.org/ai/ck-api-demo)
 
 # 2017.March
 
-* We received [CGO test of time award](http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html);
+* We received [CGO test of time award](http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html)
+* [Our CNRS webcast on "Enabling open and reproducible research at computer systems conferences: good, bad and ugly"](http://ctuning-foundation.blogspot.com/2017/09/my-cnrs-webcast-enabling-open-and.html)
 
 # 2017.February
 
