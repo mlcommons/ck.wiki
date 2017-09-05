@@ -1,8 +1,30 @@
 &#91; [[Home|Home]] &#93;
 
-# 2017.February
+# 2017.October
+* [Anton Lokhmotov presents "Community-driven AI/SW/HW co-design and optimisation" at CW Tec Conference on Artificial Intelligence](http://www.cambridgewireless.co.uk/cwtec/speakers/)
+
+# 2017.September 
+* [Microsoft sponsors Azure hosting for CK repository](http://ctuning-foundation.blogspot.fr/2017/09/microsoft-sponsors-non-profit-ctuning.html)
+* [Grigori Fursin presents CK-powered, Community-Driven and Knowledge-Guided Optimisation of AI Applications Across the Whole SW/HW Stack at the ARM Research Summit'17](https://developer.arm.com/research/summit/agenda)
+
+# 2017.August 
+
+* [ARM presented CK-powered technology for deep learning co-design at the Embedded Vision Summit](http://dividiti.blogspot.com/2017/09/video-from-arm-presenting-our.html)
+
+# 2017.June 
+
+* [ACM evaluates CK technology to share experimental workflows in Digital Libraries](http://dl.acm.org/docs/reproducibility.cfm)
+
+# 2017.May 
+
+* [We released CK-powered open-source tools for collaborative SW/HW co-design of AI algorithms](http://cKnowledge.org/ai)
+
+# 2017.March
 
 * We received [CGO test of time award](http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html);
+
+# 2017.February
+
 * CK-powered artifact received distinguished award at CGO'17 (Austin,TX): [paper with AE appendix and CK workflow](http://cTuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf), [GitHub sources](https://github.com/SamAinsworth/reproduce-cgo2017-paper), [CK interactive dashboard snapshot](https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf);
 * Michel Steuwer (University of Edinburgh) blogged about [CK concepts](https://michel-steuwer.github.io/About-CK);
 * We [discussed with the commnunity](http://dividiti.blogspot.fr/2017/01/artifact-evaluation-discussion-session.html) how to use CK to improve Artifact Evaluation for CGO,PPoPP,PACT,RTSS,SC;
