@@ -1,14 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
-=== Papers with our long term vision ===
+=== Articles with our long term vision ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks 
 (Collective Mind, cTuning) in the following recent publications
-(you can download all above references in one '''BibTex''' file
-[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib here]).
+(you can download all above references as 
+[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file]).
 
-* "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [http://bit.ly/ck-date16 PDF] ]
+* "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
 * "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", Anton Lokhmotov and Grigori Fursin, IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference with BibTex] ]
 

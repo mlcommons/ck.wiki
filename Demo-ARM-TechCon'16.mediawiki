@@ -1,8 +1,23 @@
 &#91; [[Home|Home]] &#93;
 
-This demo accompanies our [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems joint ARM-dividiti talk] 
-with the long-term vision how to collaboratively design faster, smaller, more power efficient 
-and more reliable computer systems at ARM TechCon'16.
+This demo accompanies the joint talk "Know Your Workloads: design more efficient systems!"
+by Ed Plowman (Director of Performance Analysis Strategy, SSG ARM)
+and Grigori Fursin (CTO of dividiti and CSO of the non-profit cTuning foundation)
+at ARM TechCon'16 with the following message to the community:
+
+* Increasing Bio-diversity in industry & academia!
+** In other words - Use real content/apps not benchmarks!
+** As we saw earlier the mapping between benchmarks and real apps is unreliable
+** If you are tempted to write a benchmark DON’T!
+** The world needs another benchmark like a hole in the head!
+** Instead use the time you would have spent contributing to useful projects like..
+* ''Workload Automation'' (https://github.com/ARM-software/workload-automation)
+** Provides a way to setup, document and automate workloads for performance experiments
+** Allows for largely automated execution of applications (this is constantly improving)
+** ARM will be basing most of its future performance analysis around this initiative
+* ''Collective Knowledge'' (https://github.com/ctuning/ck ; http://cknowledge.org/repo)
+**  Provides a way to setup, document and automate workflows for performance experiments
+** Crowdsources benchmarking and tuning; applies Data Analytics; easily extensible by the community
 
 === Introduction ===
 
