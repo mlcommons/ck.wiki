@@ -1,9 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
 This demo accompanies the joint talk "Know Your Workloads: design more efficient systems!"
-by [Ed Plowman](https://uk.linkedin.com/in/ed-plowman-b3738b1) (Director of Performance Analysis Strategy, SSG ARM)
-and [Grigori Fursin](http://fursin.net/research.html) (CTO of dividiti and CSO of the non-profit cTuning foundation)
-at [ARM TechCon'16](http://www.armtechcon.com/arm-techcon-2016-technical-papers-announced) 
+by [https://uk.linkedin.com/in/ed-plowman-b3738b1 Ed Plowman] (Director of Performance Analysis Strategy, SSG ARM)
+and [http://fursin.net/research.html Grigori Fursin] (CTO of dividiti and CSO of the non-profit cTuning foundation)
+at [http://www.armtechcon.com/arm-techcon-2016-technical-papers-announced ARM TechCon'16]
 with the following message to the academic and industrial community:
 
 * Increasing Bio-diversity in industry & academia!
