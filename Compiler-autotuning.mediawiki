@@ -397,7 +397,7 @@ We now use this collaborative approach to crowdsource optimization of realistic 
 
 Deep learning is the hottest research topic today thanks to many artificial intelligence and computer vision applications. Still, designing and optimizing deep learning applications is a dark art, mainly because of lack of effective mechanisms for knowledge sharing: in spite of millions of individuals active in this area, the community is not necessarily becoming any wiser! This is because, like the blind men touching the elephant in the famous parable, individual observations do not easily add up to a coherent and comprehensive view of deep learning.
 
-[[http://cknowledge.org/images/ai-cloud.png]]
+[[http://cknowledge.org/_resources/ai-cloud.png]]
 
 That is why we are developing a [http://cKnowledge.org/ai set of open-source tools and public repository of knowledge] based on Collective Knowledge and leveraging capabilities of billions of available mobile and IoT devices to collaboratively benchmark and optimize deep learning (algorithms, libraries, models, data sets) to meet the performance, energy, memory consumption, prediction accuracy and cost requirements for a wide range of applications and for deployment on a wide range of form factors – from IoT to self-driving cars.
 

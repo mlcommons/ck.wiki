@@ -14,7 +14,7 @@ which can run on a required hardware (from supercomputers to highly constrained
 mobile and IoT devices with limited memory, compute power, and energy budget) 
 and with required speed and accuracy.
 
-[[http://cknowledge.org/images/ai-cloud.png]]
+[[http://cknowledge.org/_resources/ai-cloud.png]]
 
 == Unifying AI API using Collective Knowledge Framework ==
 
