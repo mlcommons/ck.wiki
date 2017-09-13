@@ -1,6 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
-= Reference CK publication =
+=== Reference CK publication ===
+
+'''[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability See online PDF]'''
 
  @inproceedings{ck-date16,
     title = {{Collective Knowledge}: towards {R\&D} sustainability},
@@ -11,9 +13,7 @@
     url = {https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability}
  }
 
-''[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Online PDF]''
-
-= All articles with CK-related long term vision =
+=== All articles with CK-related long term vision ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks 
