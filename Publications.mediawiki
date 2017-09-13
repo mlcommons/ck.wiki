@@ -1,6 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
-=== Articles with our long term vision ===
+= Reference CK publication =
+
+ @inproceedings{ck-date16,
+    title = {{Collective Knowledge}: towards {R\&D} sustainability},
+    author = {Fursin, Grigori and Lokhmotov, Anton and Plowman, Ed},
+    booktitle = {Proceedings of the Conference on Design, Automation and Test in Europe (DATE'16)},
+    year = {2016},
+    month = {March},
+    url = {https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability}
+ }
+
+''[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability Online PDF]''
+
+= All articles with CK-related long term vision =
 
 You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks 
