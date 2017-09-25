@@ -10,6 +10,7 @@ Please, feel free to add new or improve existing entries while supporting Linux,
 
 
 
+
 === android.sdk (Android SDK) ===
 
 Auto-detect?: yes
@@ -256,7 +257,7 @@ Auto-detect?: yes
 <br>Environment variable: <b>CK_ENV_COMPILER_GFORTRAN</b>
 
 Host OS tags: <i></i>
-<br>Target OS tags: <i>mingw,linux</i>
+<br>Target OS tags: <i>mingw,windows,linux</i>
 
 Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.gfortran link]</i>
 
@@ -394,6 +395,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:compiler.pencilcc (--target_os={CK OS UOA})</b>
 
 
+=== compiler.perl (Perl) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_COMPILER_PERL</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/compiler.perl link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:compiler.perl (--target_os={CK OS UOA})</b>
+
+
 === compiler.pgi (PGI compiler) ===
 
 Auto-detect?: no
@@ -506,20 +523,20 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:compiler.xsb (--target_os={CK OS UOA})</b>
 
 
-=== dataset.KITTI (KITTI dataset) ===
+=== dataset.coco (COCO dataset) ===
 
 Auto-detect?: yes
-<br>Environment variable: <b>CK_ENV_DATASET_KITTI</b>
+<br>Environment variable: <b>CK_ENV_DATASET_COCO</b>
 
 Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.KITTI link]</i>
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.coco link]</i>
 
-Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
-<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
-How to detect: <b>ck detect soft:dataset.KITTI (--target_os={CK OS UOA})</b>
+How to detect: <b>ck detect soft:dataset.coco (--target_os={CK OS UOA})</b>
 
 
 === dataset.imagenet.aux (ImageNet dataset (aux)) ===
@@ -554,6 +571,22 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to detect: <b>ck detect soft:dataset.imagenet.val (--target_os={CK OS UOA})</b>
 
 
+=== dataset.imagenet.val.kann (ImageNet dataset (validation, KaNN)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_IMAGENET_VAL_KANN</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-kann/tree/master/soft/dataset.imagenet.val.kann link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-kann ck-kann]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-kann</i>
+
+How to detect: <b>ck detect soft:dataset.imagenet.val.kann (--target_os={CK OS UOA})</b>
+
+
 === dataset.imagenet.val.lmdb (ImageNet dataset (validation, LMDB)) ===
 
 Auto-detect?: yes
@@ -568,6 +601,150 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
 
 How to detect: <b>ck detect soft:dataset.imagenet.val.lmdb (--target_os={CK OS UOA})</b>
+
+
+=== dataset.kitti (KITTI dataset) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_KITTI</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.kitti link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:dataset.kitti (--target_os={CK OS UOA})</b>
+
+
+=== dataset.pet (The Oxford-IIIT PET Dataset) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_PET</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.pet link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:dataset.pet (--target_os={CK OS UOA})</b>
+
+
+=== dataset.tensorflow.imagenet.aux (TensorFlow Imagenet dataset aux (net and weights)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_TENSORFLOW_AUX</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.tensorflow.imagenet.aux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:dataset.tensorflow.imagenet.aux (--target_os={CK OS UOA})</b>
+
+
+=== dataset.tensorflow.imagenet.stripped.aux (TensorFlow Imagenet stripped dataset aux (net and weights)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_TENSORFLOW_STRIPPED_AUX</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.tensorflow.imagenet.stripped.aux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:dataset.tensorflow.imagenet.stripped.aux (--target_os={CK OS UOA})</b>
+
+
+=== dataset.tensorflow.imagenet.val () ===
+
+Auto-detect?: no
+<br>Environment variable: <b></b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/dataset.tensorflow.imagenet.val link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:dataset.tensorflow.imagenet.val (--target_os={CK OS UOA})</b>
+
+
+=== dataset.voc (VOC dataset) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DATASET_VOC</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.voc link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+How to detect: <b>ck detect soft:dataset.voc (--target_os={CK OS UOA})</b>
+
+
+=== demo.squeezedet (SqueezeDet demo) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_DEMO_SQUEEZEDET</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/demo.squeezedet link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:demo.squeezedet (--target_os={CK OS UOA})</b>
+
+
+=== env.msys2 (msys2) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MSYS2</b>
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/env.msys2 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:env.msys2 (--target_os={CK OS UOA})</b>
+
+
+=== lib.acl (ARM Compute Library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_ACL</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.acl link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.acl (--target_os={CK OS UOA})</b>
 
 
 === lib.android.aux (Android auxilary libraries and tools (outdated)) ===
@@ -618,6 +795,22 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to detect: <b>ck detect soft:lib.caffe (--target_os={CK OS UOA})</b>
 
 
+=== lib.caffe2 (Facebook Caffe2 framework) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_CAFFE2</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-caffe2/tree/master/soft/lib.caffe2 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-caffe2 ck-caffe2]
+<br>How to get: <i>ck pull repo:ck-caffe2</i>
+
+How to detect: <b>ck detect soft:lib.caffe2 (--target_os={CK OS UOA})</b>
+
+
 === lib.cjson (cJSON library) ===
 
 Auto-detect?: no
@@ -632,6 +825,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.cjson (--target_os={CK OS UOA})</b>
+
+
+=== lib.cjson.2013 (cJSON library) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_CJSON</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.cjson.2013 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.cjson.2013 (--target_os={CK OS UOA})</b>
 
 
 === lib.clblas (clBLAS library) ===
@@ -776,6 +985,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.freeglut (--target_os={CK OS UOA})</b>
+
+
+=== lib.gbenchmark (Google Benchmark library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_GBENCHMARK</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.gbenchmark link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.gbenchmark (--target_os={CK OS UOA})</b>
 
 
 === lib.gflags (GFlags library) ===
@@ -952,6 +1177,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.libdnn (--target_os={CK OS UOA})</b>
+
+
+=== lib.libjpeg (libjpeg library) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_LIB_LIBJPEG</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.libjpeg link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.libjpeg (--target_os={CK OS UOA})</b>
 
 
 === lib.lmdb (LMDB library) ===
@@ -1146,6 +1387,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.protobuf.host (--target_os={CK OS UOA})</b>
 
 
+=== lib.qt (Qt library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_QT</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.qt link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.qt (--target_os={CK OS UOA})</b>
+
+
 === lib.rtl.milepost.codelet (MILEPOST codelet run-time library) ===
 
 Auto-detect?: no
@@ -1224,6 +1481,22 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <b>ck detect soft:lib.tensorflow (--target_os={CK OS UOA})</b>
+
+
+=== lib.tensorflow.make (TensorFlow library (via make)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TF</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/lib.tensorflow.make link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:lib.tensorflow.make (--target_os={CK OS UOA})</b>
 
 
 === lib.tensorrt (TensorRT engine) ===
@@ -1354,7 +1627,39 @@ Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
 How to detect: <b>ck detect soft:model.caffe (--target_os={CK OS UOA})</b>
 
 
-=== model.squeezedet (SquezeDet TensorFlow model) ===
+=== model.caffe2 (Caffe2 model (net and weights)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MODEL_CAFFE2</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-caffe2/tree/master/soft/model.caffe2 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-caffe2 ck-caffe2]
+<br>How to get: <i>ck pull repo:ck-caffe2</i>
+
+How to detect: <b>ck detect soft:model.caffe2 (--target_os={CK OS UOA})</b>
+
+
+=== model.kann (KaNN model (net and weights)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MODEL_KANN</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-kann/tree/master/soft/model.kann link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-kann ck-kann]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-kann</i>
+
+How to detect: <b>ck detect soft:model.kann (--target_os={CK OS UOA})</b>
+
+
+=== model.squeezedet (TensorFlow model - SqueezeDet) ===
 
 Auto-detect?: yes
 <br>Environment variable: <b>CK_ENV_MODEL_SQUEEZEDET</b>
@@ -1384,6 +1689,38 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <b>ck detect soft:model.tensorflow (--target_os={CK OS UOA})</b>
+
+
+=== model.tensorflow-model (TensorFlow model(from API)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MODEL_TENSORFLOW_API</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/model.tensorflow-model link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:model.tensorflow-model (--target_os={CK OS UOA})</b>
+
+
+=== model.tensorflow-models-api (TensorFlow models) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TENSORFLOW_MODELS</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/model.tensorflow-models-api link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:model.tensorflow-models-api (--target_os={CK OS UOA})</b>
 
 
 === perf.likwid (Likwid tool) ===
@@ -1482,6 +1819,22 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:script.ck (--target_os={CK OS UOA})</b>
 
 
+=== sdk.kann (KaNN Development Package) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_SDK_KANN</b>
+
+Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-kann/tree/master/soft/sdk.kann link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-kann ck-kann]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-kann</i>
+
+How to detect: <b>ck detect soft:sdk.kann (--target_os={CK OS UOA})</b>
+
+
 === sdk.microsoft (Microsoft SDK) ===
 
 Auto-detect?: yes
@@ -1578,7 +1931,7 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:tool.cere (--target_os={CK OS UOA})</b>
 
 
-=== tool.cltune (CLTune tool) ===
+=== tool.cltune (CLTune autotuner) ===
 
 Auto-detect?: no
 <br>Environment variable: <b>CK_ENV_TOOL_CLTUNE</b>
@@ -1736,4 +2089,20 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:tool.thrift (--target_os={CK OS UOA})</b>
+
+
+=== utils.unix.win (Unix Utils for Windows) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_UTILS_UNIX_WIN</b>
+
+Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/utils.unix.win link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:utils.unix.win (--target_os={CK OS UOA})</b>
 

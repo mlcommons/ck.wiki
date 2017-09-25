@@ -37,14 +37,17 @@ and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/4
 In the mean time, you can add your modules manually at the end of this list.
 
 
-
-
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
 <br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
 <br>How to get: <i>ck pull repo:ck-analytics</i>
 
+Actions (functions):
+
+* ''ask'' - ask AI advice via CK JSON API and CK DNN engines
+* ''browse'' - CK-AI dashboard
+* ''show'' - access available CK-AI self-optimizing functions
 
 === ae.person.table (ck-web-artifact-evaluation) ===
 
@@ -100,7 +103,9 @@ Actions (functions):
 * ''add'' - add apk
 * ''detect'' - detect installed APKs
 * ''install'' - install APK
+* ''list_installed'' - List the apks installed on a target device
 * ''uninstall'' - uninstall APK
+* ''uninstall_all'' - Uninstall all application on a target device
 
 === award (ck-dissemination-modules) ===
 
@@ -117,9 +122,21 @@ Desc: caffe CK front-end
 
 Actions (functions):
 
+* ''autotune'' - autotune Caffe
 * ''crowdbench'' - crowd-benchmark caffe
 * ''demo'' - classification demo using webcam
-* ''replay'' - replay experiment
+
+=== caffe2 (ck-caffe2) ===
+
+Desc: caffe2 CK front-end
+<br>CK Repo URL: [https://github.com/ctuning/ck-caffe2 ck-caffe2]
+<br>How to get: <i>ck pull repo:ck-caffe2</i>
+
+Actions (functions):
+
+* ''autotune'' - autotune Caffe2 workloads
+* ''crowdbench'' - crowd-benchmark caffe2
+* ''replay'' - replay caffe2 experiment
 
 === cfg (default) ===
 
@@ -144,6 +161,17 @@ Desc: universal classifications
 <br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
 <br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
 
+
+=== clblast (ck-crowdtuning) ===
+
+Desc: CK wrapper for CLBlast to enable collaborative optimization
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''autotune'' - autotune CLBlast via CK
+* ''crowdtune'' - crowdtune CLBlast via CK
 
 === compiler (ck-autotuning) ===
 
@@ -303,8 +331,11 @@ Desc: dissemination: publications (can be interactive)
 
 Actions (functions):
 
+* ''convert_to_live_ck_report'' - convert tex article to live ck report
+* ''copy_file'' - copy file from an entry to current directory
 * ''generate'' - generate research paper title
 * ''html_viewer'' - view experiment as html
+* ''preprocess'' - preprocess LaTex papers
 
 === dissemination.publication.artifact (ck-dissemination-modules) ===
 
@@ -334,16 +365,6 @@ Desc: dissemination: workhsop titles
 <br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
 
 
-=== dnn-desktop-demo (crowdsource-video-experiments-on-desktop) ===
-
-Desc: CK front-end for DNN desktop demo
-<br>CK Repo URL: [https://github.com/dividiti/crowdsource-video-experiments-on-desktop crowdsource-video-experiments-on-desktop]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/crowdsource-video-experiments-on-desktop</i>
-
-Actions (functions):
-
-* ''run'' - run desktop demo
-
 === docker (ck-docker) ===
 
 Desc: abstracting docker
@@ -371,6 +392,8 @@ Actions (functions):
 * ''resolve'' - resolve all dependencies for a given software
 * ''set'' - prepare and set environment for a given software
 * ''show'' - show all installed software environments
+* ''virtual'' - pre-load environment for the shell
+* ''xset'' - set env for command line (pre-set various flags)
 
 === experiment (ck-analytics) ===
 
@@ -404,9 +427,23 @@ Actions (functions):
 
 === experiment.bench.caffe (ck-caffe) ===
 
-Desc: crowd-benchmark Caffe library
+Desc: crowd-benchmark DNN libraries and models (Caffe - dev)
 <br>CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
 <br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+
+Actions (functions):
+
+* ''browse'' - browse public results
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - show info for all layers
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+
+=== experiment.bench.caffe2 (ck-caffe2) ===
+
+Desc: crowd-benchmark DNN libraries and models (Caffe2)
+<br>CK Repo URL: [https://github.com/ctuning/ck-caffe2 ck-caffe2]
+<br>How to get: <i>ck pull repo:ck-caffe2</i>
 
 Actions (functions):
 
@@ -414,34 +451,50 @@ Actions (functions):
 * ''replay'' - replay experiment (TBD)
 * ''show'' - show results
 
-=== experiment.bench.caffe.mobile (ck-caffe) ===
+=== experiment.bench.dnn (ck-crowdtuning) ===
 
-Desc: crowd-benchmark Caffe library using mobile devices
-<br>CK Repo URL: [https://github.com/dividiti/ck-caffe ck-caffe]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
-
-Actions (functions):
-
-* ''generate'' - generate scenario to crowdsource benchmarking/optimization of Caffe on Android devices
-* ''process'' - process raw results from mobile devices
-* ''process_unexpected_behavior'' - record unexpected behavior
-* ''show'' - show results
-
-=== experiment.bench.dnn.mobile (ck-crowdtuning) ===
-
-Desc: crowd-benchmark DNN libraries using mobile devices
+Desc: crowd-benchmark DNN libraries and models
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
 Actions (functions):
 
+* ''browse'' - browse public results
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - show info for all layers
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+
+=== experiment.bench.dnn.desktop (ck-crowdsource-dnn-optimization) ===
+
+Desc: crowd-benchmark DNN libraries and models (training - on-going)
+<br>CK Repo URL: [https://github.com/dividiti/ck-crowdsource-dnn-optimization ck-crowdsource-dnn-optimization]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-crowdsource-dnn-optimization</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''process_results'' - process results (possibly on remote server)
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+* ''submit'' - submit statistics to repository
+
+=== experiment.bench.dnn.mobile (ck-crowdtuning) ===
+
+Desc: crowd-benchmark DNN libraries and models using mobile devices
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''generate'' - generate scenarios
 * ''process'' - process raw results from mobile devices
 * ''process_unexpected_behavior'' - record unexpected behavior
 * ''show'' - show results
 
 === experiment.bench.tensorflow (ck-tensorflow) ===
 
-Desc: crowd-benchmark TensorFlow library
+Desc: crowd-benchmark DNN libraries and models (TensorFlow)
 <br>CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
@@ -541,6 +594,10 @@ Actions (functions):
 
 * ''crowdsource'' - crowdsource these experiments
 * ''html_viewer'' - view solutions in html
+* ''process_interactive_graph'' - prepare graph for interactive reports (internal)
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+* ''show'' - prepare graph for interactive reports
 
 === experiment.tune.compiler.flags.gcc (ck-crowdtuning) ===
 
@@ -594,9 +651,22 @@ Actions (functions):
 * ''prune'' - prune compiler flags to find minimal set of choices
 * ''replay'' - replay optimization
 
+=== experiment.tune.compiler.flags.gcc.fuzz (ck-crowdtuning) ===
+
+Desc: fuzz GCC compiler flags (search for bugs)
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - reduce compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
 === experiment.tune.compiler.flags.gcc.s (ck-crowdtuning) ===
 
-Desc: auto/crowd-tune GCC compiler flags (minimize code size, do not degrade execution time)
+Desc: auto/crowd-tune GCC compiler flags (minimize total binary size, do not degrade execution time)
 <br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
 <br>How to get: <i>ck pull repo:ck-crowdtuning</i>
 
@@ -659,6 +729,19 @@ Actions (functions):
 * ''prune'' - prune compiler flags to find minimal set of choices
 * ''replay'' - replay optimization
 
+=== experiment.tune.compiler.flags.llvm.fuzz (ck-crowdtuning) ===
+
+Desc: explore LLVM compiler flags
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
 === experiment.tune.compiler.flags.llvm.x (ck-crowdtuning) ===
 
 Desc: auto/crowd-tune LLVM compiler flags (do not degrade execution time, do not degrade code size)
@@ -685,6 +768,59 @@ Actions (functions):
 * ''prune'' - prune compiler flags to find minimal set of choices
 * ''replay'' - replay optimization
 
+=== experiment.tune.custom.dimensions (ck-crowdtuning) ===
+
+Desc: autotune custom pipeline dimensions
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune optimizations to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.dnn.batch_size (ck-crowdtuning) ===
+
+Desc: explore DNN batch size
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune final solution to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.openblas.threads (ck-crowdtuning) ===
+
+Desc: explore OpenBLAS number of threads
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune final solution to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.opencl.clblast (ck-crowdtuning) ===
+
+Desc: auto/crowd-tune OpenCL-based CLBlast (GFLOPs)
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''browse'' - browse public results
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - show info for all layers
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show results
+
 === experiment.tune.opencl.lws.e (ck-crowdtuning) ===
 
 Desc: auto/crowd-tune OpenCL local work size (execution time)
@@ -709,6 +845,19 @@ Actions (functions):
 * ''crowdsource'' - crowdsource these experiments
 * ''html_viewer'' - view solutions in html
 * ''prune'' - prune compiler flags to find minimal set of choices
+* ''replay'' - replay optimization
+
+=== experiment.tune.openmp.threads (ck-crowdtuning) ===
+
+Desc: explore OpenMP number of threads
+<br>CK Repo URL: [https://github.com/ctuning/ck-crowdtuning ck-crowdtuning]
+<br>How to get: <i>ck pull repo:ck-crowdtuning</i>
+
+Actions (functions):
+
+* ''crowdsource'' - crowdsource these experiments
+* ''html_viewer'' - view solutions in html
+* ''prune'' - prune final solution to find minimal set of choices
 * ''replay'' - replay optimization
 
 === experiment.user (ck-crowdtuning) ===
@@ -738,8 +887,9 @@ Actions (functions):
 
 * ''merge_dicts'' - merge dictionaries in 2 files
 * ''process_all_files_recursively'' - process all files recursively using some action
-* ''refresh_json'' - update json file
+* ''refresh_json'' - update and sort json file
 * ''replace_string_in_file'' - replace string in a file
+* ''sort_json_file'' - sort JSON file
 
 === gemmbench.crowdtuning (gemmbench) ===
 
@@ -853,7 +1003,24 @@ Actions (functions):
 
 * ''analyze'' - analyze variation of experimental results including multiple expected values
 * ''geometric_mean'' - calculating geometric mean
+* ''process_plus_minus'' - convert plus minus vars to user friendly strings
 * ''speedup'' - analyze speedup
+
+=== milepost (reproduce-milepost-project) ===
+
+Desc: demonstrating MILEPOST technology powered by Collective Knowledge Framework
+<br>CK Repo URL: [https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]
+<br>How to get: <i>ck pull repo:reproduce-milepost-project</i>
+
+Actions (functions):
+
+* ''ask_ai'' - access MILEPOST AI via unified CK JSON API
+* ''ask_ai_web'' - use machine learning to predict compiler flags
+* ''dashboard'' - open dashboard
+* ''remote_xsb'' - access XSB remotely on devices with constraint memory
+* ''remote_xsb_api'' - XSB remote CK API
+* ''show'' - render dashboard
+* ''show_json'' - return json instead of HTML
 
 === model (ck-analytics) ===
 
@@ -867,6 +1034,20 @@ Actions (functions):
 * ''convert_to_csv'' - convert table to CSV
 * ''use'' - use existing model to predict values
 * ''validate'' - validate predictive model (detect mispredictions, calculate RMSE, etc)
+
+=== model.image.classification (ck-analytics) ===
+
+Desc: classify image using various models such as DNN
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: <i>ck pull repo:ck-analytics</i>
+
+Actions (functions):
+
+* ''ask_ai_web'' - classify user images to crowd-tune CK-DNN and create collective training set
+* ''dashboard'' - open dashboard
+* ''html_viewer'' - user-friendly html view
+* ''show'' - show dashboard
+* ''show_json'' - return json instead of html
 
 === model.r (ck-analytics) ===
 
@@ -890,6 +1071,17 @@ Actions (functions):
 * ''build'' - build predictive model
 * ''convert_categories_to_floats'' - convert categories to floats
 * ''validate'' - validate predictive model
+
+=== model.tensorflowapi (ck-tensorflow) ===
+
+Desc: Tensorflow Model configured with Tensorflow Object Detection API
+<br>CK Repo URL: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+Actions (functions):
+
+* ''eval'' - Evaluate model 
+* ''train'' - Train model
 
 === module (default) ===
 
@@ -939,6 +1131,7 @@ Desc: description of operating systems (OS)
 Actions (functions):
 
 * ''convert_to_cygwin_path'' - convert win path to cygwin path
+* ''convert_to_cygwin_paths'' - convert multiple paths to cygwin paths
 * ''convert_uid_to_alias'' - convert UID to alias (UID) for user-friendly printing
 * ''find_close'' - find the most close description for the host OS
 * ''lib_path_export_script'' - generates shell script for exporting library path variables for the given platform
@@ -952,11 +1145,22 @@ Desc: managing software packages (installing tools, registering in CK environmen
 
 Actions (functions):
 
+* ''distribute'' - prepare distribution
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
 * ''prepare_install_path'' - prepare install path for packages
 * ''rebuild_deps'' - rebuild dependencies using packages
 * ''setup'' - setup package (only register environment but do not install it)
 * ''show'' - show packages
+
+=== paper (ck-dissemination-modules) ===
+
+Desc: CK wrapper for articles
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
+
+Actions (functions):
+
+* ''preprocess'' - process article
 
 === person (ck-dissemination-modules) ===
 
@@ -1101,6 +1305,7 @@ Actions (functions):
 * ''cp'' - copy program
 * ''crowdtune'' - crowdtune program
 * ''pipeline'' - universal program compilation and execution pipeline (workflow)
+* ''prepare_table_with_results'' - prepare HTML/TEX table with results
 * ''process_in_dir'' - process program in a given directory (clean, compile or run)
 * ''run'' - run a given program
 * ''select_uoa'' - select program UOA in console mode
@@ -1158,6 +1363,7 @@ Actions (functions):
 * ''replay'' - replay solution
 * ''run'' - perform program optimization
 * ''show'' - show results via web service
+* ''show_json'' - return json instead of html in show
 * ''test'' - test remote access
 
 === program.optimization.mobile (ck-crowdtuning) ===
@@ -1179,6 +1385,9 @@ Desc: check program output
 <br>CK Repo URL: [https://github.com/ctuning/ck-autotuning ck-autotuning]
 <br>How to get: <i>ck pull repo:ck-autotuning</i>
 
+Actions (functions):
+
+* ''check_numerical'' - check numerical program output with threshold
 
 === program.species (ck-autotuning) ===
 
@@ -1195,6 +1404,7 @@ Desc: program semantic features
 
 Actions (functions):
 
+* ''calculate_similarity'' - calculate similarity between programs based on MILEPOST features
 * ''extract'' - extract program static milepost features
 
 === qr-code (ck-web) ===
@@ -1215,6 +1425,7 @@ Desc: CK repositories
 Actions (functions):
 
 * ''add'' - register new repository in CK
+* ''browse'' - show remote repo in a browser
 * ''create'' - register new repository in CK
 * ''delete'' - remove repository from CK
 * ''deps'' - resolve dependencies on other repositories for a given repository
@@ -1227,8 +1438,9 @@ Actions (functions):
 * ''recache'' - recache all local repositories (to speed up search)
 * ''remove'' - remove repository from CK
 * ''renew'' - renew repository (remove fully and pull again)
+* ''reset'' - reset git repos (default branch)
 * ''rm'' - remove repository from CK
-* ''show'' - show remote repo in a browser
+* ''show'' - show repositories and their status
 * ''unzip'' - unzip entries from an archive to a given CK repository
 * ''update'' - update repository description
 * ''where'' - find local path to a given repository
@@ -1242,6 +1454,7 @@ Desc: preparing experimental reports (html)
 
 Actions (functions):
 
+* ''copy_file'' - copy file from report entry to current directory
 * ''html_viewer'' - view report as html
 
 === research.topic (ck-dissemination-modules) ===
@@ -1268,6 +1481,17 @@ Actions (functions):
 
 * ''run'' - run a given script (host OS dependent)
 
+=== slide (ck-dissemination-modules) ===
+
+Desc: individual slides
+<br>CK Repo URL: [https://github.com/ctuning/ck-dissemination-modules.git ck-dissemination-modules]
+<br>How to get: <i>ck pull repo:ck-dissemination-modules</i>
+
+Actions (functions):
+
+* ''convert'' - convert to various format
+* ''prepare_for_latex'' - prepare slide for latex
+
 === soft (ck-env) ===
 
 Desc: managing software (registering in CK environment)
@@ -1279,6 +1503,7 @@ Actions (functions):
 * ''check'' - check is given software is already installed and register it in the CK or install it if package exists (the same as 'detect')
 * ''check_target'' - check that host and target OS is supported
 * ''detect'' - detect is given software is already installed and register it in the CK or install it if package exists (the same as 'check')
+* ''find_config_file'' - find installation JSON file
 * ''get_version'' - low-level function to get version (will be substituted)
 * ''internal_detect'' - detect version of a given software (internal)
 * ''print_help'' - print help for this software entry
@@ -1296,6 +1521,7 @@ Desc: preparing experimental tables (txt,html)
 Actions (functions):
 
 * ''draw'' - draw experiment table (in txt or html)
+* ''prepare'' - prepare table (in HTML and TEX)
 
 === tensorflow (ck-tensorflow) ===
 
@@ -1305,6 +1531,7 @@ Desc: TensorFlow CK front-end
 
 Actions (functions):
 
+* ''autotune'' - autotune TensorFlow workloads
 * ''crowdbench'' - crowd-benchmark TensorFlow
 * ''replay'' - replay experiment
 
