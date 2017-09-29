@@ -196,6 +196,31 @@ clean up and systematize your local files while rebuilding and sharing
 native experimental workflows, and taking the advantage of the latest 
 software environment!
 
+== Configuring internal kernel parameters ==
+
+It is possible to see internal kernel parameters via
+<pre>
+ $ ck set kernel
+</pre>
+
+It is possible to change any kernel parameter, for example to let CK 
+install software packages to env entries (will be explained later) via
+
+<pre>
+ $ ck set kernel var.install_to_env=yes
+</pre>
+
+It is possible to unset variable via
+
+<pre>
+ $ ck set kernel var.install_to_env=
+</pre>
+
+It is possible to setup kernel in a user-friendly way from the shell as following
+<pre>
+ $ ck setup kernel
+</pre>
+
 == Converting ad-hoc scripts and data sets into CK components with JSON API ==
 
 === Creating research project repository ===
