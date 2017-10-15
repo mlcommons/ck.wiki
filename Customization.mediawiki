@@ -60,11 +60,15 @@ of packages - whenever you remove a given env, package will be also automaticall
 You can turn on this mode simply via
 ```
  $ ck setup kernel --var.install_to_env=yes
+or               
+ $ ck set kernel var.install_to_env=yes
 ```
 
 You can turn it off via
 ```
  $ ck setup kernel --var.install_to_env=no
+or
+ $ ck set kernel var.install_to_env=no
 ```
 
 Note that when package installation starts (and not yet completed), 
@@ -73,6 +77,22 @@ installation failed, you will still have a temporal env entry which can
 be easily deleted via
 ```
  $ ck rm env:* --tags=tmp -f
+```
+
+== Selecting stable channel for packages ==
+
+We added beta functionality to select different channels when installing packages.
+For example, you can specify to use only "stable" channel as following:
+
+```
+$ ck set kernel var.package_channel=stable
+```
+
+In such case, CK will add tag "channel-stable" when installing all packages.
+You can revert back to development mode (all packages are visible) via
+
+```
+$ ck set kernel var.package_channel=
 ```
 
 == Questions ==
