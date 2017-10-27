@@ -37,6 +37,7 @@ and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/4
 In the mean time, you can add your modules manually at the end of this list.
 
 
+
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
@@ -154,6 +155,7 @@ Actions (functions):
 
 * ''make'' - make next choice in multi-dimensional space
 * ''select_list'' - select from a list of choices in console mode
+* ''select_uoa'' - improved version of UOA selector over the version from CK kernel
 
 === class (ck-dissemination-modules) ===
 
@@ -387,9 +389,11 @@ Desc: software environments (to abstract multiple tools and their versions)
 Actions (functions):
 
 * ''clean'' - remote env entry and installed package
+* ''get_all_versions_in_deps'' - get all versions from deps (recursively)
 * ''prune_search_list'' - prune search list by no_tags
 * ''refresh'' - refresh environment setup (re-setup related software version)
 * ''resolve'' - resolve all dependencies for a given software
+* ''rmtmp'' - remove tmp entries (when installation to env entry failed)
 * ''set'' - prepare and set environment for a given software
 * ''show'' - show all installed software environments
 * ''virtual'' - pre-load environment for the shell
@@ -411,13 +415,17 @@ Actions (functions):
 * ''filter'' - filter / pre-process data
 * ''get'' - get points from multiple entries
 * ''get_all_meta'' - get all meta information from all entries
+* ''get_and_cache_results'' - get and cache experimental results
 * ''get_log_path'' - get log path
+* ''get_unique_keys_from_list'' - get unique keys from list of experiments
 * ''html_viewer'' - view experiment as html
 * ''list_points'' - list all points in a given entry
 * ''load_point'' - load all info about a given point (and subpoint)
 * ''log'' - log experiments
 * ''multi_stat_analysis'' - perform statistical analysis (with multiple points at the same time)
 * ''pack'' - pack experiments
+* ''prepare_html_selector'' - prepare HTML selector
+* ''prepare_selector'' - prepare first level of experiments with pruning
 * ''replay'' - replay experiment == the same as reproduce
 * ''reproduce'' - reproduce/replay/rerun a given experiment
 * ''rerun'' - rerun experiment == the same as reproduce
@@ -926,6 +934,46 @@ Actions (functions):
 
 * ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
 
+=== ia3-2017-paper16-figure5a (IA3_Paper16_ArtifactEvaluation) ===
+
+Desc: Experimental workflow to verify results in Figure 5
+<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
+<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
+
+Actions (functions):
+
+* ''run_expt'' - 
+
+=== ia3-2017-paper16-table2 (IA3_Paper16_ArtifactEvaluation) ===
+
+Desc: Experimental workflow to verify results in Table 2
+<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
+<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
+
+Actions (functions):
+
+* ''run_expt'' - 
+
+=== ia3-2017-paper16-table3a (IA3_Paper16_ArtifactEvaluation) ===
+
+Desc: Experimental workflow to verify results in Table 3 (Varying T)
+<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
+<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
+
+Actions (functions):
+
+* ''run_expt'' - 
+
+=== ia3-2017-paper16-table3b (IA3_Paper16_ArtifactEvaluation) ===
+
+Desc: Experimental workflow to verify results in Table 3 (Varying C)
+<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
+<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
+
+Actions (functions):
+
+* ''run_expt'' - 
+
 === index (default) ===
 
 Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search
@@ -957,7 +1005,19 @@ Desc: kernel configuration
 
 Actions (functions):
 
+* ''set'' - set variable in kernel
 * ''setup'' - setup CK (user, license, indexing, web service, etc)
+
+=== lift-benchmark (ck-lift) ===
+
+Desc: 
+<br>CK Repo URL: [https://github.com/lift-project/ck-lift ck-lift]
+<br>How to get: <i>ck pull repo --url=https://github.com/lift-project/ck-lift</i>
+
+Actions (functions):
+
+* ''prepare'' - Prepare a lift benchmark
+* ''run'' - Run a lift benchmark
 
 === machine (ck-env) ===
 
@@ -1005,6 +1065,16 @@ Actions (functions):
 * ''geometric_mean'' - calculating geometric mean
 * ''process_plus_minus'' - convert plus minus vars to user friendly strings
 * ''speedup'' - analyze speedup
+
+=== me (ck-env) ===
+
+Desc: 
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+Actions (functions):
+
+* ''make'' - joke
 
 === milepost (reproduce-milepost-project) ===
 
@@ -1093,17 +1163,6 @@ Actions (functions):
 * ''add'' - add new module (aka plugin, wrapper, container) with a dummy python code
 * ''show'' - list all modules with their actions (txt, html, mediawiki)
 
-=== ogl-bug (shader-compiler-bugs) ===
-
-Desc: CK wrapper for OpenGL bug reports from Imperial
-<br>CK Repo URL: [https://github.com/dividiti/shader-compiler-bugs shader-compiler-bugs]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/shader-compiler-bugs</i>
-
-Actions (functions):
-
-* ''dashboard'' - show OpenCL bugs dashboard
-* ''show'' - show bugs
-
 === opencl-bug (ck-clsmith) ===
 
 Desc: CK wrapper for OpenCL bug reports from Imperial
@@ -1149,6 +1208,7 @@ Actions (functions):
 * ''install'' - install CK package (download a tool if needed, install it, and register environment
 * ''prepare_install_path'' - prepare install path for packages
 * ''rebuild_deps'' - rebuild dependencies using packages
+* ''reinstall'' - reinstall package if already installed
 * ''setup'' - setup package (only register environment but do not install it)
 * ''show'' - show packages
 
@@ -1437,6 +1497,8 @@ Actions (functions):
 * ''push'' - if a given repository is shared shared, push and commit it to GIT
 * ''recache'' - recache all local repositories (to speed up search)
 * ''remove'' - remove repository from CK
+* ''ren'' - rename repo
+* ''rename'' - rename repo
 * ''renew'' - renew repository (remove fully and pull again)
 * ''reset'' - reset git repos (default branch)
 * ''rm'' - remove repository from CK
@@ -1502,10 +1564,12 @@ Actions (functions):
 
 * ''check'' - check is given software is already installed and register it in the CK or install it if package exists (the same as 'detect')
 * ''check_target'' - check that host and target OS is supported
+* ''compare_versions'' - compare two versions (in list)
 * ''detect'' - detect is given software is already installed and register it in the CK or install it if package exists (the same as 'check')
 * ''find_config_file'' - find installation JSON file
 * ''get_version'' - low-level function to get version (will be substituted)
 * ''internal_detect'' - detect version of a given software (internal)
+* ''list_all_files'' - list all files including directories
 * ''print_help'' - print help for this software entry
 * ''search_tool'' - search tool in pre-defined paths
 * ''setup'' - setup CK environment for a given software
