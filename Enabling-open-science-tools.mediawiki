@@ -3,6 +3,7 @@
 === '''Assorted (offline and online) tools'''<br/> ===
 
 * [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with unified JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
+**[http://cKnowledge.org/ai-artifacts Browse] reusable AI artifacts in the CK format
 **[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
 **[https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app connected to CK to crowdsource experiments via mobile phones and tablets]
