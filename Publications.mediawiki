@@ -36,3 +36,8 @@ of our collaborative experimentation and knowledge management frameworks
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
 ''If you find CK useful, feel free to reference any of the above publications in your reports.''
+
+=== All related research publications from dividiti founders ===
+* [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Grigori Fursin (Google Scholar)]
+* [http://dblp.uni-trier.de/pers/hd/l/Lokhmotov:Anton Anton Lokhmotov (DBLP)]
+* [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html Test of time award for CGO'07 paper]
