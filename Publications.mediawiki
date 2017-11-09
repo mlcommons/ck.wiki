@@ -40,4 +40,4 @@ of our collaborative experimentation and knowledge management frameworks
 === All related research publications from dividiti founders ===
 * [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Grigori Fursin (Google Scholar)]
 * [http://dblp.uni-trier.de/pers/hd/l/Lokhmotov:Anton Anton Lokhmotov (DBLP)]
-* [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html Test of time award for CGO'07 paper]
+* [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html Test of time award for our CGO'07 paper]
