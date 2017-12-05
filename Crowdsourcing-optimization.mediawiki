@@ -1,5 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
+== News ==
+
+* '''20171111:''' Our [http://cKnowledge.org/request 1st open tournament] on reproducible SW/HW co-design of deep learning (speed, accuracy, costs) at [https://www.asplos2018.org ASPLOS'18].
+
 == Motivation ==
 
 We have been struggling with a lack of computational resources, 
