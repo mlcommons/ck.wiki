@@ -63,6 +63,7 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 
 === CK-powered projects with whole experimental setups (artifacts and workflows) shared in CK format ===
 
+* '''[https://github.com/SamAinsworth/reproduce-cgo2017-paper ck-tensorflow]''' (''ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper'') - Artifacts from the ACM CGO'17 paper "Software Prefetching for Indirect Memory Accesses" by S.Ainsworth and T.M.Jones [ [https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf paper PDF with Artifact Appendix] ].
 * '''[https://github.com/ctuning/ck-tensorflow ck-tensorflow]''' (''ck pull repo:ck-tensorflow') - CK-based crowd-benchmarking and crowd-tuning for TensorFlow DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/ctuning/ck-mxnet ck-mxnet]''' (''ck pull repo:mxnet'') - CK-based workflows to install and use [http://mxnet.incubator.apache.org MXNet DNN framework] across diverse platforms and environments.
 * '''[https://github.com/dividiti/ck-caffe ck-caffe]''' (''ck pull repo --url=https://github.com/dividiti/ck-caffe'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
