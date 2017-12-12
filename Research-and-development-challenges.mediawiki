@@ -1,6 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
 === Our events with open challenges ===
+* [http://cKnowledge.org/request 1st tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
 * [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
 * [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 (Santa Clara, USA)]
 * [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
@@ -17,8 +18,8 @@ for more than a decade ([https://hal.inria.fr/hal-01006563 new publication model
 
 Our idea was to enable continuous sharing of artifacts and results 
 (such as multi-objective optimization of realistic workloads across diverse hardware
-on a Pareto frontier) along with publications to be validated and improved by the community.
-This would also let the community focus on innovation rather than
+on a Pareto frontier) along with publications to be validated, improved, reused and build upon by the community.
+This should enable practical open science while letting the community focus on innovation rather than
 wasting time rebuilding experimental setups from numerous articles.
 
 However, we faced numerous problems including ever changing hardware
@@ -57,7 +58,9 @@ and share back improved artifacts via GitHub!
 
 Finally, our approach has been backed up by [http://dl.acm.org ACM] 
 and helped initiate and improve [http://cTunin.org/ae Artifact Evaluation] 
-for major computer systems' conferences including PPoPP,PACT and CGO.
+for the leading computer systems conferences including CGO,PPoPP,PACT and SuperComputing.
+
+Feel free to reuse and build upon [Shared repos|CK workflows and artifacts shared by the community]]!
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
