@@ -60,7 +60,7 @@ Finally, our approach has been backed up by [http://dl.acm.org ACM]
 and helped initiate and improve [http://cTunin.org/ae Artifact Evaluation] 
 for the leading computer systems conferences including CGO,PPoPP,PACT and SuperComputing.
 
-Feel free to reuse and build upon [Shared repos|CK workflows and artifacts shared by the community]]!
+Feel free to reuse and build upon [[Shared-repos|CK workflows and artifacts shared by the community]]!
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
