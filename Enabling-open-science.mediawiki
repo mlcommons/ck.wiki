@@ -36,7 +36,7 @@ and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reprodu
 * We organized [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
 * We organized [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
 * [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Dagstuhl report on Artifact Evaluation] is online
-* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT,RTSS,SC
+* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT,RTSS,SuperComputing
 * [http://adapt-workshop.org ADAPT'16 @ HiPEAC'16] featured for the first time [http://dl.acm.org/citation.cfm?id=2618142 our open publication model with community-driven reviewing, public Reddit-based discussions and artifact evaluation]
 * [http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 Dagstuhl perspective workshop on artifact evaluation for conferences and journals]
 
