@@ -2,7 +2,7 @@
 
 === Slides ===
 
-* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge]
+* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
 
 === Reference CK publication ===
