@@ -1,5 +1,10 @@
 &#91; [[Home|Home]] &#93;
 
+=== Slides ===
+
+* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge]
+* [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
+
 === Reference CK publication ===
 
 '''[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability See online PDF]'''
