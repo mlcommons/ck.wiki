@@ -283,7 +283,7 @@ For example, you can list all available packages in the public ''ck-caffe'' GitH
 (intended to unify benchmarking and optimization of a [http://caffe.berkeleyvision.org Caffe Deep Learning framework]
 across multiple platforms) via
 <pre>
- $ ck pull repo --url=https://github.com/dividity/ck-caffe
+ $ ck pull repo --url=https://github.com/dividiti/ck-caffe
  $ ck list ck-caffe:package:*
 </pre>
 
