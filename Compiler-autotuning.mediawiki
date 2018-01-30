@@ -8,6 +8,8 @@
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 [[https://img.shields.io/badge/License-BSD%203--Clause-blue.svg]]
 
+'''News:''' Please, check out our interactive report on compiler autotuning supported by Raspberry Pi foundation: [http://cKnowledge.org/rpi-crowd-tuning]
+
 Many software developers still believe that to get the best possible code out of their
 compiler they simply need to specify the "best optimisation" flag (e.g. "-O3" or "-Os"). 
 Unfortunately, compilers are very complex pieces of software with too many available optimizations
