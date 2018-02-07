@@ -3,6 +3,9 @@
 === '''Assorted (offline and online) tools'''<br/> ===
 
 * [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with unified JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
+**[https://github.com/ctuning/ck/wiki/Portable-workflows Portable CK workflows]
+**[https://github.com/ctuning/ck/wiki/Shared-modules All CK modules]
+**[https://github.com/ctuning/ck/wiki/Shared-repos All CK repos]
 **[http://cKnowledge.org/ai-artifacts Browse] reusable AI artifacts in the CK format
 **[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
@@ -17,7 +20,17 @@
 **[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
 **[http://github.com/ctuning/ck/wiki Full documentation]
 
-* [https://github.com/llnl/spack Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers]
+* [https://github.com/llnl/spack Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers] (we plan to connect CK and Spack in the future)
+* [https://github.com/facebook/buck Facebook Buck (a fast build system)]
+* [https://www.broadinstitute.org/news/broad-institute-release-genome-analysis-toolkit-4-gatk4-open-source-resource-accelerate Genome Analysis Toolkit 4 (GATK4) as open source resource to accelerate research]
+* [https://github.com/nextflow-io/nextflow NextFlow: A DSL for data-driven computational pipelines]
+* [https://liflab.github.io/labpal LabPal: Easily run experiments on a computer]
+* [https://github.com/tdurieux/anonymous_github Anonymous Github: a proxy server to support anonymous browsing of Github repositories for open-science code and data]
+* [http://singularity.lbl.gov Singularity containers]
+* [https://github.com/Microsoft/vcpkg VC++ Packaging Tool]
+* [https://colab.research.google.com/notebooks/welcome.ipynb Google CoLab]
+* [https://github.com/easybuilders/easybuild EasyBuild: a software build and installation framework for HPC]
+* [http://scons.org Scons: a software construction tool] (we added [https://github.com/ctuning/ck-env/tree/master/soft/tool.scons support for Scons] to CK)
 * [https://datamill.uwaterloo.ca DataMill: a community-based, easy-to-use, open source infrastructure for performance evaluation]
 * [https://www.softwareheritage.org Software Heritage - preserving software]
 * [http://www.prisma-statement.org PRISMA: transparent reporting of systematic reviews and meta-analyses]

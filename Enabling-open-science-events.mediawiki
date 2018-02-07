@@ -2,8 +2,19 @@
 
 === Assorted events ===
 
-*2017.Feb: [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
-*2017.Feb: [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
+==== 2017 ====
+
+* [https://nurture.ai/nips-challenge NIPS’17 paper implementation challenge]
+* [https://indico.egi.eu/indico/event/3455 Digital Infrastructures for Research (2017)]
+* [http://www.cs.fsu.edu/~cre Computational Reproducibility at Exascale Workshop (CRE2017)]
+* [http://www.opensuco.community/2017/04/28/opensuco-2/ Workshop on Open Source Supercomputing (OpenSuCo-2017)]
+* [http://conferences.sigcomm.org/sigcomm/2017/workshop-reproducibility.html ACM SIGCOMM 2017 Reproducibility Workshop (Reproducibility’17)]
+* [http://sc17.supercomputing.org/2017/02/07/submitting-a-technical-paper-to-sc17-participate-in-the-sc17-reproducibility-initiative/ Artifact Evaluation at SC’17] (uses cTuning foundation [http://cTuning.org/ae/submission.html Artifact Appendix template]) 
+* [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
+* [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
+
+=== before 2017 ====
+
 *2016.Nov: [http://www.cs.fsu.edu/~nre "Numerical Reproducibility at Exascale Workshop (NRE2016)"]. In cooperation with SC16, Salt Lake City, Utah. Submission deadline: '''September 26, 2016'''
 *2016.Nov: [http://2016.rtss.org/artifact-evaluation-for-rtss RTSS'16 artifact evaluation]
 *2016.Oct: [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation about optimization knowledge sharing using Collective Knowledge Framework]

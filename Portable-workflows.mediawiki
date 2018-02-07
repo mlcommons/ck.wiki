@@ -1028,8 +1028,8 @@ be easily deleted via
 
 === Related projects ===
 
-There are two very interesting and useful projects to rebuild HPC experimental setups 
-and support multiple software versions:
+There are three interesting and useful projects to automate installation of 
+HPC packages while supporting supporting multiple software versions:
 * [https://hpcugent.github.io/easybuild EasyBuild]
 * [https://github.com/LLNL/spack Spack]
 * [http://scons.org Scons]
