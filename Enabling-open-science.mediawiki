@@ -23,7 +23,7 @@ and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reprodu
 
 == News ==
 
-* [cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
+* [http://cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
 * We received [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO test of time award]
 * CK-powered artifact received distinguished award at CGO'17 (Austin,TX): [http://cTuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub sources], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf CK interactive dashboard snapshot]
 * We discussed how to improve future Artifact Evaluation at the [http://dividiti.blogspot.fr/2017/01/artifact-evaluation-discussion-session.html joint CGO-PPoPP'17 AE panel] (Monday, 17:15-17:45, Austin, TX, USA)
@@ -81,7 +81,7 @@ software and hardware:
 
 == Our events ==
 
-* [cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
+* [http://cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
 * [http://cTuning.org/ae/ppopp2018.html PPoPP'18 artifact evaluation]
 * [http://cTuning.org/ae/cgo2018.html CGO'18 artifact evaluation]
 * [http://cTuning.org/ae Artifact Evaluation procedures for computer systems conferences]
