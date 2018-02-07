@@ -1,7 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
 === Our events with open challenges ===
-* [http://cKnowledge.org/request 1st tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
+* [http://cKnowledge.org/request ReQuEST: 1st tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
 * [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
 * [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 (Santa Clara, USA)]
 * [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
