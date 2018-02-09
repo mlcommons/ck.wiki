@@ -2,10 +2,23 @@
 
 ''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
+Here we introduce our portable, customizable and reusable CK workflows 
+with a cross-platform package manager supporting Linux, Windows, MacOS and Android
+used by the growing [http://cKnowledge.org/partners.html CK community].
+
+=== News ===
+
+* [https://www.acm.org/publications/dl-pilot-integrations ACM considers integrating CK with the ACM Digital Library to share artifacts as portable and reusable components with a common API]
+* [http://cKnowledge.org/request ACM ReQuEST tournaments to co-design software/hardware stack for deep learning and other emerging workloads using CK]
+* [http://cKnowledge.org/ck-crowd-tuning CK portable workflow to teach students autotuning and machine learning supported by Raspberry Pi foundation]
+* CGO'17 distinguished artifact and workflow implemented using CK: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
+* [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly CNRS seminar about fighting software/hardware chaos with CK]
+* [https://dl.acm.org/citation.cfm?doid=2807591.2807619 SC'16 artifact and workflow implemented using CK]
+
 === Acknowledgments ===
 
-[http://gm.com [[http://cKnowledge.org/images/logo-gm_resize.png]]]
 [http://arm.com [[http://cKnowledge.org/images/logo-arm.png]]]
+[http://gm.com [[http://cKnowledge.org/images/logo-gm_resize.png]]]
 [http://www.hartree.stfc.ac.uk [[http://cKnowledge.org/images/stfc-logo.jpg]]]
 [http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
 [https://www.microsoft.com/en-us/research [[http://cKnowledge.org/images/logo-microsoft.png]]]
@@ -1028,30 +1041,33 @@ be easily deleted via
 
 === Related projects ===
 
-There are three interesting and useful projects to automate installation of 
-HPC packages while supporting supporting multiple software versions:
+There are two interesting and useful projects to automate installation of 
+HPC packages while supporting multiple software versions:
 * [https://hpcugent.github.io/easybuild EasyBuild]
 * [https://github.com/LLNL/spack Spack]
-* [http://scons.org Scons]
 
-CK package manger also has some overlapping functionality with these tools,
+CK package manager also has some overlapping functionality with these tools,
 but the main difference is our high-level JSON API and meta information allowing
 us to directly integrate this package manager with CK high-level experimental workflows!
 
-The community can also easily share software descriptions and packages as CK
-entries in their own public or private repositories in a decentralized way!
+The community can also easily share software descriptions and packages 
+as CK entries in their own public or private repositories in a decentralized way
+(see [https://github.com/ctuning/ck-env/tree/master/soft CK soft entries])!
 
 We can also easily retarget our package manger to any OS (via CK "os" entries)
-and currently support different Linux flavours, Windows, MacOS and Android.
+and currently support Linux, Windows, MacOS and Android.
 
 See example of a portable and customizable CK workflow transparently using our
-package manager in the CGO'17 distinguished artifact: 
+package manager in the following CGO'17 distinguished artifact: 
 [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
 [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], 
 [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
-However, we may also add support for above tools to the CK
-to be used in parallel with the CK's own package manager. 
+[http://acm.org ACM] plans to integrate CK with the ACM Digital Library to share artifacts
+as portable and reusable components: see [https://www.acm.org/publications/dl-pilot-integrations ACM pilot integrations].
+For example, they converted artifacts from SC'16 paper to the CK format: see [https://dl.acm.org/citation.cfm?doid=2807591.2807619 see "source materials"].
+
+We plan to discuss possible collaboration and integration between CK, spack and easybuild at SC'18!
 
 === Feedback ===
 
