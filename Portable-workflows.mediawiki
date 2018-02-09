@@ -3,8 +3,9 @@
 ''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
 
 Here we introduce our portable, customizable and reusable CK workflows 
-with a cross-platform package manager supporting Linux, Windows, MacOS and Android
-used by the growing [http://cKnowledge.org/partners.html CK community].
+with a cross-platform package manager supporting Linux, Windows, MacOS and Android.
+It is used and extended in a [http://cKnowledge.org/partners.html growing number of academic and industrial projects].
+Feel free to join this community effort!
 
 === News ===
 
