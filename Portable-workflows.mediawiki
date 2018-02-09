@@ -11,7 +11,7 @@ Feel free to join this community effort!
 
 * [https://www.acm.org/publications/dl-pilot-integrations ACM considers integrating CK with the ACM Digital Library to share artifacts as portable and reusable components with a common API]
 * [http://cKnowledge.org/request ACM ReQuEST tournaments to co-design software/hardware stack for deep learning and other emerging workloads using CK]
-* [http://cKnowledge.org/ck-crowd-tuning CK portable workflow to teach students autotuning and machine learning supported by Raspberry Pi foundation]
+* [http://cKnowledge.org/rpi-crowd-tuning CK portable workflow to teach students autotuning and machine learning supported by Raspberry Pi foundation]
 * CGO'17 distinguished artifact and workflow implemented using CK: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly CNRS seminar about fighting software/hardware chaos with CK]
 * [https://dl.acm.org/citation.cfm?doid=2807591.2807619 SC'16 artifact and workflow implemented using CK]
