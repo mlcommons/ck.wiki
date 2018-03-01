@@ -1,22 +1,37 @@
 &#91; [[Home|Home]] &#93;
 
-=== Slides ===
+=== Reference CK publications ===
 
-* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
-* [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
+'''[http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive See interactive and ArXiv article]'''
 
-=== Reference CK publication ===
+ @inproceedings{cm:29db2248aba45e59:c4b24bff57f4ad07,
+   author = {{Fursin, Grigori and Lokhmotov, Anton and Savenko, Dmitry and Upton, Eben}},
+    title = "{A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques}",
+  journal = {ArXiv e-prints}, 
+ archivePrefix = "arXiv",
+   eprint = {1801.08024},
+ primaryClass = "cs.CY",
+ keywords = {Computer Science - Computers and Society, Computer Science - Software Engineering},
+     year = 2018,
+    month = jan,
+    url = {http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive}
+ }
 
 '''[https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability See online PDF]'''
 
  @inproceedings{ck-date16,
-    title = {{Collective Knowledge}: towards {R\&D} sustainability},
+    title = {{Collective Knowledge: towards R\&D sustainability}},
     author = {Fursin, Grigori and Lokhmotov, Anton and Plowman, Ed},
     booktitle = {Proceedings of the Conference on Design, Automation and Test in Europe (DATE'16)},
     year = {2016},
     month = {March},
     url = {https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability}
  }
+
+=== Slides ===
+
+* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
+* [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
 
 === All articles with CK-related long term vision ===
 
@@ -25,6 +40,10 @@ of our collaborative experimentation and knowledge management frameworks
 (Collective Mind, cTuning) in the following recent publications
 (you can download all above references as 
 [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file]).
+
+* "Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments", Thierry Moreau, Anton Lokhmotov and Grigori Fursin, ArXiv 1801.06378, [ [https://arxiv.org/abs/1801.06378 ArXiv] ]
+
+* "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques", Grigori Fursin, Anton Lokhmotov, Dmitry Savenko and Eben Upton, ArXiv 1801.08024, January 2018 [ [https://arxiv.org/abs/1801.08024 ArXiv], [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive CK interactive report] ]
 
 * "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
