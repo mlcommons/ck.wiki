@@ -8,6 +8,10 @@ would like to know more details, please check out further
 sections of the CK documentation or contact the CK
 community and the authors via [[Contacts|mailing lists, emails and IRC]].
 
+== CK introduction by CK users ==
+
+* [https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer]
+
 == Why Collective Knowledge (CK)? ==
 
 Let's imagine that we are working on some research project

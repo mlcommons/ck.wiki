@@ -1,5 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
+# 2018.March
+* [We will present CK-based ReQuEST tournaments at ACM ASPLOS'18 to co-design efficient AI/SW/HW stack in terms of speed, accuracy, energy and various costs in a collaborative, reproducible and reusable way](http://cknowledge.org/request-cfp-asplos2018.html)
+
+
 # 2017.October
 * [Anton Lokhmotov presents "Community-driven AI/SW/HW co-design and optimisation" at CW Tec Conference on Artificial Intelligence](http://www.cambridgewireless.co.uk/cwtec/speakers/)
 

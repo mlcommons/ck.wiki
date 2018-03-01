@@ -1,15 +1,14 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously updated - please help us improve it via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]! Please Use this [[Publications|reference publication]] if you would like to reference our project!''
+''This documentation is continuously updated - please help us improve it via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]! Please, check out our [[Publications|publications]] if you would like to know more or reference our project!''
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
-* [http://cknowledge.org Collective Knowledge website (with the latest news)]
+* [http://cknowledge.org Collective Knowledge website with the latest news]
 * [[News-archive|CK news archive]]
 
 
 * Introduction
-** '''[https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer]'''
 ** '''[[Getting-started-guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
 ** '''[[Portable-workflows|Getting Started Guide 2 (integrated portable package manager for SW/HW independent workflows)]]'''
 ** '''[[Farms-of-CK-machines|Getting Started Guide 3 (farms of CK machines to crowdsource experiments)]]'''
