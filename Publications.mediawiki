@@ -2,6 +2,8 @@
 
 === Reference CK publications ===
 
+''If you find CK useful, feel free to reference any of these publications:''
+
 '''[http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive See interactive and ArXiv article]'''
 
  @inproceedings{cm:29db2248aba45e59:c4b24bff57f4ad07,
@@ -58,8 +60,6 @@ of our collaborative experimentation and knowledge management frameworks
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014 [ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
-
-''If you find CK useful, feel free to reference any of the above publications in your reports.''
 
 === Various articles from researchers who use CK ===
 
