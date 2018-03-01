@@ -43,7 +43,7 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments", Thierry Moreau, Anton Lokhmotov and Grigori Fursin, ArXiv 1801.06378, [ [https://arxiv.org/abs/1801.06378 ArXiv] ]
 
-* "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques", Grigori Fursin, Anton Lokhmotov, Dmitry Savenko and Eben Upton, ArXiv 1801.08024, January 2018 [ [https://arxiv.org/abs/1801.08024 ArXiv], [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive CK interactive report] ]
+* "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques", Grigori Fursin, Anton Lokhmotov, Dmitry Savenko and Eben Upton, ArXiv 1801.08024, January 2018 [ [https://arxiv.org/abs/1801.08024 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive CK interactive report] ]
 
 * "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
