@@ -33,7 +33,7 @@
 * [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
 
-=== All articles with CK-related long term vision ===
+=== All CK articles ===
 
 You can read more on our motivation behind Collective Knowledge and previous versions
 of our collaborative experimentation and knowledge management frameworks 
@@ -61,7 +61,12 @@ of our collaborative experimentation and knowledge management frameworks
 
 ''If you find CK useful, feel free to reference any of the above publications in your reports.''
 
+=== Various articles from researchers who use CK ===
+
+* [http://cTuning.org/ae/artifacts.html See articles with artifacts shared in the CK format]
+
 === All related research publications from dividiti founders ===
+
 * [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Grigori Fursin (Google Scholar)]
 * [http://dblp.uni-trier.de/pers/hd/l/Lokhmotov:Anton Anton Lokhmotov (DBLP)]
 * [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html Test of time award for our CGO'07 paper]
