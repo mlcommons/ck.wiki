@@ -1,6 +1,6 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously updated - feel free to help the community! Please check out [[Publications|CK publications]] if you would like to know more or reference our project!''
+''This documentation is continuously updated - feel free to help the community! Please, check out [http://cKnowledge.org/partners.html real use cases supported by CK] and [[Publications|CK publications]] to know more or reference our project!''
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
