@@ -61,6 +61,7 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 
 * '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination-modules'')  - modules for artifact evaluation and knowledge dissemination.
 
+<a id="shared-workflows">
 === CK-powered projects with whole experimental setups (artifacts and workflows) shared in CK format ===
 
 * '''[http://cKnowledge.org/ai-artifacts CK AI artifact locator]''' - beta browser of customizable, portable and reusable AI artifacts in the CK format
