@@ -62,13 +62,11 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 * '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination-modules'')  - modules for artifact evaluation and knowledge dissemination.
 
 <a id="shared-workflows">
-=== CK-powered projects with whole experimental setups (artifacts and workflows) shared in CK format ===
+=== Portable, customizable and reusable CK workflows from the community ===
+
+''AI/ML workflows:''
 
 * '''[http://cKnowledge.org/ai-artifacts CK AI artifact locator]''' - beta browser of customizable, portable and reusable AI artifacts in the CK format
-
-* '''[https://github.com/SamAinsworth/reproduce-cgo2017-paper reproduce-cgo2017-paper]''' (''ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper'') - Artifacts from the ACM CGO'17 paper "Software Prefetching for Indirect Memory Accesses" by S.Ainsworth and T.M.Jones [ [https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf paper PDF with Artifact Appendix] ].
-* '''[https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]''' (''ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation'') - Artifacts from the IA3@SuperComputing'18 paper "Optimizing Word2Vec Performance on Multicore Systems" by V.Rengasamy et.al. [ [https://dl.acm.org/citation.cfm?doid=3149704.3149768 paper PDF with Artifact Appendix] ].
-* '''[https://dl.acm.org/citation.cfm?doid=2807591.2807619 artifact.zip via ACM Digital Library]''' (''download and install manually at the moment - we collaborating with ACM to automate this process'') - Artifacts from the SuperComputing'15 paper "A parallel connectivity algorithm for de Bruijn graphs in metagenomic applications" by P.Flick et.al. [ [https://dl.acm.org/citation.cfm?doid=2807591.2807619 ACM DL page with CK artifact] ].
 
 * '''[https://github.com/ctuning/ck-tensorflow ck-tensorflow]''' (''ck pull repo:ck-tensorflow') - CK-based crowd-benchmarking and crowd-tuning for TensorFlow DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/ctuning/ck-mxnet ck-mxnet]''' (''ck pull repo:mxnet'') - CK-based workflows to install and use [http://mxnet.incubator.apache.org MXNet DNN framework] across diverse platforms and environments.
@@ -76,6 +74,12 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 * '''[https://github.com/ctuning/ck-caffe2 ck-caffe2]''' (''ck pull repo:ck-caffe2'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/ctuning/ck-tinydnn ck-tinydnn]''' (''ck pull repo:ck-tinydnn') - CK-based crowd-benchmarking and crowd-tuning for TinyDNN (on-going project to unify any workload crowd-benchmarking and crowd-tuning).
 * '''[https://github.com/ctuning/ck-cntk ck-cntk]''' (''ck pull repo:cntk'') - CK-based workflows to install and use [https://docs.microsoft.com/en-us/cognitive-toolkit Microsoft Cognitive Toolkit] across different platforms and environments.
+
+''Workflows and artifacts from international projects and ACM/IEEE conferences:''
+
+* '''[https://github.com/SamAinsworth/reproduce-cgo2017-paper reproduce-cgo2017-paper]''' (''ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper'') - Artifacts from the ACM CGO'17 paper "Software Prefetching for Indirect Memory Accesses" by S.Ainsworth and T.M.Jones [ [https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf paper PDF with Artifact Appendix] ].
+* '''[https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]''' (''ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation'') - Artifacts from the IA3@SuperComputing'18 paper "Optimizing Word2Vec Performance on Multicore Systems" by V.Rengasamy et.al. [ [https://dl.acm.org/citation.cfm?doid=3149704.3149768 paper PDF with Artifact Appendix] ].
+* '''[https://dl.acm.org/citation.cfm?doid=2807591.2807619 artifact.zip via ACM Digital Library]''' (''download and install manually at the moment - we collaborating with ACM to automate this process'') - Artifacts from the SuperComputing'15 paper "A parallel connectivity algorithm for de Bruijn graphs in metagenomic applications" by P.Flick et.al. [ [https://dl.acm.org/citation.cfm?doid=2807591.2807619 ACM DL page with CK artifact] ].
 
 * '''[https://github.com/ctuning/ck-wa ck-wa]''' (''ck pull repo:ck-wa'') - CK front-end and experimental workflows for [https://github.com/ARM-software/workload-automation ARM workload automation framework] to crowdsource benchmarking and auto-tuning of realistic workloads using diverse hardware with latest environment (see [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16 presentation] and [http://bit.ly/ck-date16 DATE'16 paper]).
 * '''[https://github.com/dividiti/gemmbench gemmbench]''' (''ck pull repo --url=https://github.com/dividiti/gemmbench'') - Crowd-benchmarking, autotuning and crowd-tuning of various implementations of GEMM algorithm with multiple data sets shared by the community (see [http://arxiv.org/abs/1511.03742 ADAPT'16 paper] for more details).
