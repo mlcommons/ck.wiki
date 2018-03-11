@@ -20,7 +20,8 @@
 ** [[Glossary|Glossary and abbreviations]]
 
 
-* Index of artifacts (code and data) shared by the community in the CK format
+<a id="ck-plug-and-play-artifacts">
+* Index of "plug&play" CK artifacts (code and data) shared by the community
 ** '''[[Shared-modules|All CK modules and their actions]]'''
 ** '''[[Shared-repos|All CK-powered repositories]]'''
 ** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
