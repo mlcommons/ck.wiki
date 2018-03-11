@@ -37,7 +37,6 @@ and find all such CK modules (see ticket [https://github.com/ctuning/ck/issues/4
 In the mean time, you can add your modules manually at the end of this list.
 
 
-
 === advice (ck-analytics) ===
 
 Desc: universal advice (about features, models, optimizations, community remarks)
@@ -59,6 +58,20 @@ Desc: generate AE table
 Actions (functions):
 
 * ''generate'' - generate table with AE members per year
+
+=== ai-artifact (ck-ai) ===
+
+Desc: AI artifact store
+<br>CK Repo URL: [https://github.com/ctuning/ck-ai ck-ai]
+<br>How to get: <i>ck pull repo:ck-ai</i>
+
+Actions (functions):
+
+* ''add'' - add AI artifact description
+* ''browse'' - browse AI artifacts
+* ''dashboard'' - view CK AI artifact store
+* ''html_viewer'' - show info about AI artifact
+* ''show'' - show artifacts with selector
 
 === algorithm (ck-autotuning) ===
 
@@ -138,6 +151,16 @@ Actions (functions):
 * ''autotune'' - autotune Caffe2 workloads
 * ''crowdbench'' - crowd-benchmark caffe2
 * ''replay'' - replay caffe2 experiment
+
+=== ccprof (ck-ccprof) ===
+
+Desc: ccprof workflow
+<br>CK Repo URL: [https://github.com/proywm/ck-ccprof ck-ccprof]
+<br>How to get: <i>ck pull repo --url=https://github.com/proywm/ck-ccprof</i>
+
+Actions (functions):
+
+* ''run_cache_stat'' - run workflow
 
 === cfg (default) ===
 
@@ -389,6 +412,7 @@ Desc: software environments (to abstract multiple tools and their versions)
 Actions (functions):
 
 * ''clean'' - remote env entry and installed package
+* ''deps_summary'' - extracting summary of all deps
 * ''get_all_versions_in_deps'' - get all versions from deps (recursively)
 * ''prune_search_list'' - prune search list by no_tags
 * ''refresh'' - refresh environment setup (re-setup related software version)
@@ -934,46 +958,6 @@ Actions (functions):
 
 * ''convert_to_decision_tree'' - convert .dot file a universal decision tree (useful before converting into C code for adaptive applications and libraries)
 
-=== ia3-2017-paper16-figure5a (IA3_Paper16_ArtifactEvaluation) ===
-
-Desc: Experimental workflow to verify results in Figure 5
-<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
-<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
-
-Actions (functions):
-
-* ''run_expt'' - 
-
-=== ia3-2017-paper16-table2 (IA3_Paper16_ArtifactEvaluation) ===
-
-Desc: Experimental workflow to verify results in Table 2
-<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
-<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
-
-Actions (functions):
-
-* ''run_expt'' - 
-
-=== ia3-2017-paper16-table3a (IA3_Paper16_ArtifactEvaluation) ===
-
-Desc: Experimental workflow to verify results in Table 3 (Varying T)
-<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
-<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
-
-Actions (functions):
-
-* ''run_expt'' - 
-
-=== ia3-2017-paper16-table3b (IA3_Paper16_ArtifactEvaluation) ===
-
-Desc: Experimental workflow to verify results in Table 3 (Varying C)
-<br>CK Repo URL: [https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation IA3_Paper16_ArtifactEvaluation]
-<br>How to get: <i>ck pull repo --url=https://github.com/vasupsu/IA3_Paper16_ArtifactEvaluation</i>
-
-Actions (functions):
-
-* ''run_expt'' - 
-
 === index (default) ===
 
 Desc: indexing of CK entries via hadoop-based ElasticSearch to speed up search
@@ -1142,6 +1126,13 @@ Actions (functions):
 * ''convert_categories_to_floats'' - convert categories to floats
 * ''validate'' - validate predictive model
 
+=== model.species (ck-analytics) ===
+
+Desc: model species
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: <i>ck pull repo:ck-analytics</i>
+
+
 === model.tensorflowapi (ck-tensorflow) ===
 
 Desc: Tensorflow Model configured with Tensorflow Object Detection API
@@ -1152,6 +1143,18 @@ Actions (functions):
 
 * ''eval'' - Evaluate model 
 * ''train'' - Train model
+
+=== model.tf (ck-analytics) ===
+
+Desc: predictive modeling via python-based scikit-learn
+<br>CK Repo URL: [https://github.com/ctuning/ck-analytics ck-analytics]
+<br>How to get: <i>ck pull repo:ck-analytics</i>
+
+Actions (functions):
+
+* ''build'' - build predictive model
+* ''convert_categories_to_floats'' - convert categories to floats
+* ''validate'' - validate predictive model
 
 === module (default) ===
 
@@ -1194,6 +1197,7 @@ Actions (functions):
 * ''convert_uid_to_alias'' - convert UID to alias (UID) for user-friendly printing
 * ''find_close'' - find the most close description for the host OS
 * ''lib_path_export_script'' - generates shell script for exporting library path variables for the given platform
+* ''run_and_get_stdout'' - run command and get stdout
 * ''shell'' - shell in OS
 
 === package (ck-env) ===
@@ -1291,6 +1295,16 @@ Actions (functions):
 * ''set_freq'' - set frequency of a given CPU (if supported)
 * ''show'' - viewing entries as html
 
+=== platform.dsp (ck-env) ===
+
+Desc: describing and detecting platform's GPU
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+Actions (functions):
+
+* ''detect'' - detect various properties (features) of a given DSP
+
 === platform.gpgpu (ck-autotuning) ===
 
 Desc: describing and detecting platform's GPU
@@ -1364,6 +1378,7 @@ Actions (functions):
 * ''copy'' - copy program
 * ''cp'' - copy program
 * ''crowdtune'' - crowdtune program
+* ''find_output'' - find program output entry
 * ''pipeline'' - universal program compilation and execution pipeline (workflow)
 * ''prepare_table_with_results'' - prepare HTML/TEX table with results
 * ''process_in_dir'' - process program in a given directory (clean, compile or run)
@@ -1466,6 +1481,7 @@ Actions (functions):
 
 * ''calculate_similarity'' - calculate similarity between programs based on MILEPOST features
 * ''extract'' - extract program static milepost features
+* ''show'' - show features in HTML
 
 === qr-code (ck-web) ===
 
@@ -1519,6 +1535,20 @@ Actions (functions):
 * ''copy_file'' - copy file from report entry to current directory
 * ''html_viewer'' - view report as html
 
+=== request.asplos18 (ck-request) ===
+
+Desc: Open ACM ReQuEST @ ASPLOS'18 tournament (image classification)
+<br>CK Repo URL: [https://github.com/ctuning/ck-request ck-request]
+<br>How to get: <i>ck pull repo:ck-request</i>
+
+Actions (functions):
+
+* ''dashboard'' - see ReQuEST @ ASPLOS'18 results
+* ''html_viewer'' - view a given point
+* ''prepare_common_meta'' - prepare common meta for ReQuEST @ ASPLOS'18
+* ''replay'' - replay experiment (TBD)
+* ''show'' - show all results
+
 === research.topic (ck-dissemination-modules) ===
 
 Desc: systematizing research topics
@@ -1552,6 +1582,7 @@ Desc: individual slides
 Actions (functions):
 
 * ''convert'' - convert to various format
+* ''copy_file'' - copy file to slide
 * ''prepare_for_latex'' - prepare slide for latex
 
 === soft (ck-env) ===
