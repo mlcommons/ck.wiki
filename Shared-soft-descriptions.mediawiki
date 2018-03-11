@@ -1,13 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
-CK can automatically detect if a required software is installed
-on your system to automatically adapt experimental workflows
-(ck virtual env similar to Python virtual env but for any soft/data).
+CK can automatically detect installations of multiple versions of different software 
+and enable virtual environment similar to Python but for any native soft/data.
+See further details [[Portable-workflows|here]].
 
-You can find main software entries with associated meta information
-and python detection script in [https://github.com/ctuning/ck-env/tree/master/soft ck-env] repository.
+You can find main software entries with associated JSON meta information
+and Python detection scripts in the [https://github.com/ctuning/ck-env/tree/master/soft ck-env] repository.
 
-Please, feel free to add new or improve existing entries while supporting Linux, MacOS, Windows and Android.
+Please, feel free to add new or improve existing software detection plugins
+while supporting Linux, MacOS, Windows and Android!
 
 
 
