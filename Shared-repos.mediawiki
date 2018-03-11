@@ -66,15 +66,15 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 
 ''AI/ML workflows:''
 
+* '''[https://github.com/ctuning/ck-request ck-request]''' - CK artifacts and workflows from [http://cKnowledge.org/request open ACM ReQuEST tournaments] on SW/HW co-design of AI workloads (speed, accuracy, costs)
+* '''[http://cKnowledge.org/ai-artifacts CK AI artifact locator]''' - beta browser of customizable, portable and reusable AI artifacts in the CK format
+
 * '''[https://github.com/ctuning/ck-tensorflow ck-tensorflow]''' (''ck pull repo:ck-tensorflow') - CK-based crowd-benchmarking and crowd-tuning for TensorFlow DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/dividiti/ck-caffe ck-caffe]''' (''ck pull repo --url=https://github.com/dividiti/ck-caffe'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/ctuning/ck-mxnet ck-mxnet]''' (''ck pull repo:mxnet'') - CK-based workflows to install and use [http://mxnet.incubator.apache.org MXNet DNN framework] across diverse platforms and environments.
 * '''[https://github.com/ctuning/ck-caffe2 ck-caffe2]''' (''ck pull repo:ck-caffe2'') - CK-based crowd-benchmarking and crowd-tuning for Caffe DNN framework [ [http://bit.ly/ck-cnn IOWCL'16 paper] ].
 * '''[https://github.com/ctuning/ck-tinydnn ck-tinydnn]''' (''ck pull repo:ck-tinydnn') - CK-based crowd-benchmarking and crowd-tuning for TinyDNN (on-going project to unify any workload crowd-benchmarking and crowd-tuning).
 * '''[https://github.com/ctuning/ck-cntk ck-cntk]''' (''ck pull repo:cntk'') - CK-based workflows to install and use [https://docs.microsoft.com/en-us/cognitive-toolkit Microsoft Cognitive Toolkit] across different platforms and environments.
-
-* '''[https://github.com/ctuning/ck-request ck-request]''' - CK artifacts and workflows from [http://cKnowledge.org/request open ReQuEST tournaments] on SW/HW co-design of AI workloads (speed, accuracy, costs)
-* '''[http://cKnowledge.org/ai-artifacts CK AI artifact locator]''' - beta browser of customizable, portable and reusable AI artifacts in the CK format
 
 ''Workflows and artifacts from international projects and ACM/IEEE conferences:''
 
