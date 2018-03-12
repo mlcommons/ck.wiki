@@ -909,7 +909,7 @@ Desc: customizable views for experiments
 <br>How to get: <i>ck pull repo:ck-analytics</i>
 
 
-=== fgg.misc (ck-env) ===
+=== misc (ck-env) ===
 
 Desc: auxiliary functions shared by Grigori Fursin
 <br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
