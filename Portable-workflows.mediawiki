@@ -358,6 +358,22 @@ You can also see the installation script as following:
 
 You can help the community by sharing more packages using above example as a template!
 
+=== Using virtual environment for binary packages ===
+
+CK also allows ùòó to start virtual environment similar to Python and Conda 
+but for binary packages installed via CK as following:
+
+<pre>
+ $ ck virtual env --tags=gcc
+  or
+ $ ck virtual env:{UID from "ck show env"}
+  or
+ $ ck virtual env {UID1 from "ck show env"} {UID2 from "ck show env"} {UID3 from "ck show env"}
+</pre>
+
+These commands will pre-set environment for one (or more CK environments) 
+and will open an interactive OS shell.
+
 === Registering software for a different target device ===
 
 Sometimes we need to install software on our host while it is intended 
@@ -1035,24 +1051,25 @@ CK package manager also has some overlapping functionality with these tools,
 but the main difference is our high-level JSON API and meta information allowing
 us to directly integrate this package manager with CK high-level experimental workflows!
 
-The community can also easily share software descriptions and packages 
+The community can also share software descriptions and packages 
 as CK entries in their own public or private repositories in a decentralized way
 (see [https://github.com/ctuning/ck-env/tree/master/soft CK soft entries])!
 
-We can also easily retarget our package manger to any OS (via CK "os" entries)
+We can also retarget our package manger to any OS (via CK "os" entries)
 and currently support Linux, Windows, MacOS and Android.
 
 See example of a portable and customizable CK workflow transparently using our
 package manager in the following CGO'17 distinguished artifact: 
 [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], 
 [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], 
-[https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
+[https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard]
+and ReQuEST'18 @ ASPLOS'18 submission: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl].
 
 [http://acm.org ACM] plans to integrate CK with the ACM Digital Library to share artifacts
 as portable and reusable components: see [https://www.acm.org/publications/dl-pilot-integrations ACM pilot integrations].
 For example, they converted artifacts from SC'16 paper to the CK format: see [https://dl.acm.org/citation.cfm?doid=2807591.2807619 see "source materials"].
 
-We plan to discuss possible collaboration and integration between CK, spack and easybuild at SC'18!
+We plan to discuss possible collaboration and integration between CK and spack at SC'18 (see [http://rescue-hpc.org ResCuE-HPC'18 workshop])!
 
 === Feedback ===
 
