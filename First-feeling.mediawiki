@@ -42,9 +42,10 @@ It's probably better to see it online: https://github.com/ctuning/ctuning-progra
 You have all sources and a scary CK JSON meta description of this entry: https://github.com/ctuning/ctuning-programs/blob/master/program/cbench-automotive-susan/.cm/meta.json
 
 Now you can try to compile this program:
+
 ```
 $ ck compile program:cbench-automotive-susan --speed
-``
+```
 
 Note that CK will try to automatically detect all installed
 software dependencies such as compilers and libs. CK uses
