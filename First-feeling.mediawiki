@@ -1,0 +1,102 @@
+&#91; [[Home|Home]] &#93;
+
+= First CK feeling for portable and customizable benchmarking =
+
+One of the main CK usages is to let users develop portable and customizable workflows 
+for ML/AI and systems benchmarking, optimization and co-design (see [ReQuEST tournaments](http://cKnowledge.org/request)).
+
+Here is an example of how to compile and run programs with multiple datasets on different platforms via CK.
+
+First, pull CK repo with multiple benchmarks in the CK format.
+
+```
+$ ck pull repo:ctuning-programs
+```
+
+CK will also automatically obtain other related CK repos. You can see them as following:
+
+```
+$ ck ls repo
+```
+
+You can now see all shared programs in the CK format:
+
+```
+$ ck ls program
+```
+
+You can find and investigate a CK format for a given program (say cbench-automotive-susan) as following:
+
+```
+$ ck find program:cbench-automotive-susan
+```
+
+It's probably better to see it online: https://github.com/ctuning/ctuning-programs/tree/master/program/cbench-automotive-susan .
+
+You have all sources and a scary CK JSON meta description of this entry: https://github.com/ctuning/ctuning-programs/blob/master/program/cbench-automotive-susan/.cm/meta.json
+
+Now you can try to compile this program:
+```
+$ ck compile program:cbench-automotive-susan --speed
+``
+
+Note that CK will try to automatically detect all installed software dependencies such as compilers and libs. CK uses plugins describing how to detect soft from here: https://github.com/ctuning/ck-env/tree/master/soft
+
+Extra plugins can also be added by users in their own CK repositories (for example with new paper submissions).
+
+You can also do it manually (for example for GCC) as following:
+```
+$ ck detect soft --tags=compiler,gcc
+```
+
+All detected software is registered in the CK with an associated environment (to enable virtual env similar to Conda):
+```
+$ ck show env
+```
+
+Now you can run this program as following:
+```
+$ ck run program:cbench-automotive-susan
+```
+
+CK will collect Internally, you have JSON API which  various characteristics (execution time, code size, etc) in a unified format. That's why you can perform unified benchmarking with multiple executions, monitoring of frequency, statistical analysis of empirical results, etc:
+$ ck benchmark program:cbench-automotive-susan
+
+Note that CK programs can also take multiple data sets which can be shared by users in different repos (again with a new paper for example):
+$ ck search dataset
+
+Now users can assemble their own experiments just reusing such workflows (rather than preparing all this infrastructure).
+
+Note, that if software dependency is not resolves, then we invoke our internal CK package manager to automatically install a given software. You can see available packages as following:
+$ ck search package
+
+For example, you can install latest LLVM as following:
+$ ck install package --tags=llvm,v6.0.0
+
+Note that a related CK environment will be again created:
+$ ck show env --tags=llvm,v6.0.0
+
+Since all packages are installed in a user space ($HOME/CK-TOOLS) we also implemented a virtual env similar to Conda but for binary packages which we and our colleague use a lot now:
+$ ck virtual env --tags=llvm,v6.0.0
+
+In such case, even if you have other LLVM installed, the above one will have a higher priority since we automatically set up PATH, LD_LIBRARY_PATH, etc ...
+
+Another cool thing is that it all works on Windows, Linux, MacOS and even Android (you need to add --target_os=android23-arm64 for example) and supports both Python 2 and 3 without any changes.
+
+You can now try to automatically rebuild TF via CK:
+$ ck pull repo:ck-tensorflow
+$ ck install package:lib-tensorflow-1.7.0-cuda
+
+It will detect your CUDA compiler and libs, Java, basel and will try to rebuild TF. However, since we don't have all packages, you may still need to install some deps yourself. See
+* https://github.com/ctuning/ck-tensorflow#prerequisites-for-ubuntu
+
+You can see some CK packages as CK entries here:
+* https://github.com/ctuning/ck-env/tree/master/package
+
+Basically, CK is a local repository and workflow manager 
+which allows one to share code and data in a common format with a unified
+CMD/JSON API and meta information thus promoting artifact
+reusability instead of numerous ad-hoc scripts and data
+structures which die after developers (students, engineers)
+leave project.
+
