@@ -3,7 +3,7 @@
 = First CK feeling for portable and customizable benchmarking =
 
 One of the main CK usages is to let users develop portable and customizable workflows 
-for ML/AI and systems benchmarking, optimization and co-design (see [ReQuEST tournaments](http://cKnowledge.org/request)).
+for ML/AI and systems benchmarking, optimization and co-design (see [http://cKnowledge.org/request ReQuEST tournaments]).
 
 Here is an example of how to compile and run programs with multiple datasets on different platforms via CK.
 
