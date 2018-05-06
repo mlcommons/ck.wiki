@@ -2,12 +2,12 @@
 
 ''We suggest you to first check a few [[Getting-started-guide|CK getting started guides]] to understand CK concepts!''
 
-Here we introduce our portable, customizable and reusable CK workflows 
+Here we introduce portable, customizable and reusable Collective Knowledge  workflows 
 with an integrated cross-platform package manager supporting Linux, Windows, MacOS and Android.
 Such workloads can automatically adapt to a new software environment and target platform 
 while reinstalling or rebuilding missing software dependencies!
-Such approach helps researchers automate [http://cTuning.org/ae artifact evaluation] at systems conferences,
-and share portable and optimized algorithms at [http://cKnowledge.org/request reproducible software/hardware co-design tournaments (ACM ReQuEST)] thus accelerating adoption of academic techniques and tech. transfer.
+This approach helps researchers automate [http://cTuning.org/ae artifact evaluation] at systems conferences,
+and share portable and optimized algorithms at [http://cKnowledge.org/request reproducible software/hardware co-design tournaments] thus accelerating adoption of academic techniques and tech. transfer (see [http://cKnowledge.org/request ACM ReQuEST tournaments] and an example of a [http://cKnowledge.org/rpi-crowd-tuning reproducible CK article]).
 
 === News ===
 
@@ -18,9 +18,9 @@ and share portable and optimized algorithms at [http://cKnowledge.org/request re
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly CNRS seminar about fighting software/hardware chaos with portable workflows]
 * [https://dl.acm.org/citation.cfm?doid=2807591.2807619 SC'16 artifact and workflow implemented using CK]
 
-=== Trying ====
+=== Trying CK portable workflows ===
 
-
+Before digging in, you can get the first feeling about CK by going through the following [[First-feeling|simple tutorial]].
 
 === Introduction: fighting SW/HW chaos ===
 
