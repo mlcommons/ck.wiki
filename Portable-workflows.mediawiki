@@ -1,11 +1,13 @@
 &#91; [[Home|Home]] &#93;
 
-''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''We suggest you to first check a few [[Getting-started-guide|CK getting started guides]] to understand CK concepts!''
 
 Here we introduce our portable, customizable and reusable CK workflows 
-with a cross-platform package manager supporting Linux, Windows, MacOS and Android.
-It is used and extended in a [http://cKnowledge.org/partners.html growing number of academic and industrial projects].
-Feel free to join this community effort!
+with an integrated cross-platform package manager supporting Linux, Windows, MacOS and Android.
+Such workloads can automatically adapt to a new software environment and target platform 
+while reinstalling or rebuilding missing software dependencies!
+Such approach helps researchers automate [http://cTuning.org/ae artifact evaluation] at systems conferences,
+and share portable and optimized algorithms at [http://cKnowledge.org/request reproducible software/hardware co-design tournaments (ACM ReQuEST)] thus accelerating adoption of academic techniques and tech. transfer.
 
 === News ===
 
@@ -15,6 +17,10 @@ Feel free to join this community effort!
 * CGO'17 distinguished artifact and workflow implemented using CK for [http://cTuning.org/ae Artifact Evaluation]: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly CNRS seminar about fighting software/hardware chaos with portable workflows]
 * [https://dl.acm.org/citation.cfm?doid=2807591.2807619 SC'16 artifact and workflow implemented using CK]
+
+=== Trying ====
+
+
 
 === Introduction: fighting SW/HW chaos ===
 
@@ -360,7 +366,7 @@ You can help the community by sharing more packages using above example as a tem
 
 === Using virtual environment for binary packages ===
 
-CK also allows ùòó to start virtual environment similar to Python and Conda 
+CK also allows Ã¹Ã²Ã³ to start virtual environment similar to Python and Conda 
 but for binary packages installed via CK as following:
 
 <pre>
