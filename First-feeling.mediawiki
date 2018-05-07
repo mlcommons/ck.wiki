@@ -2,15 +2,21 @@
 
 = First CK feeling for portable and customizable benchmarking =
 
-One of the main CK usages is to let users develop portable and customizable workflows 
-for ML/AI and systems benchmarking, optimization and co-design (see [http://cKnowledge.org/request ReQuEST tournaments]).
+One of the main CK use cases is to help researchers implement portable and customizable workflows 
+for reproducible systems, machine learning and artificial intelligence benchmarking, 
+optimization and co-design (see [http://cKnowledge.org/request ACM ReQuEST tournaments]).
 
-Here is an example of how to compile and run programs with multiple datasets on different platforms via CK.
+Here is a simple example of how to compile and run programs with multiple datasets 
+on different platforms via CK.
 
-First you need to install CK via pip:
+First you need to install CK with a few minimal dependencies (Python 2.7+ or 3.4+, pip and git)
+(see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
+how to install such dependencies on Linux, MacOS and Windows):
+
+The simplest way is to use pip:
 
 ```
-$ sudo pip install ck
+$ (sudo) pip install ck
 ```
 
 Then pull CK repo with multiple benchmarks in the CK format.
