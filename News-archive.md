@@ -1,15 +1,26 @@
 &#91; [[Home|Home]] &#93;
 
 # 2018.March
-* [We will present CK-based ReQuEST tournaments at ACM ASPLOS'18 to co-design efficient AI/SW/HW stack in terms of speed, accuracy, energy and various costs in a collaborative, reproducible and reusable way](http://cknowledge.org/request-cfp-asplos2018.html)
+* [We presented CK-based ReQuEST tournaments at ACM ASPLOS'18 to co-design efficient AI/SW/HW stack in terms of speed, accuracy, energy and various costs in a collaborative, reproducible and reusable way](http://cknowledge.org/request-cfp-asplos2018.html)
 
+# 2018.February
+* [Summary of our reproducibility activities in 2017 is now available online](http://ctuning-foundation.blogspot.fr/2018/03/digest-of-reproducibility-activities.html)
+
+# 2018.January 
+* [See our interactive and arXiv report about CK workflows for collaborative research into multi-objective autotuning and machine learning techniques (funded by Raspberry Pi foundation)](http://cknowledge.org/rpi-crowd-tuning)
+
+# 2017.November
+* [Our 1st open tournament on reproducible AI/SW/HW co-design (speed, accuracy, costs) was accepted for ASPLOS'18](http://cknowledge.org/request-cfp-asplos2018.html)
+* We have won an Innovate UK grant to extend CK in 2018 - more details to follow
+* [We updated our beta repository to find reusable and customizable AI artifacts](http://cknowledge.org/ai-artifacts)
+* [Distinguished artifact at IA3 at SuperComputing'18 was shared using CK](http://ctuning.org/ae/artifacts.html#ia3_sc2017)
 
 # 2017.October
-* [Anton Lokhmotov presents "Community-driven AI/SW/HW co-design and optimisation" at CW Tec Conference on Artificial Intelligence](http://www.cambridgewireless.co.uk/cwtec/speakers/)
+* [Anton Lokhmotov presented "Community-driven AI/SW/HW co-design and optimisation" at CW Tec Conference on Artificial Intelligence](http://www.cambridgewireless.co.uk/cwtec/speakers/)
 
 # 2017.September 
 * [Microsoft sponsors Azure hosting for CK repository](http://ctuning-foundation.blogspot.fr/2017/09/microsoft-sponsors-non-profit-ctuning.html)
-* [Grigori Fursin presents CK-powered, Community-Driven and Knowledge-Guided Optimisation of AI Applications Across the Whole SW/HW Stack at the ARM Research Summit'17](https://developer.arm.com/research/summit/agenda)
+* [Grigori Fursin presented CK-powered, Community-Driven and Knowledge-Guided Optimisation of AI Applications Across the Whole SW/HW Stack at the ARM Research Summit'17](https://developer.arm.com/research/summit/agenda)
 
 # 2017.August 
 
