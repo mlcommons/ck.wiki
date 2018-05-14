@@ -7,8 +7,8 @@ of different versions! See further details [[Portable-workflows|here]].
 Below is the automatically generated list of all shared packages:
 
 
-[[Shared-packages|Page 1 of shared packages]]
-[[Shared-packages2|Page 2 of shared packages]]
+* [[Shared-packages|Page 1 of reusable CK packages]]
+* [[Shared-packages2|Page 2 of reusable CK packages]]
 
 
 

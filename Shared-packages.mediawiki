@@ -6,11 +6,8 @@ of different versions! See further details [[Portable-workflows|here]].
 
 Below is the automatically generated list of all shared packages:
 
-
-[[Shared-packages2|Page 2 of shared packages]]
-[[Shared-packages3|Page 3 of shared packages]]
-
-
+* [[Shared-packages2|Page 2 of reusable CK packages]]
+* [[Shared-packages3|Page 3 of reusable CK packages]]
 
 === arm-wa-github (trunk) ===
 

@@ -1,0 +1,422 @@
+&#91; [[Home|Home]] &#93;
+
+CK can automatically detect installations of multiple versions of different software 
+and enable virtual environment similar to Python but for any native soft/data.
+See further details [[Portable-workflows|here]].
+
+You can find main software entries with associated JSON meta information
+and Python detection scripts in the [https://github.com/ctuning/ck-env/tree/master/soft ck-env] repository.
+
+Please, feel free to add new or improve existing software detection plugins
+while supporting Linux, MacOS, Windows and Android!
+
+* [[Shared-soft-descriptions|Page 1 of reusable CK software detection plugins]]
+
+
+=== sim.e2 (E2 simulator) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_E2SIM</b>
+
+Tags: <i>arch,sim,e2</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Software entry with meta: <i>[https://bitbucket.org/gfursin/ck-azure-tuning/tree/master/soft/sim.e2 link]</i>
+
+Which CK repo: [https://bitbucket.org/gfursin/ck-azure-tuning ck-azure-tuning]
+<br>How to get: <i>ck pull repo --url=https://bitbucket.org/gfursin/ck-azure-tuning</i>
+
+How to detect: <b>ck detect soft:sim.e2 (--target_os={CK OS UOA})</b>
+
+
+=== tool.adb (adb) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_ADB</b>
+
+Tags: <i>tool,adb</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.adb link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.adb (--target_os={CK OS UOA})</b>
+
+
+=== tool.antlr (ANTLR tool) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_ANTLR</b>
+
+Tags: <i>tool,antlr</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.antlr link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.antlr (--target_os={CK OS UOA})</b>
+
+
+=== tool.arm.wa (ARM workload automation tool) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_ARM_WA</b>
+
+Tags: <i>tool,arm,wa</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux,android</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-wa/tree/master/soft/tool.arm.wa link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-wa ck-wa]
+<br>How to get: <i>ck pull repo:ck-wa</i>
+
+How to detect: <b>ck detect soft:tool.arm.wa (--target_os={CK OS UOA})</b>
+
+
+=== tool.bazel (bazel) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_BAZEL</b>
+
+Tags: <i>tool,bazel</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.bazel link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.bazel (--target_os={CK OS UOA})</b>
+
+
+=== tool.cere (CERE Tool) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CERE</b>
+
+Tags: <i>tool,cere</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.cere link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.cere (--target_os={CK OS UOA})</b>
+
+
+=== tool.cltune (CLTune autotuner) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CLTUNE</b>
+
+Tags: <i>tool,opencl,clblast,cltune</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.cltune link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.cltune (--target_os={CK OS UOA})</b>
+
+
+=== tool.cmake (cmake) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_CMAKE</b>
+
+Tags: <i>tool,cmake</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.cmake link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.cmake (--target_os={CK OS UOA})</b>
+
+
+=== tool.codelet-finder (Codelet Finder tool (outdated)) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_CODELET_FINDER</b>
+
+Tags: <i>tool,codelet-finder</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.codelet-finder link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.codelet-finder (--target_os={CK OS UOA})</b>
+
+
+=== tool.dvdt.prof (dividiti's OpenCL API profiler) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_DVDT_PROF</b>
+
+Tags: <i>tool,opencl,dvdt,prof,dividiti,profiler</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.dvdt.prof link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.dvdt.prof (--target_os={CK OS UOA})</b>
+
+
+=== tool.glslangvalidator (GLS Lang Validator Tool) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_GLSLANGVALIDATOR</b>
+
+Tags: <i>tool,glslangvalidator</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.glslangvalidator link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.glslangvalidator (--target_os={CK OS UOA})</b>
+
+
+=== tool.hpctoolkit (HPCToolKit) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_HPCTOOLKIT</b>
+
+Tags: <i>tool,hpctoolkit</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.hpctoolkit link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.hpctoolkit (--target_os={CK OS UOA})</b>
+
+
+=== tool.hpctoolkit.externals (HPCToolKit (externals)) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_HPCTOOLKIT_EXTERNALS</b>
+
+Tags: <i>tool,hpctoolkit-externals</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.hpctoolkit.externals link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.hpctoolkit.externals (--target_os={CK OS UOA})</b>
+
+
+=== tool.hyperwords (hyperwords) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_HYPERWORDS</b>
+
+Tags: <i>tool,hyperwords</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.hyperwords link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.hyperwords (--target_os={CK OS UOA})</b>
+
+
+=== tool.icl.ogl.testing (ICL OGL testing tool) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_ICL_OGL_TESTING</b>
+
+Tags: <i>tool,icl-ogl-testing</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.icl.ogl.testing link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.icl.ogl.testing (--target_os={CK OS UOA})</b>
+
+
+=== tool.sbt (Scala SBT tool) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SBT</b>
+
+Tags: <i>tool,scala,sbt</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i>linux</i>
+
+Software entry with meta: <i>[https://github.com/lift-project/ck-lift/tree/master/soft/tool.sbt link]</i>
+
+Which CK repo: [https://github.com/lift-project/ck-lift ck-lift]
+<br>How to get: <i>ck pull repo --url=https://github.com/lift-project/ck-lift</i>
+
+How to detect: <b>ck detect soft:tool.sbt (--target_os={CK OS UOA})</b>
+
+
+=== tool.scons (scons) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SCONS</b>
+
+Tags: <i>tool,scons</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.scons link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.scons (--target_os={CK OS UOA})</b>
+
+
+=== tool.show-cuda-devices (show-cuda-devices) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SHOW_CUDA_DEVICES</b>
+
+Tags: <i>tool,show-cuda-devices</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.show-cuda-devices link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.show-cuda-devices (--target_os={CK OS UOA})</b>
+
+
+=== tool.show-opencl-devices (show-opencl-devices) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_SHOW_OPENCL_DEVICES</b>
+
+Tags: <i>tool,show-opencl-devices</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.show-opencl-devices link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.show-opencl-devices (--target_os={CK OS UOA})</b>
+
+
+=== tool.texinfo (texinfo) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_TEXINFO</b>
+
+Tags: <i>tool,texinfo</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.texinfo link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.texinfo (--target_os={CK OS UOA})</b>
+
+
+=== tool.thrift (Thrift Tool) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_TOOL_THRIFT</b>
+
+Tags: <i>tool,thrift</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i>windows</i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.thrift link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.thrift (--target_os={CK OS UOA})</b>
+
+
+=== tool.valgrind (valgrind) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TOOL_VALGRIND</b>
+
+Tags: <i>tool,valgrind</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/tool.valgrind link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:tool.valgrind (--target_os={CK OS UOA})</b>
+
+
+=== utils.unix.win (Unix Utils for Windows) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_UTILS_UNIX_WIN</b>
+
+Tags: <i>utils,unix-win</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/utils.unix.win link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:utils.unix.win (--target_os={CK OS UOA})</b>
+
+
+=== weights.mobilenet.armcl (MobileNet weights) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_MOBILENET</b>
+
+Tags: <i>mobilenet,weights</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/soft/weights.mobilenet.armcl link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to detect: <b>ck detect soft:weights.mobilenet.armcl (--target_os={CK OS UOA})</b>
+
