@@ -54,17 +54,18 @@ On Windows, you can download and install these tools from the following sites:
 * Minimal Python: https://www.python.org/downloads/windows
 * Anaconda scientific Python with all packages: https://www.continuum.io/downloads#_windows
 
-You can now install the latest stable CK release via pip:
+You can install the latest stable CK release via pip with sudo:
 <pre>
 $ pip install ck
 </pre>
 
-Alternatively, you can install CK in your local user space via Git:
+However, if you do not have a root access it is simple to install CK locally:
+
 <pre>
 $ git clone https://github.com/ctuning/ck.git ck
 </pre>
 
-If you install via Git, you should also add CK to your system path:
+and then set up PATH to ck front-end:
 
 - On Linux:
 <pre>

@@ -70,7 +70,8 @@ workloads that may be several megabytes of size.
 
 If you use Linux, Windows or MacOS, you can participate in basic experiment crowdsourcing (GCC/LLVM compiler flags crowd-tuning) using several simple steps in your OS shell:
 # Check that you have Python >= 2.7 and Git installed
-# Install CK via PIP: (sudo) pip install ck
+# Install CK globally via PIP (requires sudo on Linux): (sudo) pip install ck
+#  alternatively you can easily install CK locally without root access as described [https://github.com/ctuning/ck#minimal-installation here].
 # Pull all repos for crowd-tuning (one of the examples of collaborative program optimization and machine learning): $ ck pull repo:ck-crowdtuning
 # Start interactive experiment crowdsourcing: $ ck crowdsource experiment
 # Start non-interactive crowdtuning for LLVM compilers: $ ck crowdtune program --quiet --llvm

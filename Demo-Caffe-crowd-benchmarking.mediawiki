@@ -22,10 +22,7 @@ a popular Deep Learning framework.
 
 '''NB:''' If you already have successfully used Caffe on your system, the following instructions should just work. Otherwise, please [https://github.com/dividiti/ck-caffe/blob/master/README.md#installing-ck-caffe install Caffe dependencies] first. If you have any issues, please consult the [http://github.com/ctuning/ck README] as well.
 
-First, install CK (requires Python (2.7 or 3.2+) and Git):
-```
- $ sudo pip install ck
-```
+First, install CK as briefly described [https://github.com/ctuning/ck#minimal-installation here].
 
 Next, pull the [https://github.com/dividiti/ck-caffe CK-Caffe] repository:
 ```

@@ -134,7 +134,7 @@ should use pip3 if you want to install CK for Python 3.x):
  $ sudo pip install ck
 </pre>
 
-Alternatively, you can install a development CK version from GitHub in a user space:
+Alternatively, if you don't have root access you can easily install a development version of CK from GitHub in your user space:
 <pre>
  $ git clone https://github.com/ctuning/ck.git ck-master
 </pre>

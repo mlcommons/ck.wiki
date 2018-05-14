@@ -13,10 +13,19 @@ First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4
 (see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
-The simplest way is to use pip:
+The simplest way is to use pip (with sudo on Linux/MacOS):
 
 ```
 $ (sudo) pip install ck
+```
+
+Alternatively, if you don't have root access 
+you can install CK in your local user space simply as following:
+
+```
+$ git clone http://github.com/ctuning/ck
+$ export PATH=$PWD/ck/bin:$PATH
+
 ```
 
 Then pull CK repo with multiple benchmarks in the CK format.
