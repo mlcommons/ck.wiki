@@ -134,21 +134,20 @@ should use pip3 if you want to install CK for Python 3.x):
  $ sudo pip install ck
 </pre>
 
-Alternatively, if you don't have root access you can easily install a development version of CK from GitHub in your user space:
+Alternatively, if you don't have root access you can easily install a development version of CK from GitHub in your user space on Linux/MacOS:
+
 <pre>
- $ git clone https://github.com/ctuning/ck.git ck-master
+ $ git clone https://github.com/ctuning/ck ck-master
+ $ export PATH=$PWD/ck-master/bin:$PATH
+ $ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 </pre>
 
-In this case, you need add the full path to <tt>ck-master/bin</tt> to your PATH environment variable:
-* On Linux/MacOS: export PATH=$PWD/ck-master/bin:$PATH
-* On Windows: set PATH={Your current path}\ck-master\bin:%PATH%
-
-However, if you want to use CK from IPython (Jupiter) Notebooks or other python scripts,
-you should go to the CK root directory and install CK python module via
+or on Windows
 <pre>
- $ sudo python setup.py install
+ $ git clone https://github.com/ctuning/ck ck-master
+ $ set PATH={CURRENT PATH}/ck-master/bin;%PATH%
+ $ set PYTHONPATH={CURRENT PATH}/ck-master;%PYTHONPATH%
 </pre>
-You can skip ''sudo'' on Windows, and you can use python3 for Python 3.x installation.
 
 Now you should be able to check that CK command line front-end is working via:
 <pre>

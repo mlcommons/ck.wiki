@@ -62,19 +62,21 @@ $ pip install ck
 However, if you do not have a root access it is simple to install CK locally:
 
 <pre>
-$ git clone https://github.com/ctuning/ck.git ck
+$ git clone https://github.com/ctuning/ck.git ck-master
 </pre>
 
 and then set up PATH to ck front-end:
 
 - On Linux:
 <pre>
-$ export PATH=$PWD/ck/bin:$PATH
+$ export PATH=$PWD/ck-master/bin:$PATH
+$ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 </pre>
 
 - On Windows:
 <pre>
-$ set PATH={CURRENT PATH}\ck\bin;%PATH%
+$ set PATH={CURRENT PATH}\ck-master\bin;%PATH%
+$ set PYTHONPATH={CURRENT PATH}\ck-master;%PYTHONPATH%
 </pre>
 
 === Installing compilers ===

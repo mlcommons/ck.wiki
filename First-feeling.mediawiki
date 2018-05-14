@@ -13,18 +13,19 @@ First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4
 (see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
-The simplest way is to use pip (with sudo on Linux/MacOS):
+The simplest way is to use pip (skip sudo on Windows):
 
 ```
-$ (sudo) pip install ck
+$ sudo pip install ck
 ```
 
 Alternatively, if you don't have root access 
 you can install CK in your local user space simply as following:
 
 ```
-$ git clone http://github.com/ctuning/ck
-$ export PATH=$PWD/ck/bin:$PATH
+$ git clone https://github.com/ctuning/ck ck-master
+$ export PATH=$PWD/ck-master/bin:$PATH
+$ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 
 ```
 
