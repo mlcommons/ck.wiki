@@ -1,0 +1,1701 @@
+&#91; [[Home|Home]] &#93;
+
+CK can automatically rebuild packages required for research workflows
+across Linux, Windows, Android and MacOS while enabling co-existence
+of different versions! See further details [[Portable-workflows|here]].
+
+Below is the automatically generated list of all shared packages:
+
+
+[[Shared-packages|Page 1 of shared packages]]
+[[Shared-packages2|Page 2 of shared packages]]
+
+
+
+=== tensorflowmodel-imagenet-inception-20151205-stripped (201512) ===
+
+Tags: <i>tensorflow,model,tensorflowmodel,google,aux,imagenet,stripped,inception,v201512,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-imagenet-inception-20151205-stripped link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-imagenet-inception-20151205-stripped (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-imagenet-inception-v3-20160828-frozen-stripped (v3-20160828-frozen) ===
+
+Tags: <i>tensorflow,weights,tensorflowmodel,google,imagenet,inception,inception-v3,v20160828-frozen,stripped,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-imagenet-inception-v3-20160828-frozen-stripped link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-imagenet-inception-v3-20160828-frozen-stripped (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobile-mutibox-v1a (v1a) ===
+
+Tags: <i>tensorflow,weights,tensorflowmodel,google,object_detection,mobile,multibox,v1a,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobile-mutibox-v1a link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobile-mutibox-v1a (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1 (v1_all) ===
+
+Tags: <i>mobilenet,mobilenet-all,mobilenet-v1,mobilenet-v1-all,2017_06_14,tensorflowmodel,weights,python</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1 (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-128-2018_02_22-py (1_0.25_128_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-128,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-128-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-128-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-128-py (1_0.25_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-128,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-160-2018_02_22-py (1_0.25_160_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-160,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-160-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-160-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-160-py (1_0.25_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-160,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-192-2018_02_22-py (1_0.25_192_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-192,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-192-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-192-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-192-py (1_0.25_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-192,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-224-2018_02_22-py (1_0.25_224_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-224,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-224-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-224-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.25-224-py (1_0.25_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.25-224,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.25-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.25-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-128-2018_02_22-py (1_0.50_128_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-128,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-128-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-128-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-128-py (1_0.50_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-128,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-160-2018_02_22-py (1_0.50_160_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-160,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-160-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-160-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-160-py (1_0.50_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-160,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-192-2018_02_22-py (1_0.50_192_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-192,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-192-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-192-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-192-py (1_0.50_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-192,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-224-2018_02_22-py (1_0.50_224_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-224,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-224-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-224-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.50-224-py (1_0.50_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.50-224,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.50-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.50-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-128-2018_02_22-py (1_0.75_128_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-128,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-128-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-128-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-128-py (1_0.75_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-128,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-160-2018_02_22-py (1_0.75_160_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-160,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-160-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-160-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-160-py (1_0.75_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-160,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-192-2018_02_22-py (1_0.75_192_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-192,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-192-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-192-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-192-py (1_0.75_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-192,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-224-2018_02_22-py (1_0.75_224_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-224,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-224-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-224-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-0.75-224-py (1_0.75_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-0.75-224,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-0.75-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-0.75-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-128-2018_02_22-py (1_1.0_128_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-128,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-128-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-128-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-128-py (1_1.0_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-128,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-160-2018_02_22-py (1_1.0_160_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-160,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-160-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-160-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-160-py (1_1.0_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-160,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-192-2018_02_22-py (1_1.0_192_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-192,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-192-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-192-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-192-py (1_1.0_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-192,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-224-2018_02_22-py (1_1.0_224_2018_02_22) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-224,2018_02_22</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-224-2018_02_22-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-224-2018_02_22-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-1.0-224-py (1_1.0_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v1,mobilenet-v1-1.0-224,2017_06_14</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-1.0-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-1.0-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v1-2018_02_22 (v1_all) ===
+
+Tags: <i>mobilenet,mobilenet-all,mobilenet-v1,mobilenet-v1-all,2018_02_22,tensorflowmodel,weights,python</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v1-2018_02_22 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v1-2018_02_22 (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2 (v2_all) ===
+
+Tags: <i>mobilenet,mobilenet-all,mobilenet-v2,mobilenet-v2-all,tensorflowmodel,weights,python</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2 (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.35-128-py (2_0.35_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.35-128</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.35-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.35-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.35-160-py (2_0.35_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.35-160</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.35-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.35-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.35-192-py (2_0.35_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.35-192</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.35-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.35-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.35-224-py (2_0.35_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.35-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.35-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.35-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.35-96-py (2_0.35_96) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.35-96</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.35-96-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.35-96-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.5-128-py (2_0.5_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.5-128</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.5-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.5-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.5-160-py (2_0.5_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.5-160</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.5-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.5-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.5-192-py (2_0.5_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.5-192</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.5-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.5-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.5-224-py (2_0.5_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.5-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.5-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.5-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.5-96-py (2_0.5_96) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.5-96</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.5-96-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.5-96-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.75-128-py (2_0.75_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.75-128</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.75-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.75-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.75-160-py (2_0.75_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.75-160</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.75-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.75-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.75-192-py (2_0.75_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.75-192</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.75-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.75-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.75-224-py (2_0.75_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.75-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.75-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.75-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-0.75-96-py (2_0.75_96) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-0.75-96</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-0.75-96-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-0.75-96-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.0-128-py (2_1.0_128) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.0-128</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.0-128-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.0-128-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.0-160-py (2_1.0_160) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.0-160</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.0-160-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.0-160-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.0-192-py (2_1.0_192) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.0-192</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.0-192-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.0-192-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.0-224-py (2_1.0_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.0-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.0-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.0-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.0-96-py (2_1.0_96) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.0-96</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.0-96-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.0-96-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.3-224-py (2_1.3_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.3-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.3-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.3-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-mobilenet-v2-1.4-224-py (2_1.4_224) ===
+
+Tags: <i>tensorflowmodel,weights,python,mobilenet,mobilenet-v2,mobilenet-v2-1.4-224</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-mobilenet-v2-1.4-224-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-mobilenet-v2-1.4-224-py (--target_os={CK OS UOA})</i>
+
+=== tensorflowmodel-squeezenet-py (ImageNet) ===
+
+Tags: <i>tensorflowmodel,weights,python,squeezenet</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/package/tensorflowmodel-squeezenet-py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to install: <i>ck install package:tensorflowmodel-squeezenet-py (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.10.1-linux (0.10.1) ===
+
+Tags: <i>tool,bazel,v0.10.1,v0.10,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.10.1-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.10.1-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.11.1-linux (0.11.1) ===
+
+Tags: <i>tool,bazel,v0.11.1,v0.11,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.11.1-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.11.1-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.12.0-linux (0.12.0) ===
+
+Tags: <i>tool,bazel,v0.12.0,v0.12,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.12.0-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.12.0-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.13.0-linux (0.13.0) ===
+
+Tags: <i>tool,bazel,v0.13.0,v0.13,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.13.0-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.13.0-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.4.1 (0.4.1) ===
+
+Tags: <i>tool,bazel,v0.4.1,v0.4,v0,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.4.1 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.4.1 (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.4.2 (0.4.2) ===
+
+Tags: <i>tool,bazel,v0.4.2,v0.4,v0,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.4.2 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.4.2 (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.4.4-universal (0.4.4) ===
+
+Tags: <i>tool,bazel,v0.4.4,v0.4,v0,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.4.4-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.4.4-universal (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.4.5-universal (0.4.5) ===
+
+Tags: <i>tool,bazel,v0.4.5,v0.4,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.4.5-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.4.5-universal (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.5.3-linux (0.5.3) ===
+
+Tags: <i>tool,bazel,v0.5.3,v0.5,v0</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.5.3-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.5.3-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.5.3-universal (0.5.3) ===
+
+Tags: <i>tool,bazel,v0.5.3,v0.5,v0,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.5.3-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.5.3-universal (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.5.4-linux (0.5.4) ===
+
+Tags: <i>tool,bazel,v0.5.4,v0.5,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.5.4-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.5.4-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.6.1-linux (0.6.1) ===
+
+Tags: <i>tool,bazel,v0.6.1,v0.6,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.6.1-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.6.1-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.6.1-win (0.6.1) ===
+
+Tags: <i>tool,bazel,v0.6.1,v0.6,v0,channel-stable</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.6.1-win link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.6.1-win (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.7.0-linux (0.7.0) ===
+
+Tags: <i>tool,bazel,v0.7.0,v0.7,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.7.0-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.7.0-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.8.1-linux (0.8.1) ===
+
+Tags: <i>tool,bazel,v0.8.1,v0.8,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.8.1-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.8.1-linux (--target_os={CK OS UOA})</i>
+
+=== tool-bazel-0.9.0-linux (0.9.0) ===
+
+Tags: <i>tool,bazel,v0.9.0,v0.9,v0,channel-stable</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-bazel-0.9.0-linux link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-bazel-0.9.0-linux (--target_os={CK OS UOA})</i>
+
+=== tool-cere-trunk (trunk) ===
+
+Tags: <i>tool,cere,vtrunk</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/reproduce-milepost-project/tree/master/package/tool-cere-trunk link]</i>
+
+Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]
+<br>How to get: <i>ck pull repo:reproduce-milepost-project</i>
+
+How to install: <i>ck install package:tool-cere-trunk (--target_os={CK OS UOA})</i>
+
+=== tool-cltune-master-universal (development) ===
+
+Tags: <i>tool,opencl,clblast,cltune,vmaster,vdev</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/tool-cltune-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:tool-cltune-master-universal (--target_os={CK OS UOA})</i>
+
+=== tool-cltune-master-universal-2.7.0 (2.7.0) ===
+
+Tags: <i>tool,opencl,clblast,cltune,v2.7.0,v2.7,v2,channel-stable</i>
+<br>Host OS tags: <i>windows,linux</i>
+<br>Target OS tags: <i>windows,linux,android</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-math/tree/master/package/tool-cltune-master-universal-2.7.0 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-math ck-math]
+<br>How to get: <i>ck pull repo:ck-math</i>
+
+How to install: <i>ck install package:tool-cltune-master-universal-2.7.0 (--target_os={CK OS UOA})</i>
+
+=== tool-cltune-trunk (development) ===
+
+Tags: <i>tool,opencl,clblast,cltune,vtrunk,vdev</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux,android</i>
+
+Which CK repo: ck-old-packages
+<br>How to get: <i>ck pull repo --url=</i>
+
+How to install: <i>ck install package:tool-cltune-trunk (--target_os={CK OS UOA})</i>
+
+=== tool-cmake-3.10.2-win (3.10.2) ===
+
+Tags: <i>tool,cmake,v3.10.2,v3.10,v3,channel-stable</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-cmake-3.10.2-win link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-cmake-3.10.2-win (--target_os={CK OS UOA})</i>
+
+=== tool-cmake-3.5.2-universal (3.5.2) ===
+
+Tags: <i>tool,cmake,v3.5.2,v3.5,v3,channel-stable</i>
+<br>Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>windows</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-cmake-3.5.2-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-cmake-3.5.2-universal (--target_os={CK OS UOA})</i>
+
+=== tool-cmake-3.7.2-universal (3.7.2) ===
+
+Tags: <i>tool,cmake,v3.7.2,v3.7,v3,channel-stable</i>
+<br>Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i>linux,windows</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-cmake-3.7.2-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-cmake-3.7.2-universal (--target_os={CK OS UOA})</i>
+
+=== tool-cmake-3.9.4-win (3.9.4) ===
+
+Tags: <i>tool,cmake,v3.9.4,v3.9,v3,channel-stable</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-cmake-3.9.4-win link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-cmake-3.9.4-win (--target_os={CK OS UOA})</i>
+
+=== tool-dvdt-prof (trunk) ===
+
+Tags: <i>tool,opencl,dvdt,prof,dividiti,profiler,ostream,vtrunk</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-dvdt-prof link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-dvdt-prof (--target_os={CK OS UOA})</i>
+
+=== tool-dvdt-prof-cjson (trunk) ===
+
+Tags: <i>tool,opencl,dvdt,prof,dividiti,profiler,cjson,vtrunk</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-dvdt-prof-cjson link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-dvdt-prof-cjson (--target_os={CK OS UOA})</i>
+
+=== tool-dvdt-prof-cjson-master-universal (trunk) ===
+
+Tags: <i>tool,opencl,dvdt,prof,dvdt-prof2,dividiti,profiler,cjson,vmaster</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-dvdt-prof-cjson-master-universal link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-dvdt-prof-cjson-master-universal (--target_os={CK OS UOA})</i>
+
+=== tool-hpctoolkit-externals-master (master) ===
+
+Tags: <i>tool,hpctoolkit-externals,vmaster</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-hpctoolkit-externals-master link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-hpctoolkit-externals-master (--target_os={CK OS UOA})</i>
+
+=== tool-hpctoolkit-master (master) ===
+
+Tags: <i>tool,hpctoolkit,vmaster</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-hpctoolkit-master link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-hpctoolkit-master (--target_os={CK OS UOA})</i>
+
+=== tool-sbt-0.13.13 (0.13.13) ===
+
+Tags: <i>tool,scala,sbt,v0.13.13,v0.13,v0</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/lift-project/ck-lift/tree/master/package/tool-sbt-0.13.13 link]</i>
+
+Which CK repo: [https://github.com/lift-project/ck-lift ck-lift]
+<br>How to get: <i>ck pull repo --url=https://github.com/lift-project/ck-lift</i>
+
+How to install: <i>ck install package:tool-sbt-0.13.13 (--target_os={CK OS UOA})</i>
+
+=== tool-scons-3.0.0 (3.0.0) ===
+
+Tags: <i>tool,scons,v3.0.0,v3.0,v3</i>
+<br>Host OS tags: <i>linux,windows</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-scons-3.0.0 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-scons-3.0.0 (--target_os={CK OS UOA})</i>
+
+=== tool-show-cuda-devices (1.0) ===
+
+Tags: <i>tool,show-cuda-devices,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-show-cuda-devices link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-show-cuda-devices (--target_os={CK OS UOA})</i>
+
+=== tool-show-opencl-devices (1.0) ===
+
+Tags: <i>tool,show-opencl-devices,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/tool-show-opencl-devices link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:tool-show-opencl-devices (--target_os={CK OS UOA})</i>
+
+=== tool-texinfo-4.13a (4.13) ===
+
+Tags: <i>tool,texinfo,v4.13,v4</i>
+<br>Host OS tags: <i>linux</i>
+<br>Target OS tags: <i>linux</i>
+
+Package entry with meta: <i>[https://github.com/ctuning/reproduce-milepost-project/tree/master/package/tool-texinfo-4.13a link]</i>
+
+Which CK repo: [https://github.com/ctuning/reproduce-milepost-project reproduce-milepost-project]
+<br>How to get: <i>ck pull repo:reproduce-milepost-project</i>
+
+How to install: <i>ck install package:tool-texinfo-4.13a (--target_os={CK OS UOA})</i>
+
+=== utils-unix-win-from-git-2.7.10 (2.7.10) ===
+
+Tags: <i>utils,unix-win,git,v2.7.10,v2.7,v2,channel-stable</i>
+<br>Host OS tags: <i>windows</i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/package/utils-unix-win-from-git-2.7.10 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to install: <i>ck install package:utils-unix-win-from-git-2.7.10 (--target_os={CK OS UOA})</i>
+
+=== vtamodel-resnet18-int8 (20180404) ===
+
+Tags: <i>vtamodel,weights,resenet,resnet18,vint8,channel-stable</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga/tree/master/package/vtamodel-resnet18-int8 link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga ck-request-asplos18-resnet-tvm-fpga]
+<br>How to get: <i>ck pull repo:ck-request-asplos18-resnet-tvm-fpga</i>
+
+How to install: <i>ck install package:vtamodel-resnet18-int8 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-128 (1_0.25_128) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-128 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-128 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-128-npy (1_0.25_128) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.25-128,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-128-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-128-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-160 (1_0.25_160) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-160 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-160 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-160-npy (1_0.25_160) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.25-160,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-160-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-160-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-192 (1_0.25_192) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-192 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-192 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-192-npy (1_0.25_192) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.25-192,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-192-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-192-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-224 (1_0.25_224) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-224 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-224 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.25-224-npy (1_0.25_224) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.25-224,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.25-224-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.25-224-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-128 (1_0.50_128) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-128 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-128 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-128-npy (1_0.50_128) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.50-128,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-128-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-128-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-160 (1_0.50_160) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-160 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-160 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-160-npy (1_0.50_160) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.50-160,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-160-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-160-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-192 (1_0.50_192) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-192 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-192 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-192-npy (1_0.50_192) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.50-192,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-192-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-192-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-224 (1_0.50_224) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-224 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-224 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.50-224-npy (1_0.50_224) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.50-224,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.50-224-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.50-224-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-128 (1_0.75_128) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-128 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-128 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-128-npy (1_0.75_128) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.75-128,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-128-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-128-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-160 (1_0.75_160) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-160 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-160 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-160-npy (1_0.75_160) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.75-160,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-160-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-160-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-192 (1_0.75_192) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-192 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-192 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-192-npy (1_0.75_192) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.75-192,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-192-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-192-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-224 (1_0.75_224) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-224 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-224 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-0.75-224-npy (1_0.75_224) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-0.75-224,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-0.75-224-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-0.75-224-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-128 (1_1.0_128) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-128 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-128 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-128-npy (1_1.0_128) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-1.0-128,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-128-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-128-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-160 (1_1.0_160) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-160 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-160 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-160-npy (1_1.0_160) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-1.0-160,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-160-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-160-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-192 (1_1.0_192) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-192 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-192 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-192-npy (1_1.0_192) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-1.0-192,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-192-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-192-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-224 (1_1.0_224) ===
+
+Tags: <i>mobilenet,weights,checkpoints</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-224 link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-224 (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-1.0-224-npy (1_1.0_224) ===
+
+Tags: <i>mobilenet,mobilenet-v1,mobilenet-v1-1.0-224,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-1.0-224-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-1.0-224-npy (--target_os={CK OS UOA})</i>
+
+=== weights-mobilenet-v1-npy (1_all) ===
+
+Tags: <i>mobilenet,mobilenet-all,mobilenet-v1,mobilenet-v1-all,weights,npy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Package entry with meta: <i>[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/package/weights-mobilenet-v1-npy link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl ck-request-asplos18-mobilenets-armcl-opencl]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl</i>
+
+How to install: <i>ck install package:weights-mobilenet-v1-npy (--target_os={CK OS UOA})</i>

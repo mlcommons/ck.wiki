@@ -12,6 +12,7 @@ while supporting Linux, MacOS, Windows and Android!
 
 
 
+
 === android.sdk (Android SDK) ===
 
 Auto-detect?: yes
@@ -599,10 +600,10 @@ Tags: <i>dataset,imagenet,aux,caffe</i>
 <br>Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.imagenet.aux link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/dataset.imagenet.aux link]</i>
 
-Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:dataset.imagenet.aux (--target_os={CK OS UOA})</b>
 
@@ -616,10 +617,10 @@ Tags: <i>dataset,imagenet,raw,val,caffe</i>
 <br>Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-caffe/tree/master/soft/dataset.imagenet.val link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/dataset.imagenet.val link]</i>
 
-Which CK repo: [https://github.com/dividiti/ck-caffe ck-caffe]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-caffe</i>
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:dataset.imagenet.val (--target_os={CK OS UOA})</b>
 
@@ -690,6 +691,23 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <b>ck detect soft:dataset.pet (--target_os={CK OS UOA})</b>
+
+
+=== dataset.snap (SNAP graph dataset) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_DATASET_SNAP</b>
+
+Tags: <i>dataset,graphs,real-world,snap</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/dataset.snap link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:dataset.snap (--target_os={CK OS UOA})</b>
 
 
 === dataset.tensorflow.imagenet.aux (TensorFlow Imagenet dataset aux (net and weights)) ===
@@ -843,6 +861,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.armcl (--target_os={CK OS UOA})</b>
+
+
+=== lib.axbc (Approximating BC on Multi-GPU) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_AXBC</b>
+
+Tags: <i>lib,graph500,betweeness-centraliy,bc,abc,approximate</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.axbc link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.axbc (--target_os={CK OS UOA})</b>
 
 
 === lib.blas (BLAS library) ===
@@ -1032,6 +1067,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.commons-io (--target_os={CK OS UOA})</b>
 
 
+=== lib.cub (Nvidia CUB library) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_CUB</b>
+
+Tags: <i>src,lib,cub,nvidia,utils,cuda</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.cub link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.cub (--target_os={CK OS UOA})</b>
+
+
 === lib.cublas (cuBLAS library) ===
 
 Auto-detect?: yes
@@ -1202,6 +1254,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.gmp (--target_os={CK OS UOA})</b>
 
 
+=== lib.graph-generator (R-MAT Graph Generator library) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_LIB_GRAPH_GENERATOR</b>
+
+Tags: <i>lib,graph500,rmat-generator,rmat</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.graph-generator link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.graph-generator (--target_os={CK OS UOA})</b>
+
+
 === lib.hdf5 (HDF5 library) ===
 
 Auto-detect?: yes
@@ -1217,6 +1286,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.hdf5 (--target_os={CK OS UOA})</b>
+
+
+=== lib.hdf5.static (HDF5 library (static)) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_HDF5</b>
+
+Tags: <i>lib,hdf5,vstatic</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.hdf5.static link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.hdf5.static (--target_os={CK OS UOA})</b>
 
 
 === lib.hpctoolkit.libmonitor (HPCToolKit libmonitor library) ===
@@ -1323,7 +1409,7 @@ How to detect: <b>ck detect soft:lib.keras (--target_os={CK OS UOA})</b>
 
 === lib.lapack (LAPACK library) ===
 
-Auto-detect?: no
+Auto-detect?: yes
 <br>Environment variable: <b>CK_ENV_LIB_LAPACK</b>
 
 Tags: <i>lib,lapack</i>
@@ -1406,6 +1492,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.lmdb (--target_os={CK OS UOA})</b>
 
 
+=== lib.metis (Metis library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_METIS</b>
+
+Tags: <i>lib,metis</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.metis link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.metis (--target_os={CK OS UOA})</b>
+
+
 === lib.mpc (MPC library) ===
 
 Auto-detect?: yes
@@ -1442,10 +1545,10 @@ How to detect: <b>ck detect soft:lib.mpfr (--target_os={CK OS UOA})</b>
 
 === lib.mpi (MPI library) ===
 
-Auto-detect?: no
+Auto-detect?: yes
 <br>Environment variable: <b>CK_ENV_LIB_MPI</b>
 
-Tags: <i>lib,mpi</i>
+Tags: <i>lib,mpi,openmpi</i>
 <br>Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
@@ -1455,6 +1558,40 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.mpi (--target_os={CK OS UOA})</b>
+
+
+=== lib.mpich (MPICH library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_MPI</b>
+
+Tags: <i>lib,mpi,mpich</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.mpich link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.mpich (--target_os={CK OS UOA})</b>
+
+
+=== lib.mpiicc (Intel MPI library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_MPI</b>
+
+Tags: <i>lib,mpi,intel,mpiicc</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.mpiicc link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.mpiicc (--target_os={CK OS UOA})</b>
 
 
 === lib.mvnc (Movidius Neural Compute Stick library) ===
@@ -1508,7 +1645,41 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.ncurses (--target_os={CK OS UOA})</b>
 
 
+=== lib.netcdf (NetCDF library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_NETCDF</b>
+
+Tags: <i>lib,netcdf</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.netcdf link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.netcdf (--target_os={CK OS UOA})</b>
+
+
 === lib.nnvm (NNVM library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_NNVM</b>
+
+Tags: <i>lib,nnvm</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-mxnet/tree/master/soft/lib.nnvm link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-mxnet ck-mxnet]
+<br>How to get: <i>ck pull repo:ck-mxnet</i>
+
+How to detect: <b>ck detect soft:lib.nnvm (--target_os={CK OS UOA})</b>
+
+
+=== lib.nnvm.python (NNVM library) ===
 
 Auto-detect?: yes
 <br>Environment variable: <b>CK_ENV_LIB_NNVM</b>
@@ -1517,12 +1688,12 @@ Tags: <i>lib,nnvm,nnvm-tvm</i>
 <br>Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-mobilenets-tvm-arm/tree/master/soft/lib.nnvm link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-mobilenets-tvm-arm/tree/master/soft/lib.nnvm.python link]</i>
 
 Which CK repo: [https://github.com/ctuning/ck-request-asplos18-mobilenets-tvm-arm ck-request-asplos18-mobilenets-tvm-arm]
 <br>How to get: <i>ck pull repo:ck-request-asplos18-mobilenets-tvm-arm</i>
 
-How to detect: <b>ck detect soft:lib.nnvm (--target_os={CK OS UOA})</b>
+How to detect: <b>ck detect soft:lib.nnvm.python (--target_os={CK OS UOA})</b>
 
 
 === lib.openblas (OpenBLAS library) ===
@@ -1610,6 +1781,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.openme.java (--target_os={CK OS UOA})</b>
 
 
+=== lib.openmpi (MPI library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_MPI</b>
+
+Tags: <i>lib,mpi,openmpi</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.openmpi link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.openmpi (--target_os={CK OS UOA})</b>
+
+
 === lib.papi (PAPI library) ===
 
 Auto-detect?: yes
@@ -1625,6 +1813,23 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.papi (--target_os={CK OS UOA})</b>
+
+
+=== lib.parmetis (ParMetis library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_PARMETIS</b>
+
+Tags: <i>lib,parmetis</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.parmetis link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.parmetis (--target_os={CK OS UOA})</b>
 
 
 === lib.ppl (PPL library) ===
@@ -1695,21 +1900,38 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.protobuf.host (--target_os={CK OS UOA})</b>
 
 
-=== lib.qiskit-sdy-py (qiskit-sdk-py) ===
+=== lib.pynq.dma (PYNQ DMA library) ===
 
 Auto-detect?: yes
-<br>Environment variable: <b>CK_ENV_LIB_QISKIT</b>
+<br>Environment variable: <b>CK_ENV_LIB_PYNQ_DMA</b>
 
-Tags: <i>lib,qiskit</i>
+Tags: <i>lib,pynq-dma</i>
 <br>Host OS tags: <i></i>
 <br>Target OS tags: <i></i>
 
-Software entry with meta: <i>[https://github.com/dividiti/ck-quantum-private/tree/master/soft/lib.qiskit-sdy-py link]</i>
+Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga/tree/master/soft/lib.pynq.dma link]</i>
 
-Which CK repo: [https://github.com/dividiti/ck-quantum-private ck-quantum-private]
-<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-quantum-private</i>
+Which CK repo: [https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga ck-request-asplos18-resnet-tvm-fpga]
+<br>How to get: <i>ck pull repo:ck-request-asplos18-resnet-tvm-fpga</i>
 
-How to detect: <b>ck detect soft:lib.qiskit-sdy-py (--target_os={CK OS UOA})</b>
+How to detect: <b>ck detect soft:lib.pynq.dma (--target_os={CK OS UOA})</b>
+
+
+=== lib.pyquil (Rigetti pyQuil library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_PYQUIL</b>
+
+Tags: <i>lib,quantum,rigetti,pyquil</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-rigetti/tree/master/soft/lib.pyquil link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-rigetti ck-rigetti]
+<br>How to get: <i>ck pull repo:ck-rigetti</i>
+
+How to detect: <b>ck detect soft:lib.pyquil (--target_os={CK OS UOA})</b>
 
 
 === lib.qt (Qt library) ===
@@ -1778,6 +2000,40 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.rtl.xopenme (--target_os={CK OS UOA})</b>
+
+
+=== lib.scipy (SciPy Python library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_PYTHON_PACKAGE_SCIPY</b>
+
+Tags: <i>lib,python-package,scipy</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-env/tree/master/soft/lib.scipy link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+How to detect: <b>ck detect soft:lib.scipy (--target_os={CK OS UOA})</b>
+
+
+=== lib.seissol (Seissol) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_SEISSOL</b>
+
+Tags: <i>lib,seissol</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.seissol link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.seissol (--target_os={CK OS UOA})</b>
 
 
 === lib.tbb (Intel TBB library) ===
@@ -1899,6 +2155,40 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.toon (--target_os={CK OS UOA})</b>
 
 
+=== lib.tvm (TVM library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TVM</b>
+
+Tags: <i>lib,tvm</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-mxnet/tree/master/soft/lib.tvm link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-mxnet ck-mxnet]
+<br>How to get: <i>ck pull repo:ck-mxnet</i>
+
+How to detect: <b>ck detect soft:lib.tvm (--target_os={CK OS UOA})</b>
+
+
+=== lib.tvm.runtime (TVM runtime) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_TVM_RUNTIME</b>
+
+Tags: <i>lib,tvm-runtime</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-mxnet/tree/master/soft/lib.tvm.runtime link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-mxnet ck-mxnet]
+<br>How to get: <i>ck pull repo:ck-mxnet</i>
+
+How to detect: <b>ck detect soft:lib.tvm.runtime (--target_os={CK OS UOA})</b>
+
+
 === lib.viennacl (ViennaCL library) ===
 
 Auto-detect?: no
@@ -1933,6 +2223,40 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 How to detect: <b>ck detect soft:lib.viennacl.src (--target_os={CK OS UOA})</b>
 
 
+=== lib.vta.python (VTA python library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_VTA_PYTHON</b>
+
+Tags: <i>lib,vta-python</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga/tree/master/soft/lib.vta.python link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga ck-request-asplos18-resnet-tvm-fpga]
+<br>How to get: <i>ck pull repo:ck-request-asplos18-resnet-tvm-fpga</i>
+
+How to detect: <b>ck detect soft:lib.vta.python (--target_os={CK OS UOA})</b>
+
+
+=== lib.vta.server (VTA server) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_VTA_SERVER</b>
+
+Tags: <i>lib,vta-server</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga/tree/master/soft/lib.vta.server link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga ck-request-asplos18-resnet-tvm-fpga]
+<br>How to get: <i>ck pull repo:ck-request-asplos18-resnet-tvm-fpga</i>
+
+How to detect: <b>ck detect soft:lib.vta.server (--target_os={CK OS UOA})</b>
+
+
 === lib.xml2 (XML2 library) ===
 
 Auto-detect?: yes
@@ -1948,6 +2272,40 @@ Which CK repo: [https://github.com/ctuning/ck-env ck-env]
 <br>How to get: <i>ck pull repo:ck-env</i>
 
 How to detect: <b>ck detect soft:lib.xml2 (--target_os={CK OS UOA})</b>
+
+
+=== lib.xsmm (Intel XSMM library) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_LIB_XSMM</b>
+
+Tags: <i>lib,intel,xsmm</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/dividiti/ck-cluster/tree/master/soft/lib.xsmm link]</i>
+
+Which CK repo: [https://github.com/dividiti/ck-cluster ck-cluster]
+<br>How to get: <i>ck pull repo --url=https://github.com/dividiti/ck-cluster</i>
+
+How to detect: <b>ck detect soft:lib.xsmm (--target_os={CK OS UOA})</b>
+
+
+=== login.forest (Rigetti Forest Login) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_RIGETTI_FOREST_LOGIN</b>
+
+Tags: <i>login,quantum,rigetti,forest,api_key,user_id,credentials,password</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-rigetti/tree/master/soft/login.forest link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-rigetti ck-rigetti]
+<br>How to get: <i>ck pull repo:ck-rigetti</i>
+
+How to detect: <b>ck detect soft:login.forest (--target_os={CK OS UOA})</b>
 
 
 === math.orange (Orange analytics) ===
@@ -2118,6 +2476,40 @@ Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
 <br>How to get: <i>ck pull repo:ck-tensorflow</i>
 
 How to detect: <b>ck detect soft:model.tensorflow-models-api (--target_os={CK OS UOA})</b>
+
+
+=== model.tensorflow.py (TensorFlow python model and weights) ===
+
+Auto-detect?: yes
+<br>Environment variable: <b>CK_ENV_TENSORFLOW_MODEL</b>
+
+Tags: <i>tensorflowmodel,weights,python</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-tensorflow/tree/master/soft/model.tensorflow.py link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-tensorflow ck-tensorflow]
+<br>How to get: <i>ck pull repo:ck-tensorflow</i>
+
+How to detect: <b>ck detect soft:model.tensorflow.py (--target_os={CK OS UOA})</b>
+
+
+=== model.vta (VTA model (net and weights)) ===
+
+Auto-detect?: no
+<br>Environment variable: <b>CK_ENV_MODEL_VTA</b>
+
+Tags: <i>vtamodel</i>
+<br>Host OS tags: <i></i>
+<br>Target OS tags: <i></i>
+
+Software entry with meta: <i>[https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga/tree/master/soft/model.vta link]</i>
+
+Which CK repo: [https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga ck-request-asplos18-resnet-tvm-fpga]
+<br>How to get: <i>ck pull repo:ck-request-asplos18-resnet-tvm-fpga</i>
+
+How to detect: <b>ck detect soft:model.vta (--target_os={CK OS UOA})</b>
 
 
 === model.yad2k (YAD2K: Yet Another Darknet 2 Keras sources) ===

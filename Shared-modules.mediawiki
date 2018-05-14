@@ -121,6 +121,13 @@ Actions (functions):
 * ''uninstall'' - uninstall APK
 * ''uninstall_all'' - Uninstall all application on a target device
 
+=== artifact (ck-env) ===
+
+Desc: artifact description (reproducibility, ACM meta, etc)
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+
 === award (ck-dissemination-modules) ===
 
 Desc: awards
@@ -909,20 +916,6 @@ Desc: customizable views for experiments
 <br>How to get: <i>ck pull repo:ck-analytics</i>
 
 
-=== misc (ck-env) ===
-
-Desc: auxiliary functions shared by Grigori Fursin
-<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
-<br>How to get: <i>ck pull repo:ck-env</i>
-
-Actions (functions):
-
-* ''merge_dicts'' - merge dictionaries in 2 files
-* ''process_all_files_recursively'' - process all files recursively using some action
-* ''refresh_json'' - update and sort json file
-* ''replace_string_in_file'' - replace string in a file
-* ''sort_json_file'' - sort JSON file
-
 === gemmbench.crowdtuning (gemmbench) ===
 
 Desc: basic gemmbench crowdtuning
@@ -1075,6 +1068,21 @@ Actions (functions):
 * ''remote_xsb_api'' - XSB remote CK API
 * ''show'' - render dashboard
 * ''show_json'' - return json instead of HTML
+
+=== misc (ck-env) ===
+
+Desc: auxiliary functions shared by Grigori Fursin
+<br>CK Repo URL: [https://github.com/ctuning/ck-env ck-env]
+<br>How to get: <i>ck pull repo:ck-env</i>
+
+Actions (functions):
+
+* ''add_key'' - add key to meta/files of different entries
+* ''merge_dicts'' - merge dictionaries in 2 files
+* ''process_all_files_recursively'' - process all files recursively using some action
+* ''refresh_json'' - update and sort json file
+* ''replace_string_in_file'' - replace string in a file
+* ''sort_json_file'' - sort JSON file
 
 === model (ck-analytics) ===
 
@@ -1545,9 +1553,11 @@ Actions (functions):
 
 * ''dashboard'' - see ReQuEST @ ASPLOS'18 results
 * ''html_viewer'' - view a given point
+* ''make_deps_full_name'' - make full name for dependency
 * ''prepare_common_meta'' - prepare common meta for ReQuEST @ ASPLOS'18
 * ''replay'' - replay experiment (TBD)
 * ''show'' - show all results
+* ''validate'' - move validated experiment to an official repo
 
 === research.topic (ck-dissemination-modules) ===
 
