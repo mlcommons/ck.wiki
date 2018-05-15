@@ -8,21 +8,19 @@
 * [[News-archive|CK news archive]]
 
 
-* Introduction
-** '''[[First-feeling|Getting Started Guide (first feeling of unified benchmarking)]]'''
-** '''[[Getting-started-guide|Getting Started Guide (quick installation, basic usage, concepts)]]'''
-** '''[[Portable-workflows|Getting Started Guide 2 (integrated portable package manager for SW/HW independent workflows)]]'''
-** '''[[Farms-of-CK-machines|Getting Started Guide 3 (farms of CK machines to crowdsource experiments)]]'''
-** '''[[Compiler-autotuning|Getting Started Guide 4 (portable and customizable compiler autotuning)]]'''
-** [[Motivation|Motivation and history]]
-** [[Vision|Longer term vision]]
-** [[Tutorial|CK live tutorials]]'''''
-** '''[[Publications|CK publications (including BibTex)]]'''
-** [[Glossary|Glossary and abbreviations]]
+* Getting Started Guides
+** '''[[First-feeling|Minimal installation and first feeling of a unified benchmarking]]'''
+** '''[[Getting-started-guide|Basic usage and concepts]]'''
+** '''[[Portable-workflows|Integrated package manager to enable portable and adaptive workflows]]'''
+** [[Farms-of-CK-machines|Farms of CK machines to crowdsource experiments]]
+** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
+** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
+** '''[[Adding-new-workflows|Adding new workflows]]'''
 
+* '''[[Publications|CK publications (including BibTex)]]'''
 
 <a id="ck-plug-and-play-artifacts">
-* Index of "plug&play" CK artifacts (code and data) shared by the community
+* Index of portable, customizable and reusable CK artifacts (code and data)
 ** '''[[Shared-modules|All CK modules and their actions]]'''
 ** '''[[Shared-repos|All CK-powered repositories]]'''
 ** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
@@ -55,24 +53,15 @@
 ** '''[[Customization|Customizing CK]]'''
 
 
-* '''[[Plans|Long-term plans and assorted ideas]]'''
+* Misc
+** '''[[Plans|Long-term plans and assorted ideas]]'''
+** [[Motivation|Motivation and history]]
+** [[Vision|Longer term vision]]
+** [[Tutorial|CK live tutorials]]'''''
+** [[Glossary|Glossary and abbreviations]]
 
 
 * '''[[Contacts|Contact us]]'''
 
 '''Acknowledgments:''' 
 ''We would like to thank the [http://www.tetracom.eu EU TETRACOM 609491 project] for initial funding and [http://dividiti.com dividiti] for continuing support. We are also extremely grateful to all volunteers and [https://github.com/ctuning/ck/blob/master/CONTRIBUTIONS.txt contributors] for their valuable feedback and contributions.''
-
-[http://gm.com [[http://cKnowledge.org/images/logo-gm_resize.png]]]
-[http://arm.com [[http://cKnowledge.org/images/logo-arm.png]]]
-[http://www.hartree.stfc.ac.uk [[http://cKnowledge.org/images/stfc-logo.jpg]]]
-[http://dividiti.com [[http://cKnowledge.org/images/logo-dividiti.png]]]
-[https://www.microsoft.com/en-us/research [[http://cKnowledge.org/images/logo-microsoft.png]]]
-[https://www.cam.ac.uk [[http://cKnowledge.org/images/logo-university-of-cambridge2.png]]]
-[http://www.pitt.edu [[http://cKnowledge.org/images/logo-pitt.png]]]
-[https://www.imperial.ac.uk [[http://cKnowledge.org/images/logo-imperial2.png]]]
-[http://www.ed.ac.uk [[http://cKnowledge.org/images/logo-university-of-edinburgh2.png]]]
-[http://tetracom.eu [[http://cKnowledge.org/images/logo_tetracom_resized.png]]]
-[https://www.raspberrypi.org [[http://cKnowledge.org/images/logo-rpi.png]]]
-[http://xored.com [[http://cKnowledge.org/images/logo-xored.jpg]]]
-[http://cTuning.org [[http://cKnowledge.org/images/CTuning_foundation_logo2.png]]]
