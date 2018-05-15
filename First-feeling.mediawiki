@@ -2,25 +2,28 @@
 
 = First CK feeling for portable and customizable benchmarking =
 
-One of the main CK use cases is to help researchers implement portable and customizable workflows 
-for reproducible systems, machine learning and artificial intelligence benchmarking, 
-optimization and co-design (see [http://cKnowledge.org/request ACM ReQuEST tournaments]).
+We developed CK to help our colleagues and partners (researchers, developers) 
+implement portable and customizable workflows for collaborative and reproducible 
+experimentation.
+
+We use such CK workflows to automate systems, ML and AI research 
+which often includes tedious and repetitive benchmarking, optimization 
+and software/hardware co-design (see [http://cKnowledge.org/request ACM ReQuEST tournaments]).
 
 Here is a simple example of how to compile and run programs with multiple datasets 
-on different platforms via CK.
+on different platforms via CK workflows.
 
 First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4+, pip and git
 (see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
-The simplest way is to use pip (skip sudo on Windows):
+You can install CK via PIP with sudo (skip sudo on Windows):
 
 ```
 $ sudo pip install ck
 ```
 
-Alternatively, if you don't have root access 
-you can install CK in your local user space simply as following:
+However, if you don't have root access, you can install CK in your local user space as following:
 
 ```
 $ git clone https://github.com/ctuning/ck ck-master
@@ -29,13 +32,19 @@ $ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 
 ```
 
-Then pull CK repo with multiple benchmarks in the CK format.
+Note that we also recommend to setup CK to install new packages inside CK virtual env entries (we will provide more details further):
+
+```
+$ ck set kernel var.install_to_env=yes
+```
+
+Now you can pull CK repo with multiple benchmarks in the CK format.
 
 ```
 $ ck pull repo:ctuning-programs
 ```
 
-CK will also automatically obtain other related CK repos. You can see them as following:
+CK will also automatically obtain other CK repos with related workflows and artifacts. You can see them as following:
 
 ```
 $ ck ls repo
@@ -47,15 +56,15 @@ You can now see all shared programs in the CK format:
 $ ck ls program
 ```
 
-You can find and investigate a CK format for a given program (say cbench-automotive-susan) as following:
+You can find and investigate the CK format for a given program (say cbench-automotive-susan) as following:
 
 ```
 $ ck find program:cbench-automotive-susan
 ```
 
-It's probably better to see it online: https://github.com/ctuning/ctuning-programs/tree/master/program/cbench-automotive-susan .
+It's probably better to see it online with all the sources: https://github.com/ctuning/ctuning-programs/tree/master/program/cbench-automotive-susan .
 
-You have all sources and a scary CK JSON meta description of this entry: https://github.com/ctuning/ctuning-programs/blob/master/program/cbench-automotive-susan/.cm/meta.json
+You can also see a "scary" CK JSON meta description of this entry: https://github.com/ctuning/ctuning-programs/blob/master/program/cbench-automotive-susan/.cm/meta.json .
 
 Now you can try to compile this program:
 
@@ -63,24 +72,30 @@ Now you can try to compile this program:
 $ ck compile program:cbench-automotive-susan --speed
 ```
 
-Note that CK will try to automatically detect all installed
+CK will invoke function "compile" of a module "program" 
+(you can find source code of this module in the following CK entry "ck find module:program")
+which will read above meta information and perform some actions.
+
+For example, CK will attempt to automatically detect all installed
 software dependencies such as compilers and libs. CK uses
-plugins describing how to detect soft from here:
-https://github.com/ctuning/ck-env/tree/master/soft
+multiple plugins describing how to detect different software from here:
+https://github.com/ctuning/ck-env/tree/master/soft .
+You can find a list of supported software [https://github.com/ctuning/ck/wiki/Shared-soft-descriptions here].
 
-Extra plugins can also be added by users in their own CK
-repositories (for example with new paper submissions).
+Extra plugins can be also added by users in their own CK
+repositories.
 
-You can also perform it manually (for example for GCC) as following:
+You can also perform software detection manually, for example to detect all installed GCC versions:
 ```
 $ ck detect soft --tags=compiler,gcc
 ```
 
-All detected software is registered in the CK with an associated environment 
-(to enable virtual environment similar to Python and Conda but for binary installations):
+All detected software is registered in the CK with an associated virtual environment 
+similar to Python and Conda but for with a support for any binary installation:
 
 ```
 $ ck show env
+$ ck show env --tags=compiler,gcc
 ```
 
 Now you can run this program as following:
@@ -93,12 +108,14 @@ time, code size, etc) via JSON API.
 
 This allows one to perform unified benchmarking with multiple executions, 
 monitoring CPU/GPU frequency, performing statistical analysis of empirical results, etc:
+
 ```
 $ ck benchmark program:cbench-automotive-susan
 ```
 
 Note that CK programs can also take multiple data sets which
 can be shared by users in different repos (for example, when publishing a new paper)
+
 ```
 $ ck search dataset
 or
@@ -111,66 +128,132 @@ infrastructure).
 
 Note, that if software dependency is not resolved, 
 then we invoke our internal CK package manager to automatically
-install a given software. You can see available packages
-as following:
+install a given software. You can see available CK packages
+[https://github.com/ctuning/ck/wiki/Shared-packages here].
+
+You can see them from the command line as following:
 ```
-$ ck search package
+$ ck search package --all
 ```
 
-For example, you can install latest LLVM as following:
+For example, you can install the latest LLVM as following:
 ```
 $ ck install package --tags=llvm,v6.0.0
 ```
 
-Note that a related CK environment will be again created:
+Note that an associated CK environment will be also created:
 ```
 $ ck show env --tags=llvm,v6.0.0
 
 ```
-Since all packages are installed in a user space ($HOME/CK-TOOLS) we also implemented a virtual env similar to Conda but for binary packages which we and our colleague use a lot now:
+Since all packages are installed in a user space ($HOME/CK-TOOLS) 
+we also implemented a virtual env based on our user feedback and 
+similar to Conda but even for binary installations:
+
 ```
 $ ck virtual env --tags=llvm,v6.0.0
 
 ```
 
-In such case, even if you have other LLVM installed, the above
-one will have a higher priority since we automatically set up
-PATH, LD_LIBRARY_PATH, etc ...
+In such case, multiple versions of the same tools can easily
+co-exist in the CK since we automatically set up
+PATH, LD_LIBRARY_PATH, etc. CK workflows can then
+easily use specific versions of required tools.
 
-You can also set several environments at once:
+You can also set several virtual environments at once:
 ```
 $ ck show env
 $ ck virtual env {UID1 from above list} {UID2 from above list} ...
 ```
 
-Another cool feature is that all these steps work in a same way across Windows, Linux, MacOS
-and even Android (one just need to add --target_os=android23-arm64 for example) 
-and automatically supports both Python 2 and 3 without any changes.
+Another important CK feature is that all these steps work in the same way 
+across Windows, Linux, MacOS and even Android (you just need to add --target_os=android23-arm64 
+when installing packages or compiling and running your programs) 
+and automatically supports both Python 2 and 3+.
 
-Finally, you can try a more complex example by rebuilding TensorFlow package via CK:
-
+Now you can try a more complex example with TensorFlow.
+You should pull a related repository and install CPU-version of TensorFlow via CK:
 ```
 $ ck pull repo:ck-tensorflow
+$ ck install package --tags=lib,tensorflow,vcpu,vprebuilt
+```
+
+Check that it's installed fine:
+
+```
+$ ck show env --tags=lib,tensorflow
+```
+
+You can find a path to a given entry (with TF installation) as following:
+```
+$ ck find env:{env UID from above list}
+```
+
+Run CK virtual environment and test TF:
+```
+$ ck virtual env --tags=lib,tensorflow
+$ ipython
+> import tensorflow as tf
+```
+
+Run CK classification workflow example using installed TF:
+
+```
+$ ck run program:tensorflow --cmd_key=classify
+```
+
+You can even try to rebuild TensorFlow via CK:
+
+```
 $ ck install package:lib-tensorflow-1.7.0-cuda
 ```
 
-It will detect your CUDA compiler and libs, Java, Basel and
-will try to rebuild TF. However, since we don't have all
-packages, you may still need to install some deps yourself.
-See: https://github.com/ctuning/ck-tensorflow#prerequisites-for-ubuntu
+CK will attempt detect your CUDA compiler and related libs, 
+Java, Basel and will try to rebuild TF. Note that you may still 
+need to install some extra deps yourself: https://github.com/ctuning/ck-tensorflow#prerequisites-for-ubuntu
 
-You can see some CK packages as CK entries here:
+
+You can now try to build another AI framework such as Caffe with CUDA support
+and run classification in a similar way!
+Note that CK should reuse detected CUDA compilers, 
+libraries and other deps from the previous step, 
+or will attempt to install missing packages:
+
 ```
-* https://github.com/ctuning/ck-env/tree/master/package
+$ ck pull repo --url=https://github.com/dividiti/ck-caffe
+$ ck install package:lib-caffe-bvlc-master-cuda-universal
+$ ck run program:caffe --cmd_key=classify
 ```
 
-Basically, CK is a local repository and workflow manager 
-which allows one to share code and data in a common format with a unified
-CMD/JSON API and meta information thus promoting artifact
-reusability instead of numerous ad-hoc scripts and data
-structures which die after developers (students, engineers)
+You can see how to install Caffe for Linux, MacOS, Windows and Android via CK
+[here](https://github.com/dividiti/ck-caffe/wiki/Installation).
+
+You can even participate in crowd-tuning of some C program (see shared optimization cases in http://cKnowledge.org/repo):
+```
+$ ck pull repo:ck-crowdtuning
+
+$ ck crowdtune program:cbench-automotive-susan
+```
+
+Finally, you can check a complex SW/HW co-design workflow implemented and unified
+using CK for image classification using deep learning on ARM GPU platforms: https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl
+
+As you may notice, CK is simply a local repository and workflow manager 
+which allows one to share code and data in a customizable, portable and reusable way 
+with a unified CMD/JSON API and meta information.
+It promotes artifact reuse while gradually substituting and unifying 
+numerous ad-hoc scripts and data structures which easily die after developers 
 leave project.
 
-Another example of a complex SW/HW co-design workflow implemented in CK
-for image classification using deep learning on ARM GPU platforms 
-can be found here: https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl
+Find and reuse other shared CK workflows and artifacts:
+
+* [Shared CK repositories](https://github.com/ctuning/ck/wiki/Shared-repos)
+* [Shared CK deep learning workflows from ReQuEST tournaments](https://github.com/ctuning/ck-request-asplos18-results)
+* [Shared CK modules (plugins)](https://github.com/ctuning/ck/wiki/Shared-modules)
+* [Shared software detection plugins](https://github.com/ctuning/ck/wiki/Shared-soft-descriptions)
+* [Shared CK packages to automate installation of workflows across diverse platforms](https://github.com/ctuning/ck/wiki/Shared-packages)
+
+Further details:
+* [Getting Started Guides](https://github.com/ctuning/ck/wiki),
+* [ReQuEST tournaments](http://cKnowledge.org/request)
+* [ReQuEST live scoreboard with benchmarking results](http://cKnowledge.org/repo)
