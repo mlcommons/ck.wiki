@@ -34,7 +34,7 @@ promoting publishing of truly novel techniques with shared artifacts
 (see our vision [https://hal.inria.fr/hal-01006563 paper]).
 
 However, if you still need to publish numerous papers, we can help you select
-many exciting topics via our [ http://cknowledge.org/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
+many exciting topics via our [http://cknowledge.org/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
 
 You can also run it from command line as following:
 <pre>

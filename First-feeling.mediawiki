@@ -226,7 +226,7 @@ $ ck run program:caffe --cmd_key=classify
 ```
 
 You can see how to install Caffe for Linux, MacOS, Windows and Android via CK
-[here](https://github.com/dividiti/ck-caffe/wiki/Installation).
+[https://github.com/dividiti/ck-caffe/wiki/Installation here].
 
 You can even participate in crowd-tuning of some C program (see shared optimization cases in http://cKnowledge.org/repo):
 ```
@@ -247,13 +247,13 @@ leave project.
 
 Find and reuse other shared CK workflows and artifacts:
 
-* [Shared CK repositories](https://github.com/ctuning/ck/wiki/Shared-repos)
-* [Shared CK deep learning workflows from ReQuEST tournaments](https://github.com/ctuning/ck-request-asplos18-results)
-* [Shared CK modules (plugins)](https://github.com/ctuning/ck/wiki/Shared-modules)
-* [Shared software detection plugins](https://github.com/ctuning/ck/wiki/Shared-soft-descriptions)
-* [Shared CK packages to automate installation of workflows across diverse platforms](https://github.com/ctuning/ck/wiki/Shared-packages)
+* [https://github.com/ctuning/ck/wiki/Shared-repos Shared CK repositories]
+* [https://github.com/ctuning/ck-request-asplos18-results Shared CK deep learning workflows from ReQuEST tournaments]
+* [https://github.com/ctuning/ck/wiki/Shared-modules Shared CK modules (plugins)]
+* [https://github.com/ctuning/ck/wiki/Shared-soft-descriptions Shared software detection plugins]
+* [https://github.com/ctuning/ck/wiki/Shared-packages Shared CK packages to automate installation of workflows across diverse platforms]
 
 Further details:
-* [Getting Started Guides](https://github.com/ctuning/ck/wiki),
-* [ReQuEST tournaments](http://cKnowledge.org/request)
-* [ReQuEST live scoreboard with benchmarking results](http://cKnowledge.org/repo)
+* [https://github.com/ctuning/ck/wiki Getting Started Guides],
+* [http://cKnowledge.org/request ReQuEST tournaments]
+* [http://cKnowledge.org/repo ReQuEST live scoreboard with benchmarking results]
