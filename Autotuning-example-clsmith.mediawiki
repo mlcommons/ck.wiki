@@ -148,7 +148,7 @@ Alternatively, you can use the following predefined script to replay experiments
 </pre>
 
 It will ask you to select a given point inside an entry (individual experiment).
-You can add it as following
+You can add it as follows
 <pre>
  $ ./replay_experiment.sh --point={UID}
 </pre>

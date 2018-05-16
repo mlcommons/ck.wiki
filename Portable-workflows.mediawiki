@@ -194,7 +194,7 @@ later set a software dependency in your research projects.
 
 After finding a required software entry in the CK such as GCC, 
 you can attempt to automatically detect it on your system simply
-as following
+as follows
 <pre>
  $ ck detect soft:compiler.gcc
 </pre>
@@ -259,7 +259,7 @@ You can see how a meta of one of the added ''env'' entries look like via
  $ ck load `ck search env --tags=gcc` --min
 </pre>
 
-You can also see a generated environment script on a Linux host as following
+You can also see a generated environment script on a Linux host as follows
 <pre>
  $ CID=`ck search env --tags=gcc` ; P=`ck find $CID`; cat $P/env.sh
 </pre>
@@ -301,7 +301,7 @@ or related to Caffe models via
  $ ck list package:*caffemodel*
 </pre>
 
-You can then install a required packages simply as following:
+You can then install a required packages simply as follows:
 <pre>
  $ ck install package:caffemodel-bvlc-googlenet
  $ ck install package:imagenet-2012-val
@@ -311,7 +311,7 @@ You can then install a required packages simply as following:
 Note, that if a package has other software dependencies, CK will attempt
 to automatically detect and register or install them too!
 
-You may see a meta description of a ''imagenet-2012-val'' package as following:
+You may see a meta description of a ''imagenet-2012-val'' package as follows:
 <pre>
  $ ck load package:imagenet-2012-val --min
 </pre>
@@ -357,7 +357,7 @@ to let CK automatically set up and register environment after this package is in
 By default, packages are installed in the $HOME/CK-TOOLS directory on Linux or %USERPROFILE%\CK-TOOLS
 on Windows.
 
-You can also see the installation script as following:
+You can also see the installation script as follows:
 <pre>
  $ cat `ck find package:imagenet-2012-val`/install.sh
 </pre>
@@ -367,7 +367,7 @@ You can help the community by sharing more packages using above example as a tem
 === Using virtual environment for binary packages ===
 
 CK also allows ùòó to start virtual environment similar to Python and Conda 
-but for binary packages installed via CK as following:
+but for binary packages installed via CK as follows:
 
 <pre>
  $ ck virtual env --tags=gcc
@@ -397,7 +397,7 @@ You can see available OS/arch tuples via
 
 For example, if you want to detect GCC from Android NDK for Android21 target
 with ARM64 (Samsung Galaxy S7), you can find the most close ''os'' entry 
-and then add it to the ''ck detect soft'' command as following:
+and then add it to the ''ck detect soft'' command as follows:
 
 <pre>
  $ ck list os:android*
@@ -445,14 +445,14 @@ or you can detect all available properties and output in JSON via
 </pre>
 
 You can also detect properties of target devices other than your host
-(such as Android) as following:
+(such as Android) as follows:
 <pre>
  $ ck detect platform --target_os=android21-arm64
 </pre>
 
 If you have more than one Android device connected, you can
 find its UID via ''adb devices'' and then specify it via ''--target_device_id''
-as following:
+as follows:
 <pre>
  $ ck detect platform --target_os=android21-arm64 --target_device_id={take from "adb devices"}
 </pre>
@@ -506,7 +506,7 @@ and make our machine learning based crowd-tuning, autotuning, run-time adaptatio
 practical ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems 1], 
 [http://bit.ly/ck-date16 2], [http://arxiv.org/abs/1506.06256 3], [https://hal.inria.fr/hal-01054763 4],
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC 5],
-[http://arxiv.org/abs/1407.3487 6]) as following.
+[http://arxiv.org/abs/1407.3487 6]) as follows.
 
 We've implemented module '''program''' from the ''ck-autotuning'' repository
 as a universal workflow template with JSON API
@@ -518,7 +518,7 @@ in a unified JSON.
 
 For example, let us have a look at the popular program ''susan'' to detect image corners
 that we have shared in the CK format in the ''ctuning-programs'' repository. You can obtain,
-compile and run it on your machine simply as following:
+compile and run it on your machine simply as follows:
 <pre>
  $ ck pull repo:ctuning-programs
  $ ck compile program:cbench-automotive-susan --speed
@@ -549,7 +549,7 @@ it was used:
  $ ck load dataset:image-jpeg-0001 --min
 </pre>
 
-You can list files in this entry as following:
+You can list files in this entry as follows:
 <pre>
  $ ck list_files dataset:image-jpeg-0001
 </pre>
@@ -803,7 +803,7 @@ The most important keys here are:
 Furthermore, ''program'' module can also take ''--target_os'' and ''--target_device_id'' as input
 to build and run this program on a remote device.
 
-For example, it is possible to run it on your Android mobile phone or tablet connected via ADB as following:
+For example, it is possible to run it on your Android mobile phone or tablet connected via ADB as follows:
 <pre>
  $ ck compile program:cbench-automotive-susan --speed --target_os=android19-arm
  $ ck run program:cbench-automotive-susan --target_os=android19-arm
@@ -823,7 +823,7 @@ due to a unified JSON input/output. It is possible to obtain API for each module
  $ ck run program --help
 </pre>
 
-It is also possible to prepare ''input.json'' as following
+It is also possible to prepare ''input.json'' as follows
 
 <pre>
  {
@@ -891,7 +891,7 @@ module as conceptually shown in the following figure:
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
 
 For example, you can invoke compiler flags autotuning of the previously mentioned ''susan'' program
-with a selected data set on your machine simply as following:
+with a selected data set on your machine simply as follows:
 <pre>
  $ ck autotune program:cbench-automotive-susan
 </pre>
@@ -953,7 +953,7 @@ After our approach of accessing various machine learning algorithms via a web se
 provided in the [cTuning.org] since 2009 gained considerable popularity, we extended 
 this concept using simple web server integrated with CK. For example, [http://cknowledge.org/repo our live repo]
 provides an access to all above ML techniques via CK web service with unified JSON API!
-You can see if this module is available at the remote server using CK simply as following:
+You can see if this module is available at the remote server using CK simply as follows:
 <pre>
  $ ck list remote-ck:module:model*
 </pre>

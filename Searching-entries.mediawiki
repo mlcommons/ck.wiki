@@ -2,7 +2,7 @@
 
 == Searching by repo,module or data UOA ==
 
-It is possible to list CK entries by repository, module and entry alias and UID together with wildcards as following:
+It is possible to list CK entries by repository, module and entry alias and UID together with wildcards as follows:
 <pre>
  $ ck list (repo_uoa):(module_uoa):(data_uoa)
 </pre>
@@ -14,7 +14,7 @@ For example, it is possible to list all shared benchmarks via
  $ ck list program:*susan*
 </pre>
 
-The same function can be invoked from the modules as following:
+The same function can be invoked from the modules as follows:
 <pre>
  r=ck.access({'action':'list',
               'repo_uoa':UOA or wildcard,
@@ -42,7 +42,7 @@ It is also possible to limit number of returned entries using the following opti
 * ''--limit_size''
 
 == Searching by tags and basic string ==
-It is possible to search entries via meta-description match by string or key/value pairs as following
+It is possible to search entries via meta-description match by string or key/value pairs as follows
 (note that it is slow because ''meta.json'' of each entry is loaded, unless you use [[Indexing-entries|ElasticSearch indexing for CK]]):
 
 <pre>

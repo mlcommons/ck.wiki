@@ -207,7 +207,7 @@ that will be only substituted by CK during algorithmic parameter
 exploration to balance accuracy vs FPS (execution time) vs power consumption, 
 as shown later.
 
-The typical std output of the execution will be as following:
+The typical std output of the execution will be as follows:
  {
   "execution_time": 0.19,
   "execution_time_kernel_0": 0.19,

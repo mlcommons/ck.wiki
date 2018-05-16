@@ -73,7 +73,7 @@ papers first for more details about our techniques):
 
 === Obtaining CK repository with shared experimental setup ===
 
-You can obtain all artifacts and experimental setups in CK format as following:
+You can obtain all artifacts and experimental setups in CK format as follows:
 <pre>
  $ ck pull repo:reproduce-ck-paper
  $ ck pull repo:reproduce-ck-paper-large-experiments
@@ -185,7 +185,7 @@ Hence, we implemented a small script that attempts to check
 found GCC flags (if conversion optimization) versus 2 types of data sets 
 on your local machine and hence with different compilers/hardware!
 
-You can find and run this script interactively as following:
+You can find and run this script interactively as follows:
 <pre>
  $ ck find reproduce-ck-paper:script:reproduce-filter-speedup
  $ cd <above path>

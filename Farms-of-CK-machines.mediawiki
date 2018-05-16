@@ -38,7 +38,7 @@ Make sure that your target machine is connected or online (unless it's your host
 Just for example, let's consider that you want to use an Android device connected to your host
 as a target for your experiments.
 
-Now you can describe this new machine as following (let's name it ''my-android-machine''):
+Now you can describe this new machine as follows (let's name it ''my-android-machine''):
 
 <pre> 
  $ ck add machine:my-android-machine
@@ -123,13 +123,13 @@ and Android SDK (CK will then automatically detect it on your Linux/MacOS or Win
 * https://developer.android.com/ndk/downloads/index.html
 * https://developer.android.com/studio/index.html
 
-Now you can compile this benchmark simply as following:
+Now you can compile this benchmark simply as follows:
 
 <pre>
  $ ck compile program:cbench-automotive-susan --speed --target=my-android-machine
 </pre>
 
-In case of successful compilation, you can now run it on your device as following
+In case of successful compilation, you can now run it on your device as follows
 
 <pre>
  $ ck run program:cbench-automotive-susan --target=my-android-machine
@@ -146,7 +146,7 @@ pipeline (the one which is used in autotuning, crowd-tuning and crowd-benchmarki
 
 Above organization allows us to reuse CK-based universal, multi-dimensional
 and multi-objective autotuning plugins ([https://hal.inria.fr/hal-01054763 1]) 
-for any machine in your farm as following:
+for any machine in your farm as follows:
 
 <pre>
  $ ck autotune program:cbench-automotive-susan --target=my-android-machine

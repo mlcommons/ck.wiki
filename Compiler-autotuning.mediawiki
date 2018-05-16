@@ -139,7 +139,7 @@ $ ck compile program:cbench-automotive-susan --speed
 ::: '''NB:''' The integrated [https://github.com/ctuning/ck-env package and environment manager] will be invoked to detect all available versions of installed compilers (LLVM, GCC, ICC, etc) and register their details with CK in the "local" repository. (CK allows multiple versions of software to easily co-exist on the same machine). You can view all the detected compilers via:
 ::: <pre>$ ck show env --tags=compiler</pre>
 
-::: If only one compiler is detected, CK will compile this program using the detected compiler. If more than one compiler is detected, CK will prompt the user to select the compiler to use. If no compilers are detected, CK will attempt to install compilers on your machine using shared packages. You can see available packages for compilers as following:
+::: If only one compiler is detected, CK will compile this program using the detected compiler. If more than one compiler is detected, CK will prompt the user to select the compiler to use. If no compilers are detected, CK will attempt to install compilers on your machine using shared packages. You can see available packages for compilers as follows:
 ::: <pre>$ ck search package --tags=compiler</pre>
 
 ::: If no suitable compiler packages are available (i.e. not yet shared by the community), you can manually install the required compiler such as [http://releases.llvm.org/download.html LLVM] and request CK to automatically detect and register it as follows:
@@ -249,13 +249,13 @@ Execution time and code size for ''-O3'' is highlighted by red color. You can se
 
 === Packing and sharing experimental results ===
 
-Since we use native file system for CK repositories and unique IDs for all entries, it is easy to exchange experiments in a workgroup or with a community. For example, a student may pack experimental results simply as following:
+Since we use native file system for CK repositories and unique IDs for all entries, it is easy to exchange experiments in a workgroup or with a community. For example, a student may pack experimental results simply as follows:
 
 <pre>
 $ ck zip experiment:my-first-ck-experiment
 </pre>
 
-and then send created ckr.zip file to his or her adviser, preserve in a Digital Library and add it to a personal web page. Other users may then easily unpack these experiments on their machines simply as following:
+and then send created ckr.zip file to his or her adviser, preserve in a Digital Library and add it to a personal web page. Other users may then easily unpack these experiments on their machines simply as follows:
 
 <pre>
 $ ck unzip repo --zip=ckr.zip
@@ -267,12 +267,12 @@ This, in turn, allows them to visualize and analyze these results on their machi
 
 Though CK repositories can be packed inside [https://www.docker.com Docker images] to replicate exactly the same experiment, computer systems' researchers are more interested to validate research techniques on a latest platform with a latest environment, libraries, tools and compilers. [[Portable-workflows|Portable CK package manager]] helps reproduce empirical experiments while adapting to underlying software and hardware. 
 
-It is possible to replay a given autotuning experiment as following:
+It is possible to replay a given autotuning experiment as follows:
 <pre>
 $ ck replay experiment:my-first-ck-experiment
 </pre>
 
-You will see a list of available "points" (autotuning iterations) in this CK entry with their unique IDs. You can then replay a specific iteration as following:
+You will see a list of available "points" (autotuning iterations) in this CK entry with their unique IDs. You can then replay a specific iteration as follows:
 
 <pre>
 $ ck replay experiment:my-first-ck-experiment --point={available point UID}
@@ -282,7 +282,7 @@ When executed on a user machine or via Docker image, the experimental setup will
 
 Interestingly, one of the tenets of research - reproducibility - follows naturally in the CK as a side effect of the community running such shared workflows and artifacts across diverse hardware, reporting unexpected behavior, and collaboratively improving workflows (e.g. fixing CPU/GPU frequencies), improving statistical analysis of empirical results, detecting the Pareto-optimal frontier, and applying complexity reduction ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref5|2]] ). 
 
-As a result, CK workflow to compile and run a given program has been considerably extended over the past two years and now looks as following:
+As a result, CK workflow to compile and run a given program has been considerably extended over the past two years and now looks as follows:
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-workflow2.png]]
 
@@ -290,7 +290,7 @@ This approach now helps describe [http://ctuning.org/ae/submission_extra.html su
 
 === Renaming or removing entries ===
 
-Note, that you can also rename or remove your local entry with experiments (for example to re-run autotuning experiments) as following:
+Note, that you can also rename or remove your local entry with experiments (for example to re-run autotuning experiments) as follows:
 <pre>
 $ ck ren experiment:my-first-ck-experiment experiment:my-first-ck-experiment.arc
 $ ck rm experiment:my-first-ck-experiment
@@ -418,7 +418,7 @@ We hope that CK will help students, scientists and engineers avoid wasting time 
 
 As you may now see, Collective Knowledge approach supports our long-term vision for open, collaborative and reproducible computer systems' research ( [[Compiler-autotuning#ref6|6]] , [[Compiler-autotuning#ref2|2]] ). 
 
-We are now glad to see that researchers started sharing their customizable and portable experimental setups in the CK format for [http://cTuning.org/ae Artifact Evaluation] at the premier ACM conferences on parallel programming, architecture and code generation (CGO, PPoPP, PACT and SC). For example, the distinguished artifact winner at CGO'17 was shared using Collective Knowledge Framework! In contrast with Docker images, it is now possible to run this CK workflow with the latest software, reuse and customize individual artifacts and easily build upon them simply by pulling this repository as following:
+We are now glad to see that researchers started sharing their customizable and portable experimental setups in the CK format for [http://cTuning.org/ae Artifact Evaluation] at the premier ACM conferences on parallel programming, architecture and code generation (CGO, PPoPP, PACT and SC). For example, the distinguished artifact winner at CGO'17 was shared using Collective Knowledge Framework! In contrast with Docker images, it is now possible to run this CK workflow with the latest software, reuse and customize individual artifacts and easily build upon them simply by pulling this repository as follows:
 
 <pre>
 $ ck pull repo --url=https://github.com/SamAinsworth/reproduce-cgo2017-paper

@@ -22,7 +22,7 @@ tunnel search queries to the ElasticSearch!
 * (Re)index all CK entries: ''ck add_index''
 
 == Configuration ==
-It is possible to change indexing parameters by editing local kernel configuration as following:
+It is possible to change indexing parameters by editing local kernel configuration as follows:
 <pre>
  $ ck edit local:kernel:default
 </pre>

@@ -2,7 +2,7 @@
 
 = soft:compiler.java =
 
-You can install latest (or required) Java SDK (JDK) as following:
+You can install latest (or required) Java SDK (JDK) as follows:
 
 == Windows ==
 Download and install package from the [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html Oracle website].

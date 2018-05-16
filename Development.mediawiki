@@ -60,7 +60,7 @@ def test(i):
 
 === Function API ===
 
-It is possible to obtain an API of any function (action) of any module as following (if provided):
+It is possible to obtain an API of any function (action) of any module as follows (if provided):
 <pre>
  $ ck [action] [module UOA] --help
 </pre>
@@ -75,7 +75,7 @@ feel free to improve the documentation in a given Python module or contact the c
 
 Also note that since we are trying to always keep backward compatibility in modules (by using different keys in input/output if needed),
 you can always dump the output of a given function and check its structure before using it further (in fact, we often do the same 
-during quick and agile development of research scenarios). For example, you can easily dump output in your code as following:
+during quick and agile development of research scenarios). For example, you can easily dump output in your code as follows:
 
 <pre>
     r=ck.access({'action':'list',

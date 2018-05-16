@@ -5,7 +5,7 @@ in the [[Getting-started-guide|Getting Started Guide]]. Here we provide some
 extra tricks and tips.
 
 = Detecting CK entry in a current directory =
-User can detect if a current directory belongs to some CK entry as following:
+User can detect if a current directory belongs to some CK entry as follows:
 <pre>
  ck cid
 </pre>
@@ -17,7 +17,7 @@ is inside CK repo, you can prefix CID with ''#'' on Windows or ''^''
 on Linux, and CK will try to auto-complete ''repo_uoa'', ''module_uoa'' and ''data_uoa''.
 
 For example, if you are inside ''$HOME/CK/local/test'' directory, you can
-add a new test entry ''abc'' simply as following:
+add a new test entry ''abc'' simply as follows:
 <pre>
  $ ck add ^abc
 </pre>
@@ -34,14 +34,14 @@ On Windows you will need to do the following:
 </pre>
 
 = Listing entries =
-It is possible to list all entries in the system as following (very fast unlike [[Searching-entries|''search'']] function) :
+It is possible to list all entries in the system as follows (very fast unlike [[Searching-entries|''search'']] function) :
  ck list
 or as full CID (repo_alias:module_alias:data_alias)
  ck list --all
 or with brief description (if provided)
  ck list --all --print_name 
 
-It is possible to prune list by fixing repo_alias, module_alias and data_alias or using wildcards * and ? as following:
+It is possible to prune list by fixing repo_alias, module_alias and data_alias or using wildcards * and ? as follows:
  ck list my-repo::
  ck list my-repo:test:
  ck list test:
@@ -54,7 +54,7 @@ An important feature of CK are remote repositories that are
 accessed just as local ones (via CK JSON API). For example, it is possible
 to load meta description of a test:unicode entry from
 ''remote-ck'' repository (points to [cknowledge.org/repo])
-as following:
+as follows:
 <pre>
  ck load remote-ck:test:unicode
 </pre>
@@ -70,24 +70,24 @@ This dramatically simplifies creation of experiment crowdsourcing such as [http:
 A user can move any files and directories to a given entry
 using OS commands. However, when user would like to move
 files to a remote repository, CK should be used
-as following:
+as follows:
 <pre>
  ck push test:abc <filename>
 </pre>
 
 Hence, it's a preferable way to push files to any repository including local ones.
 
-If a file is a zip archive, it is possible to push and unzip the file as following
+If a file is a zip archive, it is possible to push and unzip the file as follows
 <pre>
  ck push test:abc <filename.zip> --archive
 </pre>
 
-It is possible to list available files in a given entry as following:
+It is possible to list available files in a given entry as follows:
 <pre>
  ck list_files test:unicode
 </pre>
 
-It is also possible to pull file from a given entry (even in a remote server) to a current directory as following:
+It is also possible to pull file from a given entry (even in a remote server) to a current directory as follows:
 <pre>
  ck pull test:unicode ck_logo.png
  ck pull remote-ck:test:unicode ck_logo.png
@@ -109,7 +109,7 @@ natural concurrent accesses. We provided a simple and
 coarse-grain locking mechanism to allow concurrent
 read/writes.
 
-A user can lock a given entry as following:
+A user can lock a given entry as follows:
 <pre>
  ck load test:abc --get_lock
 </pre>
@@ -117,7 +117,7 @@ A user can lock a given entry as following:
 This command will set a lock for this entry for some time
 (usually 30 sec.) while blocking other users from writing.
 This command will also return a ''lock_uid=UID''.
-Now, user can update an entry and unlock it as following:
+Now, user can update an entry and unlock it as follows:
 <pre>
  ck update test:abc --unlock_uid=UID
 </pre>

@@ -36,7 +36,7 @@ promoting publishing of truly novel techniques with shared artifacts
 However, if you still need to publish numerous papers, we can help you select
 many exciting topics via our [http://cknowledge.org/repo/web.php?native_module_uoa=dissemination.publication&native_action=generate&data_uoa=template-joke&html=yes automatic and customizable title generator].
 
-You can also run it from command line as following:
+You can also run it from command line as follows:
 <pre>
 $ ck pull repo:ck-dissemination
 $ ck generate dissemination.publication:template-joke

@@ -18,13 +18,13 @@ a new CK repository, mark it remote, and provide
 hostname and port of the remote CK web service.
 
 Let's consider that you've started CK web service 
-on a machine with a hostname ''ck-server'' as following:
+on a machine with a hostname ''ck-server'' as follows:
 <pre>
  $ ck start web
 </pre>
 
 You can add a repository on your machine associated
-with this CK web service as following:
+with this CK web service as follows:
 
 <pre>
  $ ck add repo:my-remote-repo --remote --hostname=ck-server --port=3344 --quiet
@@ -33,7 +33,7 @@ with this CK web service as following:
 You can now access remote CK repository as any other local CK repository
 while CK will transparently tunnel your requests to this server via JSON API.
 
-For example, you can list all modules on a remote CK server as following:
+For example, you can list all modules on a remote CK server as follows:
 <pre>
  $ ck list my-remote-repo:module:*
 </pre>

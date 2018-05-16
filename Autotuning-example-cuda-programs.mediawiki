@@ -38,7 +38,7 @@ CUDA device and its compute capabilities:
  $ ck compile program:tool-print-cuda-devices
 </pre>
 
-In case of successful compilation, you can run this code as following
+In case of successful compilation, you can run this code as follows
 <pre>
  $ ck run program:tool-print-cuda-devices
 </pre>

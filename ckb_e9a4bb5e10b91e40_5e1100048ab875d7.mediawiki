@@ -23,7 +23,7 @@ Currently available OS:
 * mingw-32, mingw-64
 * windows-32, windows-64
 
-For example, setting up GCC for Android can be done as following:
+For example, setting up GCC for Android can be done as follows:
  ck setup soft:compiler.gcc target_os=android-32
 
 Available options (add --option=XYZ to command line or to dictionary if calling from other CK modules):

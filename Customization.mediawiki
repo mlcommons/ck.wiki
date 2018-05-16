@@ -7,7 +7,7 @@ However, if needed, you can customize CK as described below.
 
 If you would like to define default copyright, license and authors
 when creating new module and data entries in the CK (for example,
-when using CK in an organization), you can preset them as following:
+when using CK in an organization), you can preset them as follows:
 
 <pre>
 $ ck setup kernel --var.default_license="See CK LICENSE.txt for licensing details"
@@ -29,7 +29,7 @@ $ ck setup kernel --var.default_developer_webpage="http://cTuning.org"
 
 When CK is executed for the first time, it creates a ''kernel:default'' entry
 in the ''local'' repository. The meta of this entry can be used to customize
-CK behavior. You can update it via user-friendly command line front-end as following:
+CK behavior. You can update it via user-friendly command line front-end as follows:
 <pre>
  # ck setup kernel
 </pre>
@@ -82,7 +82,7 @@ be easily deleted via
 == Selecting stable channel for packages ==
 
 We added beta functionality to select different channels when installing packages.
-For example, you can specify to use only "stable" channel as following:
+For example, you can specify to use only "stable" channel as follows:
 
 ```
 $ ck set kernel var.package_channel=stable

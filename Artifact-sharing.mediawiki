@@ -305,7 +305,7 @@ your artifacts (code and data).
 As the same time, you can use above action to abstract
 some of your tools and scripts using CK API. Just convert
 input dictionary to command line and call you tool
-as following
+as follows
 <pre>
    import os
    
@@ -377,7 +377,7 @@ There two simple but not CK-reusable ways to create such pipelines or workflows:
 </pre>
 
 and then writing own python scripts while including ck.kernel and accessing
-all CK functionality as was shown above as following
+all CK functionality as was shown above as follows
 
 <pre>
  import ck.kernel as ck
@@ -427,7 +427,7 @@ as conceptually shown below:
 Furthermore, we added a module ''experiment'' in ''ck-analytics'' shared repository
 to provide a universal container for experimental results. 
 
-It is possible to record new experiments to a new entry ''my_experiment'' as following:
+It is possible to record new experiments to a new entry ''my_experiment'' as follows:
 <pre>
   r=ck.access({'action':'add',
                'module_uoa':'experiment',
@@ -672,7 +672,7 @@ unified and reusable CK components with UIDs and JSON API!
 
 Note that you can install user repositories and dependencies 
 to a new CK space without mixing up your current installations
-(similar to virtual environment) as following (substitute "export" with "set" on Windows):
+(similar to virtual environment) as follows (substitute "export" with "set" on Windows):
 
 ```
  $ export CK_REPOS={path to a new CK space with all repos and dependencies}

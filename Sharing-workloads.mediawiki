@@ -223,7 +223,7 @@ in a given repository via
 </pre>
 
 You can now check your template was created successfully by
-compiling it via CK as following
+compiling it via CK as follows
 <pre>
  $ ck compile program:my-app
 </pre>
@@ -236,7 +236,7 @@ Compilation time: 5.860 sec.; Object size: 70916; MD5: 9b58b9d55585ca5bd19a5e75f
 From this moment, you can start customizing this entry
 to add files of your own benchmark. For this purpose,
 find new entry, remove original files there and copy yours.
-You can do it as following on Linux/MacOS (similar
+You can do it as follows on Linux/MacOS (similar
 procedure on Windows):
 <pre>
  $ ck find program:my-app

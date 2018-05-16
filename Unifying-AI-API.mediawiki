@@ -36,7 +36,7 @@ or via [http://cKnowledge.org/repo public repository of knowledge].
 The community can extend CK APIs and add other AI scenarios using CK modules.
 
 You can see a public demo of such CK-powered AI services [http://cknowledge.org/repo/web.php?template=ck-ai-basic here].
-You can also check it locally as following:
+You can also check it locally as follows:
 
 <pre>
  $ ck pull repo:ck-analytics
@@ -60,7 +60,7 @@ across diverse platforms d) create realistic training sets (see
 
 As a proof-of-concept, we let users classify images either using
 our CK AI DNN engines in a cloud, or using local service from Python
-as following:
+as follows:
 <pre>
 import ck.kernel as ck
 
@@ -92,7 +92,7 @@ and connected it with collaborative GCC/LLVM optimization (see [https://arxiv.or
 [http://cknowledge.org/repo/web.php?native_action=show&native_module_uoa=program.optimization&scenario=2aaed4c520956635 LLVM stats]).
 
 You can now predict optimizations based on [http://ctuning.org/wiki/index.php/CTools:MilepostGCC:StaticFeatures:MILEPOST_V2.1 MILEPOST features] 
-from Python simply as following:
+from Python simply as follows:
 <pre>
  import ck.kernel as ck
 

@@ -23,7 +23,7 @@ We suggest you to update already installed CK repositories via
  $ ck pull all
 </pre>
 
-You can install CK repository with CLBlast library and CK crowd-tuner as following:
+You can install CK repository with CLBlast library and CK crowd-tuner as follows:
 <pre>
  $ ck pull repo:ck-math
  $ ck pull repo:ck-crowdtuning
@@ -32,7 +32,7 @@ You can install CK repository with CLBlast library and CK crowd-tuner as followi
 == Crowd-tuning ==
 
 You can invoke CLBlast crowd-tuning via CK (which will in turn download and build CLBlast 
-for your platform and run CK wrapper around internal CLBlast tuner) as following:
+for your platform and run CK wrapper around internal CLBlast tuner) as follows:
 
 <pre>
  $ ck crowdtune clblast
@@ -45,29 +45,29 @@ for your platform and run CK wrapper around internal CLBlast tuner) as following
 Depending on your platform, CLBlast tuner may run from several minutes to several hours so please be patient!
 
 Best results (optimization parameters and GFLOPs) for your platform will be shared at http://cKnowledge.org/repo .
-Just select "auto/crowd-tune OpenCL-based CLBlast (GFLOPs)". You can open web browser with these results as following:
+Just select "auto/crowd-tune OpenCL-based CLBlast (GFLOPs)". You can open web browser with these results as follows:
 <pre>
  ck browse experiment.tune.opencl.clblast
 </pre>
 
-Note that default size of matrices (M,N,K) is 512x512x512, however you can change it as following:
+Note that default size of matrices (M,N,K) is 512x512x512, however you can change it as follows:
 <pre>
  $ ck crowdtune clblast --m=1024 --n=1024 --k=1024
 </pre>
 
-You can also optimize CLBlast library for any OpenCL-enabled Android device as following:
+You can also optimize CLBlast library for any OpenCL-enabled Android device as follows:
 <pre>
  $ ck crowdtune clblast --target_os=android21-arm64
 </pre>
 
 You will just need to have Android NDK and SDK installed on your machine. See [[Compiler-autotuning|CK-powered compiler autotuning]] for more details.
 
-You can see other available CK flags for crowdtuning as following:
+You can see other available CK flags for crowdtuning as follows:
 <pre>
  $ ck crowdsource experiment.tune.opencl.clblast --help
 </pre>
 
-Finally, you can run local autotuning instead of crowd-tuning as following:
+Finally, you can run local autotuning instead of crowd-tuning as follows:
 <pre>
  $ ck autotune clblast
 </pre>

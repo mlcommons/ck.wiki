@@ -26,7 +26,7 @@ The related CK packages are available in the ''ck-autotuning'' repository:
  $ ck find package:lib-rtl-xopenme
 </pre>
 
-You can install them simply as following
+You can install them simply as follows
 <pre>
  $ ck install package:lib-rtl-xopenme
 </pre>

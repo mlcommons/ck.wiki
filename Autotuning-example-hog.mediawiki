@@ -555,7 +555,7 @@ These scripts call ''model'' script from ''ck-analytics'' repository via:
  $ ck build model: @model-input.json @model-sklearn-dtc.json
 </pre>
 
-where ''model-sklearn-dtc.json'' selects and parameterize decision tree as following:
+where ''model-sklearn-dtc.json'' selects and parameterize decision tree as follows:
 <pre>
  {
   "model_module_uoa":"model.sklearn",
@@ -566,7 +566,7 @@ where ''model-sklearn-dtc.json'' selects and parameterize decision tree as follo
 </pre>
 
 and ''model-input.json'' selects inputs (fetures) and output (characteristics)
-from ''experiment:explore-hog-4x4-all-random'' to be correlated as following:
+from ''experiment:explore-hog-4x4-all-random'' to be correlated as follows:
 
 <pre>
  {

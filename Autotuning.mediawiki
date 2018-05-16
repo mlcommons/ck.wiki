@@ -48,7 +48,7 @@ shared via GitHub or any other Git repositories.
 For example, we have converted most public programs used in our
 [http://arxiv.org/abs/1506.06256 papers] on program autotuning into the CK
 repository ''ctuning-programs'' available at https://github.com/ctuning/ctuning-programs. 
-You can install this repository as following:
+You can install this repository as follows:
 
 <pre>
  $ ck pull repo:ctuning-programs
@@ -275,7 +275,7 @@ Now, it is possible to run compiled program via
 <pre>
  $ ck run program:cbench-automotive-susan
 </pre>
-or simply as following if your current directory is within CK entry cbench-automotive-susan:
+or simply as follows if your current directory is within CK entry cbench-automotive-susan:
 <pre>
  $ ck run
 </pre>
@@ -290,7 +290,7 @@ Next, if CK data set is required (such an image), it will be automatically searc
 via tags, also specified in meta["run_cmds"]. If more than one data set if found,
 user will be also asked to select a given data set. 
 
-It is possible to define command line and data set via command line (for automation) as following:
+It is possible to define command line and data set via command line (for automation) as follows:
 <pre>
  $ ck run program:cbench-automotive-susan --cmd_key=edges --dataset_uoa=image-pgm-0001
 </pre>
@@ -449,7 +449,7 @@ Hence, it is possible to see all repositories registered in CK via
 </pre>
 
 Don't forget that it is possible to start compiler flag autotuning of a given program simply 
-as following (as briefly described in [[|Portable-workflows|Getting Started Guide, part II]]):
+as follows (as briefly described in [[|Portable-workflows|Getting Started Guide, part II]]):
 <pre>
  $ ck autotune program:cbench-automotive-susan
 </pre>
@@ -933,7 +933,7 @@ you will have most of those Python packages already installed.
 
 
 For example, it is possible to plot 2D scatter graph of code size vs execution time
-with variation via MatPlotLib with GUI as following:
+with variation via MatPlotLib with GUI as follows:
 <pre>
  $ ck plot graph: @plot_with_variation.json
 </pre>
@@ -978,7 +978,7 @@ You can find more examples in
  $ ck find demo:autotuning-compiler-flags-susan-linux
 </pre>
 
-It is also possible visualize experiments as tables, sort fields, obtain CMD to replay points, etc. via CK web service as following:
+It is also possible visualize experiments as tables, sort fields, obtain CMD to replay points, etc. via CK web service as follows:
 <pre>
  $ ck start web
  $ firefox http://localhost:3344/web?wcid=experiment:
@@ -1031,7 +1031,7 @@ Note, that you can start your own CK web service simply via
  $ ck start web
 </pre>
 
-You can then add a ''remote'' repository on your client machine as following:
+You can then add a ''remote'' repository on your client machine as follows:
 <pre>
  $ ck add repo:my-remote-repo --remote --url=http://<host_name_of_your_server_above>:3344/ck? --quiet
 </pre>

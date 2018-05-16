@@ -219,7 +219,7 @@ It is possible to unset variable via
  $ ck set kernel var.install_to_env=
 </pre>
 
-It is possible to setup kernel in a user-friendly way from the shell as following
+It is possible to setup kernel in a user-friendly way from the shell as follows
 <pre>
  $ ck setup kernel
 </pre>
@@ -334,7 +334,7 @@ $ cat input2.json
   "input_params2":[10,20,30]
 }
 </pre>
-to the input of your function as following:
+to the input of your function as follows:
 <pre>
  $ ck detect patterns @input1.json @input2.json
 </pre>
@@ -506,7 +506,7 @@ You can rename a given entry:
 Note that we have skiped module in the second parameter -
 in such case CK reuses the module from the first parameter.
 This also holds for repositories, i.e. we can move ''my_dataset2x''
-to another repository (for example, local) as following:
+to another repository (for example, local) as follows:
 <pre>
  $ ck mv text:my_dataset2x local::
  $ ck list text --all
@@ -1037,7 +1037,7 @@ You can see examples of CK-powered website and interactive articles here:
 == Using CK from python scripts or Jupyter notebooks ==
 
 It is also possible to access CK directly from python or ipython notebooks.
-You just need to install CK as a standard module as following:
+You just need to install CK as a standard module as follows:
 <pre>
  For Linux:
 
@@ -1055,7 +1055,7 @@ You just need to install CK as a standard module as following:
 
 Then you need to import ck.kernel as ck and use ck.access function
 as was already shown in above sections.
-For example, you can list all available modules as following:
+For example, you can list all available modules as follows:
 
 <pre>
 import ck.kernel as ck
@@ -1083,7 +1083,7 @@ various functionality such as loading, processing and saving files. Eventually, 
 all such functions to the CK kernel while hiding all the logic to support 
 2nd and 3rd version of Python from the users, and unifying unicoded IO. 
 We also unified API to call any productivity function with dictionary both for input and output. 
-For example, loading JSON file from CK module can be done as following:
+For example, loading JSON file from CK module can be done as follows:
 
 <pre>
  r=ck.load_json_file({'json_file':'my_json_file.json'})
@@ -1091,7 +1091,7 @@ For example, loading JSON file from CK module can be done as following:
  d=r['dict']
 </pre>
 
-This function can also be called from standalone Python scripts as following:
+This function can also be called from standalone Python scripts as follows:
 <pre>
  import ck.kernel as ck
 

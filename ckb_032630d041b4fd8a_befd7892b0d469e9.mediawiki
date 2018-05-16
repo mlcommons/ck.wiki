@@ -36,7 +36,7 @@ $ ck rm repo:ck-experiments --with_files
 </pre>
 
 == Pulling repo from GIT or GITHUB ==
-Pulling shared repos from GITHUB can be done as following:
+Pulling shared repos from GITHUB can be done as follows:
 <pre>
 $ ck pull repo:ck-datasets-min
 </pre>
@@ -97,7 +97,7 @@ or
 $ ck zip repo data=(repo wildcards:)module wild cards:<data wild cards>
 </pre>
 
-For example, you can archive and share all CK modules as following:
+For example, you can archive and share all CK modules as follows:
 <pre>
 $ ck zip repo data=module:*
 </pre>
@@ -117,12 +117,12 @@ ready to be shared via BitTorrent. See the list of current CK repositories share
 BitTorrent [[Shared-repos|here]].
 
 == Importing zip archive as a new CK repo ==
-If you received a zipped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as following:
+If you received a zipped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as follows:
 <pre>
 $ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
 </pre>
 
-Note, that you can also automatically download zip archive from the web and import it as CK repo as following:
+Note, that you can also automatically download zip archive from the web and import it as CK repo as follows:
 <pre>
 $ ck add repo:ck-experiments --zip=http://<url with zip archive> --quiet 
 <pre>

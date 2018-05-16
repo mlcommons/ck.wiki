@@ -23,7 +23,7 @@ You can install CK via PIP with sudo (skip sudo on Windows):
 $ sudo pip install ck
 ```
 
-However, if you don't have root access, you can install CK in your local user space as following:
+However, if you don't have root access, you can install CK in your local user space as follows:
 
 ```
 $ git clone https://github.com/ctuning/ck ck-master
@@ -44,7 +44,7 @@ Now you can pull CK repo with multiple benchmarks in the CK format.
 $ ck pull repo:ctuning-programs
 ```
 
-CK will also automatically obtain other CK repos with related workflows and artifacts. You can see them as following:
+CK will also automatically obtain other CK repos with related workflows and artifacts. You can see them as follows:
 
 ```
 $ ck ls repo
@@ -56,7 +56,7 @@ You can now see all shared programs in the CK format:
 $ ck ls program
 ```
 
-You can find and investigate the CK format for a given program (say cbench-automotive-susan) as following:
+You can find and investigate the CK format for a given program (say cbench-automotive-susan) as follows:
 
 ```
 $ ck find program:cbench-automotive-susan
@@ -98,7 +98,7 @@ $ ck show env
 $ ck show env --tags=compiler,gcc
 ```
 
-Now you can run this program as following:
+Now you can run this program as follows:
 ```
 $ ck run program:cbench-automotive-susan
 ```
@@ -131,12 +131,12 @@ then we invoke our internal CK package manager to automatically
 install a given software. You can see available CK packages
 [https://github.com/ctuning/ck/wiki/Shared-packages here].
 
-You can see them from the command line as following:
+You can see them from the command line as follows:
 ```
 $ ck search package --all
 ```
 
-For example, you can install the latest LLVM as following:
+For example, you can install the latest LLVM as follows:
 ```
 $ ck install package --tags=llvm,v6.0.0
 ```
@@ -184,7 +184,7 @@ Check that it's installed fine:
 $ ck show env --tags=lib,tensorflow
 ```
 
-You can find a path to a given entry (with TF installation) as following:
+You can find a path to a given entry (with TF installation) as follows:
 ```
 $ ck find env:{env UID from above list}
 ```

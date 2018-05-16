@@ -48,7 +48,7 @@ We also require ''dot'' tool to visualize decision trees.
 == Obtaining artifacts ==
 
 You can obtain CK repository with various predictive analytics capabilities
-(currently via scikit-learn or R) as following:
+(currently via scikit-learn or R) as follows:
 
 <pre>
  $ ck pull repo:ck-analytics
@@ -157,7 +157,7 @@ Now you can use model to predict values based on some new (unseen) features. You
  $ ck use model @model-input-use.json
 </pre>
 
-where ''model-input-use.json'' contains crated model file (without extension) and feature vector (not that you should now use floats instead of strings) as following
+where ''model-input-use.json'' contains crated model file (without extension) and feature vector (not that you should now use floats instead of strings) as follows
 <pre>
  {
   "features": [10, 1], 

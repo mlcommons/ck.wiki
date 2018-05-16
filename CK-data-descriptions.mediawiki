@@ -21,7 +21,7 @@ It is also possible to provide help and hints about command line parameters.
 For example, description of a CK module ''repo'' is available
 at [https://github.com/ctuning/ck/wiki/ck_032630d041b4fd8a_befd7892b0d469e9].
 
-Alternatively, one can see this description about modules from the command line as following:
+Alternatively, one can see this description about modules from the command line as follows:
 
 <pre>
  $ ck webhelp repo
