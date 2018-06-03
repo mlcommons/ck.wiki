@@ -15,7 +15,7 @@ with the CK content which can be used with any webserver (Apache2, IIS, etc).
 
 We now use this approach to power multiple websites:
 * [http://adapt-workshop.org ADAPT workshop] (see [http://github.com/ctuning/ck-web-adapt-workshop GitHub sources])
-* [http://cTuning.org non-profit cTuning foundation] (see [https://github.com/ctuning/ck-web-artifact-evaluation GitHub sources])
+* [http://cTuning.org non-profit cTuning foundation] (see [https://github.com/ctuning/ck-artifact-evaluation GitHub sources])
 * [http://cTuning.org/ae Artifact Evaluation for leading computer system's conferences]
 * [http://fursin.net Grigori Fursin's personal website]. Note that [http://fursin.net/cv.html Grigori's CV] is created via CK and simply inter-connects all Grigori's code and data objects converted to CK.
 

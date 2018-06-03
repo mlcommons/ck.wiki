@@ -49,11 +49,11 @@ Actions (functions):
 * ''browse'' - CK-AI dashboard
 * ''show'' - access available CK-AI self-optimizing functions
 
-=== ae.person.table (ck-web-artifact-evaluation) ===
+=== ae.person.table (ck-artifact-evaluation) ===
 
 Desc: generate AE table
-<br>CK Repo URL: [https://github.com/ctuning/ck-web-artifact-evaluation ck-web-artifact-evaluation]
-<br>How to get: <i>ck pull repo:ck-web-artifact-evaluation</i>
+<br>CK Repo URL: [https://github.com/ctuning/ck-artifact-evaluation ck-artifact-evaluation]
+<br>How to get: <i>ck pull repo:ck-artifact-evaluation</i>
 
 Actions (functions):
 
