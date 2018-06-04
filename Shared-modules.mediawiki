@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''If you do not know CK, please check [https://github.com/ctuning/ck CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
+''If you do not know CK, please check [https://github.com/ctuning/ck#introduction CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
 
 == CK modules ==
 

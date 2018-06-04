@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''If you do not know CK, please check [https://github.com/ctuning/ck CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
+''If you do not know CK, please check [https://github.com/ctuning/ck#introduction CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
 
 CK can automatically rebuild packages required for research workflows
 across Linux, Windows, Android and MacOS while enabling co-existence
