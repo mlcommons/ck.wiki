@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+''If you do not know CK, please check [https://github.com/ctuning/ck CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
+
 CK can automatically detect installations of multiple versions of different software 
 and enable virtual environment similar to Python but for any native soft/data.
 See further details [[Portable-workflows|here]].
