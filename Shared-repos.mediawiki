@@ -58,8 +58,7 @@ Finally, you can find all shared modules from CK repositories [[Shared-modules|h
 * '''[https://github.com/ctuning/ck-crowdtuning-platforms ck-crowdtuning-platforms]''' (''ck pull repo:ck-crowdtuning-platforms'') - descriptions of platforms participated in [http://cknowledge.org/repo experiment crowdsourcing] (automatically and manually added features for predictive analytics).
 * '''[https://github.com/ctuning/ctuning-programs ctuning-programs]''' (''ck pull repo:ctuning-programs'') - CK repository with benchmarks and codelets shared by the community (to move from rigid, outdated and non representative benchmarks to continuously evolving and realistic applications and kernels).
 * '''[https://github.com/ctuning/ctuning-datasets-min ctuning-datasets-min]''' (''ck pull repo:ctuning-datasets-min'') - CK repository with a minimal set of shared data sets (for above programs).
-
-* '''[https://github.com/gfursin/ck-dissemination-modules ck-dissemination-modules]''' (''ck pull repo --url=https://github.com/gfursin/ck-dissemination-modules'')  - modules for artifact evaluation and knowledge dissemination.
+* '''[https://github.com/ctuning/ck-dissemination-modules ck-dissemination-modules]''' (''ck pull repo:ck-dissemination-modules'')  - modules for artifact evaluation and knowledge dissemination.
 
 <a id="shared-workflows">
 === Portable, customizable and reusable CK workflows from the community ===
