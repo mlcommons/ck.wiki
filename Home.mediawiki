@@ -25,7 +25,7 @@
 ** '''[[Customization|Customizing CK]]'''
 
 <a id="ck-plug-and-play-artifacts">
-* CK for end-users (reusing existing CK workflows, implementing new ones, and exchanging CK components)
+* '''CK for end-users'''
 ** Reusing shared CK workflows (running, customizing, extending):
 *** '''[[Shared-repos|All CK-powered repositories]]'''
 ** Reusing shared CK components:
