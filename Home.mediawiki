@@ -25,7 +25,6 @@
 ** '''[[Customization|Customizing CK]]'''
 
 * Implementing CK workflows and exchanging artifacts
-
 <a id="ck-plug-and-play-artifacts">
 ** Reusing already shared CK workflows and artifacts (code and data):
 *** '''[[Shared-repos|All CK-powered repositories]]'''
