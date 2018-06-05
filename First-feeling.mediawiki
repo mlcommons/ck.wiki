@@ -254,6 +254,6 @@ Find and reuse other shared CK workflows and artifacts:
 * [https://github.com/ctuning/ck/wiki/Shared-packages Shared CK packages to automate installation of workflows across diverse platforms]
 
 Further details:
-* [https://github.com/ctuning/ck/wiki Getting Started Guides],
+* [https://github.com/ctuning/ck/wiki Getting Started Guides]
 * [http://cKnowledge.org/request ReQuEST tournaments]
 * [http://cKnowledge.org/repo ReQuEST live scoreboard with benchmarking results]

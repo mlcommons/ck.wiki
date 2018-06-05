@@ -8,7 +8,7 @@
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
 ** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest CK publication with a practical use-case'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
 ** [[Publications|All publications about CK (motiviation, long-term vision and use cases)]]
-** [https://michel-steuwer.github.io/About-CK '''CK basics''']
+** [https://michel-steuwer.github.io/About-CK '''CK basics by end-users''']
 ** [[Glossary|CK glossary and abbreviations]]
 
 * Practical use cases
@@ -16,8 +16,9 @@
 ** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
 
 * Trying CK
-** '''[[First-feeling|Minimal installation and first feeling of a unified benchmarking]]'''
-** '''[[Getting-started-guide|Basic usage and concepts]]'''
+** '''[[First-feeling|Installing CK and running shared workflows (deep learning benchmarking)]]'''
+** [https://michel-steuwer.github.io/About-CK Understanding CK basics]
+** [[Getting-started-guide|Basic usage and concepts]]
 ** '''[[Portable-workflows|Integrated package manager to enable portable and adaptive workflows]]'''
 ** [[Farms-of-CK-machines|Farms of CK machines to crowdsource experiments]]
 ** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
