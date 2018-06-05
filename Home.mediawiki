@@ -4,9 +4,9 @@
 
 * [http://cknowledge.org Latest CK news at cKnowledge.org] ([[News-archive|archive]])
 
-* Introduction
-** [[Publications|publications about CK]]
-** [http://cKnowledge.org/partners.html real CK use cases from our partners and the community]
+* CK Introduction
+** [[Publications|Publications about CK]]
+** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
 
 
 * Getting Started Guides
