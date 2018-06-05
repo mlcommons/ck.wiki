@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+<!-- not used -->
+
 === Collective Knowledge concept ===
 
 The first step in our approach is gradual organization and systematization

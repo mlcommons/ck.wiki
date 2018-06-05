@@ -55,8 +55,6 @@
 * Misc
 ** '''[[Plans|Long-term plans and assorted ideas]]'''
 ** [[Motivation|Motivation and history]]
-** [[Vision|Longer term vision]]
-** [[Tutorial|CK live tutorials]]'''''
 ** [[Glossary|Glossary and abbreviations]]
 
 
