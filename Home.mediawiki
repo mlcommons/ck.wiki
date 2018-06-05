@@ -32,8 +32,8 @@
 *** '''[[Shared-modules|All CK modules and their actions]]'''
 *** '''[[Shared-soft-descriptions|All software detection plugins to enable portable workflows]]'''
 *** '''[[Shared-packages|All shared packages to automate installation of workflows]]'''
-*** Supported [https://github.com/ctuning/ck-env/tree/master/os operating systems] (hosts or targets)
-*** Supported [https://github.com/ctuning/ck-autotuning/tree/master/compiler compilers]
+*** [https://github.com/ctuning/ck-env/tree/master/os Operating systems]
+*** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Compiler descriptions]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** '''[[Customization|Customizing CK]]'''
