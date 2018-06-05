@@ -22,29 +22,17 @@
 ** [[Farms-of-CK-machines|Farms of CK machines to crowdsource experiments]]
 ** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
 ** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
-** '''[[Adding-new-workflows|Adding new workflows]]'''
 ** '''[[Customization|Customizing CK]]'''
 
+* Implementing CK workflows and exchanging artifacts
+
 <a id="ck-plug-and-play-artifacts">
-* Index of portable, customizable and reusable CK artifacts (code and data)
-** '''[[Shared-modules|All CK modules and their actions]]'''
-** '''[[Shared-repos|All CK-powered repositories]]'''
-** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
-** '''[[Shared-packages|All available packages (to help rebuild experimental setup)]]'''
-
-
-* Practical use cases enabled by CK
-** '''[[Enabling-open-science|Enabling collaborative, reproducible and open science]]'''
-*** '''[[Research-and-development-challenges|Our open challenges]]'''
-** [[Organizing-knowledge|Organizing and cross-linking personal knowledge]]
-** '''[[Unifying-AI-API| Unifying AI API]]'''
-** '''[[Artifact-sharing|Sharing and reusing artifacts]]'''
-** [[Unifying-experiments|Crowdsourcing and reproducing experiments]]
-** [[Unifying-predictive-analytics|Unifying predictive analytics]]
-** [[Interactive-articles|Enabling interactive articles and graphs]]
-** '''[[Autotuning|Unifying autotuning]]'''
-** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
-
+** Reusing already shared CK workflows and artifacts (code and data):
+*** '''[[Shared-repos|All CK-powered repositories]]'''
+*** '''[[Shared-modules|All CK modules and their actions]]'''
+*** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
+*** '''[[Shared-packages|All available packages (to help rebuild experimental setup)]]'''
+** '''[[Adding-new-workflows|Adding new workflows]]'''
 
 * [[Development|CK low-level specification and development]]
 
