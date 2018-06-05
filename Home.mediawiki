@@ -20,10 +20,9 @@
 ** [https://michel-steuwer.github.io/About-CK Understanding CK basics]
 ** [[Getting-started-guide|Basic usage and concepts]]
 ** '''[[Portable-workflows|Integrated package manager to enable portable and adaptive workflows]]'''
-** [[Farms-of-CK-machines|Farms of CK machines to crowdsource experiments]]
 ** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
-** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
-** '''[[Customization|Customizing CK]]'''
+** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
+** [https://github.com/ctuning/ck-request-asplos18-results Trying shared deep learning workflows from the 1st ACM ReQuEST-ASPLOS'18 tournament to co-design efficient model/SW/HW stack for deep learning]
 
 <a id="ck-plug-and-play-artifacts">
 *  Using CK
@@ -34,6 +33,7 @@
 *** '''[[Shared-soft-descriptions|All software detection plugins to enable portable workflows]]'''
 *** '''[[Shared-packages|All shared packages to automate installation of workflows]]'''
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
+** '''[[Customization|Customizing CK]]'''
 
 * [[Development|Low-level CK specification and development]]
 
