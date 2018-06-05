@@ -8,9 +8,12 @@
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
 ** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest publication about CK'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
 ** [[Publications|All publications about CK (motiviation, long-term vision and use cases)]]
-** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
 ** [https://michel-steuwer.github.io/About-CK '''CK basics''']
 ** [[Glossary|CK glossary and abbreviations]]
+
+* Practical CK use cases
+** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
+** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
 
 * Getting Started Guides and Tutorials
 ** '''[[First-feeling|Minimal installation and first feeling of a unified benchmarking]]'''
