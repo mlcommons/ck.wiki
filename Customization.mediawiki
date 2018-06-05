@@ -3,6 +3,14 @@
 CK can work out of the box without any specific environment variables.
 However, if needed, you can customize CK as described below.
 
+== CK environment variables ==
+
+* ''CK_ROOT'' - you can help CK find CK root directory (may be needed when accessing CK from the Internet Server)
+* ''CK_REPOS'' - directory where new CK repositories are created (note that you should change it before first CK usage, otherwise you local settings from the ''local'' repo will be lost)
+* ''CK_LOCAL_REPO'' - full path to local repository (may be useful when you want to preserve your local settings in a place different from $CK_REPOS)
+* ''CK_TOOLS'' - directory where tools from CK packages will be automatically installed
+* ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing
+
 == CK default copyrights and authors ==
 
 If you would like to define default copyright, license and authors
@@ -16,14 +24,6 @@ $ ck setup kernel --var.default_developer="cTuning foundation"
 $ ck setup kernel --var.default_developer_email="admin@cTuning.org"
 $ ck setup kernel --var.default_developer_webpage="http://cTuning.org"
 </pre>
-
-== CK environment variables ==
-
-* ''CK_ROOT'' - you can help CK find CK root directory (may be needed when accessing CK from the Internet Server)
-* ''CK_REPOS'' - directory where new CK repositories are created (note that you should change it before first CK usage, otherwise you local settings from the ''local'' repo will be lost)
-* ''CK_LOCAL_REPO'' - full path to local repository (may be useful when you want to preserve your local settings in a place different from $CK_REPOS)
-* ''CK_TOOLS'' - directory where tools from CK packages will be automatically installed
-* ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing
 
 == CK kernel customization ==
 
@@ -97,4 +97,4 @@ $ ck set kernel var.package_channel=
 
 == Questions ==
 
-''If you have further questions, do not hesitate to ask the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list].''
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
