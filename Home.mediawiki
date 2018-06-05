@@ -6,8 +6,7 @@
 
 * CK Introduction
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
-** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest publication about CK'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
-** [[Publications|All publications about CK (motiviation, long-term vision and use cases)]]
+** [[Publications|'''Publications about CK (motiviation, long-term vision and use cases)''']]
 ** [https://michel-steuwer.github.io/About-CK '''CK basics''']
 ** [[Glossary|CK glossary and abbreviations]]
 
