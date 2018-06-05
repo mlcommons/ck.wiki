@@ -53,13 +53,13 @@
 
 # 2016.December
 * We released new version of our open-source Android application to crowdsource benchmarking and optimization of various DNN libraries and models (Dec.27). Grab it at [Google Play](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments); get sources from [GitHub](https://github.com/dividiti/crowdsource-video-experiments-on-android); see [crowd-results](http://cKnowledge.org/repo) (scenario "crowd-benchmark DNN libraries").
-* We presented our collaborative project with ARM to continuously learn and optimize behavior of real workloads across diverse hardware at [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16]] (Oct.27, Santa Clara, USA). See our related vision papers: [1](http://arxiv.org/abs/1506.06256), [2](http://tinyurl.com/zyupd5v), [3](http://hal.inria.fr/hal-01054763), [4](http://arxiv.org/abs/1406.4020).
+* We presented our collaborative project with ARM to continuously learn and optimize behavior of real workloads across diverse hardware at [[Demo-ARM-TechCon'16|ARM TechCon'16]] (Oct.27, Santa Clara, USA). See our related vision papers: [1](http://arxiv.org/abs/1506.06256), [2](http://tinyurl.com/zyupd5v), [3](http://hal.inria.fr/hal-01054763), [4](http://arxiv.org/abs/1406.4020).
 * We updated list of CK-powered [open R&D challenges in computer engineering](http://cknowledge.org/open-challenges).
 * We presented [Collective Knowledge approach](http://github.com/ctuning/ck) at [MozFest'16 Open Science Session](https://mozillafestival.org) (Oct.27, London, UK).
 * Alastair Donaldson's group from Imperial College London won [HiPEAC technology transfer award](https://www.hipeac.net/press/6801/hipeac-tech-transfer-awards-announced/) for crowdsourcing bug detection using CK and CLsmith.
 
 # 2016.October
-* Upcoming CK presentation at [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16 (October)]];
+* Upcoming CK presentation at [[Demo-ARM-TechCon'16|ARM TechCon'16 (October)]];
 * ARM uses CK as a front-end for systematic and reproducible benchmarking and tuning of real workloads: [link](https://github.com/ctuning/ck-wa); 
 
 # 2016.September

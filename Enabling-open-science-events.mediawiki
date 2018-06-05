@@ -17,7 +17,7 @@
 
 *2016.Nov: [http://www.cs.fsu.edu/~nre "Numerical Reproducibility at Exascale Workshop (NRE2016)"]. In cooperation with SC16, Salt Lake City, Utah. Submission deadline: '''September 26, 2016'''
 *2016.Nov: [http://2016.rtss.org/artifact-evaluation-for-rtss RTSS'16 artifact evaluation]
-*2016.Oct: [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16]] presentation about optimization knowledge sharing using Collective Knowledge Framework
+*2016.Oct: [[Demo-ARM-TechCon'16|ARM TechCon'16]] presentation about optimization knowledge sharing using Collective Knowledge Framework
 *2016.Oct: Mozilla Festival'16, London, UK
 ** [https://mozillafestival.org/spaces-and-sessions#open-science Open Science Session] with [http://github.com/ctuning/ck Collective Knowledge Tutorial]
 ** [https://mozillafestival.org/spaces-and-sessions#open-badges Open Badges]

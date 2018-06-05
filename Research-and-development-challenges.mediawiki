@@ -3,7 +3,7 @@
 === Our events with open challenges ===
 * [http://cKnowledge.org/request ReQuEST: 1st tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
 * [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
-* [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16 (Santa Clara, USA)]]
+* [[Demo-ARM-TechCon'16|ARM TechCon'16 (Santa Clara, USA)]]
 * [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
 * [http://cTuning.org/ae Artifact Evaluation sessions at PPoPP,CGO,ADAPT,PACT in 2014-2016]
 * [http://ctuning.org/wiki/index.php/Dissemination:HiPEAC3_Thematic_Session:Collective_Tuning HiPEAC thematic session in 2012 (Göteborg, Sweden)]

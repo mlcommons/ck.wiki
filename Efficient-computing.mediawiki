@@ -6,7 +6,7 @@ Such systems, in turn, should be powerful enough to help us get back to our orig
 as described in our [http://arxiv.org/abs/1506.06256 motivation paper].
 
 CK provided to be useful and we now partner with many academic and industrial partners to make it happen:
-* [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16]], [http://bit.ly/ck-date16 CK vision paper at DATE'16]
+* [[Demo-ARM-TechCon'16|ARM TechCon'16]], [http://bit.ly/ck-date16 CK vision paper at DATE'16]
 * [http://dividiti.com dividiti (UK)]
 * [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM (see testimonial at page 17)]
 * [http://github.com/ctuning/ck-slsmith Imperial College (UK)]

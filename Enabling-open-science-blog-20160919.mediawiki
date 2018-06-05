@@ -16,7 +16,7 @@
 ** [https://mozillafestival.org/spaces-and-sessions#open-science Open Science Session] with [http://github.com/ctuning/ck Collective Knowledge Tutorial]
 ** [https://mozillafestival.org/spaces-and-sessions#open-badges Open Badges]
 
-* '''2016.October.27:''' [[Demo-ARM-TechCon'16.mediawiki|ARM TechCon'16]] presentation about optimization knowledge sharing using Collective Knowledge Framework
+* '''2016.October.27:''' [[Demo-ARM-TechCon'16|ARM TechCon'16]] presentation about optimization knowledge sharing using Collective Knowledge Framework
 
 * '''2016.September.14:''' [http://ctuning.org/ae/pact2016.html Artifact Evaluation for PACT'16 has been completed] (25th International Conference on Parallel Architectures and Compilation Techniques)!
 
