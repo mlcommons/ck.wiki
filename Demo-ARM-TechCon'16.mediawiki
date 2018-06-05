@@ -59,8 +59,8 @@ It serves as the [http://github.com/ctuning/ck-wa front-end] for ARM WA.
 We hope that in a long term combination of these tools will dramatically simplify workload benchmarking, 
 tuning and adaptation across diverse hardware and environments, and involve the community
 to collaborative optimize workloads and share optimization knowledge 
-via public or private repositories ([http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16], 
-[http://tinyurl.com/zyupd5v DATE'16], [http://arxiv.org/abs/1506.06256 CPC'15],
+via public or private repositories ([http://tinyurl.com/zyupd5v DATE'16], 
+[http://arxiv.org/abs/1506.06256 CPC'15],
 [http://hal.inria.fr/hal-01054763 JSP'14]). Furthermore, 
 this practical approach helped us connect industry and academia 
 via [[Research-and-development-challenges.mediawiki|open R&D challenges]],
@@ -129,7 +129,6 @@ unrepresentative benchmarks!
 
 === Publications and presentations ===
 
-* [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16]
 * [http://tinyurl.com/zyupd5v DATE'16]
 * [http://arxiv.org/abs/1506.06256 CPC'15]
 * [http://hal.inria.fr/hal-01054763 Journal of Scientific Programming'14]
