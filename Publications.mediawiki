@@ -4,8 +4,8 @@
 
 ''If you find CK useful, feel free to reference any of these publications:''
 
-# "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques" ([ [http://cKnowledge.org/_resources/ck2.bib BibTex] ] [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive interactive and reproducible article] ] [ [https://arxiv.org/abs/1801.08024 ArXiv] ])
-# "Collective Knowledge: towards R&D sustainability" ([ [http://cKnowledge.org/_resources/ck1.bib BibTex] ] [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ])
+# "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"<br>[ [http://cKnowledge.org/_resources/ck2.bib BibTex] ] [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive interactive and reproducible article] ] [ [https://arxiv.org/abs/1801.08024 ArXiv] ]
+# "Collective Knowledge: towards R&D sustainability"<br>[ [http://cKnowledge.org/_resources/ck1.bib BibTex] ] [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
 === Slides ===
 
@@ -18,21 +18,21 @@ Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-i
 
 * "Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments", Thierry Moreau, Anton Lokhmotov and Grigori Fursin, ArXiv 1801.06378<br>[ [https://arxiv.org/abs/1801.06378 ArXiv] ]
 
-* "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques", Grigori Fursin, Anton Lokhmotov, Dmitry Savenko and Eben Upton, ArXiv 1801.08024, January 2018 [ [https://arxiv.org/abs/1801.08024 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive CK interactive report] ]
+* "A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques", Grigori Fursin, Anton Lokhmotov, Dmitry Savenko and Eben Upton, ArXiv 1801.08024, January 2018<br>[ [https://arxiv.org/abs/1801.08024 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive CK interactive report] ]
 
-* "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016 [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
+* "Collective Knowledge: towards R&D sustainability", Grigori Fursin, Anton Lokhmotov and Ed Plowman, DATE'16 (Design, Automation and Test in Europe), Dresden, March 2016<br>[ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
-* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", Anton Lokhmotov and Grigori Fursin, IWOCL'16, Vienna, Austria, 2016 [ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference with BibTex] ]
+* "Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL", Anton Lokhmotov and Grigori Fursin, IWOCL'16, Vienna, Austria, 2016<br>[ [http://bit.ly/ck-cnn PDF] ], [ [http://doi.acm.org/10.1145/2909437.2909449 ACM reference with BibTex] ]
 
-* "Collaborative design and optimization using Collective Knowledge", Anton Lokhmotov and Grigori Fursin, MULTIPROG'16 @ HiPEAC'16, Prague, Czech Republic, 2016 [ [http://research.ac.upc.edu/multiprog/multiprog2016/papers/multiprog-16.pdf PDF] ]
+* "Collaborative design and optimization using Collective Knowledge", Anton Lokhmotov and Grigori Fursin, MULTIPROG'16 @ HiPEAC'16, Prague, Czech Republic, 2016<br>[ [http://research.ac.upc.edu/multiprog/multiprog2016/papers/multiprog-16.pdf PDF] ]
 
-* "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015 [ [http://arxiv.org/abs/1506.06256 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article with BibTex] ]
+* "Collective Mind, Part II: Towards Performance- and Cost-Aware Software Engineering as a Natural Science", 18th International Workshop on Compilers for Parallel Computing (CPC'15), London, UK, January 2015<br>[ [http://arxiv.org/abs/1506.06256 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 CK-powered interactive article with BibTex] ]
 
-* "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014 [ [https://hal.inria.fr/hal-01054763 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article with BibTex] ]
+* "Collective Mind: Towards practical and collaborative auto-tuning", Journal of Scientific Programming 22 (4), 2014<br>[ [https://hal.inria.fr/hal-01054763 ArXiv] ], [ [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:6f40bc99c4f7df58 CK-powered interactive article with BibTex] ]
 
-* "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014 [ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
+* "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
-* "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
+* "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
 === Articles with CK workflows and artifacts ===
 
