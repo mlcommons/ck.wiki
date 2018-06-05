@@ -130,3 +130,7 @@ For more details, please check our
 * [http://cTuning.org/ae artifact sharing and evaluation initiative for computer systems' conferences];
 * [http://cknowledge.org/interactive-report example of the CK-based reproducible and interactive article];
 * [https://www.hipeac.net/assets/public/publications/newsletter/hipeacinfo45.pdf ARM's testimonials about CK (page 17)].
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

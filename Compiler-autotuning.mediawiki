@@ -431,7 +431,7 @@ The community will then be able to run LLVM on ARM-based Linux platforms (such a
 
 == Feedback ==
 
-Collective Knowledge is an on-going and heavily evolving open project - if you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the Collective Knowledge community via the following mailing list: https://groups.google.com/forum/#!forum/collective-knowledge
+Collective Knowledge is an on-going and heavily evolving open project - if you have any questions or encounter problems feel free to open tickets at the related CK GitHub repositories or get in touch with the [[Contacts|Collective Knowledge community]]!
 
 == Acknowledgments ==
 
@@ -467,24 +467,3 @@ Please, stay tuned ;) !
 # <a name="ref6"></a>"[https://arxiv.org/abs/1406.4020 Community-driven reviewing and validation of publications]", TRUST@PLDI, Edinburgh, UK, 2014
 # <a name="ref7"></a>"[https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:9yKSN-GCB0IC A practical method for quickly evaluating program optimizations]", HiPEAC, Barcelona, Spain, 2005 
 # <a name="ref8"></a>"[http://doi.acm.org/10.1145/2909437.2909449 Optimizing Convolutional Neural Networks on Embedded Platforms with OpenCL]", Proceedings of the 4th International Workshop on OpenCL (IWOCL), Vienna, Austria, 2016
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>

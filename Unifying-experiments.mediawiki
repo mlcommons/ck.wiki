@@ -227,4 +227,6 @@ for your own shared interactive articles, and can be found via
  $ ck find dissemination.publication:cd11e3a188574d80
 </pre>
 
-''If you would like to join our effort or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

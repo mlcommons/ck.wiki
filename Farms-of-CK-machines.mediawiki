@@ -159,7 +159,6 @@ If you want to share your optimization knowledge via [http://cknowledge.org/repo
  $ ck crowdtune program:cbench-automotive-susan --target=my-android-machine
 </pre>
 
-=== Questions and feedback ===
+== Questions and comments ==
 
-If you have questions or feedback, do not hesitate to get in touch with the community 
-via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list].
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

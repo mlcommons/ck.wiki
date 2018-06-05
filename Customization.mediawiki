@@ -95,6 +95,6 @@ You can revert back to development mode (all packages are visible) via
 $ ck set kernel var.package_channel=
 ```
 
-== Questions ==
+== Questions and comments ==
 
 You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

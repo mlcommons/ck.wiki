@@ -674,4 +674,6 @@ shared and reused for other applications thus enabling collaborative
 experimentation (see [http://hal.inria.fr/inria-00436029 P1], 
 [http://arxiv.org/abs/1506.06256 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&cstart=20&pagesize=80&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C P3], [https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC P4])!
 
-We are open to collaborations to move this technology to existing tools and applications!
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

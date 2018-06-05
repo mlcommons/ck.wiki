@@ -123,6 +123,6 @@ from Python simply as follows:
 
 You can access CK AI API from C,C++,Fortran,Java and PHP using [https://github.com/ctuning/openme OpenME interface].
 
-== Feedback ==
+== Questions and comments ==
 
-''If you would like to join our effort or have questions, do not hesitate to get in touch with [[Contacts|us]].''
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

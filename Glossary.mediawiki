@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-=== Glossary and Abbreviations ===
+== Glossary and Abbreviations ==
 
 * '''CK''' - Collective Knowledge Framework
 * '''CK repository''' or '''CKR''' - Collective Knowledge Repository (directory with a specific structure containing CK modules and entries with JSON API and meta description)
@@ -10,3 +10,7 @@
 * '''CK UOA''' - CK UID or alias (means that API can accept both UID or an alias of a CK module or data)
 * '''CID''' - Collective ID to uniquely reference any CK data similar to DOI: "{CK module UOA}:{CK data UOA}" or "{CK repository UOA}:{CK module UOA}:{CK data UOA}"
 * '''cm''' - Collective Meta (a directory either with JSON meta description of a given CK entry or with disambiguators of CK aliases and UIDs)
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

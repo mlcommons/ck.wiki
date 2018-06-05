@@ -151,4 +151,6 @@ Furthermore, it is possible even to push output of benchmarks
 and live reports as briefly described [[Autotuning-example-slambench|here]]:
 * http://cknowledge.org/repo/web.php?wcid=1e348bd6ab43ce8a:3d487daf942ff64b
 
-''This documentation should be improved - please contact [https://groups.google.com/forum/#!forum/collective-knowledge the CK community] if you would like to help!''
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

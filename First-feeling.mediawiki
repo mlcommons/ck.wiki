@@ -257,3 +257,7 @@ Further details:
 * [https://github.com/ctuning/ck/wiki Getting Started Guides]
 * [http://cKnowledge.org/request ReQuEST tournaments]
 * [http://cKnowledge.org/repo ReQuEST live scoreboard with benchmarking results]
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

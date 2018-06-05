@@ -52,4 +52,7 @@ For example,  Grigori Fursin converted all his past artifacts (experiments, pape
 benchmarks, data sets, tools, notes, etc) to this format, and even created
 an [http://fursin.net/cv.html interactive CV powered by CK]!
 
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
 

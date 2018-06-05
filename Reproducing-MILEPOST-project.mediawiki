@@ -71,3 +71,7 @@ You can load above features using CK:
 
 === Implementing optimization prediction service in CK ===
 cTuning CC is still connected to the deprecated Collective Mind JSON service (http://cknowledge.ddns.net/cm/repo/?cm_menu=scenarios&cm_submenu=ctuning_pipeline_build_and_run_program_predict_opt). We plan to implement it in CK (see ck-autotuning ticket https://github.com/ctuning/ck-autotuning/issues/10).
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

@@ -121,3 +121,7 @@ Now, user can update an entry and unlock it as follows:
 <pre>
  ck update test:abc --unlock_uid=UID
 </pre>
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

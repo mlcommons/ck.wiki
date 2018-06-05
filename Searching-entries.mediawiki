@@ -84,3 +84,7 @@ You can also try it on your machine via
  $ ck start web
  $ firefox http://localhost:3344
 </pre>
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

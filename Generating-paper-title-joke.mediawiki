@@ -67,6 +67,8 @@ representative papers out of numerous incremental ones similar
 to how we [http://arxiv.org/abs/1407.4075 
 find representative data sets and optimizations for programs] ;) ...
 
-''If you would like to discuss these issues, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge mailing list], [https://www.linkedin.com/groups?home=&gid=7433414 LinedIn group] or update this [[Enabling-open-science|common reproducibility wiki]].''
-
 ''Have fun!''
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

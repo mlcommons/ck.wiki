@@ -135,6 +135,6 @@ unrepresentative benchmarks!
 
 You can download all above references in the BibTex format [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib here].
 
-=== Feedback ===
-If you have questions or comments, feel free to get in touch with us 
-via our [http://groups.google.com/group/collective-knowledge public mailing list].
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

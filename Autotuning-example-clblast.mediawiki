@@ -79,6 +79,6 @@ and improve optimization strategies across diverse data sets shared by volunteer
 similar to [https://scholar.google.com/citations?view_op=view_citation&citation_for_view=IwcnpkwAAAAJ:hqOjcs7Dif8C P1],
 [http://arxiv.org/abs/1506.06256 P2] and [https://hal.inria.fr/hal-01054763 P3] - please stay tuned!
 
-== Engaging with the community ==
+== Questions and comments ==
 
-''If you have any questions or suggestions, please feel free to get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

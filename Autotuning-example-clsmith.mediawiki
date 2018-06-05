@@ -621,3 +621,7 @@ On the receiving end, this archive can be trivially installed using:
 </pre>
 
 That's all! Comments are welcome!
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

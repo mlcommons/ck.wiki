@@ -81,3 +81,8 @@ Alternatively, you can do it in one action:
 <pre>
  $ ck renew repo:ck-autotuning
 </pre>
+
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

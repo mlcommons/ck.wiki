@@ -574,3 +574,7 @@ If all the steps were correct, you should be able to compile and run your new ap
 
 We briefly described how to add and modify own compiler descriptions
 in CK in [[Getting_started_guide#Adding_and_modifying_description_of_compiler_flags_for_autotuning|this Getting Started example on autotuning]].
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

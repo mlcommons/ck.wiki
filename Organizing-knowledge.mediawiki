@@ -19,3 +19,7 @@ Furthermore, it helped us simplify the following tasks such as
 We are also happy to see that the community started using CK too to share artifacts in the CK format
 with JSON API since it will eventually allow the community to gradually collect, organize, classify and reuse  
 all research knowledge similar to Wikipedia!
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

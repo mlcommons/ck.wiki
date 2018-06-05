@@ -705,4 +705,6 @@ publicly discuss it with the community (for example via [http://reddit.com Reddi
 fix problems, and later publish validated and extended (possibly journal) paper (see our [https://hal.inria.fr/hal-01006563 vision paper]).
 We have successfully validated this model at [http://adapt-workshop.org ADAPT'16 workshop] and will continue promoting it!
 
-''We really appreciate your help and feedback to improve CK! We are also happy to help you if you are trying to use CK to pack your code and data for Artifact Evaluation. If you encounter problems or have suggestions, please do not hesitate to get in touch with other CK users via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

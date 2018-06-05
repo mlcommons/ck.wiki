@@ -89,3 +89,7 @@ experimental workflows from
 [https://scholar.google.com/citations?user=IwcnpkwAAAAJ our
 past publications] as reusable and customizable
 CK components.
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

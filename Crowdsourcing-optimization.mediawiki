@@ -158,4 +158,8 @@ As a proof-of-concept, we crowdsourced compiler flag tuning, predictive modeling
 === Collective Tuning (2006-2010) ===
 
 We started developing [http://cTuning.org cTuning framework and open repository] to crowdsource experiments and share results in a reproducible way in 2006 to support the [http://cTuning.org/project-milepost MILEPOST project] (machine learning based multi-objective autotuning). The first practical framework exposed many issues when recording, sharing, reusing and reproducing computer systems' experiments and became a base for all our further developments including Collective Knowledge! It also motivated us to initiate [http://cTuning.org/ae artifact evaluation] at computer systems' conferences. See [https://hal.inria.fr/inria-00436029v1 GCC Summit'09] and [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC IJPP'11].
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
  

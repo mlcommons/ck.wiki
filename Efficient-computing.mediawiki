@@ -31,5 +31,6 @@ At the same time, the community can take advantage of powerful predictive
 analytics accessible locally or via unified CK web service to automatically
 find representative sets for a given user task as describe in our [[Publications|vision publications]].
 
-''Feel free to join this community effort or tell your colleagues.''
-''You can always get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

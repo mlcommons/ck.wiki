@@ -31,3 +31,7 @@ Then add or update the following variables:
 * "index_host":"http://localhost", # Change hostname if ElasticSearch is installed on remote host
 * "index_port":"9200",             # Change port
 * "index_use_curl":"no"            # if 'yes', use curl instead of internal python Internet routines
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

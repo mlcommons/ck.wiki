@@ -1077,7 +1077,6 @@ For example, they converted artifacts from SC'16 paper to the CK format: see [ht
 
 We plan to discuss possible collaboration and integration between CK and spack at SC'18 (see [http://rescue-hpc.org ResCuE-HPC'18 workshop])!
 
-=== Feedback ===
+== Questions and comments ==
 
-''If you have any questions, do not hesitate to contact [[Contacts|us]] 
-or ask the community via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

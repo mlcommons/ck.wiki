@@ -56,6 +56,6 @@ and you can also use it for test:
  $ ck list remote-ck:module:*
 </pre>
 
-See our [[Publications|publications]] to know more about our long-term vision
-about crowdsourcing performance analysis and tuning to enable efficient computer systems
-of tomorrow!
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

@@ -91,3 +91,7 @@ shared OpenCL benchmarks such as 2mm via
 <pre>
  $ ck run pipeline:program program_uoa=polybench-opencl-2mm
 </pre>
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

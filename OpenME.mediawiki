@@ -166,3 +166,7 @@ Here is an example of how to use OpenME in your Android Java apps:
 </pre>
 
 ''We continue extending this technology, so any help (particularly for instrumenting LLVM and GCC) is appreciated!''
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

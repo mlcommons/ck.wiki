@@ -203,5 +203,6 @@ modeling algorithms. Please check out the following papers with our
 long-term vision [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2],
 [http://bit.ly/ck-date16 3] for further details.
 
-''Please feel free to help us extend this functionality or discuss ideas via 
-[https://groups.google.com/forum/#!forum/collective-knowledge open CK mailing list]!''
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

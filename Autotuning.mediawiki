@@ -1113,6 +1113,6 @@ We have also provided extensible modules to detect various properties
 of platforms (useful for machine learning based autotuning and workload characterization)
 including CPU,OS,GPU,GPGPU,NN,etc. You can find further details [[Detecting-platform-properties|here]]!
 
-== Engaging with our community ==
+== Questions and comments ==
 
-''If you have any questions or suggestions, please feel free to get in touch with the community via this public [https://groups.google.com/forum/#!forum/collective-knowledge mailing list] or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group].''
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

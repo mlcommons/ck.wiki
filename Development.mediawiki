@@ -9,3 +9,7 @@
 * [[Web-Service|Using CK web service with JSON API]]
 * [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
 * [[File-managers|Using CK in standard file managers]]
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

@@ -187,3 +187,7 @@ thank Microsoft Research program for one-year grant to host the [http://cknowled
 in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
 
 ''If you would like to share your own CK-powered challenges and/or sponsor this activity, do not hesitate to [[Contacts|contact us]]!''
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!

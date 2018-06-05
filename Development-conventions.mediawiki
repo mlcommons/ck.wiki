@@ -285,3 +285,7 @@ You can then see the coverage in the ''htmlcov/index.html'' file.
     
 === Fun ===
 * Video about CK GIT commits: [http://cknowledge.org/soft/commits/ck-visualization.mp4]
+
+== Questions and comments ==
+
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
