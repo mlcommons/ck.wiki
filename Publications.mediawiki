@@ -12,13 +12,9 @@
 * [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge ARM Research Summit'17: Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly]
 
-=== All CK articles ===
+=== All CK articles (concepts and use cases) ===
 
-You can read more on our motivation behind Collective Knowledge and previous versions
-of our collaborative experimentation and knowledge management frameworks 
-(Collective Mind, cTuning) in the following recent publications
-(you can download all above references as 
-[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file]).
+Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file]).
 
 * "Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments", Thierry Moreau, Anton Lokhmotov and Grigori Fursin, ArXiv 1801.06378, [ [https://arxiv.org/abs/1801.06378 ArXiv] ]
 
@@ -38,11 +34,12 @@ of our collaborative experimentation and knowledge management frameworks
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009 [ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
-=== Articles from researchers who use CK ===
+=== Articles with CK workflows and artifacts ===
 
-* [http://cTuning.org/ae/artifacts.html See articles with artifacts shared in the CK format]
+* [http://cTuning.org/ae/artifacts.html Articles passed Artifact Evaluation]
+* [https://doi.org/10.1145/3229762 ACM DL articles from the 1st ACM ReQuEST-ASPLOS'18 tournament on SW/HW co-design of Pareto efficient Deep Learning]
 
-=== All research publications from dividiti founders ===
+=== All research publications from the CK authors ===
 
 * [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Grigori Fursin (Google Scholar)]
 * [http://dblp.uni-trier.de/pers/hd/l/Lokhmotov:Anton Anton Lokhmotov (DBLP)]
