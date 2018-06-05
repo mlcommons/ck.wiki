@@ -3,11 +3,10 @@
 === Glossary and Abbreviations ===
 
 * '''CK''' - Collective Knowledge Framework
-* '''CK repository''' or '''CKR''' - Collective Knowledge Repository (directory with collection of CK modules and data)
-* '''CK module''' or '''CK plugin''' or '''CK container''' or '''CK code''' - Python wrapper with JSON API abstracting some data class in CKR
-* '''CK data''' or '''CK entry''' - data abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
-* '''cm''' - Collective Meta (usually a directory with various meta info in JSON format inside a given entry in JSON format)
-* '''cm''' - Also outdated Collective Mind framework prequel to CK. Note, that the concepts did not change dramatically so if you can read our [[Publications|Collective Mind papers]] to understand CK concepts!
-* '''CK UID''' - 16 hexadecimal characters
-* '''CK UOA''' - CK UID or alias
-* '''CID''' - Collective ID to uniquely reference any CK data similar to DOI (CK repository UOA):CK module UOA:CK data UOA 
+* '''CK repository''' or '''CKR''' - Collective Knowledge Repository (directory with a specific structure containing CK modules and entries with JSON API and meta description)
+* '''CK module''' (or '''CK plugin''' or '''CK container''' or '''CK code''') - Python module implementing an API with some actions to abstract and unify access to tools or data 
+* '''CK data''' or '''CK entry''' - data which can be abstracted by '''CK module''' (can be referenced by '''CK module''':'''CK data''')
+* '''CK UID''' - 16 hexadecimal characters automatically assigned to all CK modules and data
+* '''CK UOA''' - CK UID or alias (means that API can accept both UID or an alias of a CK module or data)
+* '''CID''' - Collective ID to uniquely reference any CK data similar to DOI: "{CK module UOA}:{CK data UOA}" or "{CK repository UOA}:{CK module UOA}:{CK data UOA}"
+* '''cm''' - Collective Meta (a directory either with JSON meta description of a given CK entry or with disambiguators of CK aliases and UIDs)
