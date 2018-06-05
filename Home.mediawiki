@@ -5,8 +5,9 @@
 * [http://cknowledge.org Latest CK news at cKnowledge.org] ([[News-archive|archive]])
 
 * CK Introduction
-** [[Publications|Publications about CK]]
-** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
+** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
+** [[Publications|Publications about CK long-term vision and use cases]]
+** [http://cKnowledge.org/partners.html List of real CK use cases from our partners and the community]
 
 
 * Getting Started Guides
@@ -17,8 +18,6 @@
 ** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
 ** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
-
-* '''[[Publications|CK publications (including BibTex)]]'''
 
 <a id="ck-plug-and-play-artifacts">
 * Index of portable, customizable and reusable CK artifacts (code and data)
