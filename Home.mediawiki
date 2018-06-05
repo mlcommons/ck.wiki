@@ -24,9 +24,9 @@
 ** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
 ** '''[[Customization|Customizing CK]]'''
 
-* Implementing CK workflows and exchanging artifacts
 <a id="ck-plug-and-play-artifacts">
-** Reusing already shared CK workflows and artifacts (code and data):
+* Implementing CK workflows and exchanging CK components (code and data)
+** Reusing shared CK workflows and artifacts:
 *** '''[[Shared-repos|All CK-powered repositories]]'''
 *** '''[[Shared-modules|All CK modules and their actions]]'''
 *** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
