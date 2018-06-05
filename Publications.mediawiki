@@ -4,8 +4,8 @@
 
 ''If you find CK useful, feel free to reference any of these publications:''
 
-# '''A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques'''<br>[ [http://cKnowledge.org/_resources/ck2.bib BibTex] ] [ [https://arxiv.org/abs/1801.08024 ArXiv] [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive interactive and reproducible article] ] ]
-# '''Collective Knowledge: towards R&D sustainability'''<br>[ [http://cKnowledge.org/_resources/ck1.bib BibTex] ] [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
+# '''A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques''' [ [http://cKnowledge.org/_resources/ck2.bib BibTex] ] [ [https://arxiv.org/abs/1801.08024 ArXiv] [ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Interactive'''] ] ]
+# '''Collective Knowledge: towards R&D sustainability''' [ [http://cKnowledge.org/_resources/ck1.bib BibTex] ] [ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability PDF] ]
 
 === Slides ===
 
