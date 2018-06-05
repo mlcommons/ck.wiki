@@ -32,7 +32,7 @@
 *** '''[[Shared-modules|All CK modules and their actions]]'''
 *** '''[[Shared-soft-descriptions|All software detection plugins to enable portable workflows]]'''
 *** '''[[Shared-packages|All shared packages to automate installation of workflows]]'''
-** Checking supported [https://github.com/ctuning/ck-env/tree/master/os operating systems] (host or target)
+** Checking supported [https://github.com/ctuning/ck-env/tree/master/os operating systems] (hosts or targets)
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** '''[[Customization|Customizing CK]]'''
