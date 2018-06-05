@@ -6,11 +6,13 @@
 
 * CK Introduction
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
-** [[Publications|Publications about CK long-term vision and use cases]]
+** [[Publications|Publications about CK (motiviation, long-term vision and use cases)]]
 ** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
+** [https://michel-steuwer.github.io/About-CK CK concepts from CK users]
+** [[Motivation|Motivation and history]]
+** [[Glossary|CK glossary and abbreviations]]
 
-
-* Getting Started Guides
+* Getting Started Guides and Tutorials
 ** '''[[First-feeling|Minimal installation and first feeling of a unified benchmarking]]'''
 ** '''[[Getting-started-guide|Basic usage and concepts]]'''
 ** '''[[Portable-workflows|Integrated package manager to enable portable and adaptive workflows]]'''
@@ -51,12 +53,7 @@
 ** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
 ** [[File-managers|Using CK in standard file managers]]
 ** '''[[Customization|Customizing CK]]'''
-
-
-* Misc
 ** '''[[Plans|Long-term plans and assorted ideas]]'''
-** [[Motivation|Motivation and history]]
-** [[Glossary|Glossary and abbreviations]]
 
 
 * '''[[Contacts|Contact us]]'''
