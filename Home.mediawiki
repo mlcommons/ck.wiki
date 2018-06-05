@@ -7,7 +7,7 @@
 * CK Introduction
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
 ** [[Publications|Publications about CK long-term vision and use cases]]
-** [http://cKnowledge.org/partners.html List of real CK use cases from our partners and the community]
+** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
 
 
 * Getting Started Guides
