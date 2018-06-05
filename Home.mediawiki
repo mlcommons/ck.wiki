@@ -7,7 +7,7 @@
 * CK Introduction
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
 ** [[Publications|Publications about CK (motiviation, long-term vision and use cases)]]
-** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
+** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
 ** [https://michel-steuwer.github.io/About-CK CK internals]
 ** [[Glossary|CK glossary and abbreviations]]
 
@@ -19,6 +19,7 @@
 ** [[Compiler-autotuning|Portable and customizable compiler autotuning]]
 ** '''[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Unified SW/HW autotuning and co-design of deep learning]'''
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
+** '''[[Customization|Customizing CK]]'''
 
 <a id="ck-plug-and-play-artifacts">
 * Index of portable, customizable and reusable CK artifacts (code and data)
@@ -41,18 +42,9 @@
 ** '''[[Efficient-computing|Enabling future highly efficient self-tuning and adaptive software and hardware]]'''
 
 
-* CK specification
-** '''[[Development|Development conventions]]'''
-** [[Repository-structure|Repository structure]]''
-** [[Managing-repositories|Managing repositories]]
-** [[Managing-entries|Managing entries]]
-** [[Searching-entries|Searching entries]]
-** [[Indexing-entries|Speeding up CK search using Hadoop-based ElasticSearch]]
-** [[Web-Service|Using CK web service with JSON API]]
-** [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
-** [[File-managers|Using CK in standard file managers]]
-** '''[[Customization|Customizing CK]]'''
-** '''[[Plans|Long-term plans and assorted ideas]]'''
+* [[Development|CK low-level specification and development]]
+
+* [[Plans|Long-term plans and assorted ideas]]
 
 
 * '''[[Contacts|Contact us]]'''
