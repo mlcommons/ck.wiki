@@ -8,7 +8,7 @@
 ** [https://github.com/ctuning/ck#introduction Brief CK ReadMe]
 ** [[Publications|Publications about CK (motiviation, long-term vision and use cases)]]
 ** [http://cKnowledge.org/partners.html Real CK use cases from our partners and the community]
-** [[Motivation|Motivation and history]]
+** [https://michel-steuwer.github.io/About-CK CK basic concepts by the CK users]
 ** [[Glossary|CK glossary and abbreviations]]
 
 * Getting Started Guides and Tutorials
