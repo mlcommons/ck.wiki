@@ -30,7 +30,7 @@
 *** '''[[Shared-repos|All CK-powered repositories]]'''
 ** Reusing shared CK components:
 *** '''[[Shared-modules|All CK modules and their actions]]'''
-*** '''[[Shared-soft-descriptions|All software detection plugins to enable portable workflows]]'''
+*** '''[http://cknowledge.org/shared-soft-detection-plugins.html All software detection plugins to enable portable workflows]'''
 *** '''[[Shared-packages|All shared packages to automate installation of workflows]]'''
 *** [https://github.com/ctuning/ck-env/tree/master/os Operating systems]
 *** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Compiler descriptions]
