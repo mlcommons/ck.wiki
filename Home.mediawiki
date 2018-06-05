@@ -11,7 +11,7 @@
 ** [https://michel-steuwer.github.io/About-CK '''CK basics''']
 ** [[Glossary|CK glossary and abbreviations]]
 
-* Practical CK use cases
+* Practical use cases
 ** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
 ** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
 
@@ -33,9 +33,6 @@
 *** '''[[Shared-packages|All available packages (to help rebuild experimental setup)]]'''
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
 
-* [[Development|CK low-level specification and development]]
-
-* [[Plans|Long-term plans and assorted ideas]]
-
+* [[Development|Low-level CK specification and development]]
 
 * '''[[Contacts|Contact us]]'''
