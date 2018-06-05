@@ -25,12 +25,13 @@
 ** '''[[Customization|Customizing CK]]'''
 
 <a id="ck-plug-and-play-artifacts">
-* Implementing CK workflows and exchanging CK components (code and data)
-** Reusing shared CK workflows and artifacts:
+* CK for end-users (reusing existing CK workflows, implementing new ones, and exchanging CK components)
+** Reusing shared CK workflows (running, customizing, extending):
 *** '''[[Shared-repos|All CK-powered repositories]]'''
+** Reusing shared CK components:
 *** '''[[Shared-modules|All CK modules and their actions]]'''
-*** '''[[Shared-soft-descriptions|All software descriptions (to enable portable workflows)]]'''
-*** '''[[Shared-packages|All available packages (to help rebuild experimental setup)]]'''
+*** '''[[Shared-soft-descriptions|All software descriptions to enable portable workflows]]'''
+*** '''[[Shared-packages|All shared packages to automate installation of workflows]]'''
 ** '''[[Adding-new-workflows|Adding new workflows]]'''
 
 * [[Development|Low-level CK specification and development]]
