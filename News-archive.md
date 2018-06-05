@@ -59,7 +59,7 @@
 * Alastair Donaldson's group from Imperial College London won [HiPEAC technology transfer award](https://www.hipeac.net/press/6801/hipeac-tech-transfer-awards-announced/) for crowdsourcing bug detection using CK and CLsmith.
 
 # 2016.October
-* Upcoming CK presentation at [[Demo-ARM-TechCon'16|ARM TechCon'16 (October)]];
+* Upcoming CK presentation at [ARM TechCon'16 (October)](https://github.com/ctuning/ck/wiki/ARM-TechCon'16);
 * ARM uses CK as a front-end for systematic and reproducible benchmarking and tuning of real workloads: [link](https://github.com/ctuning/ck-wa); 
 
 # 2016.September
