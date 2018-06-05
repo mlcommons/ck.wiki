@@ -15,7 +15,7 @@
 ** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
 ** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
 
-* Getting Started Guides and Tutorials
+* Trying CK
 ** '''[[First-feeling|Minimal installation and first feeling of a unified benchmarking]]'''
 ** '''[[Getting-started-guide|Basic usage and concepts]]'''
 ** '''[[Portable-workflows|Integrated package manager to enable portable and adaptive workflows]]'''
@@ -25,7 +25,7 @@
 ** '''[[Customization|Customizing CK]]'''
 
 <a id="ck-plug-and-play-artifacts">
-* '''CK for end-users'''
+*  Using CK
 ** Reusing shared CK workflows (running, customizing, extending):
 *** '''[[Shared-repos|All CK-powered repositories]]'''
 ** Reusing shared CK components:
