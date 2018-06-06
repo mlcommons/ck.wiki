@@ -29,7 +29,7 @@
 ** Reusing shared CK workflows (running, customizing, extending):
 *** '''[[Shared-repos|All CK-powered repositories]]'''
 ** Reusing shared CK components:
-*** '''[[Shared-modules|All CK modules and their actions]]'''
+*** '''[http://cknowledge.org/shared-modules.html All reusable CK modules and their actions]'''
 *** '''[http://cknowledge.org/shared-soft-detection-plugins.html All software detection plugins to enable portable workflows]'''
 *** '''[http://cknowledge.org/shared-packages.html All shared packages to automate installation of workflows]'''
 *** [https://github.com/ctuning/ck-env/tree/master/os Operating systems]
