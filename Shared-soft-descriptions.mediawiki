@@ -1,5 +1,5 @@
 &#91; [[Home|Home]] &#93;
 
-''If you do not know CK, please first check [https://github.com/ctuning/ck#introduction CK ReadME] and [[Home|CK documentation]]''.
+''If you do not know CK, please first check the [https://github.com/ctuning/ck#introduction CK ReadME] and the [[Home|CK documentation]]''.
 
-This page has been deprecated. Automatically generated list of all software plugins is now available at http://cKnowledge.org/shared-soft-detection-plugins.html !
+This page has been deprecated. Automatically generated list of all CK software plugins is now available at http://cKnowledge.org/shared-soft-detection-plugins.html !
