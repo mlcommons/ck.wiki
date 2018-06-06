@@ -117,7 +117,7 @@ CK allows universal, extensible, collaborative, multi-dimensional and multi-obje
 * https://github.com/ctuning/ck/wiki/Portable-workflows
 * https://github.com/ctuning/ck/wiki/Farms-of-CK-machines
 * https://github.com/ctuning/ck/wiki/Shared-repos
-* https://github.com/ctuning/ck/wiki/Shared-modules
+* http://cKnowledge.org/shared-modules.html
 
 === Related initiatives ===
 

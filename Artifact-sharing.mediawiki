@@ -42,7 +42,7 @@ We use CK in our every day research life and in multiple collaborative projects,
 and publish reproducible and reusable [[Publications|papers and reports]].
 You can find an example of our interactive report [http://cknowledge.org/interactive-report here].
 Please check out all available CK-based [[Shared-repos|repositories]]
-and [[Shared-modules|modules]] which you can reuse for your own experiments.
+and [http://cKnowledge.org/shared-modules.html modules] which you can reuse for your own experiments.
 
 ''It is a quickly evolving project so if you would like to join or have questions, do not hesitate to get in touch with the CK community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list]. ''
 ''You may also find many public resources and tools related to Open Science [[Enabling-open-science|here]].''

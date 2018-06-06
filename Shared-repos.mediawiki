@@ -45,7 +45,7 @@ and add them as supplementary material for ACM Digital Library, for example). Su
  $ ck add repo:[repo_name] --zip=[zip archive name or full URL if not at github.com/ctuning] --quiet
 </pre>
 
-Finally, you can find all shared modules from CK repositories [[Shared-modules|here]].
+Finally, you can find all shared modules from CK repositories [http://cKnowledge.org/shared-modules.html Shared-modules].
 
 === Main CK repositories for universal performance analysis, crowd-tuning and machine learning ===
 

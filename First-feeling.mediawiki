@@ -249,9 +249,9 @@ Find and reuse other shared CK workflows and artifacts:
 
 * [https://github.com/ctuning/ck/wiki/Shared-repos Shared CK repositories]
 * [https://github.com/ctuning/ck-request-asplos18-results Shared CK deep learning workflows from ReQuEST tournaments]
-* [https://github.com/ctuning/ck/wiki/Shared-modules Shared CK modules (plugins)]
-* [https://github.com/ctuning/ck/wiki/Shared-soft-descriptions Shared software detection plugins]
-* [https://github.com/ctuning/ck/wiki/Shared-packages Shared CK packages to automate installation of workflows across diverse platforms]
+* [http://cKnowledge.org/shared-modules.html Shared CK modules (wrappers/plugins)]
+* [http://cKnowledge.org/shared-soft-detection-plugins.html Shared software detection plugins]
+* [http://cKnowledge.org/shared-packages.html Shared CK packages to automate installation of workflows across diverse platforms]
 
 Further details:
 * [https://github.com/ctuning/ck/wiki Getting Started Guides]

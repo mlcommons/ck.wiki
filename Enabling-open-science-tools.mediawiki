@@ -4,7 +4,7 @@
 
 * [http://github.com/ctuning/ck Collective knowledge framework developed by the community] - small, portable and customizable framework to share artifacts as reusable Python components with unified JSON API; quickly prototype experimental workflows (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; unify predictive analytics (scikit-learn, R, DNN); enable interactive articles.
 **[https://github.com/ctuning/ck/wiki/Portable-workflows Portable CK workflows]
-**[https://github.com/ctuning/ck/wiki/Shared-modules All CK modules]
+**[http://cKnowledge.org/shared-modules.html All CK modules]
 **[https://github.com/ctuning/ck/wiki/Shared-repos All CK repos]
 **[http://cKnowledge.org/ai-artifacts Browse] reusable AI artifacts in the CK format
 **[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation

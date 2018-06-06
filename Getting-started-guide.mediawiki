@@ -841,7 +841,7 @@ Below you may see a list of public repositories and modules (with their
 actions) shared by the [http://cTuning.org non-profit cTuning foundation] 
 and [http://dividiti.com dividiti]:
 
-* [[Shared-modules|All shared CK modules and their actions]]
+* [http://cKnowledge.org/shared-modules.html All shared CK modules and their actions]
 * [[Shared-repos|All shared CK repositories]]
 
 For example, rather than inventing a module ''text'' to abstract data sets,

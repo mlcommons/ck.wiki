@@ -82,7 +82,7 @@ predictive analytics, co-existance of multiple tools,
 interactive graphs and articles, etc):
 
 * [[Shared-repos|Shared repositories]]
-* [[Shared-modules|Shared modules and their actions]]
+* [http://cKnowledge.org/shared-modules.html Shared modules and their actions]
 
 We gradually convert and share all artifacts and
 experimental workflows from
