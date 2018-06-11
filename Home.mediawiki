@@ -25,6 +25,7 @@
 ** [[Autotuning|Understanding customizable autotuning in the CK]]
 
 <a id="ck-plug-and-play-artifacts">
+<a id="reusable-ck-components">
 *  Using CK
 ** Reusing shared CK workflows (running, customizing, extending):
 *** '''[http://cknowledge.org/shared-programs.html Shared CK programs/workflows]'''
