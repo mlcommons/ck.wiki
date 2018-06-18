@@ -28,12 +28,13 @@
 <a id="reusable-ck-components">
 *  Using CK
 ** '''Reusing shared CK workflows (running, customizing, extending):'''
-*** [http://cknowledge.org/shared-programs.html Shared CK programs/workflows]
-*** [[Shared-repos|Shared CK-powered repositories with workflows and artifacts]]
+*** [http://cKnowledge.org/shared-programs.html Shared CK programs/workflows]
+*** [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components (code and data)]]
 ** '''Reusing shared CK components:'''
-*** [http://cknowledge.org/shared-modules.html Shared CK modules and their actions]
-*** [http://cknowledge.org/shared-soft-detection-plugins.html Shared software detection plugins to enable portable workflows]
-*** [http://cknowledge.org/shared-packages.html Shared packages to automate installation of workflows]
+*** [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
+**** [http://cKnowledge.org/ck-kernel-functions.html Exposed CK kernel productivity functions - can be used in CK modules]
+*** [http://cKnowledge.org/shared-soft-detection-plugins.html Shared software detection plugins to enable portable workflows]
+*** [http://cKnowledge.org/shared-packages.html Shared packages to automate installation of workflows]
 *** [https://github.com/ctuning/ck-env/tree/master/os Operating systems]
 *** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Compiler descriptions]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
