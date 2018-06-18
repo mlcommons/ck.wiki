@@ -2,6 +2,21 @@
 
 ''If you do not know CK, please check [https://github.com/ctuning/ck#introduction CK ReadME] and [[Getting-started-guide|Getting Started Guides]]''
 
+This page has been deprecated. Automatically generated list of all CK repositories and their dependencies is now available at http://cKnowledge.org/shared-repos.html !
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
 === Brief installation notes ===
 
 Here you can find a manually updated list of shared CK repositories. 
