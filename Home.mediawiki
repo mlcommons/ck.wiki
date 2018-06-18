@@ -29,7 +29,7 @@
 *  Using CK
 ** '''Reusing shared CK workflows (running, customizing, extending):'''
 *** [http://cKnowledge.org/shared-programs.html Shared CK programs/workflows]
-*** [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components (code and data)]
+*** [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components]
 ** '''Reusing shared CK components:'''
 *** [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
 **** [http://cKnowledge.org/ck-kernel-functions.html Exposed CK kernel productivity functions - can be used in CK modules]
