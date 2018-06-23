@@ -83,7 +83,8 @@ Please check their readme to find out how to participate:
 == Plans ==
 
 Our collaborative approach opens up many interesting R&D opportunities.
-Please, read the [ReQuEST report] and [RPi crowd-tuning report] to know more
+Please, read the [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ReQuEST report] 
+and [http://cKnowledge.org/rpi-crowd-tuning machine-learning and crowd-tuning report] to know more
 about our future R&D plans, and do not hesitate 
 to [http://github.com/ctuning/ck/wiki/Contacts get in touch]
 if you are interested to join our effort!
