@@ -7,6 +7,23 @@
 
 See [[Crowdsourcing-optimization-motivation|motivation]] behind our approach to crowdsource benchmarking, optimization and co-design of SW/HW stack for emerging workloads.
 
+== Open repositories with results ==
+
+* [http://cKnowledge.org/request-results ACM ReQuEST scoreboard]
+* [http://cKnowledge.org/dnn-crowd-benchmarking-results DNN crowd-benchmarking results from Android devices]
+* [http://cTuning.org/crowd-results GCC/LLVM crowd-tuning results] - note that collected results are immediately classified (for example, workloads vs optimizations). This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see [http://cKnowledge.org/rpi-crowd-tuning this paper] for more details.
+
+== Details of participating platforms ==
+
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform Systems]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.os OSs]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu GPUs]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpgpu GPGPUs]
+* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.nn NNs]
+
+You may reuse/extend JSON meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
+
 == How to participate ==
 
 === Using open ReQuEST tournaments ===
@@ -63,56 +80,32 @@ Please check their readme to find out how to participate:
 * ARM uses CK to crowd-benchmark and crowd-tuning realistic workloads: [https://github.com/ctuning/ck-wa]
 * General Motors and dividiti uses CK to crowd-benchmark and crowd-tune Caffe and other DNN frameworks: [http://github.com/dividiti/ck-caffe]
 
-== Crowd results ==
-
-* [http://cKnowledge.org/request-results ACM ReQuEST scoreboard]
-* [http://cKnowledge.org/dnn-crowd-benchmarking-results DNN crowd-benchmarking results from Android devices]
-* [http://cTuning.org/crowd-results GCC/LLVM crowd-tuning results] - note that collected results are immediately classified (for example, workloads vs optimizations). This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see [http://cKnowledge.org/rpi-crowd-tuning this paper] for more details.
-
-== Details of participating platforms ==
-
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform Systems]
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.cpu CPUs]
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.os OSs]
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpu GPUs]
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.gpgpu GPGPUs]
-* [http://cknowledge.org/repo/web.php?action=index&module_uoa=wfe&native_action=show&native_module_uoa=platform.nn NNs]
-
-You may easily reuse/extend meta of the participating platforms via this [http://github.com/ctuning/ck-crowdtuning-platforms CK repository at GitHub]!
-
-== Adding your own workloads ==
-It's not yet very user friendly, but you can already do it following [[Sharing-workloads|this guide]]. 
-We plan to gradually improve and simplify this process!
-
 == Plans ==
-Our collaborative approach opens up many interesting R&D opportunities including
-collaborative solving of [[Research-and-development-challenges|open challenges]]. 
-Our current shared experimental scenarios including GCC and LLVM compiler flag
-tuning, and we plan to add automatic GCC/LLVM comparison, creation of small and
-representative benchmarks, OpenCL/CUDA tuning, scalability testing, compiler
-bug detection and numerical stability analysis (see CK-based interactive
-report: http://cknowledge.org/interactive-report )! We also encourage the
-community to share more realistic workloads
-(benchmarks, codelets and data sets). If you are interested to join and/or sponsor this R&D,
-do not hesitate to [http://github.com/ctuning/ck/wiki/Contacts get in touch]! 
 
-== Prizes and awards for collaborative optimization ==
+Our collaborative approach opens up many interesting R&D opportunities.
+Please, read the [ReQuEST report] and [RPi crowd-tuning report] to know more
+about our future R&D plans, and do not hesitate 
+to [http://github.com/ctuning/ck/wiki/Contacts get in touch]
+if you are interested to join our effort!
 
-This is a community effort based on voluntary participation to help researchers collaboratively solve complex problems. 
-We would like to thank [http://dividiti.com dividiti (UK)] and [http://cTuning.org cTuning foundation (France)] for providing prizes to the most active users (see [http://ctuning.org/ae/cgo2017.html CGO'17], [http://ctuning.org/ae/ppopp2017.html PPoPP'17], [http://ctuning.org/ae/cgo2016.html CGO'16], [http://ctuning.org/ae/ppopp2016.html PPoPP'16], [http://adapt-workshop.org ADAPT'16]). If you are interested to sponsor this activity, [http://github.com/ctuning/ck/wiki/Contacts get in touch]!
+== Sponsorships ==
+
+This is a community effort based on voluntary participation
+to help researchers collaboratively solve complex problems.
+We would like to thank [http://dividiti.com dividiti (UK)] and
+[http://cTuning.org cTuning foundation (France)] for providing
+prizes to the most active users (see
+[http://ctuning.org/ae/cgo2017.html CGO'17],
+[http://ctuning.org/ae/ppopp2017.html PPoPP'17],
+[http://ctuning.org/ae/cgo2016.html CGO'16],
+[http://ctuning.org/ae/ppopp2016.html PPoPP'16],
+[http://adapt-workshop.org ADAPT'16]). If you are interested
+to sponsor this activity,
+[http://github.com/ctuning/ck/wiki/Contacts get in touch]!
 
 == Related publications (long-term vision) ==
-* '''[https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib All in BibTex]'''
-* [http://bit.ly/ck-date16 DATE'16]
-* [http://arxiv.org/abs/1506.06256 CPC'15]
-* [http://cknowledge.org/interactive-report CK-based interactive and reproducible report]
-* [http://hal.inria.fr/hal-01054763 JSP'14]
-* [http://arxiv.org/abs/1406.4020 TRUST@PLDI'14]
-* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC IJPP'11]
-* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:UebtZRa9Y70C PLDI'10]
-* [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:qjMakFHDy7sC HiPEAC'09]
-* [https://hal.inria.fr/inria-00436029 GCC Summit'09]
-* [https://www.youtube.com/watch?v=Q94yWxXUMP0 YouTube video about CK at PyData'15]
+
+See all [[Publications|related publications]].
 
 == Previous work ==
 === Collective Mind (2012-2014) === 
