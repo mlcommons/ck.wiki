@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+''See our new [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ACM ReQuEST'18 report]''.
+
 We have been struggling with a lack of computational resources, 
 diverse workloads (benchmarks and data sets) and diverse platforms
 for our own research to enable faster, smaller, more power efficient 
