@@ -2,7 +2,7 @@
 
 == News ==
 
-* '''20180622:''' See the [https://doi.org/10.1145/3229762 ACM proceedings] with reproducibility badges and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf results report] from the 1st ReQuEST tournament to co-design Pareto-efficient SW/HW stack for deep learning;
+* '''20180622:''' See the [https://doi.org/10.1145/3229762 ACM proceedings] with reproducibility badges and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf results report] from the [http://cKnowledge.org/request-cfp-asplos2018.html 1st ReQuEST-ASPLOS'18 tournament] to co-design Pareto-efficient SW/HW stack for deep learning;
 * '''20171111:''' See our [http://cKnowledge.org/request 1st open tournament] on reproducible SW/HW co-design of deep learning (speed, accuracy, costs) at [https://www.asplos2018.org ASPLOS'18] powered by Collective Knowledge technology.
 
 See [[Crowdsourcing-optimization-motivation|motivation]] behind our approach to crowdsource benchmarking, optimization and co-design of SW/HW stack for emerging workloads.
@@ -65,7 +65,9 @@ Please check their readme to find out how to participate:
 
 == Crowd results ==
 
-You can find current results [http://cTuning.org/crowd-results here]. Note that collected results are immediately classified (for example, workloads vs optimizations) using active learning. This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see our papers for more details.
+* [http://cKnowledge.org/request-results ACM ReQuEST scoreboard]
+* [http://cKnowledge.org/dnn-crowd-benchmarking-results DNN crowd-benchmarking results from Android devices]
+* [http://cTuning.org/crowd-results GCC/LLVM crowd-tuning results] - note that collected results are immediately classified (for example, workloads vs optimizations). This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see [http://cKnowledge.org/rpi-crowd-tuning this paper] for more details.
 
 == Details of participating platforms ==
 
