@@ -3,6 +3,7 @@
 == News ==
 
 * '''20180622:''' See the [https://doi.org/10.1145/3229762 ACM proceedings] with reproducibility badges and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf results report] from the [http://cKnowledge.org/request-cfp-asplos2018.html 1st ReQuEST-ASPLOS'18 tournament] to co-design Pareto-efficient SW/HW stack for deep learning;
+* '''20180612:''' We participate in [http://mlperf.org MLPerf] benchmarking initiative;
 * '''20171111:''' See our [http://cKnowledge.org/request 1st open tournament] on reproducible SW/HW co-design of deep learning (speed, accuracy, costs) at [https://www.asplos2018.org ASPLOS'18] powered by Collective Knowledge technology.
 
 See [[Crowdsourcing-optimization-motivation|motivation]] behind our approach to crowdsource benchmarking, optimization and co-design of SW/HW stack for emerging workloads.
