@@ -2,62 +2,24 @@
 
 == News ==
 
-* '''20171111:''' Our [http://cKnowledge.org/request 1st open tournament] on reproducible SW/HW co-design of deep learning (speed, accuracy, costs) at [https://www.asplos2018.org ASPLOS'18].
+* '''20180622:''' See [https://doi.org/10.1145/3229762 ACM proceedings] with reproducibility badges and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf results report] from the 1st ReQuEST tournament to co-design Pareto-efficient SW/HW stack for deep learning;
+* '''20171111:''' See our [http://cKnowledge.org/request 1st open tournament] on reproducible SW/HW co-design of deep learning (speed, accuracy, costs) at [https://www.asplos2018.org ASPLOS'18] powered by Collective Knowledge technology.
 
-== Motivation ==
-
-We have been struggling with a lack of computational resources, 
-diverse workloads (benchmarks and data sets) and diverse platforms
-for our own research to enable faster, smaller, more power efficient 
-reliable self-tuning software and hardware via 
-machine learning based auto-tuning and run-time adaptation 
-for more than a decade ([https://hal.inria.fr/inria-00436029 1], 
-[http://dl.acm.org/citation.cfm?id=2618142 2])! 
-
-Indeed, co-designing, testing and optimizing software and hardware 
-has become intolerably complex, ad-hoc, time consuming and error prone 
-due to enormous number of available design and optimization choices, complex interactions
-between all software and hardware components, multiple strict
-requirements placed on performance, power consumption, size, reliability
-and cost, and lack of universal knowledge exchange.
-
-It is not uncommon to get 10x speedups, 2x size reduction 
-and 40% energy reductions for popular algorithms (DNN, BLAS, SLAM) 
-after manual or automatic multi-objective optimization on newest hardware 
-(see [http://cknowledge.org/interactive-report CK-based interactive report],
-[http://bit.ly/ck-date16 DATE'16], [http://arxiv.org/abs/1412.7580 ICLR'15], 
-[http://arxiv.org/abs/1506.06256 CPC'15 ])!
-
-Eventually, we decided to develop collaborative 
-[http://cTuning.org methodology, repository and tools] to 
-let the community share various workloads via GitHub (realistic
-programs, benchmarks, kernels, codelets, data sets), gradually
-expose all design and optimization choices, 
-crowdsource optimization and testing (compilers, OpenCL, CUDA, etc) 
-across numerous and diverse computer systems, 
-process results using machine learning, and 
-use continuously growing collective knowledge
-to predict optimal program optimizations and hardware designs.
-
-Unified JSON API and web services of the 4th version of the cTuning infrastructure 
-aka [http://cknowledge.org Collective Knowledge] 
-helped us to considerably simplify this task. It is now possible 
-to crowdsource various experimentation (compiler/OpenCL multi-objective autotuning, 
-bug detection, benchmarking)
-across spare mobile phones, tablets, PCs, HPC servers, data centers, 
-cloud services and supercomputers aka [http://setiathome.ssl.berkeley.edu SETI@home].
-
-''We would like to sincerely thank all participants for helping our community collaboratively optimize computer systems to accelerate knowledge discovery, boost innovation in science and technology, and eventually make our planet greener!''
+See [[Crowdsourcing-optimization-motivation|motivation]] behind our approach to crowdsource benchmarking, optimization and co-design of SW/HW stack for emerging workloads.
 
 == How to participate ==
+
+=== Using open ReQuEST tournaments ===
+
+See [http://cKnowledge.org/request ReQuEST website] for more details.
 
 === Using Android-based mobile devices ===
 
 If you have an Android-based mobile device (mobile phone, tablet, etc), you can participate
 in collaborative optimization and machine learning using the following apps from Google Play:
 
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various DNN engines (Caffe, TensorFlow, etc) and public models] 
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] 
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various DNN engines (TFLite, Caffe, TensorFlow, etc) and public models (MobileNets, SqueezeNet, GoogleNet, etc)] 
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] (see our [http://cKnowledge.org/rpi-crowd-tuning public report with Raspberry Pi foundation])
 
 You can see all public results from various collaborative CK-powered experimental scenarios [http://cKnowledge.org/repo here].
 <br>
