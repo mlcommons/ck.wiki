@@ -5,7 +5,7 @@ Since CK is a decentralized platform allowing researchers to exchange and reuse 
 
 == Stabilizing CK kernel ==
 
-&#8226; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
+CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
 with a command line access and a [http://cknowledge.org/ck-kernel-functions.html small number of productivity functions] 
 exposed to users and portable across Python 2+ and 3+, and from a set of [https://github.com/ctuning/ck/tree/master/ck/repo/module auxiliary modules]
 to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
