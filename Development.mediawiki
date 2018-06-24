@@ -40,9 +40,10 @@ extending functionality via existing GitHub repositories such as
 Users substitute their ad-hoc scripts, provide an abstraction to tools and data, 
 or implement new workflows using [http://cKnowledge.org/shared-modules.html CK modules].
 If a given module is already shared and can be reused by anyone, any further
-changes to this module must be also backward compatible - this is similar to 
-development of Linux or Java packages! However it is simpler in the CK
-since it can be ensured by adding new keys in the JSON API, adding new function
+changes to this module must be also backward compatible. Similar
+to development of Linux or Java packages, CK allows users to extend 
+functionality of existing modules without breaking compatibility
+simply by adding new keys in the JSON API or meta description, adding new function
 names, or eventually adding new modules. In such case, all other dependent
 modules will continue working, while new ones can rely on the new functionality.
 
