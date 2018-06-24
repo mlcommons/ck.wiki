@@ -9,7 +9,7 @@ exposed to users and portable across Pyton 2+ and 3+, and from a set of [https:/
 to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
 in [http://cKnowledge.org/shared-modules.html this list]).
 
-Note that we made a considerable effort to make CK kernel work well across different platforms, operating systems, environments and Python versions,
+Note that we made a considerable effort to make the CK kernel work well across different platforms, operating systems, environments and Python versions,
 and therefore mostly fix bugs in the CK kernel while avoiding major changes now!
 
 If you still want to propose an update to the CK kernel, please keep in mind, 
@@ -19,7 +19,7 @@ That is why you need to '''always keep new CK kernel versions backward compatibl
 similar to Java or Linux kernel development, i.e. old projects should be able to 
 run with a new kernel! 
 
-If you still want to update CK kernel, we suggest you to read 
+If you still want to update the CK kernel, we suggest you to read 
 [https://www.kernel.org/doc/html/v4.16/process/submitting-patches.html#describe-your-changes how Linux kernel developers describe their patches] 
 just to understand how development of similar distributed systems works, 
 and then open an [https://github.com/ctuning/ck/issues ticket on the CK GitHub] 
@@ -31,7 +31,7 @@ or provide a new function name. Obviously, do not make new CK modules
 depend on your proposed functionality before it is accepted to the CK kernel
 (to avoid wasted code in case it is not accepted)! Finally, consider 
 exending functionality via existin GitHub repositories such as 
-[https://github.com/ctuning/ck-env ck-env] rather than changing CK kernel!
+[https://github.com/ctuning/ck-env ck-env] rather than changing the CK kernel!
 
 
 
