@@ -54,7 +54,7 @@ the community can then gradually add such tests only when some functionality bec
 used or stable!
 
 Since CK modules are mainly needed to provide stable API for different code and data,
-we try to keep them as simple and portable as possible with minimal dependencies
+we also try to keep them as simple and portable as possible with minimal dependencies
 on third-party non-CK modules. However, if third-party Python modules (scipy, numpy) or tools
 are necessary, there are two ways to handle that: either by just asking users to install these
 modules and tools during CK installation, or by creating [http://cKnowledge.org/shared-packages.html packages] 
