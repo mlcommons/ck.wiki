@@ -46,6 +46,8 @@ functionality of existing modules without breaking compatibility
 simply by adding new keys in the JSON API or meta description, adding new function
 names, or eventually adding new modules. In such case, all other dependent
 modules will continue working, while new ones can rely on the new functionality.
+This is a typical development approach for decentralized systems which ensures
+stability of the whole system without introducing full and complex set of tests.
 
 == Stabilizing CK workflows ==
 
