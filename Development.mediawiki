@@ -9,6 +9,12 @@ exposed to users and portable across Pyton 2+ and 3+, and from a set of [https:/
 to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
 in [http://cKnowledge.org/shared-modules.html this list]).
 
+''We made a considerable effort to make this kernel work well across different platforms, operating systems, environments and Python versions.
+We are therefore trying to avoid any unnecessary changes while always keeping new CK kernel versions backward compatible 
+to make sure that all dependent projects in the world suddenly do not break. This concept is similar to Java or Linux kernel 
+development, i.e. we want to be able to run any old project with a new kernel.''
+
+
 
 
 
