@@ -9,10 +9,29 @@ exposed to users and portable across Pyton 2+ and 3+, and from a set of [https:/
 to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
 in [http://cKnowledge.org/shared-modules.html this list]).
 
-''We made a considerable effort to make this kernel work well across different platforms, operating systems, environments and Python versions.
-We are therefore trying to avoid any unnecessary changes while always keeping new CK kernel versions backward compatible 
-to make sure that all dependent projects in the world suddenly do not break. This concept is similar to Java or Linux kernel 
-development, i.e. we want to be able to run any old project with a new kernel.''
+Note that we made a considerable effort to make CK kernel work well across different platforms, operating systems, environments and Python versions,
+and therefore mostly fix bugs in the CK kernel while avoiding major changes now!
+
+If you still want to propose an update to the CK kernel, please keep in mind, 
+that [http://cKnowledge.org/shared-repos.html many projects] already 
+depend on the CK kernel and should not suddenly break by your change!
+That is why you need to '''always keep new CK kernel versions backward compatible'''
+similar to Java or Linux kernel development, i.e. old projects should be able to 
+run with a new kernel! 
+
+If you still want to update CK kernel, we suggest you to read 
+[https://www.kernel.org/doc/html/v4.16/process/submitting-patches.html#describe-your-changes how Linux kernel developers describe their patches] 
+just to understand how development of similar distributed systems works, 
+and then open an [https://github.com/ctuning/ck/issues ticket on the CK GitHub] 
+describing why it is important for the CK community to have your update, and how you 
+ensure that all existing projects will continue working across different platforms.
+It even better to discuss it before using CK mailing list or Spack channel.
+Avoid changing existing API, but either extend existing API with new dictionary keys
+or provide a new function name. Obviously, do not make new CK modules
+depend on your proposed functionality before it is accepted to the CK kernel
+(to avoid wasted code in case it is not accepted)! Finally, consider 
+exending functionality via existin GitHub repositories such as 
+[https://github.com/ctuning/ck-env ck-env] rather than changing CK kernel!
 
 
 
