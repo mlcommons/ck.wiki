@@ -43,7 +43,7 @@ If a given module is already shared and can be reused by anyone, any further
 changes to this module must be also backward compatible. 
 
 Similar to development of Linux or Java packages, CK allows users to extend 
-functionality of existing modules without breaking compatibility
+functionality of existing modules ''without breaking compatibility''
 simply by adding new keys in the JSON API or meta description, adding new function
 names, or eventually adding new modules. In such case, all other dependent
 modules will continue working, while new ones can rely on the new functionality.
