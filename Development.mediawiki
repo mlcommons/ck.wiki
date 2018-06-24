@@ -3,7 +3,7 @@
 Since CK is a decentralized platform allowing researchers to exchange and reuse any components,
 its stability is ensured by the following ideas and conventions:
 
-&#183; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
+&#8226; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
 with a command line access, and with a set of [https://github.com/ctuning/ck/tree/master/ck/repo/module auxilary modules]
 to help users organize their local code and data as unified CK components.
 
