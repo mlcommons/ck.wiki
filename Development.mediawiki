@@ -1,12 +1,15 @@
 &#91; [[Home|Home]] &#93;
 
 Since CK is a decentralized platform allowing researchers to exchange and reuse any components,
-its stability is ensured by the following ideas and conventions:
+'''its stability''' is ensured by the following ideas and conventions:
 
 &#8226; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
 with a command line access and a [http://cknowledge.org/ck-kernel-functions.html small number of productibity functions] 
 exposed to users and portable across Pyton 2+ and 3+, and from a set of [https://github.com/ctuning/ck/tree/master/ck/repo/module auxilary modules]
-to help users organize and share their local code and data as unified CK components.
+to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
+in [http://cKnowledge.org/shared-modules.html this list]).
+
+
 
 
 
