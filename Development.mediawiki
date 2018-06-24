@@ -3,9 +3,11 @@
 Since CK is a decentralized platform allowing researchers to exchange and reuse any components,
 '''its stability''' is ensured by the following ideas and conventions:
 
+== CK kernel ==
+
 &#8226; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
-with a command line access and a [http://cknowledge.org/ck-kernel-functions.html small number of productibity functions] 
-exposed to users and portable across Pyton 2+ and 3+, and from a set of [https://github.com/ctuning/ck/tree/master/ck/repo/module auxilary modules]
+with a command line access and a [http://cknowledge.org/ck-kernel-functions.html small number of productivity functions] 
+exposed to users and portable across Python 2+ and 3+, and from a set of [https://github.com/ctuning/ck/tree/master/ck/repo/module auxiliary modules]
 to help users organize and share their local code and data as unified CK components (see their description under "default" repo 
 in [http://cKnowledge.org/shared-modules.html this list]).
 
@@ -30,13 +32,31 @@ Avoid changing existing API, but either extend existing API with new dictionary 
 or provide a new function name. Obviously, do not make new CK modules
 depend on your proposed functionality before it is accepted to the CK kernel
 (to avoid wasted code in case it is not accepted)! Finally, consider 
-exending functionality via existin GitHub repositories such as 
+extending functionality via existing GitHub repositories such as 
 [https://github.com/ctuning/ck-env ck-env] rather than changing the CK kernel!
 
+== CK modules ==
+
+Users substitute their ad-hoc scripts, provide an abstraction to tools and data, 
+or implement new workflows using [http://cKnowledge.org/shared-modules.html CK modules].
+If a given module is already shared and can be reused by anyone, any further
+changes to this module must be also backward compatible - this is similar to 
+development of Linux or Java packages! However it is simpler in the CK
+since it can be ensured by adding new keys in the JSON API, adding new function
+names, or eventually adding new modules. In such case, all other dependent
+modules will continue working, while new ones can rely on the new functionality.
+
+== CK workflows ==
+
+We use Travis build system for Linux/MacOS/Android and AppVeyour for Windows/Android to test CK workflows. See the following examples:
+* [https://github.com/ctuning/ck-tensorflow TensorFlow-based workflows]
+* [https://github.com/ctuning/ck-request-asplos18-iot-farm ReQuEST-ASPLOS'18 workflow]
+* [https://github.com/ctuning/ck-rigetti Rigetti workflows]
 
 
+== Table of contents ==
 
-
+Note that the following documentation must be updated!
 
 * [[Development-conventions|Development conventions]]
 * [[Repository-structure|Repository structure]]
