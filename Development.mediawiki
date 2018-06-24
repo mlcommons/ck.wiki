@@ -43,7 +43,7 @@ If a given module is already shared and can be reused by anyone, any further
 changes to this module must be also backward compatible. 
 
 Similar to development of Linux or Java packages, CK allows users to extend 
-functionality of existing modules ''without breaking compatibility''
+functionality of existing modules '''without breaking compatibility'''
 simply by adding new keys in the JSON API or meta description, adding new function
 names, or eventually adding new modules. In such case, all other dependent
 modules will continue working, while new ones can rely on the new functionality.
@@ -54,7 +54,7 @@ the community can then gradually add such tests only when some functionality bec
 used or stable!
 
 Since CK modules are mainly needed to provide stable API for different code and data,
-we also try to keep them as simple and portable as possible with minimal dependencies
+we also try to keep them '''as simple and portable as possible with minimal dependencies'''
 on third-party non-CK modules. However, if third-party Python modules (scipy, numpy) or tools
 are necessary, there are two ways to handle that: either by just asking users to install these
 modules and tools during CK installation, or by creating [http://cKnowledge.org/shared-packages.html packages] 
