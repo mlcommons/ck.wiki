@@ -3,7 +3,7 @@
 Since CK is a decentralized platform allowing researchers to exchange and reuse any components,
 '''its stability''' is ensured by the following ideas and conventions:
 
-== CK kernel ==
+== Stabilizing CK kernel ==
 
 &#8226; CK framework consists from a small [https://github.com/ctuning/ck/wiki/Development CK kernel]
 with a command line access and a [http://cknowledge.org/ck-kernel-functions.html small number of productivity functions] 
@@ -35,7 +35,7 @@ depend on your proposed functionality before it is accepted to the CK kernel
 extending functionality via existing GitHub repositories such as 
 [https://github.com/ctuning/ck-env ck-env] rather than changing the CK kernel!
 
-== CK modules ==
+== Stabilizing CK modules ==
 
 Users substitute their ad-hoc scripts, provide an abstraction to tools and data, 
 or implement new workflows using [http://cKnowledge.org/shared-modules.html CK modules].
@@ -46,7 +46,7 @@ since it can be ensured by adding new keys in the JSON API, adding new function
 names, or eventually adding new modules. In such case, all other dependent
 modules will continue working, while new ones can rely on the new functionality.
 
-== CK workflows ==
+== Stabilizing CK workflows ==
 
 We use Travis build system for Linux/MacOS/Android and AppVeyour for Windows/Android to test CK workflows. See the following examples:
 * [https://github.com/ctuning/ck-tensorflow TensorFlow-based workflows]
@@ -54,7 +54,7 @@ We use Travis build system for Linux/MacOS/Android and AppVeyour for Windows/And
 * [https://github.com/ctuning/ck-rigetti Rigetti workflows]
 
 
-== Table of contents ==
+== Miscellaneous ==
 
 Note that the following documentation must be updated!
 
