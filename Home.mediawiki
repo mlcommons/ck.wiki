@@ -41,7 +41,7 @@
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** '''[[Customization|Customizing CK]]'''
 
-* [[Development|Low-level CK specification and development]]
+* [[Development|CK specification and development]]
 
 * '''[[Contacts|Contact us]]'''
 
