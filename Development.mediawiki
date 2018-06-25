@@ -83,8 +83,11 @@ Note that the following documentation must be updated!
 * [[OpenME|Accessing CK from C,C++,Java,Fortran,PHP programs and tools via OpenME plugin interface]]
 * [[File-managers|Using CK in standard file managers]]
 
+== Longer-term ==
+
 * [[Plan|Development plans]]
 * [[Research-and-development-challenges|Long-term R&D challenges]]
+* [[Enabling-open-science|Open science support]]
 
 == Questions and comments ==
 
