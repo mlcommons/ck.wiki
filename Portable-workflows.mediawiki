@@ -3,7 +3,7 @@
 Here we describe our portable, customizable and reusable [http://cKnowledge.org/shared-programs.html CK workflows]
 based on 
 * [http://cKnowledge.org/shared-soft-detection-plugins.html shared software detection plugins] to automatically detect already installed software;
-* [http://cKnowledge.org/shared-packages.html CK packages] to automatically install, rebuild and mix packages with already installed software detected above on Linux, Windows, MacOS and Android (CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc);
+* [http://cKnowledge.org/shared-packages.html shared CK packages] to automatically install, rebuild and mix packages with already installed software detected above on Linux, Windows, MacOS and Android (CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc);
 * CK virtual environment similar to Python but supporting any software and binary installations.
 
 Such approach helps create portable, customizable and reusable [http://cKnowledge.org/shared-programs.html benchmarks or realistic workloads]. 
@@ -13,7 +13,8 @@ and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ReQuEST'18 r
 to [http://cKnowledge.org/repo crowdsource autotuning], 
 and to automate [http://cTuning.org/ae artifact evaluation] at systems, ML and AI conferences including CGO, PPoPP, SuperComputing and SysML.
 
-You can get the first feeling about above functionality by following this [[First-feeling|simple tutorial]].
+You can get the first feeling about portable CK workflows, software detection and package installation 
+by starting from this [[First-feeling|simple tutorial]].
 
 === Introduction: fighting SW/HW chaos ===
 
