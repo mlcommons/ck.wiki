@@ -1,26 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
-''We suggest you to first check a few [[Getting-started-guide|CK getting started guides]] to understand CK concepts!''
+Here we describe our portable, customizable and reusable [http://cKnowledge.org/shared-programs.html CK workflows]
+based on 
+* [http://cKnowledge.org/shared-soft-detection-plugins.html shared software detection plugins] to automatically detect already installed software;
+* [http://cKnowledge.org/shared-packages.html CK packages] to automatically install, rebuild and mix packages with already installed software detected above on Linux, Windows, MacOS and Android (CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc);
+* CK virtual environment similar to Python but supporting any software and binary installations.
 
-Here we introduce portable, customizable and reusable Collective Knowledge  workflows 
-with an integrated cross-platform package manager supporting Linux, Windows, MacOS and Android.
-Such workloads can automatically adapt to a new software environment and target platform 
-while reinstalling or rebuilding missing software dependencies!
-This approach helps researchers automate [http://cTuning.org/ae artifact evaluation] at systems conferences,
-and share portable and optimized algorithms at [http://cKnowledge.org/request reproducible software/hardware co-design tournaments] thus accelerating adoption of academic techniques and tech. transfer (see [http://cKnowledge.org/request ACM ReQuEST tournaments] and an example of a [http://cKnowledge.org/rpi-crowd-tuning reproducible CK article]).
+Such approach helps create portable, customizable and reusable [http://cKnowledge.org/shared-programs.html benchmarks or realistic workloads]. 
+It is currently used in [http://cKnowledge.org/request ACM ReQuEST tournaments] to co-design efficient SW/HW stack for emerging workloads 
+such as deep learning (see [https://doi.org/10.1145/3229762 ACM ReQuEST-ASPLOS'18 proceedings] 
+and [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ReQuEST'18 report]), 
+to [http://cKnowledge.org/repo crowdsource autotuning], 
+and to automate [http://cTuning.org/ae artifact evaluation] at systems, ML and AI conferences including CGO, PPoPP, SuperComputing and SysML.
 
-=== News ===
-
-* [https://www.acm.org/publications/dl-pilot-integrations ACM considers integrating CK with the ACM Digital Library to share artifacts as portable and reusable components with a common API]
-* [http://cKnowledge.org/request ACM ReQuEST tournaments to co-design software/hardware stack for deep learning and other emerging workloads using CK]
-* [http://cKnowledge.org/rpi-crowd-tuning CK portable workflow to teach students autotuning and machine learning supported by Raspberry Pi foundation]
-* CGO'17 distinguished artifact and workflow implemented using CK for [http://cTuning.org/ae Artifact Evaluation]: [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub], [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
-* [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly CNRS seminar about fighting software/hardware chaos with portable workflows]
-* [https://dl.acm.org/citation.cfm?doid=2807591.2807619 SC'16 artifact and workflow implemented using CK]
-
-=== Trying CK portable workflows ===
-
-Before digging in, you can get the first feeling about CK by going through the following [[First-feeling|simple tutorial]].
+You can get the first feeling about above functionality by following this [[First-feeling|simple tutorial]].
 
 === Introduction: fighting SW/HW chaos ===
 
