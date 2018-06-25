@@ -8,17 +8,20 @@ independent format (to avoid locking users on specific tools or OS)
 while simplifying their [[Artifact-sharing|sharing]] with our collaborators and the community. 
 
 We now use CK in our every-day life as a universal and portable knowledge manager
-(see [[Getting-started-guide|Getting started guide]] for more details]). 
-Furthermore, it helped us simplify the following tasks such as 
+(see [[Getting-started-guide|Getting started guide]] for more details)
+while sharing different code and data with the community as portable,
+customizable and reusable components.
 
-* ''Powering various websites with cross-linked info (see more details [[Creating-websites|here]]):'' CK-powered [http://cTuning.org/ae Artifact Evaluation website], [http://fursin.net/research.html personal research wesbite], [http://cTuning non-profit foundation web site], [http://cknowledge.org/repo Optimization Knowledge repository] ...
-* ''Automatically generating CV with cross-linked meta:'' [http://fursin.net/cv.html example of CK-powered interactive CV]
-* ''Preparing interactive graphs:'' [http://cknowledge.org/repo/web.php?wcid=graph: online example]
-* ''Preparing interactive articles and reports:'' [http://cknowledge.org/repo/web.php?wcid=report: online example]
+Feel free to reuse and extend them similar to Wikipedia:
 
-We are also happy to see that the community started using CK too to share artifacts in the CK format
-with JSON API since it will eventually allow the community to gradually collect, organize, classify and reuse  
-all research knowledge similar to Wikipedia!
+* [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components]
+* [http://cKnowledge.org/shared-programs.html Shared CK programs/workflows]
+* [http://cKnowledge.org/shared-soft-detection-plugins.html Shared software detection plugins to enable portable workflows]
+* [http://cKnowledge.org/shared-packages.html Shared packages to automate installation of workflows]
+* [https://github.com/ctuning/ck-env/tree/master/os Shared Operating systems descriptions]
+* [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared Compiler descriptions]
+* [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
+* [http://cKnowledge.org/ck-kernel-functions.html Exposed CK kernel productivity functions - can be used in CK modules]
 
 == Questions and comments ==
 
