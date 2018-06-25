@@ -1,17 +1,5 @@
 &#91; [[Home|Home]] &#93;
 
-= Getting started guide (first steps) =
-
-Here we will give you a quick overview of basic Collective
-Knowledge (CK) capabilities. If you find CK useful and
-would like to know more details, please check out further
-sections of the CK documentation or contact the CK
-community and the authors via [[Contacts|mailing lists, emails and IRC]].
-
-== CK introduction by CK users ==
-
-* [https://michel-steuwer.github.io/About-CK CK basic concepts by Michel Steuwer]
-
 == Why Collective Knowledge (CK)? ==
 
 Let's imagine that we are working on some research project
@@ -111,14 +99,6 @@ or &gt; 3.2 installed:
     or
  $ python3 --version
 </pre>
-
-If you do not have Python, we suggest you to install either
-any minimal version if you just need it to organize and
-share files, or to install some scientific distribution
-such as [http://continuum.io/downloads Anaconda python]
-if you wish to apply statistical analysis and predictive
-analytics to experimental results, or enable interactive
-graphs and articles.
 
 You should also have git command line client installed
 (since we use it to share research objects). You can check
@@ -1228,8 +1208,8 @@ the [[Home|CK documentation]].
 
 You may also check out (and reference if useful) our [[Publications|related publications]]
 with long term vision, [http://cTuning.org/ae Artifact Evaluation initiate] for major ACM 
-computer systems' conferences, [http://cknowledge.org/interactive-report interactive and
-reproducible article] about OpenCL autotuning and machine learning based run-time adaptation.
+computer systems' conferences and [http://cknowledge.org/rpi-crowd-tuning latest
+report on CK workflows for autotuning and machine learning].
 
 == Questions and comments ==
 
