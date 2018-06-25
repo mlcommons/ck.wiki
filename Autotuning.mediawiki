@@ -1,5 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
+''This page may be outdated - please check our [http://cKnowledge.org/rpi-crowd-tuning latest crowd-tuning report with Raspberry Pi foundation].''
+
 == Introduction ==
 
 Before using autotuning in CK you should first read [[Getting-started-guide|Getting Started Guide]],

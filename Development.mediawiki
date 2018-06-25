@@ -85,7 +85,7 @@ Note that the following documentation must be updated!
 
 == Longer-term ==
 
-* [[Plan|Development plans]]
+* [[Plans|Development plans]]
 * [[Research-and-development-challenges|Long-term R&D challenges]]
 * [[Enabling-open-science|Open science support]]
 

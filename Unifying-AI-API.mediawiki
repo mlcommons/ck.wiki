@@ -3,9 +3,10 @@
 == Introduction ==
 
 Numerous open-source DNN frameworks are nowadays available for the community:
-[https://www.tensorflow.org TensorFlow], [http://caffe.berkeleyvision.org Caffe],
+[https://www.tensorflow.org TensorFlow], [https://mxnet.apache.org MXNet], [http://caffe.berkeleyvision.org Caffe],
 [https://caffe2.ai Caffe2], [http://torch.ch Torch], [http://deeplearning.net/software/theano Theano],
 [https://github.com/Microsoft/CNTK CNTK]. 
+
 Most of them are rapidly evolving, have different APIs and are incompatible with each other, 
 implemented in different languages, and dramatically differ in performance and usability.
 
@@ -21,12 +22,13 @@ and with required speed and accuracy.
 Having a background in physics, machine learning and computer engineering
 (see [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO test of time award for our interdisiplinary R&D]) 
 we decided to solve these problems by providing a simple high-level JSON API
-for multiple DNN engines added and [http://cKnowledge.org/ai collaboratively optimized by the community]
-across diverse hardware, models and inputs using 
-[http://github.com/ctuning/ck open-source Collective Knowledge workflow framework].
+for multiple DNN engines, and to [http://cKnowledge.org/request collaboratively optimize] shared 
+[http://cKnowledge.org/shared-programs.html workloads] across diverse hardware, models and inputs using 
+[http://github.com/ctuning/ck open-source Collective Knowledge workflow framework]
+or [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments&hl=en Android app].
 
-We also let the community continuously share unexpected behavior as well as 
-wrong predictions to build collaborative and realistic training sets
+We also let the community continuously [http://cknowledge.org/repo/web.php?wcid=42b9a1221eb50259:collective_training_set share unexpected behavior] as well as 
+[http://cKnowledge.org/rpi-crowd-tuning wrong predictions] to build collaborative and realistic training sets
 rather than using the same and quite outdated ones!
 
 Collective Knowledge supports Python, C, C++, Java and Fortran interfaces and 
@@ -35,7 +37,9 @@ or via [http://cKnowledge.org/repo public repository of knowledge].
 
 The community can extend CK APIs and add other AI scenarios using CK modules.
 
-You can see a public demo of such CK-powered AI services [http://cknowledge.org/repo/web.php?template=ck-ai-basic here].
+You can see a public demo of such CK-powered AI services [http://cknowledge.org/repo/web.php?template=ck-ai-basic here]
+or by using our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments&hl=en Android app].
+
 You can also check it locally as follows:
 
 <pre>
@@ -121,7 +125,7 @@ from Python simply as follows:
 
 == CK API in other languages ==
 
-You can access CK AI API from C,C++,Fortran,Java and PHP using [https://github.com/ctuning/openme OpenME interface].
+Besides Python, you can access CK AI API from C, C++, Fortran, Java and PHP using [https://github.com/ctuning/openme OpenME interface].
 
 == Questions and comments ==
 
