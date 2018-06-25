@@ -73,8 +73,11 @@ See [http://cKnowledge.org/partners.html real use cases] from our partners.
 ==== CK R&D challenges as open-source development ====
 * Big list of ideas provided by the community as [[Plans|GitHub tickets for CK-powered repositories]].
 
+Just a few on-going challenges:
+
 ==== Co-designing efficient SW/HW stack for emerging workloads including deep learning ====
 * '''ACM ReQuEST tournaments:''' [http://cKnowledge.org/request]
+* '''Report from the 1st tournament:''' [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf PDF]
 
 ==== Enabling AI and machine-learning based self-learning, self-tuning and self-adapting systems ====
 
@@ -109,16 +112,20 @@ See [http://cKnowledge.org/partners.html real use cases] from our partners.
 * '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
 * '''Notes:''' Please help the community by running our [https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization crowd-benchmarking and crowd-tuning framework]
 
+==== Improving TensorFlow crowd-benchmarking and crowd-learning ====
+* '''Public CK repo:''' [http://github.com/ctuning/ck-tensorflow]
+* '''Notes:''' we would like to add more optimizations and characteristics to the CK-powered Caffe (and other DNN) benchmarking and tuning using spare devices provided by volunteers.
+* '''Related info:''' [http://cKnowledge.org/request ACM ReQuEST tournaments], [https://dl.acm.org/citation.cfm?id=3229767 P1], [http://bit.ly/ck-cnn P2]
+
 ==== Improving Caffe crowd-benchmarking ====
 * '''Public CK repo:''' [http://github.com/dividiti/ck-caffe]
 * '''Notes:''' we would like to add more optimizations and characteristics to the CK-powered Caffe (and other DNN) benchmarking and tuning using spare devices provided by volunteers.
-* '''Related info:''' [http://bit.ly/ck-cnn P1]
+* '''Related info:''' [http://cKnowledge.org/request ACM ReQuEST tournaments], [http://bit.ly/ck-cnn P1]
 
 ==== Speeding up BLAS (CUDA, OpenCL, OpenMP) ====
 * '''Public CK repo:''' [http://github.com/dividiti/gemmbench], [http://github.com/ctuning/ck-math]
 * '''Notes:''' we would like to share top performing implementations of BLAS routines (execution time, energy usage, accuracy, memory footprint, etc) across divers hardware and multiple data sets in the CK format.
-* '''Related info:''' [http://arxiv.org/abs/1511.03742 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for/ open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
-
+* '''Related info:''' [https://arxiv.org/abs/1806.07060 ArXiv article], [http://arxiv.org/abs/1511.03742 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for/ open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
 ==== Enabling fine-grain auto-tuning support in GCC ====
 * '''Public CK repos:''' [http://github.com/ctuning/ck-autotuning], [https://github.com/ctuning/ck-dev-compilers], [https://github.com/ctuning/reproduce-milepost-project]
