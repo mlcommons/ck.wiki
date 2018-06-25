@@ -1,6 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
-''Please do not forget to check [[Getting-started-guide|Getting Started Guides]] to understand CK concepts!''
+''OUTDATED - see [http://cKnowledge.org/rpi-crowd-tuning this interactive report]''!
+
+
+
 
 We attempt to unify various plotting mechanisms in the CK
 to reduce researchers burden. We have many examples 
