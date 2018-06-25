@@ -11,7 +11,6 @@ We now use CK in our every-day life as a universal and portable knowledge manage
 (see [[Getting-started-guide|Getting started guide]] for more details)
 while sharing different code and data with the community as portable,
 customizable and reusable components.
-
 Feel free to reuse and extend them similar to Wikipedia:
 
 * [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components]
