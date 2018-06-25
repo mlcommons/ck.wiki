@@ -1,16 +1,20 @@
 &#91; [[Home|Home]] &#93;
 
+''This pages requires an update.''
+
 Here we list possible CK extension ideas for student internships, Google Summer of Code, collaborative grants, industrial projects, etc. You are welcome to add your own CK-powered projects
 or ideas here!
 
 === Current projects ===
+* Improve framework for collaborative and reproducible co-design of efficient SW/HW stack for emerging workloads such as deep learning: [http://cKnowledge.org/request]
+
 * Build public repository of realistic workloads, benchmarks, data sets, tools, predictive models and optimization knowledge in a unified format with the help of the computer engineering community (https://github.com/ctuning/ck-wa, https://github.com/dividiti/ck-caffe , http://github.com/ctuning/ctuning-programs , http://github.com/ctuning/ctuning-datasets-min , https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing , http://github.com/ctuning/reproduce-carp-project , http://c-mind.org/repo , http://cknowledge.org/repo)
 
-* Implement universal multi-dimensional, multi-objective, plugin-based autotuning combined with crowdsourcing, predictive analytics and run-time adaptation (to enable self-optimizing computer systems). We support OpenCL, CUDA, OpenMP, MPI, compiler and any other tuning for performance, energy, accuracy, size, reliability, cost and any other metrics across small kernels/codelets and large applications (http://github.com/ctuning/ck-autotuning,  http://github.com/ctuning/ck-analytics ,  http://github.com/ctuning/ck-env , http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80).
+* Improve universal multi-dimensional, multi-objective, plugin-based autotuning combined with crowdsourcing, predictive analytics and run-time adaptation (to enable self-optimizing computer systems). We support OpenCL, CUDA, OpenMP, MPI, compiler and any other tuning for performance, energy, accuracy, size, reliability, cost and any other metrics across small kernels/codelets and large applications (http://cKnowledge.org/rpi-crowd-tuning, http://github.com/ctuning/ck-autotuning,  http://github.com/ctuning/ck-analytics ,  http://github.com/ctuning/ck-env , http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80).
 
-* Implement crowd-benchmarking and crowd-tuning (crowdsourcing workload characterization, optimization and compiler heuristic construction across diverse architectures using shared computational resources such as mobile phones, tablets, cloud services, etc. ( http://cknowledge.org/repo )
+* Implement crowd-benchmarking and crowd-tuning (crowdsourcing workload characterization, optimization and compiler heuristic construction across diverse architectures using shared computational resources such as mobile phones, tablets, cloud services, etc. (http://cKnowledge.org/rpi-crowd-tuning, http://cKnowledge.org/request, http://cknowledge.org/repo )
 
-* Crowdsource compiler/hardware bug detection (OpenCL, OpenGL, etc) - ( [https://github.com/ctuning/ck-clsmith CK-powered CLSmith example] )
+* Crowdsource compiler/hardware bug detection and fuzzing (OpenCL, OpenGL, etc) - ( http://cKnowledge.org/rpi-crowd-tuning, [https://github.com/ctuning/ck-clsmith CK-powered CLSmith example] )
 
 * Support artifact evaluation initiatives for major conferences and journals where all artifacts are shared as reusable components (and not just as black box virtual machine images) along with publications (http://cTuning.org/ae , http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 , http://arxiv.org/abs/1406.4020 , http://adapt-workshop.org)
 
