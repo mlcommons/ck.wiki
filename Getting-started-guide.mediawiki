@@ -1208,7 +1208,7 @@ the [[Home|CK documentation]].
 
 You may also check out (and reference if useful) our [[Publications|related publications]]
 with long term vision, [http://cTuning.org/ae Artifact Evaluation initiate] for major ACM 
-computer systems' conferences and [http://cknowledge.org/rpi-crowd-tuning latest
+computer systems' conferences and the [http://cknowledge.org/rpi-crowd-tuning latest
 report on CK workflows for autotuning and machine learning].
 
 == Questions and comments ==
