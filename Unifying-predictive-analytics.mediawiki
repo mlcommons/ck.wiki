@@ -2,6 +2,8 @@
 
 ''Please do not forget to check Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]] to understand main CK concepts!''
 
+This document can be outdated - please check the [http://cKnowledge.org/rpi-crowd-tuning latest report on CK machine learning and autotuning workflows].
+
 == Introduction ==
 
 JSON API of CK modules allows users to expose ''features'',
@@ -201,8 +203,8 @@ with JSON API. It should help liberate researchers and engineers from manual tas
 while using collective wisdom to improve predictions by finding and sharing missing
 features, selecting more appropriate models for a given task or existing
 modeling algorithms. Please check out the following papers with our 
-long-term vision [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2],
-[http://bit.ly/ck-date16 3] for further details.
+long-term vision [http://cKnowledge.org/rpi-crowd-tuning 1], [http://arxiv.org/abs/1506.06256 2], 
+[http://hal.inria.fr/hal-01054763 3] and [http://bit.ly/ck-date16 4] for further details.
 
 == Questions and comments ==
 
