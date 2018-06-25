@@ -1,5 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
+''This document can be outdated - please check our [http://cKnowledge.org/request open ACM tournaments on co-designing efficient SW/HW stack for emerging workloads] and the [http://cKnowledge.org/rpi-crowd-tuning latest report on CK machine learning and autotuning workflows].''
+
+
 == Introduction ==
 
 CK modules with JSON API and integrated web-service with the same JSON API
@@ -43,7 +46,7 @@ in our experiment crowdsourcing campaign
 Here is a list of our public experimental scenarios powered by CK:
 * ''[http://github.com/ctuning/ck-crowdtuning ck pull repo:ck-crowdtuning]'' - GCC/LLVM crowdtuning using shared programs and data sets
 * ''[http://github.com/ctuning/ck-wa ck pull repo:ck-wa]]'' - CK front-end developed by ARM and cTuning foundation for systematic and reproducible benchmarking and tuning of real workloads
-* ''[http://github.com/dividiti/ck-caffe ck pull repo --url=http://github.com/dividiti/ck-caffe]]'' - CK worklow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization
+* ''[http://github.com/dividiti/ck-caffe ck pull repo --url=http://github.com/dividiti/ck-caffe]]'' - CK workflow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization
 * ''[http://github.com/dividiti/gemmbench ck pull repo --url=http://github.com/dividiti/gemmbench]'' - collaborative GEMM benchmarking and tuning (ongoing project)
 * ''[http://github.com/ctuning/reproduce-milepost-project ck pull repo:reproduce-milepost-project]'' - artifacts from the MILEPOST project (archive)
 * ''[http://github.com/ctuning/reproduce-pamela-project ck pull repo:reproduce-pamela-project]'' - artifacts from the PAMELA project to crowd-tune SLAM algorithms (outdated)
