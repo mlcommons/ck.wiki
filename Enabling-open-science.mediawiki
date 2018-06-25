@@ -7,19 +7,24 @@
 </p>
 
 <p style="text-align: center">
- [http://cTuning.org/ae/ppopp2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
- [http://cTuning.org/ae/cgo2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-cgo.png]] ]
- [http://cTuning.org/ae/pact2016.html [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-pact.png]] ]
+ [http://cTuning.org/ae [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-ppopp.png]] ]
+ [http://cTuning.org/ae [[https://github.com/ctuning/ck-guide-images/blob/master/ae-stamp-cgo.png]] ]
 </p>
 
 <p>
-We are developing our open source [http://github.com/ctuning/ck Collective Knowledge framework] and [http://cknowledge.org/repo live repository]
-to enable collaborative and reproducible research and experimentation with an [http://adapt-workshop.org/motivation2016.html open publication model]. CK allows researchers to share all artifacts as customizable Python components with unified JSON API, and then reuse them to assemble various collaborative and reproducible experimental workflows. Since 2008, we regularly publish various [[Research-and-development-challenges|research development challenges]] in computer engineering which have been (or not yet) solved with the help of the academic and industrial community. Note that our idea is not just to solve some problems, but also to share all artifacts as reusable components with a unified API to let the community easily build upon them while contributing to [http://cknowledge.org Collective Knowledge] thus enabling truly open science! 
+We are developing an open-source [http://github.com/ctuning/ck Collective Knowledge framework] with a [http://cknowledge.org/repo live repository]
+to enable collaborative and reproducible research and experimentation with an [http://adapt-workshop.org/motivation2016.html open publication model]. 
+CK allows researchers to share all artifacts as customizable Python components with unified JSON API, and then reuse them to assemble various 
+collaborative and reproducible experimental workflows. Since 2008, we regularly publish various 
+[[Research-and-development-challenges|research development challenges]] in computer engineering 
+which have been (or not yet) solved with the help of the academic and industrial community. 
+Note that our idea is not just to solve some problems, but also to share all artifacts 
+as [https://github.com/ctuning/ck/wiki#user-content-reusable-ck-components reusable components] 
+with a unified API to let the community easily build upon them while contributing to 
+[http://cknowledge.org Collective Knowledge] thus enabling truly open science! 
 We also collect links to various related initiatives, repositories, tools, articles and events - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
-and [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
-
-<p>
+and our [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
 
 == News ==
 
@@ -148,8 +153,7 @@ to enable open research:
 
 == Acknowledgments ==
 
-''We would like to thank our colleagues from the [http://cTuning.org/lab.html cTuning foundation], [http://dividiti.com dividiti], [http://www.artifact-eval.org artifact-eval.org colleagues], [https://occam.cs.pitt.edu/ OCCAM project] for their help, feedback, participation and support.''
-
+''We would like to thank our colleagues from the [http://cTuning.org cTuning foundation], [http://dividiti.com dividiti], [http://www.artifact-eval.org artifact-eval.org], [https://occam.cs.pitt.edu/ OCCAM project] for their help, feedback, participation and support.''
 
 == Questions and comments ==
 
