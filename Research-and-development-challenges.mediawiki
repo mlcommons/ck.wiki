@@ -46,46 +46,52 @@ and open challenges in computer systems' research similar to [https://www.kaggle
 
 Furthermore, the new portable version of cTuning technology 
 ([http://github.com/ctuning/ck Collective Knowledge aka CK], 
-[https://github.com/ctuning/ck/wiki/Motivation CK motivation])
+[https://github.com/ctuning/ck/wiki/Motivation CK motivation],
+[http://cKnowledge.org/request ACM ReQuEST tournaments])
 considerably simplifies open challenges by letting users share their artifacts 
 as reusable Python components with JSON API; quickly prototype experimental workflows 
 (such as multi-objective autotuning); automate, crowdsource and reproduce experiments; 
 unify predictive analytics (scikit-learn, R, DNN); and enable interactive articles.
 
-Thus, researchers can now easily build upon others' work, quickly prototype new ideas,
+Thus, researchers can easily [https://github.com/ctuning/ck#user-content-reusable-ck-components reuse components], 
+build upon others' work, quickly prototype new ideas,
 validate them with the help of the community (see [http://cknowledge.org/repo public results]), 
 and share back improved artifacts via GitHub! 
 
 Finally, our approach has been backed up by [http://dl.acm.org ACM] 
 and helped initiate and improve [http://cTunin.org/ae Artifact Evaluation] 
-for the leading computer systems conferences including CGO,PPoPP,PACT and SuperComputing.
+for the leading computer systems conferences including CGO, PPoPP, SuperComputing and SysML.
 
-Feel free to reuse and build upon [[Shared-repos|CK workflows and artifacts shared by the community]]!
+Feel free to reuse and extend [https://github.com/ctuning/ck#user-content-reusable-ck-components CK components shared by the community]!
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/logo-validated-by-the-community-simple.png]]
 
 === Who uses our collaborative R&D approach ===
 
-* ARM uses our platform to crowd-benchmark realistic workloads and make future processors faster, smaller, more power efficient and more reliable ([http://github.com/ctuning/ck-wa CK-powered workload automation], [http://schedule.armtechcon.com/session/know-your-workloads-design-more-efficient-systems ARM TechCon'16]).
+See [http://cKnowledge.org/partners.html real use cases] from our partners.
 
-* Imperial College London uses CK to crowdsource compiler/OpenGL bug detection ([http://github.com/ctuning/ck-clsmith CK-powered CLSmith]).
-
-* General Motors and dividiti shared CK workflow to crowdsource benchmarking and optimization of [http://caffe.berkeleyvision.org Caffe] (Deep Learning Framework) ([https://github.com/dividiti/ck-caffe CK-Caffe at GitHub]).
-
-=== <b>Current open challenges in computer engineering</b> ===
-
-Here our academic and industrial partners share open R&D challenges 
-to be solved using Collective Knowledge Framework. If you would
-like to provide solutions to these challenges, keep in touch
-with the community via this [https://groups.google.com/forum/#!forum/collective-knowledge open mailing list] 
-or [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group]. 
-If you are a student, you may be interested to propose and
-solve some of these challenges within 
-[https://developers.google.com/open-source/gsoc/ Google Summer of Code program] - 
-we had several successful stories improving GCC within GSOC program!
-
-==== Research challenges as open-source development ====
+==== CK R&D challenges as open-source development ====
 * Big list of ideas provided by the community as [[Plans|GitHub tickets for CK-powered repositories]].
+
+==== Co-designing efficient SW/HW stack for emerging workloads including deep learning ====
+* '''ACM ReQuEST tournaments:''' [http://cKnowledge.org/request]
+
+==== Enabling AI and machine-learning based self-learning, self-tuning and self-adapting systems ====
+
+* '''Latest interactive report with Raspberry Pi foundation''': [http://cKnowlege.org/rpi-crowd-tuning]
+* '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
+* '''Notes:''' Collecting enough optimization statistics about various SW/HW species, we should be able to develop AI/machine learning based self-learning, self-tuning and self-adapting systems as described in our vision papers below. 
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
+
+==== Sharing realistic workload (programs/kernels, data sets and tools) in the CK format ====
+* '''Public CK repos:''' [http://github.com/ctuning/ctuning-programs], [http://github.com/ctuning/ck-wa], [http://github.com/dividiti/ck-caffe], [http://github.com/dividiti/gemmbench], [https://github.com/ctuning/ctuning-datasets-min], [https://github.com/ctuning/ck/wiki/Shared-repos]
+* '''Notes:''' the community gradually shares various benchmarks, data sets and tools in the CK format to build a large set of workloads necessary to build faster, smaller, more power efficient and more reliable computer systems - join this effort!
+* '''Related info:''' [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P1], [http://arxiv.org/abs/1506.06256 P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
+
+==== Making real algorithms more efficient and sharing them in the CK format ====
+* '''Public CK repos:''' [http://cKnowledge.org/request], [http://github.com/dividiti/gemmbench], [http://github.com/ctuning/ck-autotuning]
+* '''Notes:''' you can join the community effort to optimize realistic workloads shared in the CK format (Caffe, TensorFlow, BLAS, etc)!
+* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
 ==== Improving ARM's Workload Automation ====
 
@@ -113,15 +119,6 @@ we had several successful stories improving GCC within GSOC program!
 * '''Notes:''' we would like to share top performing implementations of BLAS routines (execution time, energy usage, accuracy, memory footprint, etc) across divers hardware and multiple data sets in the CK format.
 * '''Related info:''' [http://arxiv.org/abs/1511.03742 P1], [https://www.reddit.com/r/adaptworkshop/comments/3sngox/adapt16_submission_gemmbench_a_framework_for/ open reviewing at Reddit], [http://cTuning.org/ae/artifacts.html Paper validated by the community]
 
-==== Sharing realistic workload (programs/kernels, data sets and tools) in the CK format ====
-* '''Public CK repos:''' [http://github.com/ctuning/ctuning-programs], [http://github.com/ctuning/ck-wa], [http://github.com/dividiti/ck-caffe], [http://github.com/dividiti/gemmbench], [https://github.com/ctuning/ctuning-datasets-min], [https://github.com/ctuning/ck/wiki/Shared-repos]
-* '''Notes:''' the community gradually shares various benchmarks, data sets and tools in the CK format to build a large set of workloads necessary to build faster, smaller, more power efficient and more reliable computer systems - join this effort!
-* '''Related info:''' [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P1], [http://arxiv.org/abs/1506.06256 P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
-
-==== Making real algorithms more efficient and sharing it in the CK format ====
-* '''Public CK repos:''' [http://github.com/dividiti/ck-caffe], [http://github.com/dividiti/gemmbench], [http://github.com/ctuning/ck-autotuning]
-* '''Notes:''' you can join the community effort to optimize realistic workloads shared in the CK format (Caffe, TensorFlow, BLAS, etc)!
-* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
 ==== Enabling fine-grain auto-tuning support in GCC ====
 * '''Public CK repos:''' [http://github.com/ctuning/ck-autotuning], [https://github.com/ctuning/ck-dev-compilers], [https://github.com/ctuning/reproduce-milepost-project]
@@ -147,12 +144,6 @@ we had several successful stories improving GCC within GSOC program!
 * '''Notes:''' at the moment, we use relatively centralized approach to preserve and process knowledge via [http://cknowledge.org/repo CK public server]. However, our long-term vision is to enable first processing of data on participating machines while sharing only important knowledge or unexpected behavior in a distributed P2P fashion. This will also help us avoid or solve big data problem. CK was designed with an integrated web-service especially for this purpose, but we didn't yet have time to implement P2P communication and processing - help will be appreciated!
 * '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability P2], [http://hal.inria.fr/hal-01054763 P3], [https://hal.inria.fr/inria-00436029 P4]
 
-==== Enabling AI and machine-learning based self-learning, self-tuning and self-adapting systems ====
-
-* '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
-* '''Notes:''' Collecting enough optimization statistics about various SW/HW species, we should be able to develop AI/machine learning based self-learning, self-tuning and self-adapting systems as described in our vision papers below. 
-* '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]
-
 === Unsorted challenges (2007-2014) ===
 
 Open challenges based on previous cTuning technology (cTuning1, [http://c-mind.org Collective Mind]) - we are gradually converting them to the CK format (help is appreciated!):
@@ -172,22 +163,6 @@ Open challenges based on previous cTuning technology (cTuning1, [http://c-mind.o
 * '''2010 - final version of public MILEPOST GCC (including ICI/GCC pass manager and plugin framework; function cloning; semantic feature extractor; connector with cTuning predictive analytics web services)''': [http://cTuning.org/project-milepost project wiki]; reproduced in the CK framework in 2016 [https://github.com/ctuning/reproduce-milepost-project CK Github repo]
 * '''2009 - Google Summer of Code project''': enabling Interactive Compilation Interface in GCC for fine-grain tuning, function cloning for adaptive applications and program instrumentation ([http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09 link], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Fine_grain_tuning Wiki1], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Function_cloning_and_program_instrumentation Wiki2], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Ideas_and_todos W3], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:GSOC09:Scripts W4], [http://ctuning.org/wiki/index.php/CTools:ICI:Projects:Basic_Functionality W5], [http://ctuning.org/wiki/index.php/CTools:ICI:GCC_Info:API_Comparison comparison]). As a result, a plugin framework was added to mainline GCC 4.6+!
 
-=== Questions/comments/discussions ===
-
-Please subscribe to our mailing lists:
-
-* Open, collaborative and reproducible R&D including knowledge preservation, sharing and reuse: http://groups.google.com/group/collective-knowledge
-* Software and hardware multi-objective (performance/energy/accuracy/size/reliability/cost) benchmarking, autotuning, crowdtuning and run-time adaptation: http://groups.google.com/group/ctuning-discussions
-
-=== Acknowledgments ===
-
-This open initiative is coordinated by the [http://cTuning.org cTuning foundation] (non-profit research organization)
-and [http://dividiti.com dividiti]. We would also like to
-thank Microsoft Research program for one-year grant to host the [http://cknowledge.org/repo CK live repository with crowdsourced experiments] 
-in the Azure cloud.  We are also extremely grateful to all volunteers for their valuable feedback and contributions.
-
-''If you would like to share your own CK-powered challenges and/or sponsor this activity, do not hesitate to [[Contacts|contact us]]!''
-
 == Questions and comments ==
 
-You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
+You are welcome to get in touch with the [[Contacts|CK community]] if you have questions and comments or would like to sponsor these activities!
