@@ -7,7 +7,8 @@
 JSON API of CK modules allows users to expose ''features'',
 ''choices'', ''characteristics'' and a ''state'' from the information flow,
 and model behavior of any object  as a function of ''features'', ''choices''
-and the ''state'' (see [http://hal.inria.fr/hal-01054763 1] and [http://arxiv.org/abs/1506.06256 2]).
+and the ''state'' (see papers [http://cKnowledge.org/rpi-crowd-tuning 1],
+[http://hal.inria.fr/hal-01054763 2] and [http://arxiv.org/abs/1506.06256 3]).
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
 

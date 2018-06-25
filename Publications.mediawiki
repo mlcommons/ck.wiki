@@ -4,11 +4,9 @@
 
 The following publications introduce CK concepts and describe different practical use cases (if you find CK useful, feel free to reference any of these publications):
 
-
 # 2018: '''A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques'''<br>[ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.08024 View ArXiv] ]  [ [http://cKnowledge.org/_resources/ck2.bib Download BibTex] ] 
 # 2018: '''Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments'''<br>[ [ http://cknowledge.org/repo/web.php?wcid=report:request-overview '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.06378 View ArXiv] ] [ [http://cKnowledge.org/_resources/ck3.bib Download BibTex] ]
 # 2016: '''Collective Knowledge: towards R&D sustainability'''<br>[ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability '''View PDF'''] ] [ [http://cKnowledge.org/_resources/ck1.bib Download BibTex] ]
-
 
 === Slides ===
 
@@ -19,6 +17,10 @@ The following publications introduce CK concepts and describe different practica
 === All CK articles (concepts and use cases) ===
 
 Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file].
+
+* "Multi-objective autotuning of MobileNets across the full software/hardware stack", Anton Lokhmotov, Nikolay Chunosov, Flavio Vella, Grigori Fursin, Proceedings of the 1st on Reproducible Quality-Efficient Systems Tournament on Co-designing Pareto-efficient Deep Learning (ACM ReQuEST-ASPLOS'18)<br>[ [https://dl.acm.org/citation.cfm?id=3229767 ACM DL with BibTex] [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl CK workflow] ]
+
+* "A model-driven approach for a new generation of adaptive libraries", Marco Cianfriglia, Flavio Vella, Cedric Nugteren, Anton Lokhmotov, Grigori Fursin, ArXiv 1806.07060<br>[ [https://arxiv.org/abs/1806.07060 ArXiv] ]
 
 * "Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments", Thierry Moreau, Anton Lokhmotov and Grigori Fursin, ArXiv 1801.06378<br>[ [https://arxiv.org/abs/1801.06378 ArXiv] ]
 

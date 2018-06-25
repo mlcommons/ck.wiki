@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''OUTDATED - see [http://cKnowledge.org/rpi-crowd-tuning this interactive report]''!
+''This page is not updated anymore - see [http://cKnowledge.org/rpi-crowd-tuning this interactive report]''!
 
 
 
