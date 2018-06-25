@@ -12,7 +12,9 @@ See [[Crowdsourcing-optimization-motivation|motivation]] behind our approach to 
 
 * [http://cKnowledge.org/request-results ACM ReQuEST scoreboard]
 * [http://cKnowledge.org/dnn-crowd-benchmarking-results DNN crowd-benchmarking results from Android devices]
-* [http://cTuning.org/crowd-results GCC/LLVM crowd-tuning results] - note that collected results are immediately classified (for example, workloads vs optimizations). This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see [http://cKnowledge.org/rpi-crowd-tuning this paper] for more details.
+** [http://cKnowledge.org/dnn-crowd-benchmarking-results-tflite DNN crowd-benchmarking results from Android devices (show only TFLite with MobileNets v1 and v2)]
+* [http://cKnowledge.org/gcc-crowd-benchmarking-results GCC crowd-tuning results] - note that collected results are immediately classified (for example, workloads vs optimizations). This simplifies further processing or using of predictive analytics (for example to predict optimizations such as compiler flags or OpenCL/CUDA parameters using algorithm, data set, hardware and run-time state features) - see [http://cKnowledge.org/rpi-crowd-tuning this paper] for more details.
+* [http://cKnowledge.org/llvm-crowd-benchmarking-results LLVM crowd-tuning results]
 
 == Details of participating platforms ==
 
