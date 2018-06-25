@@ -1,5 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
+''This page is not updated anymore - see our [http://cKnowledge.org/request open ACM ReQuEST tournaments]''
+
+
+
 One of the main reasons why we have developed [http://cknowledge.org Collective Knowledge Framework] (and previous [http://cTuning.org cTuning technology])
 is to collaboratively enable faster, more energy efficient, smaller, cheaper and more reliable self-tuning adaptive computer systems.
 Such systems, in turn, should be powerful enough to help us get back to our original research on AI via efficient and compact neural networks
