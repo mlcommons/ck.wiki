@@ -245,18 +245,19 @@ It promotes artifact reuse while gradually substituting and unifying
 numerous ad-hoc scripts and data structures which easily die after developers 
 leave project.
 
-Find and reuse other shared CK workflows and artifacts:
+Find and reuse other shared CK workflows and components:
 
-* [https://github.com/ctuning/ck/wiki/Shared-repos Shared CK repositories]
-* [https://github.com/ctuning/ck-request-asplos18-results Shared CK deep learning workflows from ReQuEST tournaments]
-* [http://cKnowledge.org/shared-modules.html Shared CK modules (wrappers/plugins)]
-* [http://cKnowledge.org/shared-soft-detection-plugins.html Shared software detection plugins]
-* [http://cKnowledge.org/shared-packages.html Shared CK packages to automate installation of workflows across diverse platforms]
+* [http://cKnowledge.org/shared-programs.html Shared CK programs/workflows]
+* [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories with workflows and other reusable components]
+* [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
+** [http://cKnowledge.org/ck-kernel-functions.html Exposed CK kernel productivity functions - can be used in CK modules]
+* [http://cKnowledge.org/shared-soft-detection-plugins.html Shared software detection plugins to enable portable workflows]
+* [http://cKnowledge.org/shared-packages.html Shared packages to automate installation of workflows]
+* [https://github.com/ctuning/ck-env/tree/master/os Shared descriptions of operating systems]
+* [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
 
-Further details:
-* [https://github.com/ctuning/ck/wiki Getting Started Guides]
-* [http://cKnowledge.org/request ReQuEST tournaments]
-* [http://cKnowledge.org/repo ReQuEST live scoreboard with benchmarking results]
+Check two other alternative Getting Started Guides [https://michel-steuwer.github.io/About-CK 1] and [[Getting-started-guide|2]],
+and look at how CK is used in the [http://cKnowledge.org/request ACM ReQuEST tournaments] to collaboratively co-design SW/HW stack for emerging workloads such as deep learning.
 
 == Questions and comments ==
 
