@@ -2,9 +2,9 @@
 
 Here we describe our portable, customizable and reusable [http://cKnowledge.org/shared-programs.html CK workflows]
 based on 
-* [http://cKnowledge.org/shared-soft-detection-plugins.html shared software detection plugins] to automatically detect already installed software;
-* [http://cKnowledge.org/shared-packages.html shared CK packages] to automatically install, rebuild and mix packages with already installed software detected above on Linux, Windows, MacOS and Android (CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc);
-* CK virtual environment similar to Python but supporting any software and binary installations.
+* [http://cKnowledge.org/shared-soft-detection-plugins.html shared software detection plugins] with a unified JSON API to automatically detect already installed software;
+* [http://cKnowledge.org/shared-packages.html shared CK packages] to automatically install, rebuild and mix packages with already installed software detected above while supporting Linux, Windows, MacOS and Android with the same command line/JSON API. Note that CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc;
+* CK virtual environment similar to Python but with a unified JSON API and supporting any software and binary installations.
 
 Such approach helps create portable, customizable and reusable [http://cKnowledge.org/shared-programs.html benchmarks or realistic workloads]. 
 It is currently used in [http://cKnowledge.org/request ACM ReQuEST tournaments] to co-design efficient SW/HW stack for emerging workloads 
