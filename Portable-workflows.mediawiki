@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-Here we describe our portable, customizable and reusable [http://cKnowledge.org/shared-programs.html CK workflows]
+Here we describe how we enable portable, customizable and reusable [http://cKnowledge.org/shared-programs.html CK workflows (real workloads, benchmarks, etc)]
 based on 
 * [http://cKnowledge.org/shared-soft-detection-plugins.html shared software detection plugins] with a unified JSON API to automatically detect already installed software;
 * [http://cKnowledge.org/shared-packages.html shared CK packages] to automatically install, rebuild and mix packages with already installed software detected above while supporting Linux, Windows, MacOS and Android with the same command line/JSON API. Note that CK package manager can be used as a unified and high-level front-end for scons, cmake, make, EasyBuild, Spack, etc;
@@ -18,66 +18,78 @@ by starting from this [[First-feeling|simple tutorial]].
 
 === Introduction: fighting SW/HW chaos ===
 
-Researchers spend most of their time prototyping and validating ideas.
-At the same time, continuously changing software and hardware stack
-makes it very challenging and time consuming to implement 
-portable experimental workflows and reproduce results. 
+Since 2008, we spend most of our research time not on prototyping and validating ideas,
+but on fighting with continuously changing software and hardware stack for our projects (see motivation 
+[https://dl.acm.org/citation.cfm?id=2618142 paper] and [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly slides]).
 
-Furthermore, the need to validate techniques across multiple and 
-often co-existing versions of compilers, libraries, tools, benchmarks 
-and data sets particularly in programming languages, computer systems 
-and HPC places a huge burden on researchers nowadays. 
+Furthermore, we had a strong need to validate our research techniques 
+on [https://hal.inria.fr/inria-00436029 autotuning, crowd-tuning, machine-learning]
+across multiple and often co-existing versions of compilers, libraries, tools, benchmarks 
+and data sets.
 
-As a result of this SW/HW chaos and constant lack of time, many researchers end up 
-developing their own ad-hoc scripts with hardwired names, paths and versions 
-of software dependencies and data sets. 
+Since there was no technology to implement portable experimental workflows and reproduce results,
+we and our fellow colleagues often had to develop some ad-hoc script and solutions for each project
+often with hardwired names, paths and versions of software dependencies and data sets. 
 
 Such "hacking" is enough to quickly validate a few ideas, 
 but can not support long-term, sustainable, collaborative 
 and reproducible research projects.
 
-We have been facing all these issues in our research 
-on collaborative benchmarking, universal multi-objective
-autotuning and machine learning based SW/HW optimization 
-for more than a decade ([https://hal.inria.fr/inria-00436029 GCC Summit'09],
+For example, we must solve them to enable our collaborative approach
+to crowdsource benchmarking, optimization and co-design of efficient SW/HW stack
+for emerging workloads such as [http://cKnowledge.org/request deep learning]
+(see [https://hal.inria.fr/inria-00436029 GCC Summit'09],
 [https://arxiv.org/abs/1308.2410 ArXiv'13], 
 [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:maZDTaKrznsC JSC'14],
 [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16]). 
 
-We also see these problems now when setting up so-called artifact evaluation 
-at the leading computer systems' conferences including PPoPP, CGO, PACT and SC 
-(reproducing results of submitted papers) where reviewers 
-suffer to set up and reproduce experiments using all those
-numerous ad-hoc scripts, code and data
-([http://cTuning.org/ae Artifact Evaluation website], 
-[https://www.slideshare.net/GrigoriFursin/cgoppopp17-artifact-evaluation-discussion-enabling-open-and-reproducible-research Notes from CGO-PPoPP'17 AE]). 
+Unfortunately, we still face these problems during our [http://cTuning.org artifact evaluation initiative]
+to reproduce results from accepted papers at the leading computer systems conferences including PPoPP, CGO and SuperComputing
+- our reviewers spend more time on setting up and running experiments in continuously changing evnironment
+rather than validating and analysing results (see 
+[https://www.slideshare.net/GrigoriFursin/cgoppopp17-artifact-evaluation-discussion-enabling-open-and-reproducible-research slides with our AE experience at CGO'17 and PPoPP'17]). 
 
 [https://www.docker.com Docker] and [https://www.virtualbox.org/wiki/Downloads Virtual Machines] 
 may partially solve this problem by creating an image (snapshot) of a user environment
 with all dependencies. 
 Such images can be shared in a workgroup to confirm
-research idea but they are hiding all the SW/HW mess underneath rather than cleaning it up.
-Furthermore, they become quickly outdated and do not support well HPC and computer systems'
-research where users need to validate and improve shared techniques in a latest native environment,
-with their own or latest tools, libraries, benchmarks and data sets, 
-and possibly even using a different OS and architecture.
+research idea but they are hiding all the SW/HW chaos underneath rather than sovling it up.
 
-[http://cmake.org Cmake] can help users detect 
+Furthermore, they are not portable on new architectures with new features, become quickly outdated 
+for computer systems research, and do not provide support to customize research workflows
+and adapt them to latest native environments, with new tools, different libraries, benchmarks and data sets, 
+and possibly even a different OS and architecture.
+
+[http://cmake.org Cmake] can help users automatically detect 
 software dependencies and build a project in a user
 environment. However, cmake tries to be too smart by selecting
 the most suitable version of a required software dependency
 and then produces a fixed Makefile for a given project
-which is vital for end-users. 
+- this is useful for an end-user but not systems researchers.
 
-In contract, HPC and systems researchers need flexible experimental
-workflows to be able to easily plug in multiple and possibly
+Indeed, HPC and systems researchers need flexible experimental
+workflows to be able to easily plug in multiple, possibly
 co-existing software and their versions such as different and continuously
 evolving compilers (GCC, LLVM, ICC, PGI), analytics tools (scipy, old R versus new R), 
-libraries (CUDA, MKL, DNN frameworks, cuBLAS, OpenBLAS, CLBlas)! 
+libraries (CUDA, MKL, DNN frameworks, cuBLAS, OpenBLAS, CLBlas)!
+They may also want to use already installed software with
+just a few packages rebuilt for a given environment (for example using Spack or EasyBuild tools).
 
-Eventually, we decided to solve these problems by providing 
-a portable package manager in the CK integrated with high-level
-abstract CK experimental workflows.
+=== Collective Knowledge approach ===
+
+In 2012, we realized that we have to develop a complete workflow system with a package
+manager and a virtual environment. We first started experimenting with portable workflows 
+with an integrated package manager within our [http://c-mind.org Collective Mind framework (2012-2014 - now deprecated)].
+Eventually, we used this experience to create a new, simple and portable workflow
+framework, called [https://github.com/ctuning/ck Collective Knowledge] which solved
+most of above problems at least for our own research and for R&D of our [http://cKnowledge.org/partners.html patners].
+
+
+
+
+
+
+
 Basically, we use CK modules as platform independent templates with JSON API for any required software. 
 Such modules can detect whether a required software is installed or download and even build a specific version, 
 prepare environment scripts for all available versions of a given software (multiple software version 
@@ -112,7 +124,7 @@ line via ''ck pull repo:ck-env'') as conceptually shown in the following figure:
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-ck-pipeline11.png]]
 
 === Describing and detecting existing software ===
-
+                                                                               
 CK '''soft''' entries describe how to detect already installed software 
 already installed in the system, automatically find all available 
 versions, and generate a local script for each or selected version 
