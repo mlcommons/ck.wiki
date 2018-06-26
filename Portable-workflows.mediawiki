@@ -45,15 +45,15 @@ for emerging workloads such as [http://cKnowledge.org/request deep learning]
 
 Unfortunately, we still face these problems during our [http://cTuning.org artifact evaluation initiative]
 to reproduce results from accepted papers at the leading computer systems conferences including PPoPP, CGO and SuperComputing
-- our reviewers spend more time on setting up and running experiments in continuously changing evnironment
-rather than validating and analysing results (see 
+- our reviewers spend more time on setting up and running experiments in continuously changing environment
+rather than validating and analyzing results (see 
 [https://www.slideshare.net/GrigoriFursin/cgoppopp17-artifact-evaluation-discussion-enabling-open-and-reproducible-research slides with our AE experience at CGO'17 and PPoPP'17]). 
 
 [https://www.docker.com Docker] and [https://www.virtualbox.org/wiki/Downloads Virtual Machines] 
 may partially solve this problem by creating an image (snapshot) of a user environment
 with all dependencies. 
 Such images can be shared in a workgroup to confirm
-research idea but they are hiding all the SW/HW chaos underneath rather than sovling it up.
+research idea but they are hiding all the SW/HW chaos underneath rather than solving it up.
 
 Furthermore, they are not portable on new architectures with new features, become quickly outdated 
 for computer systems research, and do not provide support to customize research workflows
@@ -75,33 +75,114 @@ libraries (CUDA, MKL, DNN frameworks, cuBLAS, OpenBLAS, CLBlas)!
 They may also want to use already installed software with
 just a few packages rebuilt for a given environment (for example using Spack or EasyBuild tools).
 
-=== Collective Knowledge approach ===
+=== Collective Knowledge complete approach ===
 
-In 2012, we realized that we have to develop a complete workflow system with a package
-manager and a virtual environment. We first started experimenting with portable workflows 
-with an integrated package manager within our [http://c-mind.org Collective Mind framework (2012-2014 - now deprecated)].
-Eventually, we used this experience to create a new, simple and portable workflow
-framework, called [https://github.com/ctuning/ck Collective Knowledge] which solved
-most of above problems at least for our own research and for R&D of our [http://cKnowledge.org/partners.html patners].
+At the end of 2011 we realized that we don't have a choice but to develop a complete workflow system 
+with an integrated package manager and a virtual environment to solve all above problems in one go. 
+We first started experimenting with portable workflows 
+and an integrated package manager within our [http://c-mind.org Collective Mind framework (2012-2014)] - now deprecated.
+Eventually, we used this experience and user feedback to create a new, simple, portable and command line based 
+workflow framework, called [https://github.com/ctuning/ck Collective Knowledge (2014-cur.)] which solved
+most of above problems at least for our [[Publications|own research]] 
+and for R&D of our [http://cKnowledge.org/partners.html partners].
+
+We provided 4 abstractions (modules) in the CK to implement above functionality in the [http://cKnowledge.org/shared-repos.html#ck-env ck-env] repository:
+* [http://cKnowledge.org/shared-modules.html#os Module "os"] to describe properties of different operating systems required to create portable packages and workflows. You can see shared OS entries [https://github.com/ctuning/ck-env/tree/master/os here]. You can also see example of JSON meta description of OS entries for [https://github.com/ctuning/ck-env/blob/master/os/linux-64/.cm/meta.json generic Linux], [https://github.com/ctuning/ck-env/blob/master/os/windows-64/.cm/meta.json generic Windows], [https://github.com/ctuning/ck-env/blob/master/os/macos-64/.cm/meta.json generic MacOS] and [https://github.com/ctuning/ck-env/blob/master/os/android28-arm64/.cm/meta.json recent Android 28 for ARM64].
+* [http://cKnowledge.org/shared-modules.html#soft Module "soft"] to automatically detect different software (tools, data sets, libraries) using [http://cKnowledge.org/shared-soft-detection-plugins.html CK plugins shared by the community], and to prepare virtual CK environment. See examples of such plugins [https://github.com/ctuning/ck-env/tree/master/soft here]. Note that such plugins are decentralized and can be shared in other public or private repositories!
+* [http://cKnowledge.org/shared-modules.html#env Module "env"] to enable virtual environment and co-existence of different versions of different tools installed in system or user space at the same time (possibly by different build systems such as cmake, spack, EasyBuild, scons, etc). See [[First-feeling|this tutorial with usage examples]]!
+* [http://cKnwoledge.org/shared-modules.html#package Module "package"] to provide a unified abstraction for different package build systems (direct binary download, make, cmake, scons, EasyBuild, spack, etc) across Linux, Windows, MacOS and Android (all OS from above), and to register virtual CK environment. See [http://cKnowledge.org/shared-packages.html list of already shared packages]. Note that such packages are also decentralized and can be shared in other public or private repositories!
+
+Researchers can now quickly assemble portable and customizable workflows for benchmarks, real workloads, research scenarios, etc.
+using [http://cKnwoledge.org/shared-modules.html#program module "program"] and specifying tags or version ranges
+of required software from above in the JSON meta for compilation (if applicable) and execution 
+as shown in [https://github.com/ctuning/ctuning-programs/blob/master/program/cbench-automotive-susan/.cm/meta.json#L6 this cbench-automotive-susan example].
+
+```
+ "compile_deps": {
+    "compiler": {
+      "local": "yes", "name": "C compiler", "sort": 10, "tags": "compiler,lang-c"
+    }, 
+    "xopenme": {
+      "local": "yes", "name": "xOpenME library", "sort": 20, "tags": "lib,xopenme"
+    }
+}, 
+```
+
+When compiling and running this program, CK will first attempt to detect already installed software (C compiler, and xOpenME library)
+and register virtual environment. If none exists, CK will then attempt to search for CK packages with the same tags and automatically 
+install them (for example downloading binary distribution of LLVM compilers or even rebuilding them if needed):
+
+```
+$ ck pull repo:ck-crowdtuning
+
+$ ck compile program:cbench-automotive-susan --speed
+$ ck run program:cbench-automotive-susan
+
+$ ck run program:cbench-automotive-susan --target_os=android21-arm64
+```
+
+Note that now you can see all virtual environments automatically registered in the CK:
+
+```
+$ ck show env
+$ ck show env --tags=lang-c
+$ ck show env --target_os=android21-arm64
+```
+
+Note that each CK "env" entry has automatically generated "env.sh" (Linux, MacOS) or "env.bat" (Windows) 
+batch file which pre-sets environment for a given version of a given tool on a give host and for a given target
+- these batch files are prepared by "customize.py" inside related "soft" plugins. The community gradually
+extends them to add/expose more environment variables for a given tool.
+
+Whenever you compile and run the same program for the same target again, CK will first detect virtual environment,
+check that it's not outdated (for example, if it was prepared for some system tool such as GCC or LLVM, and that 
+they didn't change during system updates), and will reuse it! 
+Furthermore, any other workflow will also reuse above virtual environments. 
+
+Thus, whenever a user runs a portable CK workflows from another user, CK will automatically adapt
+this workflow to a user environment while automatically rebuilding missing dependencies!
+
+Users can also use above virtual environment for different version of different tools from command line
+similar to Python virtual env as follows:
+
+```
+$ ck virtual env --tags=lang-c
+```
+
+It is very convenient to test different versions of a given compiler for example.
+
+You can also install a given package explicitly using this [http://cKnowledge.org/shared-packages.html list].
+For example, you can install binary LLVM for your host OS including Windows as follows:
+
+```
+$ ck install package:compiler-llvm-6.0.0-universal 
+
+```
+or you can rebuild it on your host (Linux, Windows, MacOS) using cmake as follows:
+
+```
+$ ck install package:compiler-llvm-trunk
+```
+or you can rebuild it using spack as follows (note that it works only on Linux and spack will download and install many sub-packages and it can take a very long time):
+
+```
+$ ck install package:compiler-llvm-5.0.1-spack-linux
+```
+
+You can then use all above installation with CK program workflows.
+
+You can also look at more complex software dependencies for image classification using Caffe and TensorFlow
+in the [https://github.com/ctuning/ck-request-asplos18-results CK workflows] 
+from the [http://cKnowledge.org/request 1st ACM ReQuEST tournament of co-designing Pareto-efficient SW/HW stack for deep learning]:
+
+* [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/package/lib-armcl-opencl-request/.cm/meta.json lib-armcl-opencl-request package meta]; [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/program/mobilenets-armcl-opencl/.cm/meta.json mobilenets-armcl-opencl classification program using MobileNets]; [http://cknowledge.org/dnn-crowd-benchmarking-results-tflite Open repository with crowd-sourced benchmarking results from users]
+* [https://github.com/dividiti/ck-caffe/blob/master/package/lib-caffe-bvlc-master-cudnn-universal/.cm/meta.json#L72 Caffe CUDA package deps] [https://github.com/dividiti/ck-caffe/blob/master/program/caffe-classification-cuda/.cm/meta.json#L10 Caffe CUDA classification program]
 
 
 
 
 
 
-
-Basically, we use CK modules as platform independent templates with JSON API for any required software. 
-Such modules can detect whether a required software is installed or download and even build a specific version, 
-prepare environment scripts for all available versions of a given software (multiple software version 
-can now easily co-exist on a platform in a user or global environment)
-run software with a correct environment, parse output, and
-embed it into unified JSON output. 
-
-In such case, researchers can quickly create SW/HW independent
-(portable) experimental workflow with unified API simply as LEGO (TM). 
-Such workflows will automatically adapt to an underlying environment
-and will ask user to select specific version of a required software
-dependency in case multiple versions are detected!
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
 
