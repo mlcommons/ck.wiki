@@ -92,7 +92,7 @@ We provided 4 abstractions (modules) in the CK to implement above functionality 
 * [http://cKnowledge.org/shared-modules.html#env Module "env"] to enable virtual environment and co-existence of different versions of different tools installed in system or user space at the same time (possibly by different build systems such as cmake, spack, EasyBuild, scons, etc). See [[First-feeling|this tutorial with usage examples]]!
 * [http://cKnwoledge.org/shared-modules.html#package Module "package"] to provide a unified abstraction for different package build systems (direct binary download, make, cmake, scons, EasyBuild, spack, etc) across Linux, Windows, MacOS and Android (all OS from above), and to register virtual CK environment. See [http://cKnowledge.org/shared-packages.html list of already shared packages]. Note that such packages are also decentralized and can be shared in other public or private repositories!
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-mess.png]]
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-request-concept-cropped2.png]]
 
 Researchers can now quickly assemble portable and customizable workflows for benchmarks, real workloads, research scenarios, etc.
 using [http://cKnwoledge.org/shared-modules.html#program module "program"] and specifying tags or version ranges
@@ -195,7 +195,7 @@ and rebuilding all software dependencies (including LLVM compiler):
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
 If you would like to know more details, please check [[Adding-new-workflows|how to add new workflows, software plugins and packages]],
-[[First-feeling|Gettings Started Guides]], [[Publication|CK publications]], 
+[[First-feeling|Gettings Started Guides]], [[Publications|CK publications]], 
 the [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf latest ACM ReQuEST report]
 and our [http://rescue-hpc.org ResCuE-HPC at SuperComputing'18 workshop]!
 
