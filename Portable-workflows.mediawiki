@@ -180,7 +180,47 @@ $ ck install package:compiler-llvm-5.0.1-spack-linux
 
 You can then use all above installation with CK program workflows.
 
-You can look at more complex software dependencies for image classification using TensorFlow, Caffe, MXNet CK packages
+Note, that CK installs packages to the $HOME/CK-TOOLS directory on Linux or %USERPROFILE%\CK-TOOLS on Windows.
+You can remove associated virtual environments without deleting installation as follows:
+```
+$ ck rm env:{UID}
+ or
+$ ck rm env:* --tags=lang-c
+```
+
+You can remove virtual environment with its installation using the following command:
+```
+$ ck clean env:{UID}
+ or
+$ ck clean env:* --tags=lang-c
+```
+
+We also have a new mode to let you install packages inside virtual environment entries. 
+You can set it up as follows:
+```
+ $ ck setup kernel --var.install_to_env=yes
+```
+
+In such case, you can delete virtual environment with the installation simply as follows:
+```
+$ ck rm env:{UID}
+```
+
+If you want, you can turn this mode off later as follows:
+```
+ $ ck setup kernel --var.install_to_env=no
+```
+
+Note that when package installation starts but not yet completes installation,
+CK adds 'tmp' tag to a newly created virtual "env" entry. This means that if package 
+installation failed, you will still have a temporal env entry which can
+be easily deleted as follows (unless you want to debug it):
+
+```
+ $ ck rm env:* --tags=tmp -f
+```
+
+You can now look at more complex software dependencies for image classification using TensorFlow, Caffe, MXNet CK packages
 and software detection plugins in the [https://github.com/ctuning/ck-request-asplos18-results CK workflows] 
 from the [http://cKnowledge.org/request 1st ACM ReQuEST tournament of co-designing Pareto-efficient SW/HW stack for deep learning]:
 
@@ -195,7 +235,7 @@ and rebuilding all software dependencies (including LLVM compiler):
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
 If you would like to know more details, please check [[Adding-new-workflows|how to add new workflows, software plugins and packages]],
-[[First-feeling|Gettings Started Guides]], [[Publications|CK publications]], 
+[[First-feeling|Getting Started Guides]], [[Publications|CK publications]], 
 the [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf latest ACM ReQuEST report]
 and our [http://rescue-hpc.org ResCuE-HPC at SuperComputing'18 workshop]!
 
