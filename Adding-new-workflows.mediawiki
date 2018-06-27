@@ -80,6 +80,13 @@ can also obtain your repository and validate your changes or fix bugs in the sam
 Such methodology helps us automate and speed up [http://cTuning.org/ae artifact evaluation] 
 at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
 
+== Implementing new CK workflow (program/benchmark) ==
+
+You are now ready to add your new CK workflow for example to compile and run some algorithm or benchmark.
+
+Since CK concept is about reusing and extending existing components, and building upon existing work,
+we first suggest you to look at this [http://cKnowledge.org/shared-programs.html program index] 
+in case someone already shared a related workflow!
 
 
 
