@@ -21,61 +21,40 @@ You can then find where CK created your dummy repo using the following command:
 ```
 $ ck where repo:my_new_repo
 ```
+However, if you plan to share your repository with the community or with your private workgroup to reuse new components,
+you must first create a dummy repository at [http://www.github.com GitHub], [http://gitlab.com GitLab], 
+[http://bitbucket.org BitBucket] or any other Git service. Let's say you created "my_new_repo" at "https://github.com/my_name". 
 
+Next you need to pull this repository using CK as follows:
 
+```
+$ ck pull repo --url=https://github.com/my_name/my_new_repo
+```
 
-If you plan to share repository either in a private workgroup or later with the community,
-we strongly suggest you to 
+CK will create my_name_repo repository and will mark it as shared:
+```
+$ ck where repo:my_new_repo
+```
 
-
-if you plan to share 
-your artifacts with a few colleagues within a private workgroup or 
-with the whole community, you have two relatively simple options:
-* create local private CK repository and manually share it at any time as standard zip (or other) archive
-* create ''a shared CK repository'' which is synchronized via [http://www.github.com GitHub], [http://www.bitbucket.org Bitbucket] or any similar Git service. Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
-
-First, create a dummy repository at [http://www.github.com GitHub] (or similar service).
-Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
-For example, URL for our ''ctuning-programs'' repository with shared benchmarks at GitHub is ''https://github.com/ctuning/ctuning-programs.git'' .
-
-Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
-
+You can later commit and push updates for this repository back to Git as follows:
 <pre>
- $ ck pull repo --url=<new repo URL>
+$ ck push repo:my_new_repo
 </pre>
 
-Note, that if you want this repository to be automatically synced with GitHub
-after each CK operation (add, rm, rename, update, ...), you should add
-''--sync'' to the above CMD, i.e.:
+Note that you can also commit and push all updates using Git commands from
+the CK repository directory! Just do not forget to always commit hidden
+CK directories ".cm/*" at all levels (we plan to automate this process further later).
+
+Now, you can use a newly created repository to add, share, cross-link
+new components. At the same time, your colleagues or Artifact Evaluation Committee
+can also obtain your repository and validate your changes or fix bugs in the same way:
 
 <pre>
- $ ck pull repo --url=<new repo URL> --sync
+ $ ck pull repo --url=https://github.com/my_name/my_new_repo
 </pre>
 
-Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
+Such methodology helps us automate artifact evaluation at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
 
-When ready, you can commit and push all updates to GitHub via
-<pre>
-$ ck push repo:my_shared_repo
-</pre>
-
-In case of issues with automatically pushing changes to GitHub, you
-can find a path to this repository via
-<pre>
-$ ck where repo:my_shared_repo
-</pre>
-and then manually add, commit and push changes to GitHub.
-
-Now, you can use newly created repository to store, share and cross-link
-all your artifacts. Furthermore, your colleagues (or Artifact Evaluation Committee) 
-can simply obtain this repository in a same way as above via:
-
-<pre>
- $ ck pull repo --url=<new repo URL>
-</pre>
-
-Note, that if the created GitHub repository is private, CK will be asking
-a username and password to access it (via local Git client).
 
 
 
