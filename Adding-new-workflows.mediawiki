@@ -452,6 +452,69 @@ If CK plugin doesn't exist for the software you need, you can add your own CK so
 either in your own repository or in a public [https://cKnowledge.org/shared-repos.html#ck-env ck-env]
 or [http://cKnowledge.org/shared-repos.htlm#ck-math] repository.
 
+You must first find already existing software detection plugin of a similar type
+using [http://cKnowledge.org/shared-soft-detection-plugins.html this index of shared CK plugins],
+and make a copy in your repository as follows:
+
+```
+$ ck copy soft:lib.gmp my-new-repo:soft:lib.my-new-lib
+ or
+$ ck copy soft:dataset.imagenet.train my-new-repo:soft:my-new-data-set
+```
+
+You must then update related keys in the ".cm/meta.json" of the new entry 
+which you can find as follows:
+
+```
+$ ck find soft:lib.my-new-lib
+```
+
+```
+{
+  "auto_detect": "yes", 
+  "customize": {
+    "check_that_exists": "yes", 
+    "ck_version": 10, 
+    "env_prefix": "CK_ENV_LIB_GMP", 
+    "limit_recursion_dir_search": {
+      "linux": 3
+    }, 
+    "soft_file": {
+      "linux": "libgmp.so"
+    }, 
+    "soft_path_example": {
+      "linux": ""
+    }
+  }, 
+  "soft_name": "GMP library", 
+  "tags": [
+    "lib", 
+    "gmp"
+  ]
+}
+```
+
+You must update "tags" for your new software, 
+"soft_name" to provide user-friendly name of your software,
+"env_prefix" which is used to expose different environment variables 
+for the detected software in automatically generated "env.sh" or "env.bat",
+and "soft_file" keys to tell CK which unique file to search when 
+detecting this software.
+
+Next you may want to update "customize.py" in the new entry.
+It can have multiple functions which customize detection of software
+and automatic generation of "env.sh" or "env.bat" when registering virtual Ck environment.
+
+There are many options and nuances so we suggest you to have a look 
+at existing examples or contact [[Contacts|CK community]] for further details -
+we regularly explain users different features and help them add new software plugins.
+
+Briefly, "setup" function receives a full path to a found software file
+specified using above "soft_name" keys:
+```
+    cus=i.get('customize',{})
+    fp=cus.get('full_path','')
+```
 
 
 
