@@ -1,6 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
-TBD
+''Under preparation''
+
+''Here we describe how to add new CK workflows, software detection plugins and packages
+either in a new CK repository or in already existing one. We strongly suggest you to 
+read CK [[First-feeling|getting started guide]] and [https://michel-steuwer.github.io/About-CK basics] before.''
+
+=== Creating new CK repository ===
+
+
 
 
 
