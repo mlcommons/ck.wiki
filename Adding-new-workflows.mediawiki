@@ -269,7 +269,7 @@ the meta.json of your new program as follows:
   },
 ```
 
-As a minimum, you just need to add some new sub-key such as "lib-tensorflow",
+As a minimum, you just need to add a new sub-key such as "lib-tensorflow",
 a user friendly name such as "TensorFlow library",
 several tags for a given software detection plugin from above index
 (CK will use these tags to find related plugins)
@@ -284,7 +284,84 @@ You can also select version ranges with the following keys:
 You can look at more complex examples in the meta information 
 of Caffe CUDA package: [https://github.com/dividiti/ck-caffe/blob/master/package/lib-caffe-bvlc-master-cuda-universal/.cm/meta.json meta.json]
 
-'''Note that when you add dependencies on existing CK components from other repositories, you need to add a dependency to all these repositories in the ".ckr.json" description of your new repository as follows:'''
+Here is a description of other important keys in program meta.json:
+
+```
+  "run_cmds": {                
+
+    "corners": {               # User key describing a given execution command line
+
+      "dataset_tags": [        # Data set tags - will be used to query CK
+        "image",               # and automatically find related entries such as images
+        "pgm", 
+        "dataset"
+      ], 
+
+      "run_time": {            # Next is the execution command line format
+                               # $#BIN_FILE#$ will be automatically substituted with the compiled binary
+                               # $#dataset_path#$$#dataset_filename#$ will be substituted with
+                               # the first file from the CK data set entry (see above example
+                               # of adding new data sets to CK).
+                               # tmp-output.tmp is and output file of a processed image.
+                               # Basically, you can shuffle below words to set your own CMD
+
+        "run_cmd_main": "$#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -c", 
+
+        "run_cmd_out1": "tmp-output1.tmp",  # If !='', add redirection of the stdout to this file
+        "run_cmd_out2": "tmp-output2.tmp",  # If !='', add redirection of the stderr to this file
+
+        "run_output_files": [               # Lists files that are produced during
+                                            # benchmark execution. Useful when program
+                                            # is executed on remote device (such as
+                                            # Android mobile) to pull necessary
+                                            # files to host after execution
+          "tmp-output.tmp", 
+          "tmp-ck-timer.json"
+        ],
+
+
+        "run_correctness_output_files": [   # List files that should be used to check
+                                            # that program executed correctly.
+                                            # For example, useful to check benchmark correctness
+                                            # during automatic compiler/hardware bug detection
+          "tmp-output.tmp", 
+          "tmp-output2.tmp"
+        ], 
+
+        "fine_grain_timer_file": "tmp-ck-timer.json"  # If XOpenME library is used, it dumps run-time state
+                                                      # and various run-time parameters (features) to tmp-ck-timer.json.
+                                                      # This key lists JSON files to be added to unified 
+                                                      # JSON program workflow output
+      },
+
+      "hot_functions": [                 # Specify hot functions of this program
+        {                                # to analyze only these functions during profiling
+          "name": "susan_corners",       # or during standalone kernel extraction
+          "percent": "95"                # with run-time memory state (see "codelets"
+                                         #  shared in CK repository from the MILEPOST project
+                                         #  and our recent papers for more info)
+        }
+      ] 
+
+      "ignore_return_code": "no"         # Some programs have return code >0 even during
+                                         # successful program execution. We use this return code
+                                         # to check if benchmark failed particularly during
+                                         # auto-tuning or compiler/hardware bug detection
+                                         #  (when randomly or semi-randomly altering code,
+                                         #   for example, see Grigori Fursin's PhD thesis with a technique
+                                         #   to break assembler instructions to detect 
+                                         #   memory performance bugs) 
+    }, 
+    ...
+  }, 
+```
+
+== Adding dependency on other repositories when reusing CK components ==
+
+When you add dependencies on existing CK components from other
+repositories, you need to add a dependency to all these
+repositories in the ".ckr.json" description of your new repository as follows:
+
 
 ```
   ...
@@ -316,6 +393,52 @@ based on "sort" key to aggregate all required environment variables
 and pass them either to a compile script or to a final program.
 The CK program can then use all these variable to customize its execution
 and adapt it to a user environment and software selection.
+
+== Reusing or adding simple data sets ==
+
+CK provides a mechanism to use simple and shared data sets such a individual images
+in program workflows. 
+
+Some data sets are already shared in the [http://cknowledge.org/shared-repos.html#ctuning-datasets-min ctuning-datasets-min] repository.
+
+If you want to use them in your program workflow, you can find a related one [https://github.com/ctuning/ctuning-datasets-min/tree/master/dataset here],
+check its tags (see [https://github.com/ctuning/ctuning-datasets-min/blob/master/dataset/image-jpeg-0001/.cm/meta.json meta.json] of 
+image-jpeg-0001 entry), and add them to your program meta as follows:
+```
+  "run_cmds": {
+    "corners": {
+      "dataset_tags": [
+        "image", 
+        "pgm", 
+        "dataset"
+      ], 
+      "ignore_return_code": "no", 
+      "run_time": {
+        "run_cmd_main": "$#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -c" 
+      }
+    }, 
+
+```
+
+In such case, CK will search for all data set entries with these flags, 
+will ask user which one to use in case of multiple entries, and will
+substitute $#dataset_path#$$#dataset_filename#$ with a path and file
+from a selected entry. 
+
+Such approach allows to get rid of hardwired paths in ad-hoc scripts
+while sharing and reusing similar data sets.
+
+For example, you can add another dataset in your new repository as follows:
+```
+$ ck add my-new-repo:dataset:my-new-dataset
+```
+
+You will be asked to enter tags and select file which will be also placed
+inside a new entry. 
+
+However, if more complex data sets are required such as multiple images
+as training sets for AI frameworks, we suggest you to use CK packages
+as described further.
 
 == Adding new CK software detection plugins ==
               
@@ -494,42 +617,6 @@ software descriptions - any help is very welcome!
 
 
 
-=== Setting up software environment ===
-
-'''Env''' entries are used to store prepared environment for a detected software instance 
-in an ''env.sh'' script on a Linux host or ''env.bat'' script on a Windows host. 
-The meta description of these entries contain software tags, detect version and various
-auxiliary info (such as specific command line switches for compilers).
-
-It is possible to see all software registered in the CK with their UID, versions
-and tags in a user friendly way via
-<pre>
- $ ck show env
-</pre>
-
-It is also possible to prune this list by tags via
-<pre>
- $ ck show env --tags=gcc
-</pre>
-
-You can see how a meta of one of the added ''env'' entries look like via
-<pre>
- $ ck load `ck search env --tags=gcc` --min
-</pre>
-
-You can also see a generated environment script on a Linux host as follows
-<pre>
- $ CID=`ck search env --tags=gcc` ; P=`ck find $CID`; cat $P/env.sh
-</pre>
-
-The idea is that when your research project needs a compiler,
-you can query a CK to find such environment, call it, and then call a compiler, i.e.
-<pre>
- $ CID=`ck search env --tags=gcc` ; P=`ck find $CID`; . $P/env.sh ; which $CK_CC ; $CK_CC --version
-</pre>
-
-However, do not worry, CK automates this too as will be shown in this section below!
-
 === Automating installation of a missing software ===
 
 Whenever a required software is not found, rather then asking a user 
@@ -622,135 +709,8 @@ You can also see the installation script as follows:
 
 You can help the community by sharing more packages using above example as a template!
 
-=== Using virtual environment for binary packages ===
 
-CK also allows ùòó to start virtual environment similar to Python and Conda 
-but for binary packages installed via CK as follows:
 
-<pre>
- $ ck virtual env --tags=gcc
-  or
- $ ck virtual env:{UID from "ck show env"}
-  or
- $ ck virtual env {UID1 from "ck show env"} {UID2 from "ck show env"} {UID3 from "ck show env"}
-</pre>
-
-These commands will pre-set environment for one (or more CK environments) 
-and will open an interactive OS shell.
-
-=== Registering software for a different target device ===
-
-Sometimes we need to install software on our host while it is intended 
-for another target device such as Android and Windows-based mobile phones
-(compilers, libraries, auxiliary tools and scripts). 
-
-Hence, we provided an option ''--target_os'' in the CK to let users
-specify a target OS/arch tuple stored using CK ''os'' module
-from the ''ck-env'' repository.
-
-You can see available OS/arch tuples via
-<pre>
- $ ck list os
-</pre>
-
-For example, if you want to detect GCC from Android NDK for Android21 target
-with ARM64 (Samsung Galaxy S7), you can find the most close ''os'' entry 
-and then add it to the ''ck detect soft'' command as follows:
-
-<pre>
- $ ck list os:android*
- $ ck detect soft:compiler.gcc.android.ndk --target_os=android21-arm64
-</pre>
-
-You can see meta information of this ''os:android21-arm64'' meta via
-<pre>
- $ ck load os:android21-arm64 --min
-</pre>
-
-Now, you can see all software registered for this target via
-<pre>
- $ ck show env --target_os=android21-arm64
-</pre>
-
-You can also install (and possibly build) packages (such
-as XOpenME interface to instrument programs and expose
-their parameters via JSON from the ''ck-autotuning'' repo)
-for this target via
-<pre>
- $ ck pull repo:ck-autotuning
- $ ck install package:lib-rtl-xopenme --target_os=android21-arm64
-</pre>
-
-=== Detecting and unifying platform properties ===
-
-Researchers often write ad-hoc scripts to detect various properties of the host 
-and target machine. We decided to unify this process and provided
-several CK modules ''platform.os'', ''platform.cpu'', ''platform.gpu'',
-''platform.nn'' and ''platform'' with ''detect'' function 
-to obtain OS,CPU,GPU,Neural Network Accelerator,
-and general platform properties respectively and record them 
-in JSON format. 
-
-For example, you can obtain your host OS and CPU properties via 
-<pre>
- $ ck detect platform.os
- $ ck detect platform.gpu
-</pre>
-
-or you can detect all available properties and output in JSON via 
-<pre>
- $ ck detect platform --out=json
-</pre>
-
-You can also detect properties of target devices other than your host
-(such as Android) as follows:
-<pre>
- $ ck detect platform --target_os=android21-arm64
-</pre>
-
-If you have more than one Android device connected, you can
-find its UID via ''adb devices'' and then specify it via ''--target_device_id''
-as follows:
-<pre>
- $ ck detect platform --target_os=android21-arm64 --target_device_id={take from "adb devices"}
-</pre>
-
-Finally, ''platform.init'' entries keep various auxiliary scripts and tools 
-required for different platforms (for example, to read or set CPU and GPU
-frequency, set frequency governors, measure power consumption, etc). 
-We plan to extend it in the future (including auto-detection of a correct platform).
-You can obtain a list of available ones via:
-<pre>
- $ ck list platform.init
-</pre>
-
-Note that other repositories may provide similar modules for a specialized hardware.
-For example, repository ''ck-autotuning'' has a module to detect GPGPU properties
-(currently CUDA and OpenCL capabilities):
-<pre>
- $ ck pull repo:ck-autotuning
- $ ck detect platform.gpgpu
-</pre>
-
-Our idea is to let the community collaboratively extend these modules
-or add new via CK and GitHub while unifying their output (properties) 
-across various platforms including Linux, MacOS, BSD, Windows, Android, etc.
-In the future, we may be interested to add more tools such as 
-[https://www.open-mpi.org/projects/hwloc/ hwloc] to the CK.
-
-The community can also extend and reuse related CK entries with platform properties.
-For example, we also started recording and publicly share properties of various
-platforms in the CK format during our program/compiler crowdtuning campaign 
-at [https://github.com/ctuning/ck-crowdtuning-platforms GitHub].
-
-You can easily obtain this repository (continuously updated) and use it 
-for your own research or to embed it to your tools via
-<pre>
- $ ck pull repo:ck-crowdtuning-platforms
-</pre>
-
-You can see the online list of the above platforms
-at [http://cknowledge.org/repo] (see "Participated Platforms").
 
 === Implementing portable and customizable workload template (example of a universal workload characterization) ===
 
