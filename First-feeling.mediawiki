@@ -2,8 +2,8 @@
 
 = Demonstrating portable and customizable CK benchmarking workflows =
 
-We developed CK to help our colleagues and partners (researchers, developers) 
-implement portable and customizable workflows for collaborative and reproducible 
+We originally developed CK to help our colleagues and partners (researchers, developers) 
+implement portable, customizable and reusable workflows for collaborative and reproducible 
 experimentation.
 
 We use such CK workflows to automate systems, ML and AI research 

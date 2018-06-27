@@ -14,13 +14,15 @@ If you do not plan to share your new repository, you can choose some user friend
 "my_new_repo" and create it from the command line (Linux, Windows and MacOS) as follows:
 
 ```
-$ ck add repo:my_new_repo --quiet
+ $ ck add repo:my_new_repo --quiet
 ```
 
 You can then find where CK created your dummy repo using the following command:
+
 ```
-$ ck where repo:my_new_repo
+ $ ck where repo:my_new_repo
 ```
+
 However, if you plan to share your repository with the community or with your private workgroup to reuse new components,
 you must first create a dummy repository at [http://www.github.com GitHub], [http://gitlab.com GitLab], 
 [http://bitbucket.org BitBucket] or any other Git service. Let's say you created "my_new_repo" at "https://github.com/my_name". 
@@ -28,18 +30,22 @@ you must first create a dummy repository at [http://www.github.com GitHub], [htt
 Next you need to pull this repository using CK as follows:
 
 ```
-$ ck pull repo --url=https://github.com/my_name/my_new_repo
+ $ ck pull repo --url=https://github.com/my_name/my_new_repo
 ```
 
 CK will create my_name_repo repository and will mark it as shared:
 ```
-$ ck where repo:my_new_repo
+ $ ck where repo:my_new_repo
 ```
 
 You can later commit and push updates for this repository back to Git as follows:
-<pre>
-$ ck push repo:my_new_repo
-</pre>
+```
+ $ ck push repo:my_new_repo
+```
+
+We suggest you to make the first commit immediatelly after you pulled your
+dummy repository to the CK to push some internal and automatically created 
+CK files such as repository descriptor (".ckr.json").
 
 Note that you can also commit and push all updates using Git commands from
 the CK repository directory! Just do not forget to always commit hidden
