@@ -303,6 +303,10 @@ Here is the brief description of other important keys in program meta.json:
   }, 
 ```
 
+You can also check how to use pre and post-processing (Python) scripts before and after running your program
+in these examples: [https://github.com/dividiti/ck-caffe/tree/master/program/caffe classification program using Caffe framework] and 
+[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/tree/master/program/mobilenets-armcl-opencl classification program using ArmCL with MobileNets].
+
 == Updating software dependencies ==
 
 If you new program rely on extra software dependencies (libraries, models, data sets)
