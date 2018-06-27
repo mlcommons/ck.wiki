@@ -256,8 +256,12 @@ Find and reuse other shared CK workflows and components:
 * [https://github.com/ctuning/ck-env/tree/master/os Shared descriptions of operating systems]
 * [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
 
-Check two other alternative Getting Started Guides [https://michel-steuwer.github.io/About-CK 1] and [[Getting-started-guide|2]],
-and look at how CK is used in the [http://cKnowledge.org/request ACM ReQuEST tournaments] to collaboratively co-design SW/HW stack for emerging workloads such as deep learning.
+You can check how above CK workflows and components are used in [http://cKnowledge.org/request ACM ReQuEST tournaments]
+to collaboratively co-design SW/HW stack for emerging workloads such as deep learning:
+* [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf Report about results of the 1st ReQuEST-ASPLOS'18 tournament and next steps]
+* [https://doi.org/10.1145/3229762 ACM ReQuEST-ASPLOS'18 proceedings with artifact descriptions]
+
+You can also check two other alternative Getting Started Guides [https://michel-steuwer.github.io/About-CK 1] and [[Getting-started-guide|2]].
 
 == Questions and comments ==
 
