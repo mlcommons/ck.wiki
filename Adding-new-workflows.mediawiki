@@ -95,6 +95,27 @@ $ ck pull repo:ctuning-programs
 $ ck cp ctuning-programs:program:cbench-automotive-susan my_new_repo:program:my-copy-of-cbench-automotive-susan
 ```
 
+Now you have a working copy of CK "cbench-automotive-susan" program entry in your new repository which contains sources and 
+CK meta information about how to compile and run this program as described in [[First-feeling|CK getting started guide]]:
+
+```
+$ ck compile program:my-copy-of-cbench-automotive-susan --speed
+$ ck run program:my-copy-of-cbench-automotive-susan
+```
+
+You can find and explore the new CK entry from command line as follows:
+```
+$ ck find program:my-copy-of-cbench-automotive-susan
+```
+
+In this directory you will see the following files:
+
+* ''.cm/desc.json'' - custom API description (usually empty - can skip for now)
+* ''.cm/info.json'' - internal CK information about this entry (date of creation/update, author, license, etc)
+* ''.cm/meta.json'' - CK meta information about how to compile and run this program
+* ''susan.c'' - C source code of this program
+
+When committing such files to Git do not forget to add .cm directories since they are usually hidden in Linux!
 
 
 
