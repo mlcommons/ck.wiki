@@ -1,9 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
 # 2018.June
-* [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf Report about results of the 1st ReQuEST-ASPLOS'18 tournament and next steps]
-* [https://doi.org/10.1145/3229762 ACM ReQuEST-ASPLOS'18 proceedings are now online]
-* [http://rescue-hpc.org ResCuE-HPC'18: The 1st Workshop on Reproducible, Customizable and Portable Workflows for HPC co-located with SuperComputing'18]
+* [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf](Report about results of the 1st ReQuEST-ASPLOS'18 tournament and next steps)
+* [https://doi.org/10.1145/3229762](ACM ReQuEST-ASPLOS'18 proceedings are now online)
+* [http://rescue-hpc.org](ResCuE-HPC'18: The 1st Workshop on Reproducible, Customizable and Portable Workflows for HPC co-located with SuperComputing'18)
 
 # 2018.March
 * [We presented CK-based ReQuEST tournaments at ACM ASPLOS'18 to co-design efficient AI/SW/HW stack in terms of speed, accuracy, energy and various costs in a collaborative, reproducible and reusable way](http://cknowledge.org/request-cfp-asplos2018.html)
