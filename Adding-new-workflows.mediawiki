@@ -15,6 +15,11 @@ and distinguished artifact from the [http://cgo.org/cgo2017 ACM CGO'17]:
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper CK workflow] 
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
+Also note that we regularly help our [http://cKnowledge.org/partners.html partners] 
+and end-users to reuse existing CK components and add new ones - just 
+get in touch with [[Contacts|CK community]] via Google group or Slack channel
+if you have questions or comments!
+
 == Creating new CK repository ==
 
 If you plan to contribute to already [http://cKnowledge.org/shared-repos.htlm existing CK repositories]
@@ -70,7 +75,8 @@ can also obtain your repository and validate your changes or fix bugs in the sam
  $ ck pull repo --url=https://github.com/my_name/my_new_repo
 </pre>
 
-Such methodology helps us automate artifact evaluation at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
+Such methodology helps us automate and speed up [http://cTuning.org/ae artifact evaluation] 
+at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
 
 
 
@@ -1020,4 +1026,5 @@ be easily deleted via
 
 We continue standardizing, improving and automating CK framework, individual components and APIs.
 Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
-to participate in these community activities!
+to participate in these community activities! We regularly help our [http://cKnowledge.org/partners.html partners] 
+and end-users to reuse or improve existing CK components and implement new ones!
