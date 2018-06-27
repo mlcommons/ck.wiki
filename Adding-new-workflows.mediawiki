@@ -26,36 +26,36 @@ you can skip this subsection. Otherwise, you need to manually create a new dummy
 (we are gradually automating this process and plan to make a GUI-based front-end too).
 
 If you do not plan to share your new repository, you can choose some user friendly name such as 
-"my_new_repo" and create it from the command line (Linux, Windows and MacOS) as follows:
+"my-new-repo" and create it from the command line (Linux, Windows and MacOS) as follows:
 
 ```
- $ ck add repo:my_new_repo --quiet
+ $ ck add repo:my-new-repo --quiet
 ```
 
 You can then find where CK created your dummy repo using the following command:
 
 ```
- $ ck where repo:my_new_repo
+ $ ck where repo:my-new-repo
 ```
 
 However, if you plan to share your repository with the community or with your private workgroup to reuse new components,
 you must first create a dummy repository at [http://www.github.com GitHub], [http://gitlab.com GitLab], 
-[http://bitbucket.org BitBucket] or any other Git service. Let's say you created "my_new_repo" at "https://github.com/my_name". 
+[http://bitbucket.org BitBucket] or any other Git service. Let's say you created "my-new-repo" at "https://github.com/my_name". 
 
 Next you need to pull this repository using CK as follows:
 
 ```
- $ ck pull repo --url=https://github.com/my_name/my_new_repo
+ $ ck pull repo --url=https://github.com/my_name/my-new-repo
 ```
 
 CK will create my_name_repo repository and will mark it as shared:
 ```
- $ ck where repo:my_new_repo
+ $ ck where repo:my-new-repo
 ```
 
 You can later commit and push updates for this repository back to Git as follows:
 ```
- $ ck push repo:my_new_repo
+ $ ck push repo:my-new-repo
 ```
 
 We suggest you to make the first commit immediately after you pulled your
@@ -71,7 +71,7 @@ new components. At the same time, your colleagues or Artifact Evaluation Committ
 can also obtain your repository and validate your changes or fix bugs in the same way:
 
 <pre>
- $ ck pull repo --url=https://github.com/my_name/my_new_repo
+ $ ck pull repo --url=https://github.com/my_name/my-new-repo
 </pre>
 
 Such methodology helps us automate and speed up [http://cTuning.org/ae artifact evaluation] 
@@ -92,7 +92,7 @@ for further editing as follows:
 
 ```
 $ ck pull repo:ctuning-programs 
-$ ck cp ctuning-programs:program:cbench-automotive-susan my_new_repo:program:my-copy-of-cbench-automotive-susan
+$ ck cp ctuning-programs:program:cbench-automotive-susan my-new-repo:program:my-copy-of-cbench-automotive-susan
 ```
 
 Now you have a working copy of CK "cbench-automotive-susan" program entry in your new repository which contains sources and 
@@ -117,7 +117,61 @@ In this directory you will see the following files:
 
 When committing such files to Git do not forget to add .cm directories since they are usually hidden in Linux!
 
+If you did not find similar program, you can still create a new program using shared templates as follows:
 
+```
+$ ck add my-new-repo:program:my-new-program
+```
+
+CK will then ask you to select a template:
+```
+0) C program "Hello world" (--template=template-hello-world-c)
+1) C program "Hello world" with compile and run scripts (--template=template-hello-world-c-compile-run-via-scripts)
+2) C program "Hello world" with jpeg dataset (--template=template-hello-world-c-jpeg-dataset)
+3) C program "Hello world" with output validation (--template=template-hello-world-c-output-validation)
+4) C program "Hello world" with xOpenME interface and pre/post processing (--template=template-hello-world-c-openme)
+5) C++ TensorFlow classification example (--template=image-classification-tf-cpp)
+6) C++ program "Hello world" (--template=template-hello-world-cxx)
+7) Fortran program "Hello world" (--template=template-hello-world-fortran)
+8) Java program "Hello world" (--template=template-hello-world-java)
+9) Python MXNet image classification example (--template=mxnet)
+10) Python TensorFlow classification example (--template=image-classification-tf-py)
+11) Python program "Hello world" (--template=template-hello-world-python)
+12) image-classification-tflite (--template=image-classification-tflite)
+13) Empty entry
+```
+
+If you select "Python TensorFlow classification example", 
+CK will create a working image classification program 
+in your new repository with software dependencies on TensorFlow AI framework and related models
+(since it's a Python program, you do not need to compile it):
+
+```
+$ ck run program:my-new-program
+```
+
+== Updating program sources ==
+
+If you found a similar program with all necessary software dependencies, 
+
+
+
+
+
+== Next steps ==
+
+Here we described just a small part of available and continuously extended CK functionality.
+
+We hope that users will help us improve this documentation or
+write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
+about their CK experience and hints.
+
+We also continue standardizing, improving and automating CK framework, individual components and APIs.
+
+Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
+to participate in these community activities! Note that we also regularly help 
+our [http://cKnowledge.org/partners.html partners] 
+and end-users to reuse or improve existing CK components and implement new ones!
 
 
 
@@ -1060,9 +1114,4 @@ be easily deleted via
 
 
 
-== Questions and comments ==
 
-We continue standardizing, improving and automating CK framework, individual components and APIs.
-Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
-to participate in these community activities! We regularly help our [http://cKnowledge.org/partners.html partners] 
-and end-users to reuse or improve existing CK components and implement new ones!
