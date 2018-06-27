@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-= First CK feeling for portable and customizable benchmarking =
+= Demonstrating portable and customizable CK benchmarking workflows =
 
 We developed CK to help our colleagues and partners (researchers, developers) 
 implement portable and customizable workflows for collaborative and reproducible 
