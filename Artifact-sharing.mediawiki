@@ -17,9 +17,6 @@
 <br>
 
 
-
-*  Michel Steuwer (University of Edinburgh) blogged about [https://michel-steuwer.github.io/About-CK CK concepts].
-
 == Introduction ==
 
 Since our first collaborative research projects started in 1998, we have been
