@@ -11,7 +11,7 @@ You can also see portable and customizable CK workflows accepted for the
 * [https://dl.acm.org/citation.cfm?doid=3229762.3229763 paper with Artifact Appendix "Highly Efficient 8-bit Low Precision Inference of Convolutional Neural Networks with IntelCaffe"]
 * [https://github.com/ctuning/ck-request-asplos18-caffe-intel CK workflow]
 and distinguished artifact from the [http://cgo.org/cgo2017 ACM CGO'17]:
-* [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with AE appendix]
+* [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with Artifact Appendix]
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper CK workflow], 
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
