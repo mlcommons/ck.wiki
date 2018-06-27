@@ -160,6 +160,17 @@ $ ck virtual env {UID1 from "ck show env"} {UID2 from "ck show env"} {UID3 from 
 
 It is very convenient to test different versions of a given compiler for example.
 
+You can test it from command line as follows:
+```
+$ ck virtual env --tags=lang-c --shell_cmd="gcc --version"
+ or
+$ ck virtual env --tags=lang-c --shell_cmd="clang --version"
+ or
+$ ck virtual env --tags=lang-c --shell_cmd="icc --version"
+ or
+$ ck virtual env --tags=lang-c --shell_cmd="cl /help"
+```
+
 You can also install a given package explicitly using this [http://cKnowledge.org/shared-packages.html list].
 For example, you can install binary LLVM for your host OS including Windows as follows:
 
@@ -219,6 +230,28 @@ be easily deleted as follows (unless you want to debug it):
 ```
  $ ck rm env:* --tags=tmp -f
 ```
+
+Another important CK feature integrated with portable workflows
+is collection and sharing of diverse platform properties in a unified way.
+It is done using a collection of "platform*" modules:
+```
+ $ ck ls module:platform* | sort
+```
+
+For example, you can detect all platform properties as following:
+```
+ $ ck detect platform
+```
+
+You can also share them with the community for collaborative benchmarking and experimentation
+as following:
+
+```
+ $ ck detect platform --exchange
+```
+
+You can see already collected information about different platforms at the [http://cKnowledge.org/repo live CK repository]
+or in reusable CK format in [https://github.com/ctuning/ck-crowdtuning-platforms this repository].
 
 You can now look at more complex software dependencies for image classification using TensorFlow, Caffe, MXNet CK packages
 and software detection plugins in the [https://github.com/ctuning/ck-request-asplos18-results CK workflows] 
