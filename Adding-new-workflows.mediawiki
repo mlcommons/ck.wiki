@@ -83,7 +83,7 @@ You are now ready to add your new CK workflow for example to compile and run som
 
 Since CK concept is about reusing and extending existing components with a common API 
 to build upon existing work, we first suggest you to look at this 
-[http://cKnowledge.org/shared-programs.html index of shared programs] 
+[http://cKnowledge.org/shared-programs.html index of shared CK programs] 
 in case someone already shared the same or related workflow!
 
 If you found a similar program, for example "cbench-automotive-susan" 
@@ -230,7 +230,7 @@ to automatically explore (co-design) different MobileNets configurations in term
 
 If you new program rely on extra software dependencies (libraries, models, data sets)
 you must first find the one you need in this 
-[http://cKnowledge.org/shared-soft-detection-plugins.html index of shared software detection plugins]
+[http://cKnowledge.org/shared-soft-detection-plugins.html index of shared CK software detection plugins]
 and then add it to either "compile_deps" dictionary key or "run_deps" in
 the meta.json of your new program as follows:
 
@@ -283,6 +283,59 @@ You can also select version ranges with the following keys:
 
 You can look at more complex examples in the meta information 
 of Caffe CUDA package: [https://github.com/dividiti/ck-caffe/blob/master/package/lib-caffe-bvlc-master-cuda-universal/.cm/meta.json meta.json]
+
+'''Note that when you add dependencies on existing CK components from other repositories, you need to add a dependency to all these repositories in the ".ckr.json" description of your new repository as follows:'''
+
+```
+  ...
+  "dict": {
+    ...
+    "repo_deps": [
+      {
+        "repo_uoa": "ck-env"
+      },
+      {
+        "repo_uoa": "ck-autotuning"
+      },
+      {
+        "repo_uoa": "ck-caffe",
+        "repo_url": "https://github.com/dividiti/ck-caffe"
+      }
+    ] 
+  }, 
+```
+
+In such case, if another user pulls your repository, CK will automatically pull all other required CK repositories!
+
+
+When CK compiles or runs programs, it first automatically resolves all software dependencies.
+After a required software is detected it is registered in the CK virtual environment
+(see this [[First-feeling|getting started guide]]) and ''env.sh'' or ''env.bat'' batch scripts
+are generated with multiple environment variables.
+All above environment scripts are then loaded one after another 
+based on "sort" key to aggregate all required environment variables 
+and pass them either to a compile script or to a final program.
+The CK program can then use all these variable to customize its execution
+and adapt it to a user environment and software selection.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
