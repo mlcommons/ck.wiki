@@ -2,7 +2,17 @@
 
 ''Under preparation''
 
-''Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. We expect that you are already familiar with the [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK CK basics].''
+Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. 
+We strongly suggest you to check [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK CK basics] before moving further.
+
+You can also see portable and customizable CK workflows accepted for the 
+[https://github.com/ctuning/ck-request-asplos18-results 1st ACM ReQuEST-ASPLOS'18 tournament]:
+* [https://dl.acm.org/citation.cfm?doid=3229762.3229763 paper with Artifact Appendix "Highly Efficient 8-bit Low Precision Inference of Convolutional Neural Networks with IntelCaffe"]
+* [https://github.com/ctuning/ck-request-asplos18-caffe-intel CK workflow]
+and distinguished artifact from the [http://cgo.org/cgo2017 ACM CGO'17]:
+* [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix]
+* [https://github.com/SamAinsworth/reproduce-cgo2017-paper CK workflow], 
+* [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
 == Creating new CK repository ==
 
@@ -43,7 +53,7 @@ You can later commit and push updates for this repository back to Git as follows
  $ ck push repo:my_new_repo
 ```
 
-We suggest you to make the first commit immediatelly after you pulled your
+We suggest you to make the first commit immediately after you pulled your
 dummy repository to the CK to push some internal and automatically created 
 CK files such as repository descriptor (".ckr.json").
 
@@ -1034,6 +1044,12 @@ For example, they converted artifacts from SC'16 paper to the CK format: see [ht
 
 We plan to discuss possible collaboration and integration between CK and spack at SC'18 (see [http://rescue-hpc.org ResCuE-HPC'18 workshop])!
 
+
+
+
+
 == Questions and comments ==
 
-You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
+We continue standardizing, improving and automating CK framework, individual components and APIs.
+Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
+to participate in these community activities!
