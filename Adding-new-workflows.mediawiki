@@ -2,9 +2,80 @@
 
 ''Under preparation''
 
-''Here we describe how to add new CK workflows, software detection plugins and packages either in a new CK repository or in already existing one. We expect that you are already familiar with the [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK basics].''
+''Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. We expect that you are already familiar with the [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK CK basics].''
 
-=== Creating new CK repository ===
+== Creating new CK repository ==
+
+If you plan to contribute to already [http://cKnowledge.org/shared-repos.htlm existing CK repositories]
+you can skip this subsection. Otherwise, you need to manually create a new dummy CK repository
+(we are gradually automating this process and plan to make a GUI-based front-end too).
+
+If you do not plan to share your new repository, you can choose some user friendly name such as 
+"my_new_repo" and create it from the command line (Linux, Windows and MacOS) as follows:
+
+```
+$ ck add repo:my_new_repo --quiet
+```
+
+You can then find where CK created your dummy repo using the following command:
+```
+$ ck where repo:my_new_repo
+```
+
+
+
+If you plan to share repository either in a private workgroup or later with the community,
+we strongly suggest you to 
+
+
+if you plan to share 
+your artifacts with a few colleagues within a private workgroup or 
+with the whole community, you have two relatively simple options:
+* create local private CK repository and manually share it at any time as standard zip (or other) archive
+* create ''a shared CK repository'' which is synchronized via [http://www.github.com GitHub], [http://www.bitbucket.org Bitbucket] or any similar Git service. Note, that it is possible to extend CK to support other sharing methods via plugins such as via SVN, CSV, rsync, Google Drive, Microsoft SkyDrive and others - we can do it if there will be enough interest from the community or we also very welcome your contributions to CK.
+
+First, create a dummy repository at [http://www.github.com GitHub] (or similar service).
+Let's say that ''new repo URL'' is a clone URL (can be https:// or git://) of this repository.
+For example, URL for our ''ctuning-programs'' repository with shared benchmarks at GitHub is ''https://github.com/ctuning/ctuning-programs.git'' .
+
+Next, you can pull this repository to a new local CK repository with any arbitrary alias (say ''my_shared_repo'') via
+
+<pre>
+ $ ck pull repo --url=<new repo URL>
+</pre>
+
+Note, that if you want this repository to be automatically synced with GitHub
+after each CK operation (add, rm, rename, update, ...), you should add
+''--sync'' to the above CMD, i.e.:
+
+<pre>
+ $ ck pull repo --url=<new repo URL> --sync
+</pre>
+
+Otherwise, you will need to manually sync artifacts via ''git add ...'' or ''git rm ...''.
+
+When ready, you can commit and push all updates to GitHub via
+<pre>
+$ ck push repo:my_shared_repo
+</pre>
+
+In case of issues with automatically pushing changes to GitHub, you
+can find a path to this repository via
+<pre>
+$ ck where repo:my_shared_repo
+</pre>
+and then manually add, commit and push changes to GitHub.
+
+Now, you can use newly created repository to store, share and cross-link
+all your artifacts. Furthermore, your colleagues (or Artifact Evaluation Committee) 
+can simply obtain this repository in a same way as above via:
+
+<pre>
+ $ ck pull repo --url=<new repo URL>
+</pre>
+
+Note, that if the created GitHub repository is private, CK will be asking
+a username and password to access it (via local Git client).
 
 
 
@@ -17,7 +88,8 @@
 
 
 
-=== Describing and detecting existing software ===
+
+== Describing and detecting existing software ==
                                                                                
 CK '''soft''' entries describe how to detect already installed software 
 already installed in the system, automatically find all available 
