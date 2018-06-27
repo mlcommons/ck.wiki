@@ -161,17 +161,16 @@ If you found a similar program with all necessary software dependencies,
 == Next steps ==
 
 Here we described just a small part of available and continuously extended CK functionality.
-
 We hope that users will help us improve this documentation or
 write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
 about their CK experience and hints.
 
 We also continue standardizing, improving and automating CK framework, individual components and APIs.
-
 Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
 to participate in these community activities! Note that we also regularly help 
 our [http://cKnowledge.org/partners.html partners] 
-and end-users to reuse or improve existing CK components and implement new ones!
+and end-users to reuse or improve existing CK components and implement new ones
+using CK google group or CK slack channel!
 
 
 
