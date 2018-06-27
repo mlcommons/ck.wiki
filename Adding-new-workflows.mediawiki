@@ -112,7 +112,7 @@ In this directory you will see the following files:
 
 * ''.cm/desc.json'' - custom API description (usually empty - can skip for now)
 * ''.cm/info.json'' - internal CK information about this entry (date of creation/update, author, license, etc)
-* ''.cm/meta.json'' - CK meta information about how to compile and run this program
+* ''.cm/meta.json'' - '''CK meta information about how to compile and run this program'''
 * ''susan.c'' - C source code of this program
 
 When committing such files to Git do not forget to add .cm directories since they are usually hidden in Linux!
