@@ -226,65 +226,7 @@ to apply CK customizable autotuner as used in this
 [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/script/mobilenets-armcl-opencl/benchmark.py#L304 CK ReQuEST workflow] 
 to automatically explore (co-design) different MobileNets configurations in terms of speed, accuracy and costs.
 
-== Updating software dependencies ==
-
-If you new program rely on extra software dependencies (libraries, models, data sets)
-you must first find the one you need in this 
-[http://cKnowledge.org/shared-soft-detection-plugins.html index of shared CK software detection plugins]
-and then add it to either "compile_deps" dictionary key or "run_deps" in
-the meta.json of your new program as follows:
-
-```
-  "compile_deps": {
-    "compiler": {
-      "local": "yes", 
-      "name": "C compiler", 
-      "sort": 10, 
-      "tags": "compiler,lang-c"
-    }, 
-    "xopenme": {
-      "local": "yes", 
-      "name": "xOpenME library", 
-      "sort": 20, 
-      "tags": "lib,xopenme"
-    }
-  }, 
-```
-
-```
-  "run_deps": {
-    "lib-tensorflow": {
-      "local": "yes",
-      "name": "TensorFlow library",
-      "sort": 10,
-      "tags": "lib,tensorflow",
-      "no_tags":"vsrc"
-    },
-    "tensorflow-model": {
-      "local": "yes",
-      "name": "TensorFlow model (net and weights)",
-      "sort": 20,
-      "tags": "tensorflowmodel,native"
-    }
-  },
-```
-
-As a minimum, you just need to add a new sub-key such as "lib-tensorflow",
-a user friendly name such as "TensorFlow library",
-several tags for a given software detection plugin from above index
-(CK will use these tags to find related plugins)
-and an order of resolution of dependencies using "sort" key.
-
-You can also select version ranges with the following keys:
-```
-      "version_from": [1,64,0], # inclusive
-      "version_to": [1,66,0]    # exclusive
-```
-
-You can look at more complex examples in the meta information 
-of Caffe CUDA package: [https://github.com/dividiti/ck-caffe/blob/master/package/lib-caffe-bvlc-master-cuda-universal/.cm/meta.json meta.json]
-
-Here is a description of other important keys in program meta.json:
+Here is the brief description of other important keys in program meta.json:
 
 ```
   "run_cmds": {                
@@ -355,6 +297,64 @@ Here is a description of other important keys in program meta.json:
     ...
   }, 
 ```
+
+== Updating software dependencies ==
+
+If you new program rely on extra software dependencies (libraries, models, data sets)
+you must first find the one you need in this 
+[http://cKnowledge.org/shared-soft-detection-plugins.html index of shared CK software detection plugins]
+and then add it to either "compile_deps" dictionary key or "run_deps" in
+the meta.json of your new program as follows:
+
+```
+  "compile_deps": {
+    "compiler": {
+      "local": "yes", 
+      "name": "C compiler", 
+      "sort": 10, 
+      "tags": "compiler,lang-c"
+    }, 
+    "xopenme": {
+      "local": "yes", 
+      "name": "xOpenME library", 
+      "sort": 20, 
+      "tags": "lib,xopenme"
+    }
+  }, 
+```
+
+```
+  "run_deps": {
+    "lib-tensorflow": {
+      "local": "yes",
+      "name": "TensorFlow library",
+      "sort": 10,
+      "tags": "lib,tensorflow",
+      "no_tags":"vsrc"
+    },
+    "tensorflow-model": {
+      "local": "yes",
+      "name": "TensorFlow model (net and weights)",
+      "sort": 20,
+      "tags": "tensorflowmodel,native"
+    }
+  },
+```
+
+As a minimum, you just need to add a new sub-key such as "lib-tensorflow",
+a user friendly name such as "TensorFlow library",
+several tags for a given software detection plugin from above index
+(CK will use these tags to find related plugins)
+and an order of resolution of dependencies using "sort" key.
+
+You can also select version ranges with the following keys:
+```
+      "version_from": [1,64,0], # inclusive
+      "version_to": [1,66,0]    # exclusive
+```
+
+You can look at more complex examples in the meta information 
+of Caffe CUDA package: [https://github.com/dividiti/ck-caffe/blob/master/package/lib-caffe-bvlc-master-cuda-universal/.cm/meta.json meta.json]
 
 == Adding dependency on other repositories when reusing CK components ==
 
