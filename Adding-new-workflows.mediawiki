@@ -2,6 +2,8 @@
 
 ''Under preparation''
 
+== Introduction ==
+
 Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. 
 
 We strongly suggest you to check [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK CK basics] before moving further.
