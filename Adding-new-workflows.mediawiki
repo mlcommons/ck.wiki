@@ -153,12 +153,91 @@ $ ck run program:my-new-program
 == Updating program sources ==
 
 If you found a similar program with all necessary software dependencies, 
+you can now just update or change its sources for your own program.
+
+In such case, you may need to update the following keys in the meta.json of this program entry:
+
+* source files:
+```
+  "source_files": [
+    "susan.c"
+  ], 
+```
+
+* command line(s) to run program (see "run_cmd_main"):
+
+```
+  "run_cmds": {
+    "corners": {
+      "dataset_tags": [
+        "image", 
+        "pgm", 
+        "dataset"
+      ], 
+      "ignore_return_code": "no", 
+      "run_time": {
+        "run_cmd_main": "$#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -c" 
+      }
+    }, 
+    "edges": {
+      "dataset_tags": [
+        "image", 
+        "pgm", 
+        "dataset"
+      ], 
+      "ignore_return_code": "no", 
+      "run_time": {
+        "run_cmd_main": "$#BIN_FILE#$ $#dataset_path#$$#dataset_filename#$ tmp-output.tmp -e" 
+      }
+    }, 
+
+```
+
+Note that you can have more than one possible command line to run this program. 
+In such case, CK will ask you which one to use when you run this program.
+For example, this is used to perform model training ("train"), validation ("test")
+and image classification ("classify") in different AI programs in the CK
+such as tensorflow-classification or caffe-classification.
+
+You can also update meta.json keys related to program compilation and execution:
+```
+  "build_compiler_vars": {
+    "XOPENME": ""
+  }, 
+
+  "compiler_env": "CK_CC", 
+
+  "extra_ld_vars": "$<<CK_EXTRA_LIB_M>>$", 
+
+  "run_vars": {
+    "CT_REPEAT_MAIN": "1",
+    "NEW_VAR":"123"
+  }, 
+```
+
+Note that you can update environment variables when running a given program 
+in a unified way from the command line to customize your execution as follows:
+```
+$ ck run program:my-new-program --env.NEW_VAR=321
+```
+
+You can later expose different program parameters via environment for example
+to apply CK customizable autotuner as used in this 
+[https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/script/mobilenets-armcl-opencl/benchmark.py#L304 CK ReQuEST workflow] 
+to automatically explore (co-design) different MobileNets configurations in terms of speed, accuracy and costs.
+
+== Updating software dependencies ==
 
 
 
 
 
-== Next steps ==
+
+
+
+
+
+== Questions, comments and next steps ==
 
 Here we described just a small part of available and continuously extended CK functionality.
 We hope that users will help us improve this documentation or
