@@ -84,9 +84,10 @@ at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
 
 You are now ready to add your new CK workflow for example to compile and run some algorithm or benchmark.
 
-Since CK concept is about reusing and extending existing components, and building upon existing work,
-we first suggest you to look at this [http://cKnowledge.org/shared-programs.html program index] 
-in case someone already shared a related workflow!
+Since CK concept is about reusing and extending existing components with a common API 
+to build upon existing work, we first suggest you to look at this 
+[http://cKnowledge.org/shared-programs.html index of shared programs] 
+in case someone already shared the same or related workflow!
 
 
 
