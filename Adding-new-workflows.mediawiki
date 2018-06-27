@@ -80,7 +80,7 @@ can also obtain your repository and validate your changes or fix bugs in the sam
 Such methodology helps us automate and speed up [http://cTuning.org/ae artifact evaluation] 
 at [http://cKnowledge.org/request open ACM ReQuEST tournaments].
 
-== Implementing new CK workflow (program/benchmark) ==
+== Adding new CK workflows (programs, benchmarks) ==
 
 You are now ready to add your new CK workflow for example to compile and run some algorithm or benchmark.
 
@@ -88,6 +88,16 @@ Since CK concept is about reusing and extending existing components with a commo
 to build upon existing work, we first suggest you to look at this 
 [http://cKnowledge.org/shared-programs.html index of shared programs] 
 in case someone already shared the same or related workflow!
+
+If you found a similar program, for example "cbench-automotive-susan" 
+you can create a working copy of it in your new CK repository
+for further editing as follows:
+
+```
+$ ck pull repo:ctuning-programs 
+$ ck cp ctuning-programs:program:cbench-automotive-susan my_new_repo:program:my-copy-of-cbench-automotive-susan
+```
+
 
 
 

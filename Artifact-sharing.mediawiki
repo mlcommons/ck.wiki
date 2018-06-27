@@ -1,10 +1,22 @@
 &#91; [[Home|Home]] &#93;
 
-== News ==
+'''This page is outdated. Please check the following new resources:'''
 
-* Distinguished CGO'17 artifact was implemented by the University of Cambridge as a portable, reusable and customizable workflow with automatic cross-platform software installation and web-based experimental dashboard using CK ("Software Prefetching for Indirect Memory Accesses", Sam Ainsworth and Timothy M. Jones): [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub] , [http://ctuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf Paper with AE appendix and CK workflow] , [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard] , [https://michel-steuwer.github.io/About-CK CK concepts].
+* [[First-feeling|CK getting started guide (first feeling)]]
+* [https://michel-steuwer.github.io/About-CK CK basics]
+* [[Adding-new-workflows|Guide to add new CK workflows and other components]]
 
-* As a part of a new ACM taskforce on collaborative and reproducible research, we co-authored [http://www.acm.org/publications/policies/artifact-review-badging ACM's policy on Result and Artifact Review and Badging] and prepared [http://ctuning.org/ae/submission_extra.html Artifact Appendices] used at [http://sc17.supercomputing.org/submitters/technical-papers/reproducibility-initiatives-for-technical-papers/ Supercomputing'17].
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
 
 *  Michel Steuwer (University of Edinburgh) blogged about [https://michel-steuwer.github.io/About-CK CK concepts].
 
