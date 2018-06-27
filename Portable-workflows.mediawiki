@@ -238,13 +238,13 @@ It is done using a collection of "platform*" modules:
  $ ck ls module:platform* | sort
 ```
 
-For example, you can detect all platform properties as following:
+For example, you can detect all platform properties as follows:
 ```
  $ ck detect platform
 ```
 
 You can also share them with the community for collaborative benchmarking and experimentation
-as following:
+as follows:
 
 ```
  $ ck detect platform --exchange
