@@ -95,8 +95,8 @@ $ ck pull repo:ctuning-programs
 $ ck cp ctuning-programs:program:cbench-automotive-susan my-new-repo:program:my-copy-of-cbench-automotive-susan
 ```
 
-Now you have a working copy of CK "cbench-automotive-susan" program entry in your new repository which contains sources and 
-CK meta information about how to compile and run this program as described in [[First-feeling|CK getting started guide]]:
+Now you have a working copy of the CK "cbench-automotive-susan" program entry in your new repository which contains sources and 
+the CK meta information about how to compile and run this program as described in [[First-feeling|CK getting started guide]]:
 
 ```
 $ ck compile program:my-copy-of-cbench-automotive-susan --speed
