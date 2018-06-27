@@ -345,17 +345,19 @@ and adapt it to a user environment and software selection.
 == Questions, comments and next steps ==
 
 Here we described just a small part of available and continuously extended CK functionality.
-We hope that users will help us improve this documentation or
-write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
-about their CK experience and hints. You can also look at already shared examples
-and reuse their meta information similar to Wikipedia.
 
-We also continue standardizing, improving and automating CK framework, individual components and APIs.
-Feel free to get in touch with the [[Contacts|CK community]] if you have questions, comments or would like
-to participate in these community activities! Note that we also regularly help 
-our [http://cKnowledge.org/partners.html partners] 
+We now continue standardizing, improving and automating CK framework, individual components and APIs,
+but we also hope that you can help us improve this documentation or
+write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
+about your CK experience and hints. 
+
+We also regularly help our [http://cKnowledge.org/partners.html partners] 
 and end-users to reuse or improve existing CK components and implement new ones
-using CK Google group or CK slack channel!
+via CK Google group or CK slack channel - feel free to get in touch with the [[Contacts|CK community]] 
+if you have questions, comments or would like to participate in these community activities!
+
+
+
 
 
 
@@ -1213,89 +1215,4 @@ algorithms including recent DNN frameworks ([http://github.com/dividiti/ck-caffe
 [http://github.com/ctuning/ck-tensorflow TensorFlow] and others) which can be accessible 
 in a unified way via CK web services with JSON API, and can be easily
 integrated with your own AI-based projects.
-
-=== Implementing portable experiment crowdsourcing ===
-
-Integrated CK web-service with JSON API, also makes it relatively straightforward
-to record benchmarking and autotuning results in some remote server rather than 
-in the local repository of the user machine. 
-This should then be enough to start collaboratively benchmarking, tuning and 
-learning behavior of shared workloads across multiple systems provided by volunteers,
-exchange results via public (or private) repositories of knowledge, 
-and even classify and predict optimizations when enough knowledge is collected.
-
-We've implemented several several crowd-tuning scenarios such as 
-GCC and LLVM compiler flag multi-objective autotuning in a ''ck-crowdtuning'' repository.
-You can obtain it and start immediately participating in collaborative
-performance tuning via
-<pre>
- $ ck pull repo:ck-crowdtuning
- $ ck crowdtune program
-</pre>
-
-All the results are publicly shared in the CK-based public repository
-at [http://cknowledge.org/repo]. This dashboard is implemented 
-in a module ''program.optimization'' via ''show'' function which
-returns prepared HTML while cross-linking all available information
-in the repository about hardware, compilers, workloads and optimizations.
-
-Furthermore, unified JSON API of the CK web service allowed us to implement
-a simple Android application that can let volunteers use their mobile phones
-and tablets to participate in crowd-tuning. You can download this application
-via [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Google Play Store] 
-and get its sources at [https://github.com/ctuning/crowdsource-experiments-using-android-devices GitHub].
-In fact, this application is a universal framework for crowdsourcing experiments
-since it simply queries available public servers for available experiment packs,
-downloads and runs them, and then send required statistics back to the server.
-
-We now continue adding more collaborative optimization scenarios 
-such as OpenCL/CUDA/CPU-based library crowd-tuning (see our [http://github.com/dividiti/ck-caffe CK-based CAFFE DNN framework],
-[http://github.com/dividiti/gemmbench CK-GEMMBENCH]) and compiler bug detection 
-(see [https://github.com/ctuning/ck-clsmith CK-powered CLSMITH])
-with the help of the community, [http://dividiti.com dividiti] and the non-profit [http://cTuning.org cTuning foundation].
-
-We also started converting all our past research techniques to CK 
-to help the community not only reproduce our past research, but also build upon it 
-(see [http://github.com/ctuning/reproduce-milepost-project CK-powered MILEPOST GCC]
-and our [http://ctuning.org/reproducibility-wiki initiative on reproducible research]).
-
-The community also helps us add more realistic workloads (programs, benchmarks, kernels and datasets),
-collaboratively crowd-benchmark and crowd-tune them across as many platforms 
-as possible, continuously exchange optimization knowledge via our open repository 
-[http://cknowledge.org/repo], and then extrapolate it to suggest 
-how to build next generation of efficient self-tuning computer systems 
-while dramatically reducing development costs (see our [[Publications|publications]] for more details) -
-please join our collaborative effort!
-
-== Installing packages to env entries rather than CK_TOOLS ==
-
-By default, CK installs packages in the {USER dir}/CK_TOOLS directory,
-while creating an associate "env" entry in the CK "local" repository.
-
-However, we realized that it is actually possible to install packages
-directly in their CK "env" entries. In such case it is very easy to remove
-unused or outdated entries immediately with their installed packages!
-
-Therefore, we added such an experimental mode to install packages directly 
-to CK "env" entries rather than to CK_TOOLS directories. You can turn it on
-via 
-```
- $ ck setup kernel --var.install_to_env=yes
-```
-
-You can turn it off via
-```
- $ ck setup kernel --var.install_to_env=no
-```
-
-Note that when package installation starts (and not yet completed), 
-CK adds 'tmp' tag to a newly created entry. This means that if package 
-installation failed, you will still have a temporal env entry which can
-be easily deleted via
-```
- $ ck rm env:* --tags=tmp -f
-```
-
-
-
 
