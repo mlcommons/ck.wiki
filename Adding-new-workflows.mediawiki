@@ -457,7 +457,7 @@ using [http://cKnowledge.org/shared-soft-detection-plugins.html this index of sh
 and make a copy in your repository as follows:
 
 ```
-$ ck copy soft:lib.gmp my-new-repo:soft:lib.my-new-lib
+$ ck copy soft:lib.armcl my-new-repo:soft:lib.my-new-lib
  or
 $ ck copy soft:dataset.imagenet.train my-new-repo:soft:my-new-data-set
 ```
@@ -471,25 +471,28 @@ $ ck find soft:lib.my-new-lib
 
 ```
 {
-  "auto_detect": "yes", 
+  "auto_detect": "yes",
   "customize": {
-    "check_that_exists": "yes", 
-    "ck_version": 10, 
-    "env_prefix": "CK_ENV_LIB_GMP", 
+    "check_that_exists": "yes",
+    "ck_version": 10,
+    "env_prefix": "CK_ENV_LIB_ARMCL",
     "limit_recursion_dir_search": {
-      "linux": 3
-    }, 
+      "linux": 4,
+      "win": 4
+    },
     "soft_file": {
-      "linux": "libgmp.so"
-    }, 
+      "linux": "libarm_compute.a",
+      "win": "arm_compute.lib"
+    },
     "soft_path_example": {
-      "linux": ""
     }
-  }, 
-  "soft_name": "GMP library", 
+  },
+  "soft_name": "ARM Compute Library",
   "tags": [
-    "lib", 
-    "gmp"
+    "lib",
+    "arm",
+    "armcl",
+    "arm-compute-library"
   ]
 }
 ```
@@ -501,8 +504,8 @@ for the detected software in automatically generated "env.sh" or "env.bat",
 and "soft_file" keys to tell CK which unique file to search when 
 detecting this software.
 
-Next you may want to update "customize.py" in the new entry.
-It can have multiple functions which customize detection of software
+Next you may want to update [https://github.com/ctuning/ck-env/blob/master/soft/lib.armcl/customize.py "customize.py"] in the new entry.
+It can have multiple functions to customize detection of a given software
 and automatic generation of "env.sh" or "env.bat" when registering virtual Ck environment.
 
 There are many options and nuances so we suggest you to have a look 
@@ -511,13 +514,68 @@ we regularly explain users different features and help them add new software plu
 
 Briefly, "setup" function receives a full path to a found software file
 specified using above "soft_name" keys:
+
 ```
     cus=i.get('customize',{})
     fp=cus.get('full_path','')
 ```
 
+It is then used to prepare different environment variables with different paths (see "env" dictionary)
+as well as embedding commands directly to "env.sh" or "env.bat" using "s" string in the returned dictionary:
+
+```
+    return {'return':0, 'bat':s}
+```
+
+Here is a sample of a generated "env.sh" on a user machine:
+
+```
+#! /bin/bash
+# CK generated script
+
+if [ "$1" != "1" ]; then if [ "$CK_ENV_LIB_ARMCL_SET" == "1" ]; then return; fi; fi
+
+# Soft UOA           = lib.armcl (fc544df6941a5491)  (lib,arm,armcl,arm-compute-library,compiled-by-gcc,compiled-by-gcc-8.1.0,vopencl,vdefault,v18.05,v18,channel-stable,host-os-linux-64,tar
+get-os-linux-64,64bits,v18.5,v18.5.0)
+# Host OS UOA        = linux-64 (4258b5fe54828a50)
+# Target OS UOA      = linux-64 (4258b5fe54828a50)
+# Target OS bits     = 64
+# Tool version       = 18.05-b3a371b
+# Tool split version = [18, 5, 0]
+
+# Dependencies:
+. /home/fursin/CK/local/env/fd0d1d044f44c09b/env.sh
+. /home/fursin/CK/local/env/72fa25bd445a993f/env.sh
+
+export CK_ENV_LIB_ARMCL_LIB=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/install/lib
+export CK_ENV_LIB_ARMCL_INCLUDE=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/install/include
 
 
+export LD_LIBRARY_PATH="/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/install/lib":$LD_LIBRARY_PATH
+export LIBRARY_PATH="/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/install/lib":$LIBRARY_PATH
+
+export CK_ENV_LIB_ARMCL=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/install
+export CK_ENV_LIB_ARMCL_CL_KERNELS=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/src/src/core/CL/cl_kernels/
+export CK_ENV_LIB_ARMCL_DYNAMIC_CORE_NAME=libarm_compute_core.so
+export CK_ENV_LIB_ARMCL_DYNAMIC_NAME=libarm_compute.so
+export CK_ENV_LIB_ARMCL_LFLAG=-larm_compute
+export CK_ENV_LIB_ARMCL_LFLAG_CORE=-larm_compute_core
+export CK_ENV_LIB_ARMCL_SRC=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/src
+export CK_ENV_LIB_ARMCL_SRC_INCLUDE=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/src/include
+export CK_ENV_LIB_ARMCL_STATIC_CORE_NAME=libarm_compute_core.a
+export CK_ENV_LIB_ARMCL_STATIC_NAME=libarm_compute.a
+export CK_ENV_LIB_ARMCL_TESTS=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/src/tests
+export CK_ENV_LIB_ARMCL_UTILS=/home/fursin/CK-TOOLS/lib-armcl-opencl-18.05-gcc-8.1.0-linux-64/src/utils
+
+export CK_ENV_LIB_ARMCL_SET=1
+```
+
+All these environment variables will be exposed to the CK program compilation and execution flow
+if this software dependency is seleted in program meta description.
+ 
+Note that it is in our plans to standardize and document this process with out CK consortium and partners.
+
+You can also look at how this functionality is implemented in the [https://github.com/ctuning/ck-env/blob/master/module/soft/module.py soft module].
 
 == Adding new CK packages ==
 
