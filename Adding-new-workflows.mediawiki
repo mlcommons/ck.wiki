@@ -150,6 +150,11 @@ in your new repository with software dependencies on TensorFlow AI framework and
 $ ck run program:my-new-program
 ```
 
+Note that you can later make your own program a template by adding the following key to its meta.json file:
+```
+  "template": "yes"
+```
+
 == Updating program sources ==
 
 If you found a similar program with all necessary software dependencies, 
@@ -462,6 +467,11 @@ $ ck copy soft:lib.armcl my-new-repo:soft:lib.my-new-lib
 $ ck copy soft:dataset.imagenet.train my-new-repo:soft:my-new-data-set
 ```
 
+Alternatively, you can add a new soft entry and CK will ask you to select the most close template:
+```
+$ ck add my-new-repo:soft:my-new-data-set
+```
+
 You must then update related keys in the ".cm/meta.json" of the new entry 
 which you can find as follows:
 
@@ -503,6 +513,22 @@ You must update "tags" for your new software,
 for the detected software in automatically generated "env.sh" or "env.bat",
 and "soft_file" keys to tell CK which unique file to search when 
 detecting this software.
+
+Instead of "soft_file" dictionary, you can sometimes use a universal (portable) string
+as follows:
+```
+    "soft_file_universal": "libGL$#file_ext_dll#$",
+```
+
+where CK will substitute "file_ext_dll" with "dll" key from "file_extensions" dictionary
+in the target OS (see example for [https://github.com/ctuning/ck-env/blob/master/os/linux-64/.cm/meta.json#L38 64-bit Linux]
+and [https://github.com/ctuning/ck-env/blob/master/os/windows-64/.cm/meta.json#L33 64-bit Windows]).
+
+You can tell CK to detect a given soft for a different target such as Android as follows:
+```
+$ ck detect soft:compiler.gcc.android.ndk --target_os=android21-arm64
+$ ck detect soft --tags=compiler,android,ndk,llvm --target_os=android21-arm64
+```
 
 Next you may want to update [https://github.com/ctuning/ck-env/blob/master/soft/lib.armcl/customize.py "customize.py"] in the new entry.
 It can have multiple functions to customize detection of a given software
