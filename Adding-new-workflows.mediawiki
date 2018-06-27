@@ -307,7 +307,6 @@ of Caffe CUDA package: [https://github.com/dividiti/ck-caffe/blob/master/package
 
 In such case, if another user pulls your repository, CK will automatically pull all other required CK repositories!
 
-
 When CK compiles or runs programs, it first automatically resolves all software dependencies.
 After a required software is detected it is registered in the CK virtual environment
 (see this [[First-feeling|getting started guide]]) and ''env.sh'' or ''env.bat'' batch scripts
@@ -318,12 +317,17 @@ and pass them either to a compile script or to a final program.
 The CK program can then use all these variable to customize its execution
 and adapt it to a user environment and software selection.
 
+== Adding new CK software detection plugins ==
+              
+If CK plugin doesn't exist for the software you need, you can add your own CK software detection plugin
+either in your own repository or in a public [https://cKnowledge.org/shared-repos.html#ck-env ck-env]
+or [http://cKnowledge.org/shared-repos.htlm#ck-math] repository.
 
 
 
 
 
-
+== Adding new CK packages ==
 
 
 
@@ -344,11 +348,11 @@ and adapt it to a user environment and software selection.
 
 == Questions, comments and next steps ==
 
-Here we described just a small part of available and continuously extended CK functionality.
+Here we could describe just a small part of available CK functionality.
 
 We now continue standardizing, improving and automating CK framework, individual components and APIs,
-but we also hope that you can help us improve this documentation or
-write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
+but we also hope that you can help us improve this documentation 
+or write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
 about your CK experience and hints. 
 
 We also regularly help our [http://cKnowledge.org/partners.html partners] 
@@ -487,6 +491,8 @@ using CK ''env'' module as describe in the next section.
 
 We would like to thank the community for sharing more and more of such
 software descriptions - any help is very welcome!
+
+
 
 === Setting up software environment ===
 
