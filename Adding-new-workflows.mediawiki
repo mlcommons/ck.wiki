@@ -636,11 +636,6 @@ configured for building using cmake:
 $ ck cp package:lib-protobuf-3.5.1-host my-new-repo:package:my-new-lib
 ```
 
-Then you need to update ".cm/meta.json" of a new package:
-```
-$ ck find package:my-new-lib
-```
-
 Most importantly, you first need to connect this package with a related software detection plugin,
 for example with "soft:lib.my-new-lib" created in the previous section. Find its Unique CK ID
 as follows:
@@ -654,6 +649,24 @@ to the package meta and add extra tags specifying a version.
 Just see examples of existing tags in existing packages 
 such as [https://github.com/ctuning/ck-math/blob/master/package/lib-armcl-opencl-18.05/.cm/meta.json lib-armcl-opencl-18.05] 
 and [https://github.com/ctuning/ck-env/blob/master/package/compiler-llvm-6.0.0-universal/.cm/meta.json compiler-llvm-6.0.0-universal].
+
+Alternatively, you can add a new package using existing templates
+while specifying a related software plugin in the command line as follows:
+
+```
+$ ck add my-new-repo:package:my-new-lib --soft=lib.my-new-lib
+```
+
+In such case, CK will automatically substitute correct values for "soft_uoa" and "tags"!
+
+Then you need to update ".cm/meta.json" of a new package:
+```
+$ ck find package:my-new-lib
+```
+
+
+
+
 
 After that, you need to update other keys in the package meta to customize downloads and building (not required
 when you download binary packages such as LLVM compiler or different AI models):
@@ -720,7 +733,8 @@ we always help CK users to add new packages!
 
 == Questions, comments and next steps ==
 
-We now continue standardizing, improving and automating CK framework, individual components and APIs,
+We now continue standardizing, improving and automating CK framework, individual components and APIs
+(see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ACM ReQuEST-ASPLOS'18 report]), 
 but we also hope that you can help us improve this documentation 
 or write blog articles similar to [https://michel-steuwer.github.io/About-CK this one] 
 about your CK experience and hints. 
