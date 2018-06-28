@@ -609,117 +609,118 @@ You can also look at how this functionality is implemented in the [https://githu
 
 == Adding new CK packages ==
 
+Whenever a required software is not found, CK will automatically search
+for [http://cKnowledge.org/shared-packages.html existing CK packages] with the same tags.
 
+CK package module provides a unified JSON API to automatically install, rebuild and mix a given software 
+with already installed software in a portable way across Linux, Windows, MacOS and Android.
+Basically it is a unified front-end for other download or build tools such as wget, make, cmake, scons, EasyBuild, Spack, etc.
 
+If CK packages for a given software are not found, CK will print notes from an "install.txt" file
+from a given software detection plugin about how to install such package manually 
+as shown in this [https://github.com/ctuning/ck-env/blob/master/soft/compiler.cuda/install.txt example]
+for CUDA compiler.
 
+However, you may be interested to provide a related CK package for such software to automate
+installation and to let the community reuse it (unless you make a private CK package for your own workgroup).
 
+Similar to CK software detection plugins, you must find the most close package 
+from this [http://cKnowledge.org/shared-packages.html index of shared CK packages]
+and make a copy in your repository (unless you want to share it immediately with the community
+in already [http://cKnowledge.org/shared-repos.html existing CK repositories]):
 
+```
 
+For example, let's copy Protobuf library which is downloaded as tgz archive and
+configured for building using cmake:
 
+```
+$ ck cp package:lib-protobuf-3.5.1-host my-new-repo:package:my-new-lib
+```
 
+Then you need to update ".cm/meta.json" of a new package:
+```
+$ ck find package:my-new-lib
+```
 
+Most importantly, you first need to connect this package with a related software detection plugin,
+for example with "soft:lib.my-new-lib" created in the previous section. Find its Unique CK ID
+as follows:
+```
+$ ck info soft:lib.my-new-lib
+```
+and add this UID to the "soft_uoa" of the package meta.
 
+Next, copy/paste *the same* tags from the meta information of the soft plugin
+to the package meta and add extra tags specifying a version. 
+Just see examples of existing tags in existing packages 
+such as [https://github.com/ctuning/ck-math/blob/master/package/lib-armcl-opencl-18.05/.cm/meta.json lib-armcl-opencl-18.05] 
+and [https://github.com/ctuning/ck-env/blob/master/package/compiler-llvm-6.0.0-universal/.cm/meta.json compiler-llvm-6.0.0-universal].
 
+After that, you need to update other keys in the package meta to customize downloads and building (not required
+when you download binary packages such as LLVM compiler or different AI models):
 
-
-
-
-
-Whenever a required software is not found, rather then asking a user 
-to install it, we've implemented a CK functionality to automatically
-attempt to install it using '''package''' module.
-
-''Package'' entries describe how to install a specific version of a given software 
-using ''install.sh'' script on a Linux host or ''install.bat'' on a Windows host.
-Entries may even contain a package for this software or contain instructions about
-how to download it (using ''wget'' or ''git'' for example). 
-
-For example, you can list all available packages in the public ''ck-caffe'' GitHub repository 
-(intended to unify benchmarking and optimization of a [http://caffe.berkeleyvision.org Caffe Deep Learning framework]
-across multiple platforms) via
-<pre>
- $ ck pull repo --url=https://github.com/dividiti/ck-caffe
- $ ck list ck-caffe:package:*
-</pre>
-
-You can also list only packages related to Caffe via
-<pre>
- $ ck search package --tags=caffe
-</pre>
-
-or related to Caffe models via
-<pre>
- $ ck list package:*caffemodel*
-</pre>
-
-You can then install a required packages simply as follows:
-<pre>
- $ ck install package:caffemodel-bvlc-googlenet
- $ ck install package:imagenet-2012-val
- $ ck install package:lib-caffe-bvlc-master-cuda
-</pre>
-
-Note, that if a package has other software dependencies, CK will attempt
-to automatically detect and register or install them too!
-
-You may see a meta description of a ''imagenet-2012-val'' package as follows:
-<pre>
- $ ck load package:imagenet-2012-val --min
-</pre>
-
-Similarly to ''soft'' entries, we also attempted to use keys as self-explanatory as possible in the ''package'' entries:
-
-<pre>
-{
-  "check_exit_status": "yes",
-  "customize": {
-    "extra_dir": "",
-    "force_ask_path":"yes",
-    "no_os_in_suggested_path": "yes", 
-    "no_ver_in_suggested_path": "yes", 
-    "install_env": {
-       "IMAGENET_VAL_URL":"http://www.image-net.org/challenges/LSVRC/2012/nnoupb/ILSVRC2012_img_val.tar",
-       "IMAGENET_VAL_MD5":"29b22e2961454d5413ddabcf34fc5622"
+```
+   "install_env": {
+      "CMAKE_CONFIG": "Release",
+      "PACKAGE_AUTOGEN": "NO",
+      "PACKAGE_BUILD_TYPE": "cmake",
+      "PACKAGE_CONFIGURE_FLAGS": "-Dprotobuf_BUILD_TESTS=OFF",
+      "PACKAGE_CONFIGURE_FLAGS_LINUX": "-DCMAKE_INSTALL_LIBDIR=lib",
+      "PACKAGE_CONFIGURE_FLAGS_WINDOWS": "-DBUILD_SHARED_LIBS=OFF -Dprotobuf_MSVC_STATIC_RUNTIME=OFF",
+      "PACKAGE_FLAGS_LINUX": "-fPIC",
+      "PACKAGE_NAME": "v3.5.1.tar.gz",
+      "PACKAGE_NAME1": "v3.5.1.tar",
+      "PACKAGE_NAME2": "v3.5.1",
+      "PACKAGE_RENAME": "YES",
+      "PACKAGE_SUB_DIR": "protobuf-3.5.1",
+      "PACKAGE_SUB_DIR1": "protobuf-3.5.1/cmake",
+      "PACKAGE_UNGZIP": "YES",
+      "PACKAGE_UNTAR": "YES",
+      "PACKAGE_UNTAR_SKIP_ERROR_WIN": "YES",
+      "PACKAGE_URL": "https://github.com/google/protobuf/archive",
+      "PACKAGE_WGET": "YES"
     },
-    "version": "2012"
-  },
-  "deps": {
-  },
-  "need_cpu_info": "no",
+    "version": "3.5.1"
+```
+
+You also need to describe other software dependencies if needed using "deps" dictionary.
+
+You must also describe the file which will be downloaded or created at the end of
+package installation process using "end_full_path" key:
+
+```
   "end_full_path": {
-    "linux": "ILSVRC2012_val_00000001.JPEG"
-  }, 
-  "process_script": "install",
-  "soft_uoa": "ff47fc6a33b4b03b",
-  "suggested_path": "dataset-imagenet-ilsvrc2012-val",
-  "tags": [
-    "dataset", 
-    "imagenet", 
-    "raw",
-    "val",
-    "caffe",
-    "ilsvrc2012"
-  ]
-}
-</pre>
+    "linux": "install$#sep#$lib$#sep#$libprotobuf.a",
+    "win": "install\\lib\\libprotobuf.lib"
+```
 
-Note, that ''soft_uoa'' points to the UID of the related ''soft'' entry for this package 
-to let CK automatically set up and register environment after this package is installed.
-By default, packages are installed in the $HOME/CK-TOOLS directory on Linux or %USERPROFILE%\CK-TOOLS
-on Windows.
+At the end of package installation, CK will check if this file was created,
+and will pass it to software detection plugin to register CK virtual environment -
+this fully automates the process of rebuilding required environment
+for a given workflow using CK!
 
-You can also see the installation script as follows:
-<pre>
- $ cat `ck find package:imagenet-2012-val`/install.sh
-</pre>
+Yet again, we could describe only a tiny part of all available functionality of
+the CK package manager. In the past 4 years we added many practical features
+based on the feedback from our [http://cKnowledge.org/partners.html partners]
+and end-users. Feel free to look at existing packages and reuse them:
 
-You can help the community by sharing more packages using above example as a template!
+* [https://github.com/ctuning/ck-env/tree/master/package/compiler-llvm-6.0.0-universal compiler-llvm-6.0.0-universal]
+* [https://github.com/ctuning/ck-env/tree/master/package/compiler-llvm-5.0.1-spack-linux compiler-llvm-5.0.1-spack-linux]
+* [https://github.com/ctuning/ck-math/blob/master/package/lib-armcl-opencl-18.05 lib-armcl-opencl-18.05]
+* [https://github.com/ctuning/ck-math/tree/master/package/lib-boost-1.66.0 lib-boost-1.66.0]
+* [https://github.com/ctuning/ck-math/tree/master/package/lib-opencv-3.3.0 lib-opencv-3.3.0]
+* [https://github.com/dividiti/ck-caffe/tree/master/package/caffemodel-bvlc-googlenet-fast-mirror caffemodel-bvlc-googlenet-fast-mirror]
+* [https://github.com/dividiti/ck-caffe/tree/master/package/imagenet-2012-val-lmdb-320 imagenet-2012-val-lmdb-320]
+* [https://github.com/dividiti/ck-caffe/tree/master/package/lib-caffe-bvlc-master-cuda-universal lib-caffe-bvlc-master-cuda-universal]
+* [https://github.com/ctuning/ck-tensorflow/tree/master/package/dataset-kitti-min dataset-kitti-min]
+* [https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-1.8.0-cuda lib-tensorflow-1.8.0-cuda]
+* [https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tflite-1.7.0-src-static lib-tflite-1.7.0-src-static]
 
-
+Don't hesitate to contact the [[Contacts|CK community]] if you have problems and questions -
+we always help CK users to add new packages!
 
 == Questions, comments and next steps ==
-
-Here we could describe just a small part of available CK functionality.
 
 We now continue standardizing, improving and automating CK framework, individual components and APIs,
 but we also hope that you can help us improve this documentation 

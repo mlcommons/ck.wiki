@@ -235,6 +235,25 @@ $ ck pull repo:ck-crowdtuning
 $ ck crowdtune program:cbench-automotive-susan
 ```
 
+You can also invoke CK from your own Python scripts using one unified access function.
+For example you can run above program:caffe from a Python script as follows:
+
+```
+import ck.kernel as ck
+
+r=ck.access({'action':'run',
+             'module_uoa':'program',
+             'data_uoa':'caffe',
+             'cmd_key':'classify',
+             'out':'con'})
+if r['return']>0: ck.err(r)
+
+print (r)
+```
+
+You can also reuse [http://cKnowledge.org/ck-kernel-functions.html CK kernel productivity functions] 
+which we made portable across Python 2 and 3, and different OS and platforms!
+
 Finally, you can check a complex SW/HW co-design workflow implemented and unified
 using CK for image classification using deep learning on ARM GPU platforms: https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl
 
