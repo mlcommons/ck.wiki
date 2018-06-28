@@ -21,7 +21,7 @@ and the distinguished artifact/workflow from the [http://cgo.org/cgo2017 ACM CGO
 
 == Creating new CK repository ==
 
-If you plan to contribute to already [http://cKnowledge.org/shared-repos.htlm existing CK repositories]
+If you plan to contribute to already [http://cKnowledge.org/shared-repos.html existing CK repositories]
 you can skip this subsection. Otherwise, you need to manually create a new dummy CK repository
 (we are gradually automating this process and plan to make a GUI-based front-end too).
 
@@ -459,7 +459,7 @@ as described further.
 
 If CK plugin doesn't exist for the software you need, you can add your own CK software detection plugin
 either in your own repository or in a public [https://cKnowledge.org/shared-repos.html#ck-env ck-env]
-or [http://cKnowledge.org/shared-repos.htlm#ck-math] repository.
+repository.
 
 You must first find already existing software detection plugin of a similar type
 using [http://cKnowledge.org/shared-soft-detection-plugins.html this index of shared CK plugins],
