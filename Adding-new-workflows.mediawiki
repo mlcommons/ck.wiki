@@ -627,9 +627,7 @@ installation and to let the community reuse it (unless you make a private CK pac
 Similar to CK software detection plugins, you must find the most close package 
 from this [http://cKnowledge.org/shared-packages.html index of shared CK packages]
 and make a copy in your repository (unless you want to share it immediately with the community
-in already [http://cKnowledge.org/shared-repos.html existing CK repositories]):
-
-```
+in already [http://cKnowledge.org/shared-repos.html existing CK repositories]).
 
 For example, let's copy Protobuf library which is downloaded as tgz archive and
 configured for building using cmake:
