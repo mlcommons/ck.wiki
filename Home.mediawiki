@@ -35,7 +35,7 @@
 *** [https://github.com/ctuning/ck-env/tree/master/os Shared descriptions of operating systems]
 *** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
 *** [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
-**** [http://cKnowledge.org/ck-kernel-functions.html Reusable pProductivity functions in the CK kernel]
+**** [http://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** '''[[Customization|Customizing CK]]'''
