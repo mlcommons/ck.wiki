@@ -21,7 +21,10 @@ to create a "a Collective Knowledge workflow for collaborative research into mul
 * [http://cKnowledge.org/rpi-crowd-tuning interactive report with interactive graphs]
 * [https://arxiv.org/abs/1801.08024 ArXiv PDF]
 
-We did not yet automate creation of such interactive reports and graphs but you can already check how it's done and reuse components from the following repositories used to generate above report:
+We did not yet have time and resources to automate the creation 
+of such interactive reports and graphs but you can already check 
+how it's done and reuse components from the following repositories 
+used to generate above report:
 * https://github.com/dividiti/ck-rpi-optimization
 * https://github.com/ctuning/ck-rpi-optimization-results
 
@@ -30,6 +33,9 @@ See [https://github.com/ctuning/ck-rpi-optimization-results/tree/master/dissemin
 [https://github.com/ctuning/ck-rpi-optimization-results/tree/master/graph CK graphs],
 [https://github.com/ctuning/ck-rpi-optimization-results/tree/master/script CK scripts],
 and [https://github.com/ctuning/ck-rpi-optimization-results/tree/master/slide CK slides].
+
+You can also get in touch with the [[Contacts|CK community]] via mailing list or Slack channel -
+we regularly help our users there.
 
 == Interactive graphs ==
 
