@@ -38,6 +38,7 @@
 **** [http://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
+** [[Interactive-articles|Preparing interactive articles]]
 ** '''[[Customization|Customizing CK]]'''
 
 * [[Development|CK specification and development]]
