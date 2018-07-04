@@ -9,9 +9,8 @@
 ** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest CK publication with a practical use-case'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
 ** [[Publications|All publications about CK (motivation, long-term vision and use cases)]]
 ** [https://michel-steuwer.github.io/About-CK '''CK basics by end-users''']
-** [[Glossary|CK glossary and abbreviations]]
 
-* Practical use cases
+* Practical use cases from the community
 ** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
 ** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
 
@@ -38,10 +37,12 @@
 **** [http://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
-** [[Interactive-articles|Preparing interactive articles]]
+** [[Unifying-predictive-analytics|Unifying predictive analytics]]
+** [[Interactive-articles|Generating (interactive) articles]]
 ** '''[[Customization|Customizing CK]]'''
 
 * [[Development|CK specification and development]]
+* [[Glossary|CK glossary and abbreviations]]
 
 * '''[[Contacts|Contact us]]'''
 
