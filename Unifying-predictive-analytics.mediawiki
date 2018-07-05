@@ -1,73 +1,95 @@
 &#91; [[Home|Home]] &#93;
 
-''Please do not forget to check Getting Started Guides [[Getting-started-guide|Part 1]] and [[Portable-workflows|Part 2]] to understand main CK concepts!''
-
-This document can be outdated - please check the [http://cKnowledge.org/rpi-crowd-tuning latest report on CK machine learning and autotuning workflows].
+''Please do not forget to check [[First-feeling|CK getting started guide]] and [[Portable-workflows|Portable CK workflows]].''
 
 == Introduction ==
 
-JSON API of CK modules allows users to expose ''features'',
-''choices'', ''characteristics'' and a ''state'' from the information flow,
-and model behavior of any object  as a function of ''features'', ''choices''
-and the ''state'' (see papers [http://cKnowledge.org/rpi-crowd-tuning 1],
-[http://hal.inria.fr/hal-01054763 2] and [http://arxiv.org/abs/1506.06256 3]).
+During our research on [https://scholar.google.com/citations?user=IwcnpkwAAAAJ machine learning based compilation and optimizations]
+we had a need to extract numerous features and evaluate many
+different models implemented in different frameworks. This was
+a daunting task particularly since frameworks and APIs were
+changing all the time, were often not compatible with each
+other, used different formats, and were not automated.
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
+One of the reasons to implement CK framework was to unify and automate this process
+across different platforms and operating systems including Linux, Windows and MacOS
+(and Android via CK web services). 
 
-Therefore, we've also implemented a universal machine learning module ''model''
-with 3 functions ''build'' (to build a predictive model), 
-''validate'' (to cross-validate new models) and ''use''
-to predict values or classes (such as optimizations).
+We therefore implemented a universal machine learning module 
+[http://cKnowledge.org/shared-modules.html#model ''model'']
+with a JSON API and with with 3 functions:
+* ''build'' - building (training) a predictive model
+* ''validate'' - cross-validating (testing) new model
+* ''use'' - using model to predict values or classes
 
 It is available in the ''ck-analytics'' repository and attempts
 to unify various available regression and classification algorithms
-under one API which users can embed into their pipelines.
-
-Furthermore, after we've opened the first machine learning web service
-with JSON at the [http://cTuning.org cTuning.org] to predict optimizations,
-this approach gained popularity, and we've naturally extended 
-this concept with the help of a simple web server integrated with CK. 
-
-For example, [http://cknowledge.org/repo our live repo]
-provides an access to all above ML techniques via CK web service with unified JSON API!
-
-At the same time, we work with the community to gradually add more machine learning 
-algorithms including recent DNN frameworks ([http://github.com/dividiti/ck-caffe Caffe], 
-[http://github.com/ctuning/ck-tensorflow TensorFlow] and others) which can be accessible 
-in a unified way via CK web services with JSON API, and can be easily
-integrated with your own AI-based projects.
-
-Next we will demonstrate how to build a very simple decision tree using CK, 
-how to validate it, and how to use it to predict new values.
-
-== Dependencies ==
-
-CK uses the following Python modules for predictive analytics: ''sklearn'', ''math'', ''matplotlib'', ''numpy'', ''pandas''.
-If you use [https://www.continuum.io/downloads Anaconda Scientific Python], 
-you will have most of those packages already installed.
-
-We also require ''dot'' tool to visualize decision trees.
-
-== Obtaining artifacts ==
-
-You can obtain CK repository with various predictive analytics capabilities
-(currently via scikit-learn or R) as follows:
+under one JSON API which users can embed into their pipelines.
+You can install it as follows:
 
 <pre>
  $ ck pull repo:ck-analytics
 </pre>
 
-== Finding demo entry ==
+The idea is to expose ''features'', ''choices'', ''characteristics'' 
+and a ''state'' in all CK components in a unified way. In such case,
+it is possible to model behavior within CK workflows (pipelines)
+as a function of ''features'', ''choices'' and the ''state''.
 
-You can find a prepared demo entry via
+[[https://github.com/ctuning/ck-guide-images/blob/master/image-pipelines2.png]]
+
+As a practical use case, we applied this approach to compiler
+autotuning and crowd-tuning 
+(see [http://cKnowledge.org/rpi-crowd-tuning interactive CK report sponsored by Raspberry Pi foundation]) 
+and benchmarking, autotuning and co-design of Pareto-efficient software/hardware stack for deep learning 
+(see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf report from ACM ReQuEST tournaments]).
+
+Furthermore, such approach helps to [http://cKnowledge.org/repo crowdsource learning and optimization] 
+across multiple devices provided by volunteers.
+
+Next we will describe several demos including how to build a simple decision tree using CK, 
+how to validate it, and how to use it to predict new values.
+
+== Prerequisites ==
+
+Besides [https://github.com/ctuning/ck CK] you may need to install the following Python packages:
+''sklearn'', ''math'', ''matplotlib'', ''numpy'', ''pandas'':
 <pre>
- $ ck find demo:ml-decision-tree
+ $ pip install sklearn math matplotlib numpy pandas
 </pre>
 
-This CK entry has several scripts to build, validate and reuse decision
+You also need to install ''dot'' tool if you would like to visualize decision trees.
+
+We plan to automate installation of these dependencies via 
+[http://cKnowledge.org/shared-packages.htlm CK packages] 
+soon.
+
+If you plan to use TensorFlow, you can already install it via CK packages
+from  [http://cKnowledge.org/shared-repos.html#ck-tensorflow ck-tensorflow] repository:
+
+<pre>
+ $ ck pull repo:ck-tensorflow
+ $ ck install package --tags=lib,tensorflow
+</pre>
+
+Finally, if you plan to use models via R, you need to install R language.
+
+== CK demo entries ==
+
+You can find available CK demo entries as follows:
+<pre>
+ $ ck search ck-analytics:demo:* | sort
+</pre>
+
+You can then find a path to a given demo entry as follows:
+<pre>
+ $ ck find demo:{name from above list}
+</pre>
+
+Each CK entry has several scripts to build, validate and reuse decision
 tree from a simple JSON input file (asked in ticket [https://github.com/ctuning/ck/issues/31 #31]).
 
-== Understanding input ==
+== Preparing input ==
 
 Our input file to build a model is ''model-input.json'':
 <pre>
@@ -185,13 +207,14 @@ Note, that you can record model in CK entry to be shared and reused as demonstra
 * ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
-== Article ==
+== Real use cases ==
 
-You can find example of above decision trees in our project to enable run-time adaptation 
-for OpenCL libraries on architecture with CPU and GPU depending on the dataset and hardware features:
+You can find examples of above decision trees in our project on autotuning and run-time adaptation 
+of compilers and libraries depending on program, dataset and hardware features:
 
-* [ http://cknowledge.org/interactive-report Interactive report]
-* [ http://bit.ly/ck-date16 DATE'16]
+* [http://cKnowledge.org/crowd-tuning compiler autotuning and crowd-tuning]
+* [http://cknowledge.org/interactive-report CPU/GPU run-time adaptation]
+* [http://bit.ly/ck-date16 CK introduction]
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/image-hog-model-sklearn-dtc4.model.png]]
 
