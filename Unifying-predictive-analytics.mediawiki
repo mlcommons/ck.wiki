@@ -79,8 +79,12 @@ Finally, if you plan to use models via R, you need to install R language.
 
 You can find available CK demo entries as follows:
 <pre>
- $ ck search ck-analytics:demo:* | sort
+ $ ck search ck-analytics:demo:ml-* | sort
 </pre>
+
+* ''ml-decision-tree'' - decision tree predicting 1 class (true/false)
+* ''ml-decision-tree-multi'' - decision tree predicting multiple classes
+* ''ml-dnn-classifier-multi'' - DNN classifier (currently via TensorFlow) predicting multiple classes
 
 You can then find a path to a given demo entry as follows:
 <pre>
@@ -90,7 +94,9 @@ You can then find a path to a given demo entry as follows:
 Each CK entry has several scripts to build, validate and reuse decision
 tree from a simple JSON input file (asked in ticket [https://github.com/ctuning/ck/issues/31 #31]).
 
-== Preparing input ==
+== 1-class decision tree example ==
+
+=== Preparing input ===
 
 Our input file to build a model is ''model-input.json'':
 <pre>
@@ -140,31 +146,31 @@ Our input file to build a model is ''model-input.json'':
 }
 </pre>
 
-== Building model ==
+=== Building model ===
 
-You can build a model using prepared script ''model-sklearn-dtc-build.bat'' or via
+You can build a model using prepared script ''model-sklearn-dtc-build.bat'' or directly using CK as follows:
 <pre>
  $ ck build model @model-input.json
 </pre>
 
-You should normally see the following new and model-related files in this directory:
+You should normally see the following output files in your current directory:
 * ''model-sklearn-dtc.model.obj'' - model (python internal format)
-* ''model-sklearn-dtc.model.pdf'' - decision tree in pdf format (can be embedded to papers)
-* ''model-sklearn-dtc.model.png'' - decision tree as png image (can be embedded to web papers)
-* ''model-sklearn-dtc.model.dot'' - decision tree in dot format
-* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive programs and compilers]
+* ''model-sklearn-dtc.model.pdf'' - decision tree in PDF (can be embedded to papers)
+* ''model-sklearn-dtc.model.png'' - decision tree as PNG image (can be embedded to web papers)
+* ''model-sklearn-dtc.model.dot'' - decision tree in DOT (Graphviz) format
+* ''model-sklearn-dtc.model.decision_tree.json'' - decision tree in the CK format - can be later converted to C to be integrated [http://cknowledge.org/repo/web.php?wcid=29db2248aba45e59:cd11e3a188574d80 with adaptive programs and compilers]
 
 If you had categorical feature dimensions such as in our example, CK will make an internal conversion to 
 float. However, you may want to do it on your side to keep consistency between experiments.
 
-== Validating model ==
+=== Validating model ===
 
-You can validate your new model using prepared script ''model-sklearn-dtc-validate.bat'' or via
+You can validate your new model using prepared script ''model-sklearn-dtc-validate.bat'' or directly using CK as follows:
 <pre>
  $ ck validate model @model-input.json
 </pre>
 
-For each feature vector, you should see the oracle and predicted value together with ''overall prediction rate'' and RMSE:
+You should now see the oracle and predicted value together with ''overall prediction rate'' and RMSE for each input feature vector:
 
 <pre>
 1) [20, "O3"] => False False 
@@ -176,14 +182,15 @@ Prediction rate = 100.000%
 Mispredictions =  0 out of 3
 </pre>
 
-== Using model ==
+=== Using model ===
 
-Now you can use model to predict values based on some new (unseen) features. You can check it via prepared script ''model-sklearn-dtc-use.bat'' or from CMD:
+Now you can use generated model to predict values based on new (previously unseen) features. 
+You can check it via prepared script ''model-sklearn-dtc-use.bat'' or from the command line as follows:
 <pre>
  $ ck use model @model-input-use.json
 </pre>
 
-where ''model-input-use.json'' contains crated model file (without extension) and feature vector (not that you should now use floats instead of strings) as follows
+where ''model-input-use.json'' contains a name of the created model file (without extension) and a new feature vector (note that you should now use floats instead of strings) as follows:
 <pre>
  {
   "features": [10, 1], 
@@ -194,7 +201,7 @@ where ''model-input-use.json'' contains crated model file (without extension) an
  }
 </pre>
 
-As an output, you should received the following prediction
+You should see the output similar to the one below:
 <pre>
 Features:
   ft0 -> 10
@@ -203,12 +210,12 @@ Prediction:
   [True]
 </pre>
 
-Note, that you can record model in CK entry to be shared and reused as demonstrated in the following scripts:\
+Note, that you can record model in the CK entry to be shared and reused as demonstrated in the following scripts:\
 * ''model-sklearn-dtc-build-and-record.bat'' - will record above model files to CK ''model:demo-ml-decision-tree'' entry
 * ''model-sklearn-dtc-validate-from-recorded.bat'' - will validate model from CK ''model:demo-ml-decision-tree'' entry
 * ''model-sklearn-dtc-use-from-recorded.bat'' - will be making prediction using model from CK ''model:demo-ml-decision-tree'' entry
 
-== Real use cases ==
+== Real use cases of unified predictive analytics via CK ==
 
 You can find examples of above decision trees in our project on autotuning and run-time adaptation 
 of compilers and libraries depending on program, dataset and hardware features:
@@ -223,12 +230,10 @@ of compilers and libraries depending on program, dataset and hardware features:
 
 Our long term vision is to make experimentation and predictive analytics 
 simpler for researchers and easily accessible via CK web services
-with JSON API. It should help liberate researchers and engineers from manual tasks 
-while using collective wisdom to improve predictions by finding and sharing missing
-features, selecting more appropriate models for a given task or existing
-modeling algorithms. Please check out the following papers with our 
-long-term vision [http://cKnowledge.org/rpi-crowd-tuning 1], [http://arxiv.org/abs/1506.06256 2], 
-[http://hal.inria.fr/hal-01054763 3] and [http://bit.ly/ck-date16 4] for further details.
+with JSON API thus accelerating adoption of AI/ML as described in 
+our [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf ACM ReQuEST-ASPLOS'18 report],
+[http://cKnowledge.org/rpi-crowd-tuning compiler crowd-tuning article]
+and [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability DATE'16 CK intro].
 
 == Questions and comments ==
 
