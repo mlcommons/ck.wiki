@@ -53,15 +53,16 @@ how to validate it, and how to use it to predict new values.
 == Prerequisites ==
 
 Besides [https://github.com/ctuning/ck CK] you may need to install the following Python packages:
-''sklearn'', ''math'', ''matplotlib'', ''numpy'', ''pandas'':
+''scikit-learn, matplotlib, numpy pandas:
 <pre>
- $ pip install sklearn math matplotlib numpy pandas
+ $ pip install scikit-learn matplotlib numpy pandas
 </pre>
 
-You also need to install ''dot'' tool if you would like to visualize decision trees.
+You also need to install ''dot'' tool from [https://graphviz.gitlab.io/download Graphviz] 
+and add it to PATH if you would like to visualize decision trees.
 
 We plan to automate installation of these dependencies via 
-[http://cKnowledge.org/shared-packages.htlm CK packages] 
+[http://cKnowledge.org/shared-packages.html CK packages] 
 soon.
 
 If you plan to use TensorFlow, you can already install it via CK packages
