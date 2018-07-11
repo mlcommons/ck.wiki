@@ -13,7 +13,7 @@ and software/hardware co-design (see [http://cKnowledge.org/request ACM ReQuEST 
 Here is a simple example of how to compile and run programs with multiple datasets 
 on different platforms via CK workflows.
 
-First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4+, pip and git
+First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4+, pip, git and wget
 (see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
@@ -30,6 +30,11 @@ $ git clone https://github.com/ctuning/ck ck-master
 $ export PATH=$PWD/ck-master/bin:$PATH
 $ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 
+```
+
+On MacOS we also suggest you to install complete LLVM along with the native one as follows:
+```
+$ brew install llvm
 ```
 
 Note that we also recommend to setup CK to install new packages inside CK virtual env entries (we will provide more details further):
