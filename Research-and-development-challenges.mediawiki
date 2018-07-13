@@ -83,7 +83,7 @@ Just a few on-going challenges:
 
 ==== Enabling AI and machine-learning based self-learning, self-tuning and self-adapting systems ====
 
-* '''Latest interactive report with Raspberry Pi foundation''': [http://cKnowlege.org/rpi-crowd-tuning]
+* '''Latest interactive report with the Raspberry Pi foundation''': [http://cKnowlege.org/rpi-crowd-tuning]
 * '''Public CK repo:''' [http://cknowledge.org/repo], [https://github.com/ctuning/ck-crowdtuning]
 * '''Notes:''' Collecting enough optimization statistics about various SW/HW species, we should be able to develop AI/machine learning based self-learning, self-tuning and self-adapting systems as described in our vision papers below. 
 * '''Related info:''' [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2], [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IwcnpkwAAAAJ&citation_for_view=IwcnpkwAAAAJ:LkGwnXOMwfcC P3], [https://hal.inria.fr/inria-00436029 P4]

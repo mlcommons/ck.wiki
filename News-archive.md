@@ -12,7 +12,7 @@
 * [Summary of our reproducibility activities in 2017 is now available online](http://ctuning-foundation.blogspot.fr/2018/03/digest-of-reproducibility-activities.html)
 
 # 2018.January 
-* [See our interactive and arXiv report about CK workflows for collaborative research into multi-objective autotuning and machine learning techniques (funded by Raspberry Pi foundation)](http://cknowledge.org/rpi-crowd-tuning)
+* [See our interactive and arXiv report about CK workflows for collaborative research into multi-objective autotuning and machine learning techniques (sponsored by the Raspberry Pi foundation)](http://cknowledge.org/rpi-crowd-tuning)
 
 # 2017.November
 * [Our 1st open tournament on reproducible AI/SW/HW co-design (speed, accuracy, costs) was accepted for ASPLOS'18](http://cknowledge.org/request-cfp-asplos2018.html)

@@ -39,7 +39,7 @@ If you have an Android-based mobile device (mobile phone, tablet, etc), you can 
 in collaborative optimization and machine learning using the following apps from Google Play:
 
 * [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments crowd-benchmarking of various DNN engines (TFLite, Caffe, TensorFlow, etc) and public models (MobileNets, SqueezeNet, GoogleNet, etc)] 
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] (see our [http://cKnowledge.org/rpi-crowd-tuning public report with Raspberry Pi foundation])
+* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments LLVM and GCC compiler crowd-tuning] (see our [http://cKnowledge.org/rpi-crowd-tuning public report with the Raspberry Pi foundation])
 
 You can see all public results from various collaborative CK-powered experimental scenarios [http://cKnowledge.org/repo here].
 <br>

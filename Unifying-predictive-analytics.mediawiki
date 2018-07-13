@@ -40,7 +40,7 @@ as a function of ''features'', ''choices'' and the ''state''.
 
 As a practical use case, we applied this approach to compiler
 autotuning and crowd-tuning 
-(see [http://cKnowledge.org/rpi-crowd-tuning interactive CK report sponsored by Raspberry Pi foundation]) 
+(see [http://cKnowledge.org/rpi-crowd-tuning interactive CK report sponsored by the Raspberry Pi foundation]) 
 and benchmarking, autotuning and co-design of Pareto-efficient software/hardware stack for deep learning 
 (see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf report from ACM ReQuEST tournaments]).
 
