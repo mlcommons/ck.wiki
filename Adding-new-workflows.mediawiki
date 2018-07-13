@@ -742,7 +742,7 @@ we always help CK users to add new packages!
 
 Users can assemble experimental workflows in the CK using two ways:
 
-=== Traditional way using systems scripts ===
+==== Traditional way using systems scripts ====
 
 We added module "script" which allows you to add CK entry 
 with different system scripts to prepare, run and validate experiments. Such scripts can call
@@ -796,7 +796,7 @@ def do(i, arg):
 ...
 ```
 
-=== CK way using CK modules ===
+==== CK way using CK modules ====
 
 You can also add a new module "workflow.my-new-experiments" with different functions
 to prepare, run and validate experiments. This is a preferred method which allows
