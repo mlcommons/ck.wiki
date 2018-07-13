@@ -738,8 +738,91 @@ and end-users. Feel free to look at existing packages and reuse them:
 Don't hesitate to contact the [[Contacts|CK community]] if you have problems and questions -
 we always help CK users to add new packages!
 
-== Creating new experimental workflows ==
+== Creating experimental workflows ==
 
+Users can assemble experimental workflows in the CK using two ways:
+
+=== Traditional way using systems scripts ===
+
+We added module "script" which allows you to add CK entry 
+with different system scripts to prepare, run and validate experiments. Such scripts can call
+different ck modules to install packages, build and run programs, prepare interactive graphs
+and articles, etc.
+
+You can see examples of such scripts from this [https://github.com/SamAinsworth/reproduce-cgo2017-paper/tree/master/script/reproduce-cgo2017-paper CGO'17 paper]
+which won distinguished artifact award. 
+Unified Artifact Appendix in this [https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf article] describes how to run those scripts.
+
+You can add your own CK script entry as follows:
+```
+ $ ck add my-new-repo:script:my-scripts-to-run-experiments
+ $ ck add my-new-repo:script:my-scripts-to-generate-articles
+```
+
+Instead of system scripts, you can also write Python scripts.
+For example [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/script/mobilenets-tensorflow/benchmark.py this ReQuEST-ASPLOS'18 submission] 
+uses [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl/blob/master/script/mobilenets-tensorflow/benchmark.py benchmark.py]
+to prepare, run and customize experiments. It includes CK kernel as Python modules
+and thus calls CK functions directly from Python:
+
+```
+#! /usr/bin/python
+
+import ck.kernel as ck
+import os
+
+...
+
+def do(i, arg):
+
+    # Process arguments.
+    if (arg.accuracy):
+        experiment_type = 'accuracy'
+        num_repetitions = 1
+    else:
+        experiment_type = 'performance'
+        num_repetitions = arg.repetitions
+
+    random_name = arg.random_name
+    share_platform = arg.share_platform
+
+    # Detect basic platform info.
+    ii={'action':'detect',
+        'module_uoa':'platform',
+        'out':'con'}
+    if share_platform: ii['exchange']='yes'
+    r=ck.access(ii)
+    if r['return']>0: return r
+...
+```
+
+=== CK way using CK modules ===
+
+You can also add a new module "workflow.my-new-experiments" with different functions
+to prepare, run and validate experiments. This is a preferred method which allows
+you to use unified CK APIs and reuse this module in other projects:
+
+```
+ $ ck add my-new-repo:module:workflow.my-new-experiments
+```
+
+You can then add a function "run" to run your workflow (or any other function you need):
+```
+ $ ck add_action my-new-repo:module:workflow.my-new-experiments --func=run
+```
+
+CK will create a working dummy function which you can test as follows:
+```
+ $ ck run workflow.my-new-experiments
+```
+
+You can then find "module.py" and change "run" function to implement your workflow:
+```
+ $ ck find module:workflow.my-new-experiments
+ $ ls *.py
+```
+
+Don't hesitate to get in touch with the [[Contacts|CK community]] if you have questions or comments.
 
 == Using unified predictive analytics ==
 
@@ -801,8 +884,8 @@ Note that CK is orthogonal to Docker images. For example, final Intel submission
 to the ReQuEST tournament included Docker image with CK workflows which you can test 
 [https://github.com/ctuning/ck-request-asplos18-caffe-intel#install-intel-caffe-from-the-acm-digital-library-docker-image here].
 
-You can see instructions about how to build and share your Docker image 
-in the [https://github.com/ctuning/ck-docker ck-docker repository].
+You can see instructions about how to build and share a Docker image 
+for your CK repository in the [https://github.com/ctuning/ck-docker Readme of the ck-docker repository].
 
 == Questions, comments and next steps ==
 
