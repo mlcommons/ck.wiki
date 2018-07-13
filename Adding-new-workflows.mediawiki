@@ -6,7 +6,8 @@
 
 Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. 
 
-We strongly suggest you to check [[First-feeling|CK getting started guide]] and [https://michel-steuwer.github.io/About-CK CK basics] before moving further.
+We strongly suggest you to check [[First-feeling|CK getting started guide]], [https://michel-steuwer.github.io/About-CK CK basics] and
+[[Home#user-content-reusable-ck-components|available reusable CK components (programs, workflows, packages, software detection plugins, etc)]] before moving further.
 
 You can also see portable and customizable CK workflows for the [https://github.com/ctuning/ck-request-asplos18-results 1st ACM ReQuEST-ASPLOS'18 tournament]:
 * [https://dl.acm.org/citation.cfm?doid=3229762.3229763 paper with Artifact Appendix "Highly Efficient 8-bit Low Precision Inference of Convolutional Neural Networks with IntelCaffe"]
