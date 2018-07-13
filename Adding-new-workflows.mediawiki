@@ -769,9 +769,40 @@ generation of your paper, don't hesitate to get in touch with the [[Contacts|CK 
 
 == Preparing CK artifact pack for Digital Libraries ==
 
+During the [http://cKnowledge.org/request 1st ACM ReQuEST-ASPLOS'18 tournament] 
+the authors shared snapshots of their implementations of efficient deep learning algorithms 
+with the CK workflows in the [https://doi.org/10.1145/3229762 ACM Digital Library]. 
 
+You can see the ACM DL links with artifacts for all accepted workflows [https://github.com/ctuning/ck-request-asplos18-results here].
 
+We added a new functionality to the CK to automatically prepare such a snapshot 
+of a given repository with all dependencies on other CK repositories 
+together with the latest CK framework in one zip file: 
 
+```
+ $ ck snapshot artifact --repo=my-new-repo
+```
+
+It will create ck-artifacts-{date}.zip which will have all CK repositories, CK framework and two scripts:
+
+* prepare_virtual_ck.bat
+* run_virtual_ck.bat
+
+The first script will unzip all CK repositories and the CK framework inside your current directory.
+
+The second script will set environment variables to point to above CK repositories in such a way 
+that it will not influence you existing CK installation! Basically it creates a virtual CK environment 
+for a given CK snapshot. At the end, this script will run bash (or cmd on Windows) allowing
+you to run CK commands to install and run a given CK workflow.
+
+== Preparing Docker image ==
+
+Note that CK is orthogonal to Docker images. For example, final Intel submission of optimized Caffe 
+to the ReQuEST tournament included Docker image with CK workflows which you can test 
+[https://github.com/ctuning/ck-request-asplos18-caffe-intel#install-intel-caffe-from-the-acm-digital-library-docker-image here].
+
+You can see instructions about how to build and share your Docker image 
+in the [https://github.com/ctuning/ck-docker ck-docker repository].
 
 == Questions, comments and next steps ==
 
