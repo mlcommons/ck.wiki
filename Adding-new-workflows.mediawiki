@@ -738,6 +738,33 @@ and end-users. Feel free to look at existing packages and reuse them:
 Don't hesitate to contact the [[Contacts|CK community]] if you have problems and questions -
 we always help CK users to add new packages!
 
+== Creating new experimental workflows ==
+
+
+== Using unified predictive analytics ==
+
+We had a very tedious and time-consuming experience 
+creating [https://en.wikipedia.org/wiki/MILEPOST_GCC machine-learning based compiler].
+We had to prepare numerous scripts and workflows to train and use different models 
+across different frameworks with incompatible APIs and data formats, and then 
+continuously update them when APIs or data formats were changing.
+This motivated us to create a common CK API for training, validating and using models.
+You can now reuse this functionality in your experimental workflows
+as described in [[Unifying predictive analytics|this page]].
+You can see real usage example of such unified predictive analytics via CK
+in this [http://cKnowledge.org/rpi-crowd-tuning report] describing 
+"a Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"
+sponsored by the Raspberry Pi foundation.
+
+== Generating (interactive) articles ==
+
+
+== Preparing CK artifact pack for Digital Libraries ==
+
+
+
+
+
 == Questions, comments and next steps ==
 
 We now continue standardizing, improving and automating CK framework, individual components and APIs
