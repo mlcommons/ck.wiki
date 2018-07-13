@@ -671,11 +671,7 @@ Then you need to update ".cm/meta.json" of a new package:
 $ ck find package:my-new-lib
 ```
 
-
-
-
-
-After that, you need to update other keys in the package meta to customize downloads and building (not required
+For example, you need to update other keys in the package meta to customize downloads and building (not required
 when you download binary packages such as LLVM compiler or different AI models):
 
 ```
@@ -712,6 +708,20 @@ package installation process using "end_full_path" key:
     "linux": "install$#sep#$lib$#sep#$libprotobuf.a",
     "win": "install\\lib\\libprotobuf.lib"
 ```
+
+If your package use your own install script to download and possibly build a given package,
+you need to update it too. See examples of [https://github.com/ctuning/ck-env/blob/master/package/imagenet-2012-aux/install.sh install.sh]
+and [https://github.com/ctuning/ck-env/blob/master/package/imagenet-2012-aux/install.bat install.bat] to download
+ImageNet 2012 aux data set (used in the [http://cKnowledge.org/request 1st ACM ReQuEST-ASPLOS'18 tournament]
+and register it in the CK virtual environment.
+
+Note that CK will pass at least 2 environment variables to this script:
+* ''PACKAGE_DIR'' - the path to the CK package entry. This is useful if your script need additional files or subscripts from the CK package entry.
+* ''INSTALL_DIR'' - the path where this package will be installed. Note that "end_full_path" key will be appended to this path!
+
+If you need to know extra CK variables passed to this script, 
+you can just export all environment variable to some file 
+and check the ones starting from CK_ .
 
 At the end of package installation, CK will check if this file was created,
 and will pass it to software detection plugin to register CK virtual environment -
