@@ -723,6 +723,11 @@ If you need to know extra CK variables passed to this script,
 you can just export all environment variable to some file 
 and check the ones starting from CK_ .
 
+For example, if your package has software dependencies for example on a specific Python version,
+all environment variables from the resolved software dependencies will be available in your installation script.
+This allows you for example to use "${CK_ENV_COMPILER_PYTHON_FILE}" 
+instead of python to use the correct version of Python in all packages.
+
 At the end of package installation, CK will check if this file was created,
 and will pass it to software detection plugin to register CK virtual environment -
 this fully automates the process of rebuilding required environment
