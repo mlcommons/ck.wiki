@@ -6,7 +6,7 @@
 
 Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. 
 
-We strongly suggest you to check [[First-feeling|CK getting started guide]], [https://michel-steuwer.github.io/About-CK CK basics] and
+We strongly suggest you to check [[First-steps|CK getting started guide]], [https://michel-steuwer.github.io/About-CK CK basics] and
 [[Home#user-content-reusable-ck-components|available reusable CK components (programs, workflows, packages, software detection plugins, etc)]] before moving further.
 
 You can also see portable and customizable CK workflows for the [https://github.com/ctuning/ck-request-asplos18-results 1st ACM ReQuEST-ASPLOS'18 tournament]:
@@ -104,7 +104,7 @@ $ ck cp ctuning-programs:program:cbench-automotive-susan my-new-repo:program:my-
 ```
 
 Now you have a working copy of the CK "cbench-automotive-susan" program entry in your new repository which contains sources and 
-the CK meta information about how to compile and run this program as described in [[First-feeling|CK getting started guide]]:
+the CK meta information about how to compile and run this program as described in [[First-steps|CK getting started guide]]:
 
 ```
 $ ck compile program:my-copy-of-cbench-automotive-susan --speed
@@ -403,7 +403,7 @@ In such case, if another user pulls your repository, CK will automatically pull 
 
 When CK compiles or runs programs, it first automatically resolves all software dependencies.
 After a required software is detected it is registered in the CK virtual environment
-(see this [[First-feeling|getting started guide]]) and ''env.sh'' or ''env.bat'' batch scripts
+(see this [[First-steps|getting started guide]]) and ''env.sh'' or ''env.bat'' batch scripts
 are generated with multiple environment variables.
 All above environment scripts are then loaded one after another 
 based on "sort" key to aggregate all required environment variables 

@@ -2,7 +2,7 @@
 
 '''This page is outdated. Please check out the new pages:'''
 
-* [[First-feeling|CK getting started guide (first feeling)]]
+* [[First-steps|CK getting started guide (first feeling)]]
 * [https://michel-steuwer.github.io/About-CK CK basics]
 * [[Adding-new-workflows|'''Adding and sharing new CK workflows, components and articles''']]
 

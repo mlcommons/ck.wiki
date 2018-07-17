@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-''Please do not forget to check [[First-feeling|CK getting started guide]] and [[Portable-workflows|Portable CK workflows]].''
+''Please do not forget to check [[First-steps|CK getting started guide]] and [[Portable-workflows|Portable CK workflows]].''
 
 == Introduction ==
 

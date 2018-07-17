@@ -14,7 +14,7 @@ to [http://cKnowledge.org/repo crowdsource autotuning],
 and to automate [http://cTuning.org/ae artifact evaluation] at systems, ML and AI conferences including CGO, PPoPP, SuperComputing and SysML.
 
 You can get the first feeling about portable CK workflows, software detection and package installation 
-by starting from this [[First-feeling|simple tutorial]].
+by starting from this [[First-steps|simple tutorial]].
 
 === Introduction: fighting SW/HW chaos ===
 
@@ -89,7 +89,7 @@ and for R&D of our [http://cKnowledge.org/partners.html partners].
 We provided 4 abstractions (modules) in the CK to implement above functionality in the [http://cKnowledge.org/shared-repos.html#ck-env ck-env] repository:
 * [http://cKnowledge.org/shared-modules.html#os Module "os"] to describe properties of different operating systems required to create portable packages and workflows. You can see shared OS entries [https://github.com/ctuning/ck-env/tree/master/os here]. You can also see example of JSON meta description of OS entries for [https://github.com/ctuning/ck-env/blob/master/os/linux-64/.cm/meta.json generic Linux], [https://github.com/ctuning/ck-env/blob/master/os/windows-64/.cm/meta.json generic Windows], [https://github.com/ctuning/ck-env/blob/master/os/macos-64/.cm/meta.json generic MacOS] and [https://github.com/ctuning/ck-env/blob/master/os/android28-arm64/.cm/meta.json recent Android 28 for ARM64].
 * [http://cKnowledge.org/shared-modules.html#soft Module "soft"] to automatically detect different software (tools, data sets, libraries) using [http://cKnowledge.org/shared-soft-detection-plugins.html CK plugins shared by the community], and to prepare virtual CK environment. See examples of such plugins [https://github.com/ctuning/ck-env/tree/master/soft here]. Note that such plugins are decentralized and can be shared in other public or private repositories!
-* [http://cKnowledge.org/shared-modules.html#env Module "env"] to enable virtual environment and co-existence of different versions of different tools installed in system or user space at the same time (possibly by different build systems such as cmake, spack, EasyBuild, scons, etc). See [[First-feeling|this tutorial with usage examples]]!
+* [http://cKnowledge.org/shared-modules.html#env Module "env"] to enable virtual environment and co-existence of different versions of different tools installed in system or user space at the same time (possibly by different build systems such as cmake, spack, EasyBuild, scons, etc). See [[First-steps|this tutorial with usage examples]]!
 * [http://cKnwoledge.org/shared-modules.html#package Module "package"] to provide a unified abstraction for different package build systems (direct binary download, make, cmake, scons, EasyBuild, spack, etc) across Linux, Windows, MacOS and Android (all OS from above), and to register virtual CK environment. See [http://cKnowledge.org/shared-packages.html list of already shared packages]. Note that such packages are also decentralized and can be shared in other public or private repositories!
 
 [[https://github.com/ctuning/ck-guide-images/blob/master/ck-request-concept-cropped2.png]]
@@ -268,7 +268,7 @@ and rebuilding all software dependencies (including LLVM compiler):
 * [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf PDF snapshot of the interactive CK dashboard].
 
 If you would like to know more details, please check [[Adding-new-workflows|how to add new workflows, software plugins and packages]],
-[[First-feeling|Getting Started Guides]], [[Publications|CK publications]], 
+[[First-steps|Getting Started Guides]], [[Publications|CK publications]], 
 the [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf latest ACM ReQuEST report]
 and our [http://rescue-hpc.org ResCuE-HPC at SuperComputing'18 workshop]!
 
