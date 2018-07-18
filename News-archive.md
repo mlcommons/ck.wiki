@@ -1,5 +1,12 @@
 &#91; [[Home|Home]] &#93;
 
+# 2018.July
+* [CK 1.9.5 released](https://github.com/ctuning/ck/releases/tag/V1.9.5)
+* [CK website redesigned](http://cKnowledge.org)
+* [SysML'19 CFP with artifact evaluation](http://sysml.cc)
+* [ACM ReQuEST-ASPLOS'18 CK workflows are online](https://github.com/ctuning/ck-request-asplos18-results)
+* [ACM ReQuEST-ASPLOS'18 report is now online](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)
+
 # 2018.June
 * [Report about results of the 1st ReQuEST-ASPLOS'18 tournament and next steps](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)
 * [ACM ReQuEST-ASPLOS'18 proceedings are now online](https://doi.org/10.1145/3229762)
