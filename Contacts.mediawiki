@@ -7,6 +7,4 @@ You can get in touch with the CK community using
 * [http://groups.google.com/group/ctuning-discussions ctuning-discussions Google group] to discuss how to enable faster, smaller, more power efficient and reliable self-tuning computer systems's from IoT to supercomputers;
 
 We have many [http://cKnowledge.org/partners.html long-term and multidisciplinary projects with academia and industry]
-to enable open, collaborative, rigorous, reproducible and reusable computer systems and ML experimentation inspired by physics, 
-open-source software developments and Wikipedia. Feel free to contact CK authors to join R&D projects,
-establish partnerships and sponsor our community services: [mailto:Grigori.Fursin@cTuning.org;anton@dividiti.com]
+to enable collaborative, reproducible, sustainable and reusable AI/ML/systems R&D. Feel free to contact CK authors if you would like to join our projects or sponsor our community service: [mailto:Grigori.Fursin@cTuning.org;anton@dividiti.com]
