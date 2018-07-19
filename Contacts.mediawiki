@@ -1,9 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
 You can get in touch with the CK community using
-* [http://groups.google.com/group/collective-knowledge collective-knowledge Google Group] for any CK-related discussions;
+* [http://groups.google.com/group/collective-knowledge CK Google Group] for any CK-related discussions;
 * [https://collective-knowledge.slack.com CK Slack channel] to have a close interaction with the CK developers and users;
-* [http://groups.google.com/group/artifact-evaluation artifact-evaluation Google Group] to discuss how to improve and automate [http://cTuning.org/ae Artifact Evaluation] at systems and ML conferences;
+* [http://groups.google.com/group/artifact-evaluation artifact-evaluation Google Group] to discuss how to improve and automate [http://cTuning.org/ae Artifact Evaluation] at AI/ML/systems conferences;
 * [http://groups.google.com/group/ctuning-discussions ctuning-discussions Google group] to discuss how to enable faster, smaller, more power efficient and reliable self-tuning computer systems's from IoT to supercomputers;
 
 We have many [http://cKnowledge.org/partners.html long-term and multidisciplinary projects with academia and industry]
