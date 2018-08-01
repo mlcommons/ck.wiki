@@ -9,7 +9,7 @@ We had the following considerations in mind when developing Collective Knowledge
 * '''Community-driven:''' by partnering with leading companies, universities and conferences, we are growing a passionate community of users and developers to create a public repository of customizable and reusable artifacts!
 * '''Simple:''' Collective Knowledge is a cross-platform and relatively simple knowledge management system taking advantage of the best modern techniques including JSON, Git, Elasticsearch, SciPy, web services and agile R&D methodology to deal with ever changing software and hardware stack.
 * '''Portable and extensible:''' minimal software dependencies, plugin-based architecture and simple JSON API makes CK easily extensible and customizable. CK components can be assembled together just like LEGO bricks to focus on problem-solving. Full API validation can be added at any time after research idea is prototyped and fully validated.
-* '''Stable:''' stability of CK kernel as well as all components and workflows is ensured by always keeping backwards compatibility!
+* '''Stable:''' stability of CK kernel as well as all components and workflows is ensured by always keeping backward compatibility!
 * '''Agile documentation (incremental improvements):''' We have spent considerable effort to document Collective Knowledge via [https://github.com/ctuning/ck/wiki community-maintained wiki] covering everything from the basics to advanced use cases including artifact sharing, universal autotuning and predictive analytics. CK users also write blog articles describing their own ways to understand, use and extend CK (see [https://michel-steuwer.github.io/About-CK Michel Steuwer's blog]).
 
 == Ensuring CK stability ==
@@ -82,6 +82,44 @@ We use Travis build system for Linux/MacOS/Android and AppVeyour for Windows/And
 * [https://github.com/ctuning/ck-request-asplos18-iot-farm ReQuEST-ASPLOS'18 workflow]
 * [https://github.com/ctuning/ck-rigetti Rigetti workflows]
 
+=== Keeping everything explicit and straightforward ===
+
+We want to keep our workflows simple, explicit and straightforward 
+for non-professional programmers (i.e. scientists) to help them
+quickly prototype their ideas and navigate through large code base. 
+
+That is why we introduced a concept of reusable CK functions which 
+are implemented as CK modules and actions accessible either form a command line:
+
+<pre>
+ $ ck {some_action} {some_module} ...
+</pre>
+
+or Python:
+
+<pre>
+  r=ck.access({'action':'some_action',
+               'module_uoa':'some_module',
+               ...})
+  if r['return']>0: return r
+</pre>
+              
+It is now easy to find related Python code: it is implemented as function 'some_action'
+either in the 'module.py' in the CK entry 'module:some_module':
+```
+ $ cd `ck find module:some_module`
+ $ cat module.py
+```
+
+or in the CK kernel (default action): https://github.com/ctuning/ck/blob/master/ck/kernel.py
+
+Such approach allows quick reuse of existing functions, simple and explicit chaining of multiple functions,
+update of functions while keeping backward compatibility, and easy substitution of duplicate code from
+different modules into a common function.
+
+== Long-term ideas ==
+
+* [https://docs.google.com/document/d/1ds3jvJJvmNrWAP50AfKhTIVDQbwzC253Q9Y1l4SUHTA/edit?usp=sharing Shared doc]
 
 == Miscellaneous ==
 
