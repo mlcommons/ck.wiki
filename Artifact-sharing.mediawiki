@@ -1,10 +1,11 @@
 &#91; [[Home|Home]] &#93;
 
-'''This page is outdated. Please check out the new pages:'''
+'''This page is outdated. Please check these new resources:'''
 
-* [[First-steps|CK getting started guide (first feeling)]]
+* [http://cKnowledge.org Collective Knowledge (CK) website]
+* [[First-steps|CK getting started guide]]
 * [https://michel-steuwer.github.io/About-CK CK basics]
-* [[Adding-new-workflows|'''Adding and sharing new CK workflows, components and articles''']]
+* [[Adding-new-workflows|Adding and sharing new CK workflows, components and articles]]
 
 
 <br>
