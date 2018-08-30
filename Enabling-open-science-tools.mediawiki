@@ -12,7 +12,7 @@
 ** [http://cKnowledge.org/ai-artifacts  Browse and reuse] unified AI components (experimental beta browser)
 **[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
 **[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
-**[https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app connected to CK to crowdsource experiments via mobile phones and tablets]
+**[http://cKnowledge.org/android-apps.html Android app connected to CK to crowdsource experiments via mobile phones and tablets]
 **[http://github.com/ctuning/ck-wa CK front-end developed by ARM and cTuning foundation for systematic and reproducible benchmarking and tuning of real workloads]
 **[http://github.com/dividiti/ck-caffe CK worklow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization]
 **[http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK (OpenCL crowd-testing)]

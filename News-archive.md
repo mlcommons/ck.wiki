@@ -64,7 +64,7 @@
 * Several exciting internships [are available at dividiti](https://dividiti.blogspot.com/2017/01/several-exciting-internships-about-dnn.html) (Cambridge, UK)
 
 # 2016.December
-* We released new version of our open-source Android application to crowdsource benchmarking and optimization of various DNN libraries and models (Dec.27). Grab it at [Google Play](https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments); get sources from [GitHub](https://github.com/dividiti/crowdsource-video-experiments-on-android); see [crowd-results](http://cKnowledge.org/repo) (scenario "crowd-benchmark DNN libraries").
+* We released new version of our open-source Android application to crowdsource benchmarking and optimization of various DNN libraries and models (Dec.27). Grab it at [Google Play](http://cKnowledge.org/android-apps.html); get sources from [GitHub](https://github.com/dividiti/crowdsource-video-experiments-on-android); see [crowd-results](http://cKnowledge.org/repo) (scenario "crowd-benchmark DNN libraries").
 * We presented our collaborative project with ARM to continuously learn and optimize behavior of real workloads across diverse hardware at [ARM TechCon'16](https://github.com/ctuning/ck/wiki/Demo-ARM-TechCon'16) (Oct.27, Santa Clara, USA). See our related vision papers: [1](http://arxiv.org/abs/1506.06256), [2](http://tinyurl.com/zyupd5v), [3](http://hal.inria.fr/hal-01054763), [4](http://arxiv.org/abs/1406.4020).
 * We updated list of CK-powered [open R&D challenges in computer engineering](http://cknowledge.org/open-challenges).
 * We presented [Collective Knowledge approach](http://github.com/ctuning/ck) at [MozFest'16 Open Science Session](https://mozillafestival.org) (Oct.27, London, UK).
@@ -100,7 +100,7 @@
 
 # 2016.May
 * We presented Collective Knowledge technology and Artifact Evaluation at the ACM, IBM and MIT!
-* We released new CK version and Android app to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
+* We released new CK version and Android app to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](http://cKnowledge.org/android-apps.html), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
 
 # 2016.April
 * We presented CK concept to enable efficient and reliable computing and made several demos at [DATE'16](http://www.date-conference.com) ( [pdf](http://bit.ly/ck-date16 pdf) ).

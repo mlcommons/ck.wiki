@@ -37,8 +37,8 @@ and our [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on rep
 * Michel Steuwer (University of Edinburgh) blogged about [https://michel-steuwer.github.io/About-CK CK concepts]
 * Check out new [http://cKnowledge.org/ai CK-AI] initiative to provide common JSON API and web-services for popular DNN frameworks (Caffe, TensorFlow, TensorRT) and prepare them for collaborative optimization (code and models)
 * New version of our [http://cknowledge.org/repo open repository for collaborative and reproducible SW/HW optimization and co-design] is available!
-* New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android-based application for DNN crowd-benchmarking and crowd-tuning] has been released!
-* New version of our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based application for experiment crowdsourcing] has been released!
+* New version of our [http://cKnowledge.org/android-apps.html Android-based application for DNN crowd-benchmarking and crowd-tuning] has been released!
+* New version of our [http://cKnowledge.org/android-apps.html Android-based application for experiment crowdsourcing] has been released!
 * We organized [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
 * We organized [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
 * [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Dagstuhl report on Artifact Evaluation] is online

@@ -397,7 +397,7 @@ You can easily participate in LLVM crowd-tuning, validate optimizations already 
 $ ck crowdtune program --llvm --quiet
 </pre>
 
-We now use this collaborative approach to crowdsource optimization of realistic workloads across diverse platforms from mobile and IoT devices to data centers. For example, the community already helps us crowd-tune LLVM and GCC in Azure cloud or using numerous Android devices (mobile phones and tablets) provided by volunteers similar to [https://en.wikipedia.org/wiki/SETI@home SETI@HOME] via our small [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android application].
+We now use this collaborative approach to crowdsource optimization of realistic workloads across diverse platforms from mobile and IoT devices to data centers. For example, the community already helps us crowd-tune LLVM and GCC in Azure cloud or using numerous Android devices (mobile phones and tablets) provided by volunteers similar to [https://en.wikipedia.org/wiki/SETI@home SETI@HOME] via our small [http://cKnowledge.org/android-apps.html Android application].
 
 === Collaboratively optimizing deep learning via CK ===
 
@@ -411,7 +411,7 @@ That is why we are developing a [http://cKnowledge.org/ai set of open-source too
 
 The first such tool is CK-Caffe, developed in collaboration with General Motors and other partners ([http://github.com/dividiti/ck-caffe github.com/dividiti/ck-caffe]). CK-Caffe leverages the key capabilities of CK to crowd-source experimentation and perform multi-objective DNN/BLAS autotuning across diverse platforms, trained models, optimization options, and so on; exchange experimental data in a flexible JSON-based format; and apply leading-edge predictive analytics to extract valuable insights from the experimental data ( [[Compiler-autotuning#ref1|1]] , [[Compiler-autotuning#ref8|8]] ).
 
-Another such tool is our engaging [https://play.google.com/store/apps/details?id=openscience.crowdsource.video.experiments Android DNN optimization app] letting user apply different engines (trained models, math libraries, etc.) to classify objects in images and report misclassifications along with a correct category and even possible bugs. At the same time, various characteristics (execution time, memory usage, energy, accuracy) are aggregated in an [http://cKnowledge.org/repo open repository] and can be viewed by models, platforms, processors and so on.
+Another such tool is our engaging [http://cKnowledge.org/android-apps.html Android DNN optimization app] letting user apply different engines (trained models, math libraries, etc.) to classify objects in images and report misclassifications along with a correct category and even possible bugs. At the same time, various characteristics (execution time, memory usage, energy, accuracy) are aggregated in an [http://cKnowledge.org/repo open repository] and can be viewed by models, platforms, processors and so on.
 
 We hope that CK will help students, scientists and engineers avoid wasting time on reinventing their own ad-hoc setups and autotuning tools, and focus on knowledge sharing when optimizing realistic workloads and deep learning – from low-level building blocks such as kernels and libraries to high-level blocks such as layer and network designs.
 

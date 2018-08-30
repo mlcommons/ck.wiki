@@ -99,7 +99,7 @@ For example, check out public GCC/LLVM optimization results
 of various shared workloads across  diverse hardware including
 mobile devices provided by volunteers:
 * http://cTuning.org/crowd-results
-* https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments
+* http://cKnowledge.org/android-apps.html
 
 Furthermore, our colleagues have managed to speed up their real-world
 applications across latest platforms

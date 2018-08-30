@@ -41,7 +41,7 @@ For example, we have CK web-service running on [http://cknowledge.org/repo]
 in the [https://azure.microsoft.com Microsoft Azure cloud] - it continuously collects 
 information about GCC/LLVM optimizations, SW/HW bug reports, etc from machines participating 
 in our experiment crowdsourcing campaign 
-(including from [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android-based mobile devices]).
+(including from [http://cKnowledge.org/android-apps.html Android-based mobile devices]).
 
 Here is a list of our public experimental scenarios powered by CK:
 * ''[http://github.com/ctuning/ck-crowdtuning ck pull repo:ck-crowdtuning]'' - GCC/LLVM crowdtuning using shared programs and data sets

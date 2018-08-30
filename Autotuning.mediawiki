@@ -25,7 +25,7 @@ reproducible, reusable and extensible CK workflows via GitHub:
 
 * [http://cknowledge.org/repo Open repository of optimization knowledge].
 * [https://github.com/ctuning/ck-crowdtuning Software and hardware crowd-tuning using spare device provided by volunteers].
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android app to crowdsource autotuning and benchmarking across mobile devices].
+* [http://cKnowledge.org/android-apps.html Android app to crowdsource autotuning and benchmarking across mobile devices].
 * Crowd-benchmarking and crowd-tuning DNN frameworks: [http://github.com/dividiti/ck-caffe Caffe], [http://github.com/ctuning/ck-tensorflow TensorFlow].
 * Crowd-benchmarking and crowd-tuning BLAS: [http://github.com/dividiti/gemmbench].
 * [http://github.com/ctuning/reproduce-milepost-project Reproducing MILEPOST experimental workflow (self-tuning compiler)].

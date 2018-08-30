@@ -89,7 +89,7 @@ It is also available in ''ck-autotuning'' repository:
 
 We currently use Java version of OpenME interface for compiler/program 
 crowd-tuning and bug detection using Android-based commodity mobile
-phones and tables using our [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments universal Android app to crowdsource experiments] 
+phones and tables using our [http://cKnowledge.org/android-apps.html universal Android app to crowdsource experiments] 
 (see the following articles [http://arxiv.org/abs/1506.06256 1], [http://hal.inria.fr/hal-01054763 2] and [http://bit.ly/ck-cnn 3] for more details).
 
 The sources of this app are now available at GitHub [https://github.com/ctuning/crowdsource-experiments-using-android-devices here].

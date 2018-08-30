@@ -10,7 +10,7 @@ We use it to implement our community-driven crowd-benchmarking
 and crowd-tuning of software and hardware to speed it up, make
 it smaller, reduce power consumption, improve accuracy, etc:
 * [http://cknowledge.org/repo public repository of optimization knowledge]
-* [https://play.google.com/store/apps/details?id=openscience.crowdsource.experiments Android application to connect to above service and crowdsource experiments using mobile devices provided by volunteers]
+* [http://cKnowledge.org/android-apps.html Android application to connect to above service and crowdsource experiments using mobile devices provided by volunteers]
 
 Unified JSON API used in CK makes P2P data exchange
 simple and transparent. You just need to add 
