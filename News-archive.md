@@ -1,5 +1,11 @@
 &#91; [[Home|Home]] &#93;
 
+# 2018.October
+* [We are proud that CK was selected as the open research platform to support the 2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/)
+
+# 2018.September
+* [SysML'19 Artifact Evaluation procedures](http://cTuning.org/ae/sysml2019.html)
+
 # 2018.July
 * [CK 1.9.5 released](https://github.com/ctuning/ck/releases/tag/V1.9.5)
 * [CK website redesigned](http://cKnowledge.org)
