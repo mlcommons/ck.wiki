@@ -1,7 +1,7 @@
 &#91; [[Home|Home]] &#93;
 
 # 2018.October
-* [We are proud that CK was selected as the open research platform to support the 2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/)
+* [We are proud that our open Collective Knowledge platform was selected to automate, reproduce and share expeirments at the 2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/)
 
 # 2018.September
 * [SysML'19 Artifact Evaluation procedures](http://cTuning.org/ae/sysml2019.html)
