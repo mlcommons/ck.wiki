@@ -42,6 +42,7 @@
 ** '''[[Customization|Customizing CK]]'''
 
 * [[Development|CK specification and development]]
+* [[Enabling-open-science|CK support for open science]]
 * [[Glossary|CK glossary and abbreviations]]
 
 * '''[[Contacts|Contact us]]'''
