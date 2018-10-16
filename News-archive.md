@@ -1,10 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
+# 2019.January
+* [We will help with Artifact Evaluation at SysML'19](http://sysml.cc)
+
+# 2019.November
+* [CK will be discussed during the open RESCUE-HPC panel at Supercomputing'18](http://rescue-hpc.org/program2018.html)
+
 # 2018.October
-* [We are proud that our open Collective Knowledge platform was selected to automate, reproduce and share expeirments at the 2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/)
+* [Amazon colleagues made a presentation at O'Reilly AI conference about how CK can help users to optimize performance, accuracy and speed of AI applications in the AWS cloud](O'Reilly AI conference: https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549).
+* Grigori Fursin will present CK at [Lawrence Livermore National Laboratory](https://www.llnl.gov).
+* [RESCUE-HPC workshop program at Supercomputing'18 is now available online](http://rescue-hpc.org/program2018.html).
+* We are proud that our open Collective Knowledge platform successfully helped to automate, reproduce and share experiments at the [2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/). See collaborative results at the [public CK repository](http://cKnowledge.org/repo).
 
 # 2018.September
-* [SysML'19 Artifact Evaluation procedures](http://cTuning.org/ae/sysml2019.html)
+* [We updated SysML'19 Artifact Evaluation procedures](http://cTuning.org/ae/sysml2019.html)
 
 # 2018.July
 * [CK 1.9.5 released](https://github.com/ctuning/ck/releases/tag/V1.9.5)
