@@ -12,7 +12,7 @@
 * [RESCUE-HPC workshop program at Supercomputing'18 is now available online](http://rescue-hpc.org/program2018.html).
 * New extensions to CK: [or_tags with negation](https://groups.google.com/forum/#!topic/collective-knowledge/y8WNGk0KjpE) and [tag groups](https://groups.google.com/forum/#!topic/collective-knowledge/LBR1NBo9jcY).
 * [CK 1.9.6 released](https://github.com/ctuning/ck/releases/tag/V1.9.6).
-* We are proud that our open Collective Knowledge platform successfully helped to automate, reproduce and share experiments at the [2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/). See collaborative results at the [public CK repository](http://cKnowledge.org/repo).
+* We are proud that our open Collective Knowledge platform successfully helped to automate, reproduce and share experiments at the [2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/). See results from different users in the [public CK repository](http://cKnowledge.org/repo).
 
 # 2018.September
 * [We updated SysML'19 Artifact Evaluation procedures](http://cTuning.org/ae/sysml2019.html)
