@@ -7,7 +7,7 @@
 * [CK will be discussed during the open RESCUE-HPC panel at Supercomputing'18](http://rescue-hpc.org/program2018.html)
 
 # 2018.October
-* [Amazon colleagues made a presentation at O'Reilly AI conference about how CK can help users to optimize performance, accuracy and speed of AI applications in the AWS cloud](O'Reilly AI conference: https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549).
+* [Amazon colleagues made a presentation at O'Reilly AI conference about how CK can help users to optimize performance, accuracy and speed of AI applications in the AWS cloud](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549).
 * Grigori Fursin will present CK at [Lawrence Livermore National Laboratory](https://www.llnl.gov).
 * [RESCUE-HPC workshop program at Supercomputing'18 is now available online](http://rescue-hpc.org/program2018.html).
 * We are proud that our open Collective Knowledge platform successfully helped to automate, reproduce and share experiments at the [2nd Quantum Hackathon in London](https://www.meetup.com/London-Quantum-Computing-Meetup/events/254156028/). See collaborative results at the [public CK repository](http://cKnowledge.org/repo).
