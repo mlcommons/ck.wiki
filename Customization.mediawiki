@@ -5,11 +5,11 @@ However, if needed, you can customize CK as described below.
 
 == CK environment variables ==
 
-* ''CK_ROOT'' - you can help CK find CK root directory (may be needed when accessing CK from the Internet Server)
-* ''CK_REPOS'' - directory where new CK repositories are created (note that you should change it before first CK usage, otherwise you local settings from the ''local'' repo will be lost)
-* ''CK_LOCAL_REPO'' - full path to local repository (may be useful when you want to preserve your local settings in a place different from $CK_REPOS)
-* ''CK_TOOLS'' - directory where tools from CK packages will be automatically installed
-* ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing
+* ''CK_ROOT'' - CK root directory: you may need to help CK find its own files when used in some Web Servers particularly on Windows;
+* ''CK_REPOS'' - directory to store CK repositories (by default: $HOME/CK);
+* ''CK_LOCAL_REPO'' - full path to a local repository (may be useful when you want to preserve your local settings in a place different from $CK_REPOS)
+* ''CK_TOOLS'' - directory where tools from CK packages are automatically installed (by default: $HOME/CK_TOOLS). See below how you can also install tools inside CK env entries - it is then much easier to reinstall them if needed;
+* ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing;
 
 == CK default copyrights and authors ==
 
@@ -51,7 +51,7 @@ so on.
 You can turn on and off transparent indexing of JSON meta information of CK entries 
 via third-party ElasticSearch as described [[Indexing-entries|here]].
 
-== Installing packages to env entries rather than CK_TOOLS ==
+== Installing packages to env entries rather than to CK_TOOLS directory ==
 
 There is an experimental mode to install packages directly to CK "env" entries 
 rather than to CK_TOOLS directories. This simplify removal
