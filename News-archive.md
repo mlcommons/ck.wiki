@@ -1,13 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
 # 2019.January
-* [We will help with Artifact Evaluation at SysML'19](http://sysml.cc)
+* [We will co-chair Artifact Evaluation at SysML'19](http://sysml.cc)
 
 # 2019.November
+* [IBM blog post featuring CK: "Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/)
 * [CK will be discussed during the open RESCUE-HPC panel at Supercomputing'18](http://rescue-hpc.org/program2018.html)
 
 # 2018.October
-* [Amazon colleagues made a presentation at O'Reilly AI conference about how CK can help users to optimize performance, accuracy and speed of AI applications in the AWS cloud](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549).
+* [Amazon's presentation at O'Reilly AI conference about how CK can help users to optimize performance, accuracy and speed of AI applications in the AWS cloud](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549).
 * Grigori Fursin will present CK at [Lawrence Livermore National Laboratory](https://www.llnl.gov) and will discuss possible collaboration with [spack](https://spack.io) colleagues.
 * [RESCUE-HPC workshop program at Supercomputing'18 is now available online](http://rescue-hpc.org/program2018.html).
 * New extensions to CK: [or_tags with negation](https://groups.google.com/forum/#!topic/collective-knowledge/y8WNGk0KjpE) and [tag groups](https://groups.google.com/forum/#!topic/collective-knowledge/LBR1NBo9jcY).
