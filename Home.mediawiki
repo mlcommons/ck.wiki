@@ -5,6 +5,7 @@
 * [http://cknowledge.org Latest CK news at cKnowledge.org] ([[News-archive|archive]])
 
 * CK Introduction
+** [[Features|CK features]]
 ** [https://github.com/ctuning/ck#introduction Brief CK Readme]
 ** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest CK publication with a practical use-case'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
 ** [[Publications|All publications about CK (motivation, long-term vision and use cases)]]
