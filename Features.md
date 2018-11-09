@@ -2,7 +2,7 @@
 
 CK is designed as an extensible research platform connecting academia and industry
 via [reusable CK modules (plugins) with a unified Python API and JSON meta descriptions](http://cKnowledge.org/shared-modules.html).
-Most of CK features were requested by [our partners](http://cKnowledge.org/partners.html) 
+Most of CK features are requested by [our partners](http://cKnowledge.org/partners.html) 
 based on real-world use cases. 
 Feel free to contribute your own features or get in touch with 
 [the CK community](https://groups.google.com/forum/#!forum/collective-knowledge) 
