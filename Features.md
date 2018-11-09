@@ -9,12 +9,10 @@ Feel free to contribute your own features or get in touch with
 [the CK community](https://groups.google.com/forum/#!forum/collective-knowledge) 
 if you have any feedback and suggestions!
 
-| **Feature** | **CK support** |
+| **CK Feature** | **CK support** |
 | :--- | :--- |
-| CK can be installed on the following Operating Systems | Linux, MacOS, Windows; can be extended to any OS via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os) |
-| CK can run experiments on the following Operating Systems | Linux, MacOS, Windows; can be extended to any OS via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os) |
-| CK high-level workflows for unified experiments (such as ML benchmarking) can be implemented in the following languages | Python with connection from other languages (C, C++, Fortran, Java) via low-level "OpenMe" C library  |
-
-
-
-
+| Can be installed on | Linux, MacOS, Windows; can be extended to any OS via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os) |
+| High-level workflows for collaborative experiments (such as ML benchmarking) can be implemented in | Python with the [unified CK API](http://cknowledge.org/ck-kernel-functions.html) and with connection from C, C++, Fortran, Java and other languages via low-level "OpenMe" C library |
+| Low-level experiments such as profiling can be implemented via | third-party tools for a given platform automatically plugged in to high-level workflows |
+| Can rebuild environment necessary for a given workflow by | describing all software dependencies (code, data, models) in CK workflows (see [example](https://github.com/ctuning/ck-tensorflow/blob/master/program/image-classification-tf-py/.cm/meta.json#L29), detecting all required software using ["soft" modules](http://cKnowledge.org/shared-soft-detection-plugins.html), and installing missing software using ["package" modules](http://cKnowledge.org/shared-packages.html); see notes on portable CK workflows [here](https://github.com/ctuning/ck/wiki/Portable-workflows) |
+| Can run workflows (experiments) on | Linux, MacOS, Windows; can be extended to any OS via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os) |
