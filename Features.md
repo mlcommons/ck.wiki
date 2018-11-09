@@ -1,9 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
-CK was designed as a common research platform for academia and industry
-and incorporates many features via [CK modules (plugins) with a unified Python API and JSON meta descriptions](http://cKnowledge.org/shared-modules.html)
+CK is designed as an extensible research platform connecting academia and industry
+via [reusable CK modules (plugins) with a unified Python API and JSON meta descriptions](http://cKnowledge.org/shared-modules.html)
 requested by [our partners](http://cKnowledge.org/partners.html) 
-from real-world use cases. 
+and based on real-world use cases. 
 Feel free to contribute your own features or get in touch with 
 [the CK community](https://groups.google.com/forum/#!forum/collective-knowledge) 
 if you have any feedback and suggestions!
