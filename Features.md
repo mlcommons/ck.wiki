@@ -9,6 +9,6 @@ Feel free to contribute your features or get in touch with
 with your feedback and suggestions!
 
 | **Feature** | **CK support** |
-| --- | --- |
+| :--- | :--- |
 | Host platforms      | Linux, MacOS, Windows (extensible via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os)) |
 | Target platforms      | Linux, MacOS, Windows, Android, RPC, cloud (extensible via [os module](http://cknowledge.org/shared-modules.html#os) [machine module](http://cknowledge.org/shared-modules.html#machine)) |
