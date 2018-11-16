@@ -9,25 +9,46 @@ many experiments on a regular basis? You may find the Collective
 Knowledge framework (CK) useful if you suffer from one or
 more of the following problems:
 
-* instead of innovating, you spend weeks and months preparing ad-hoc experimental workflows, which you either throw away when your ideas are not validated or need to maintain (adapting to ever changing software, hardware, interfaces and data formats);
+* instead of innovating, you spend weeks and months preparing
+  ad-hoc experimental workflows, which you either throw away when
+  your ideas are not validated or need to maintain (adapting
+  to ever changing software, hardware, interfaces and data
+  formats);
 
-* you have trouble sharing whole experimental workflows and results with your colleagues since they use different operating systems, tools, libraries and hardware (and they do need to use their latest environment rather than possibly outdated Docker or VM images);
+* you have trouble sharing whole experimental workflows and
+  results with your colleagues since they use different operating
+  systems, tools, libraries and hardware (and they do need to use
+  their latest environment rather than possibly outdated Docker
+  or VM images);
 
-* you have trouble managing and reusing your own scripts, tools, data sets and reproducing your own results from past projects; 
+* you have trouble managing and reusing your own scripts, tools,
+  data sets and reproducing your own results from past projects;
 
-* you have trouble retrieving data from your own or someone else's "black-box" database (particularly if you do not know the schema);
+* you have trouble retrieving data from your own or someone
+  else's "black-box" database (particularly if you do not know the
+  schema);
 
-* you spend lots of time updating your reports and papers whenever you obtain new results;
+* you spend lots of time updating your reports and papers
+  whenever you obtain new results;
 
-* you do not have enough realistic workloads, benchmarks and data sets for your research;
+* you do not have enough realistic workloads, benchmarks and
+  data sets for your research;
 
-* you face the ever increasing number of experimental choices to explore in complex design and optimization spaces;
+* you face the ever increasing number of experimental choices
+  to explore in complex design and optimization spaces;
 
-* you accumulate vast amounts of raw experimental data but do not know what the data is telling you ("big data" problem);
+* you accumulate vast amounts of raw experimental data but do
+  not know what the data is telling you ("big data" problem);
 
-* you want to extract knowledge from raw data in form of models but never find time to master powerful predictive analytics techniques;
+* you want to extract knowledge from raw data in form of models
+  but never find time to master powerful predictive analytics
+  techniques;
 
-* your organization pays dearly for its computational needs (in particular, for hardware and energy used in data centers and supercomputers) while you suspect they could be met at a fraction of the cost (if, for example, your deep learning algorithms could run 10 times faster).
+* your organization pays dearly for its computational needs (in
+  particular, for hardware and energy used in data centers and
+  supercomputers) while you suspect they could be met at
+  a fraction of the cost (if, for example, your deep learning
+  algorithms could run 10 times faster).
 
 Over the past 15 years, we have suffered from all the above
 problems, which intolerably slowed down our own research

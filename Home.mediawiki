@@ -1,10 +1,11 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously improved based on your [[Contacts|feedback]]''.
+''This documentation is continuously improved based on your [[Contacts|feedback]] - feel free to suggest how to improve it!''.
 
-* [http://cknowledge.org Latest CK news at cKnowledge.org] ([[News-archive|archive]])
+'''[[First-steps|Getting started guide with a few examples]]'''
 
-* CK Introduction
+* Introduction
+** [http://cKnowledge.org '''Project website with motivation: cKnowledge.org''']
 ** [[Features|CK features]]
 ** [https://github.com/ctuning/ck#introduction Brief CK Readme]
 ** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest CK publication with a practical use-case'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])

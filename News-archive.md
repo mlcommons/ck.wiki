@@ -1,5 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
+# 2019.November
+* [We will be leading reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
+
 # 2019.January
 * [We will co-chair Artifact Evaluation at SysML'19](http://sysml.cc)
 

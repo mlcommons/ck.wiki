@@ -1,9 +1,14 @@
 &#91; [[Home|Home]] &#93;
 
-CK is designed as an extensible platform for collaborative R&D 
-while connecting academia and industry via [reusable CK modules (plugins) with a unified Python API and JSON meta descriptions](http://cKnowledge.org/shared-modules.html)
-and [distributed CK repositories](http://cKnowledge.org/shared-repos.html).
-Most of CK features are requested or implemented by [our partners](http://cKnowledge.org/partners.html) 
+CK is designed as a command-line based, extensible and distributed 
+framework for collaborative and reproducible R&D.
+It connects together academia and industry 
+using portable and customizable [workflows](http://cKnowledge.org/shared-programs.html),
+[reusable CK modules (plugins) with a unified Python API](http://cKnowledge.org/shared-modules.html),
+and [packages with a unified JSON meta descriptions for code, data sets and models](http://cKnowledge.org/shared-packages.html)
+shared via [public or private repositories](http://cKnowledge.org/shared-repos.html).
+
+Most of CK features are requested and implemented by [the community](http://cKnowledge.org/partners.html) 
 based on real-world use cases. 
 Feel free to contribute your own features or get in touch with 
 [the CK community](https://groups.google.com/forum/#!forum/collective-knowledge) 
