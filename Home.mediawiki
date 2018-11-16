@@ -1,20 +1,20 @@
 === Collective Knowledge Documentation ===
 
-''This documentation is continuously improved based on your [[Contacts|feedback]] - feel free to suggest how to improve it!''.
+''This documentation is continuously improved based on your - feel free to suggest how to improve it [[Contacts|here]] !''
 
 '''[[First-steps|Getting started guide with a few examples]]'''
 
 * Introduction
 ** [http://cKnowledge.org '''Project website with motivation: cKnowledge.org''']
 ** [[Features|CK features]]
-** [https://github.com/ctuning/ck#introduction Brief CK Readme]
-** [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''Latest CK publication with a practical use-case'''] ([http://cKnowledge.org/_resources/ck2.bib BibTex])
-** [[Publications|All publications about CK (motivation, long-term vision and use cases)]]
-** [https://michel-steuwer.github.io/About-CK '''CK basics by end-users''']
+** [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Slides with long-term vision]
+** CK intro from users: [https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish IBM], [https://michel-steuwer.github.io/About-CK Edinburgh University]
+** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible publication about CK''']
+** Real-world CK use cases: [https://www.youtube.com/watch?v=1ldgVZ64hEI General Motors], [https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549 Amazon], [https://www.youtube.com/watch?v=f4CfMrGPJPY Arm], [http://cKnowledge.org/quantum Quantum Hackathons], [http://cKnowledge.org/rpi-crowd-tuning Raspberry Pi foundation], [http://cknowledge.org/request.html ACM DNN SW/HW co-design competitions], [http://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences] and [https://github.com/SamAinsworth/reproduce-cgo2017-paper automating experiments for published papers]. 
+** [[Publications|CK publications]]
 
-* Practical use cases from the community
-** [http://cKnowledge.org/partners.html '''Real CK use cases from our partners and the community''']
-** [http://cKnowledge.org/use_cases.html '''How CK can help you?''']
+* The community
+** [http://cKnowledge.org/partners.html '''CK partners and their real-world use cases''']
 
 * Trying CK
 ** '''[[First-steps|First steps: installing CK and running shared AI workflows]]'''
