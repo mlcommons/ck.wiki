@@ -1,5 +1,3 @@
-=== Collective Knowledge Documentation ===
-
 ''This documentation is continuously improved based on your - feel free to suggest how to improve it [[Contacts|here]] !''
 
 '''Hot link:''' [[First-steps|Getting started guide with a few examples]]
