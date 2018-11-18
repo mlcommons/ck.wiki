@@ -120,7 +120,7 @@ $ sudo apt install python3-ck
 $ pip install ck
 ```
 
-# Customization
+## Installation customization
 
 Check [this documentation](https://github.com/ctuning/ck/wiki/Customization)
 about CK customization. For example, you can change directories with CK repositories
