@@ -7,162 +7,33 @@ Introduction
 ============
 
 Collective Knowledge (CK) is a community effort to develop the universal, portable and customizable 
-workflow framework with "plug&play" components to enable collaborative and reproducible R&D.
+workflow framework with "plug&play" components to enable collaborative and reproducible R&D
+based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles.
 
+CK supports [our long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows) 
+to connect academia and industry to solve the real-world challenges.
 
+For example, see a few real-world CK use cases from [our partners](http://cKnowledge.org/partners.html):
+* IBM (["Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/));
+* General Motors (["Collaboratively Benchmarking and Optimizing Deep Learning Implementations"](https://www.youtube.com/watch?v=1ldgVZ64hEI));
+* Amazon (["Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud"](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549));
+* Arm ([ARM Demonstration of Collaboratively Optimizing Deep Learning Applications](https://www.youtube.com/watch?v=f4CfMrGPJPY));
+* Raspberry Pi foundation ([interactive and reproducible article about "a Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"](http://cKnowledge.org/rpi-crowd-tuning));
+* ACM and dividiti ([ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning across diverse models, data sets and platforms from cloud to edge](http://cKnowledge.org/request) , [organizers' report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf));
+* dividiti ([CK-based public benchmarking of Quantum systems and algorithms](http://cKnowledge.org/quantum)).
 
-See the project website ([cKnowledge.org](http://cKnowledge.org)), 
-[CK publications](https://github.com/ctuning/ck/wiki/Publications),
-[main features](https://github.com/ctuning/ck/wiki/Features),
-and [documentation](https://github.com/ctuning/ck/wiki/Publications)
-for more details.
-
-
-
-
-which can connect academia and industry 
-to solve the real-world challenges.
-
-
-Originally, we created
- to enable collaborative and reproducible own  R&D to co-design efficient SW/HW stack
-
-portable and customizable workflow written in simple Python 
- where different users can plug in their own public or private ...
- crowdsource
- generate reports
- improve reproduciblity of papers
-
-More cases:
- 
-
-
-
-bring together academia and industry 
-to assemble portable and customizable workflows for 
-
-
-
-We strongly believe in the power of collaborative, systematic
-and reproducible R&D to solve the world's most challenging problems,
-
-Unfortunately, interdisciplinary researchers often struggle to apply novel 
-techniques and reuse research artifacts developed for one domain to another 
-due to a lack of common tools, interfaces and meta-information. 
-Worse, they waste increasing amounts of time trying to adapt 
-to continuously evolving software and hardware, and rapidly growing amounts of data.
-
-This motivated us to develop Collective Knowledge (CK) - an open-source 
-workflow framework with distributed, reusable, customizable,
-portable and non-virtualized components shared via Git 
-or permanent repositories such as Zenodo, FigShare and ACM Digital Library.
-
-The community can then assemble [collaborative research scenarios](http://cKnowledge.org/shared-repos.html)
-from shared components and crowdsource complex experiments across
-diverse models, data sets, environments and platforms with Linux, MacOS,
-Windows and Android.
-
-**See articles, presentations and videos featuring CK from 
-IBM [("Reproducing Quantum results from Nature - how hard could it be?")](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/),
-General Motors [("Collaboratively Benchmarking and Optimizing Deep Learning Implementations")](https://www.youtube.com/watch?v=1ldgVZ64hEI),
-Amazon [("Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud")](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549),
-Arm [(ARM Demonstration of Collaboratively Optimizing Deep Learning Applications)](https://www.youtube.com/watch?v=f4CfMrGPJPY),
-ACM [(ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning)](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf),
-dividiti/cTuning foundation[(CK long-term vision)](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows),
-and just [give it a try](https://github.com/ctuning/ck/wiki/First-steps)!**
-
-Having a common experimental infrastructure also simplifies
-validation of research techniques from numerous papers 
-and facilitates technology transfer to industry.
-See practical CK use-cases from a growing number 
-of our [academic and industrial partners](http://cKnowledge.org/partners.html)
-including benchmarking, optimization, co-design and fair comparison of efficient SW/HW stacks 
-for emerging workloads across diverse models, data sets and platforms
-from cloud to edge ([ACM ReQuEST framework](http://cKnowledge.org/request))
-or CK-based public benchmarking of Quantum systems and algorithms ([QCK](http://cKnowledge.org/quantum.html))!
-
-Having unified APIs and JSON meta-descriptions for all shared components
-also allows companies and end-users to easily integrate shared workflows
-with their own local and cloud-based projects, or develop more user-friendly 
-front-ends similar to [Overleaf web front-end](https://www.overleaf.com/)
-for [LaTeX](https://www.latex-project.org/). 
-For example, see [this web front-end](http://cKnowledge.org/repo) for the public CK repository,
-[Android application](http://cKnowledge.org/android-apps.html) to crowdsource optimization 
-of AI models and frameworks across devices provided by volunteers,
-and this [desktop GUI](https://github.com/dividiti/ck-crowdsource-dnn-optimization)
-for the CK-based crowd-benchmarking of deep learning.
-
-Finally, CK helps to automate [artifact evaluation at ACM and NIPS conferences](http://cTuning.org/ae) 
-and sharing of diverse artifacts in a common CK format. 
-See how [ACM evaluates possible integration of CK with ACM Digital Library](https://dl.acm.org/reproducibility.cfm)
-or join us at the [RESCUE-HPC workshop at SC18](http://rescue-hpc.org)!
-
-Also, note that this is a continuously evolving project based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) 
-and Wikipedia principles to enable collaborative and reproducible R&D!
-Therefore, do not hesitate to contribute code and data or share your thoughts about how to improve the functionality and usability of our framework 
-via our [public discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
-
-Our [partners](http://cKnowledge.org/partners.html) use CK to:
-
-* decompose complex software projects with ad-hoc scripts into portable, customizable and reusable components 
-  and workflows (<a href="http://cKnowledge.org/shared-packages.html">packages</a>, 
-  <a href="http://cKnowledge.org/shared-soft-detection-plugins.html">software detection plugins</a>, 
-  <a href="http://cKnowledge.org/shared-modules.html">modules</a> and 
-  <a href="http://cKnowledge.org/shared-programs.html">workflows</a>) 
-  with a unified Python JSON API and an <a href="https://github.com/ctuning/ck/wiki/Portable-workflows">integrated package manager</a>
-  supporting Linux, MacOS, Windows and Android;
-
-* exchange CK components via GitHub, GitLab, BitBucket, BitTorrent, 
-  [ACM DL](https://dl.acm.org/docs/reproducibility.cfm), 
-  Zenodo, FigShare and other [public or private CK repositories](http://cKnowledge.org/shared-repos.html)
-  to encourage artifact reuse (code, data, models);
-
-* cross-link code and data using semantic tags and UIDs;
-
-* collaboratively improve all shared components and their JSON descriptions 
-  similar to Wikipedia while always keeping APIs backward compatible 
-  (conceptually similar to Java);
-
-* assemble complex research workflows from shared components 
-  such as customizable, multi-objective, machine-learning based and input-aware autotuning
-  (See our [educational project with Raspberry Pi foundation](http://cKnowledge.org/rpi-crowd-tuning));
-
-* enable <a href="https://github.com/ctuning/ck/wiki/Portable-workflows">universal virtual environments</a> 
-  for all shared components and packages to let multiple versions of different tools, models and data sets
-  easily co-exist in a native user environment;
-
-* crowdsource different experiments across diverse data sets,
-   models and platforms provided by volunteers (such
-   as [crowd-benchmarking deep learning](http://cKnowledge.org/dnn-crowd-benchmarking-results));
-
-
-* convert existing benchmarks into portable and customizable
-  CK workflows adaptable to any platform with Linux, Windows,
-  MacOS and Android using (see [ACM ReQuEST tournaments](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf));
-
-* [autotune and adapt](http://cKnowledge.org/rpi-crowd-tuning)
-  the whole AI/SW/HW stacks supporting recent initiatives such as 
-  [Software 2.0](https://medium.com/@karpathy/software-2-0-a64152b37c35);
-
-* [unify access to predictive analytics](http://cKnowledge.org/ai) (TensorFlow, TFLite, MXNet, Caffe, Caffe2, CNTK, scikit-learn, R, DNN, etc) via unified CK JSON API and CK web services;
-
-* enable reproducible, interactive and "live" scoreboards and articles as shown in this [interactive CK report with Raspberry Pi foundation](http://cKnowledge.org/rpi-crowd-tuning); 
-
-* automate and unify [Artifact Evaluation](http://cTuning.org/ae) at ACM, IEEE and NIPS conferences;
-
-* support open and reproducible competitions to co-design efficient SW/HW stacks for emerging workloads
-  such as deep learning (see [ACM ReQuEST tournaments](http://cKnowledge.org/request)).
-
-Of course, this is only the beginning of a long journey to reboot open science - 
-feel free to join the [CK consortium](http://cknowledge.org/contacts.html) to influence CK long-term developments 
-and standardization of APIs and meta descriptions of all shared CK workflows and components!
+Just [give it a try](https://github.com/ctuning/ck/wiki/First-feeling.mediawiki) 
+and do not hesitate to provide your feedback to the CK community
+via this [public discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
 
 CK resources
 ============
 
-* [cKnowledge.org - project website with the latest news](http://cKnowledge.org)
-* [Academic and industrial partners with their use-cases](http://cKnowledge.org/partners.html)
-* [CK documentation including "Getting Started Guide"](https://github.com/ctuning/ck/wiki)
+* [cKnowledge.org - project website](http://cKnowledge.org)
+* [CK motivation](https://github.com/ctuning/ck/wiki/Motivation),
+* [CK main features](https://github.com/ctuning/ck/wiki/Features),
+* [Real world use cases from the CK community](http://cKnowledge.org/partners.html)
+* [CK documentation](https://github.com/ctuning/ck/wiki)
   * [Shared CK programs (workflows)](http://cKnowledge.org/shared-programs.html)
   * [Shared CK repositories with reusable workflows and artifacts](http://cKnowledge.org/shared-repos.html)
   * [Reusable CK modules (plugins)](http://cKnowledge.org/shared-modules.html)
@@ -171,8 +42,7 @@ CK resources
   * [Reusable CK packages to automate installation of workflows across diverse platforms](http://cKnowledge.org/shared-packages.html)
 * [Reproducible SW/HW co-design competitions for deep learning and other emerging workloads using CK](http://cKnowledge.org/request)
 * [Live Scoreboard with results from crowd-sourced experiments such as SW/HW co-design of deep learning](http://cKnowledge.org/repo)
-* [CK-powered AI benchmarking and optimization](http://cKnowledge.org/ai)
-* [CK-related publications](https://github.com/ctuning/ck/wiki/Publications)
+* [CK publications](https://github.com/ctuning/ck/wiki/Publications)
 * [CK Mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
 * [CK slack](https://collective-knowledge.slack.com)
 
