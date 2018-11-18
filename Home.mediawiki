@@ -11,16 +11,6 @@
 ** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible article about CK''']
 ** [[Publications|CK publications]]
 
-* [http://cKnowledge.org/partners.html '''CK partners and their real-world use cases:''']
-** [https://www.youtube.com/watch?v=1ldgVZ64hEI General Motors]
-** [https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549 Amazon]
-** [https://www.youtube.com/watch?v=f4CfMrGPJPY Arm]
-** [http://cKnowledge.org/quantum Quantum Hackathons]
-** [http://cKnowledge.org/rpi-crowd-tuning Raspberry Pi foundation]
-** [http://cknowledge.org/request.html ACM DNN SW/HW co-design competitions]
-** [http://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences]
-** [https://github.com/SamAinsworth/reproduce-cgo2017-paper automating experiments for published papers]
-
 * Trying CK
 ** '''[[First-steps|First steps: installing CK and running shared AI workflows]]'''
 ** [https://michel-steuwer.github.io/About-CK Understanding CK basics]
@@ -47,6 +37,16 @@
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Generating (interactive) articles]]
 ** '''[[Customization|Customizing CK]]'''
+
+* [http://cKnowledge.org/partners.html '''CK partners and their real-world use cases:''']
+** [https://www.youtube.com/watch?v=1ldgVZ64hEI General Motors]
+** [https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549 Amazon]
+** [https://www.youtube.com/watch?v=f4CfMrGPJPY Arm]
+** [http://cKnowledge.org/quantum Quantum Hackathons]
+** [http://cKnowledge.org/rpi-crowd-tuning Raspberry Pi foundation]
+** [http://cknowledge.org/request.html ACM DNN SW/HW co-design competitions]
+** [http://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences]
+** [https://github.com/SamAinsworth/reproduce-cgo2017-paper automating experiments for published papers]
 
 * [[Development|CK specification and development]]
 * [[Enabling-open-science|CK support for open science]]
