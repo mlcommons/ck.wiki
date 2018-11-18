@@ -7,9 +7,10 @@
 * Introduction
 ** [http://cKnowledge.org '''CK website: cKnowledge.org''']
 ** [[Features|CK features]]
-** [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows CK slides with long-term vision]
+** [[Motivation|Motivation]]
+** [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Long-term vision]
 ** CK intro from users: [https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish IBM], [https://michel-steuwer.github.io/About-CK Edinburgh University]
-** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible publication about CK''']
+** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible article about CK''']
 ** [[Publications|CK publications]]
 
 * [http://cKnowledge.org/partners.html '''CK partners and their real-world use cases:''']
