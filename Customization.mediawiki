@@ -11,20 +11,6 @@ However, if needed, you can customize CK as described below.
 * ''CK_TOOLS'' - directory where tools from CK packages are automatically installed (by default: $HOME/CK_TOOLS). See below how you can also install tools inside CK env entries - it is then much easier to reinstall them if needed;
 * ''CK_CROWDSOURCE_PATH'' - directory with logs from experiment crowdsourcing;
 
-== CK default copyrights and authors ==
-
-If you would like to define default copyright, license and authors
-when creating new module and data entries in the CK (for example,
-when using CK in an organization), you can preset them as follows:
-
-<pre>
-$ ck setup kernel --var.default_license="See CK LICENSE.txt for licensing details"
-$ ck setup kernel --var.default_copyright="See CK COPYRIGHT.txt for copyright details"
-$ ck setup kernel --var.default_developer="cTuning foundation"
-$ ck setup kernel --var.default_developer_email="admin@cTuning.org"
-$ ck setup kernel --var.default_developer_webpage="http://cTuning.org"
-</pre>
-
 == CK kernel customization ==
 
 When CK is executed for the first time, it creates a ''kernel:default'' entry
@@ -46,10 +32,36 @@ You can specify the default authorship and copyright of the newly created module
 (otherwise cTuning info will be used), turn on or off indexing, configure web front-end, and
 so on.
 
-== Speeding up search via ElasticSearch ==
+== Changing default copyrights and authors ==
 
-You can turn on and off transparent indexing of JSON meta information of CK entries 
-via third-party ElasticSearch as described [[Indexing-entries|here]].
+If you would like to define default copyright, license and authors
+when creating new module and data entries in the CK (for example,
+when using CK in an organization), you can preset them as follows:
+
+<pre>
+$ ck setup kernel --var.default_license="See CK LICENSE.txt for licensing details"
+$ ck setup kernel --var.default_copyright="See CK COPYRIGHT.txt for copyright details"
+$ ck setup kernel --var.default_developer="cTuning foundation"
+$ ck setup kernel --var.default_developer_email="admin@cTuning.org"
+$ ck setup kernel --var.default_developer_webpage="http://cTuning.org"
+</pre>
+
+You can also use a shorter command line as follows:
+<pre>
+$ ck set kernel var.default_license="See CK LICENSE.txt for licensing details"
+</pre>
+
+== Forcing search paths to detect soft ==
+
+By default, CK will perform an extensive search for installed software in system and user spaces.
+However, if a user already have all software pre-installed in one place 
+(common in HPC domain when software packages are managed by [spack](http://spack.io) 
+and [EasyBuild](https://easybuild.readthedocs.io)), it is possible 
+to force CK to search software in specific directories as follows:
+
+<pre>
+$ ck set kernel var.soft_search_dirs=dir1,dir2,...
+</pre>
 
 == Installing packages to env entries rather than to CK_TOOLS directory ==
 
@@ -94,6 +106,12 @@ You can revert back to development mode (all packages are visible) via
 ```
 $ ck set kernel var.package_channel=
 ```
+
+== Speeding up search via ElasticSearch ==
+
+You can turn on and off transparent indexing of JSON meta information of CK entries 
+via third-party ElasticSearch as described [[Indexing-entries|here]].
+Note that this is experimental functionality.
 
 == Questions and comments ==
 
