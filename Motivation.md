@@ -114,6 +114,6 @@ Of course, this is only the beginning of a long journey to reboot open science -
 feel free to join the [CK consortium](http://cknowledge.org/contacts.html) to influence CK long-term developments 
 and standardization of APIs and meta descriptions of all shared CK workflows and components!
 
-# Questions and comments
+## Questions and comments
 
-You are welcome to get in touch with the [[Contacts|CK community]] if you have questions or comments!
+You are welcome to get in touch with the [[CK community|Contacts]] if you have questions or comments!
