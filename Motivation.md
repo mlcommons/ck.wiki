@@ -45,10 +45,9 @@ of AI models and frameworks across devices provided by volunteers,
 and this [desktop GUI](https://github.com/dividiti/ck-crowdsource-dnn-optimization)
 for the CK-based crowd-benchmarking of deep learning.
 
-CK also helps to automate [artifact evaluation at ACM, IEEE and NIPS conferences](http://cTuning.org/ae).
-sharing of diverse artifacts in a common CK format, and generation of reproducible and interactive articles.
-See how [ACM evaluates possible integration of CK with ACM Digital Library](https://dl.acm.org/reproducibility.cfm),
-how [Raspberry Pi foundation uses CK workflows for autotuning](http://cKnowledge.org/rpi-crowd-tuning),
+CK also helps to automate [artifact evaluation at ACM, IEEE and NIPS conferences](http://cTuning.org/ae),
+sharing of diverse artifacts in a common CK format, and generation of [reproducible and interactive articles](http://cKnowledge.org/rpi-crowd-tuning).
+See how [ACM evaluates possible integration of CK with ACM Digital Library](https://dl.acm.org/reproducibility.cfm)
 and follow our related [RESCUE-HPC workshops](http://rescue-hpc.org) at Supercomputing!
 
 [The community](http://cKnowledge.org/partners.html) uses CK to:
