@@ -5,7 +5,8 @@ Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge
 
 Collective Knowledge (CK) is a community effort to develop the universal, portable and customizable 
 workflow framework with "plug&play" components to enable collaborative and reproducible R&D
-based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles.
+based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles
+(see [CK motivation](https://github.com/ctuning/ck/wiki/Motivation) and [main features](https://github.com/ctuning/ck/wiki/Features)).
 
 CK supports [our long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows) 
 to connect academia and industry to solve the real-world challenges.
@@ -26,8 +27,7 @@ via [public CK discussion group](https://groups.google.com/forum/#!forum/collect
 # CK resources
 
 * [cKnowledge.org - project website](http://cKnowledge.org)
-* [CK motivation](https://github.com/ctuning/ck/wiki/Motivation),
-* [CK main features](https://github.com/ctuning/ck/wiki/Features),
+* CK [motivation](https://github.com/ctuning/ck/wiki/Motivation) and [main features](https://github.com/ctuning/ck/wiki/Features)
 * [Real world use cases from the CK community](http://cKnowledge.org/partners.html)
 * [CK documentation](https://github.com/ctuning/ck/wiki)
   * [Shared CK programs (workflows)](http://cKnowledge.org/shared-programs.html)

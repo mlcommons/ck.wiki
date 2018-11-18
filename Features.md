@@ -14,7 +14,7 @@ Feel free to contribute your own features or get in touch with
 [the CK community](https://groups.google.com/forum/#!forum/collective-knowledge) 
 if you have any feedback and suggestions!
 
-| **CK Feature** | **CK support** |
+| **CK feature** | **CK support** |
 | :--- | :--- |
 | Can be installed on | Linux, MacOS, Windows. Can be extended to any OS via CK [os module](http://cknowledge.org/shared-modules.html#os) and [os data](https://github.com/ctuning/ck-env/tree/master/os). |
 | Can implement high-level workflows for collaborative experiments such as ML benchmarking and SW/HW co-design in | Python by chaining together [CK modules](http://cKnowledge.org/shared-modules.html) via [unified CK API](http://cknowledge.org/ck-kernel-functions.html), or in C, C++, Fortran, Java and other languages via "OpenME" C connector. Python was suggested as a workflow language by all our [partners](http://cKnowledge.org/partners.html) to simplify development by different users with very different backgrounds (from scientists to professional engineers)|
