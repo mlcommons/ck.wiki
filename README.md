@@ -19,6 +19,7 @@ For example, see a few real-world CK use cases from [our partners](http://cKnowl
 * Amazon (["Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud"](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549));
 * Arm ([ARM Demonstration of Collaboratively Optimizing Deep Learning Applications](https://www.youtube.com/watch?v=f4CfMrGPJPY));
 * Raspberry Pi foundation ([interactive and reproducible article about "a Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"](http://cKnowledge.org/rpi-crowd-tuning));
+* ACM, IEEE and NIPS conferences ([automating artifact evaluation](http://cTuning.org/ae));
 * ACM and dividiti ([ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning across diverse models, data sets and platforms from cloud to edge](http://cKnowledge.org/request) , [organizers' report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf));
 * dividiti ([CK-based public benchmarking of Quantum systems and algorithms](http://cKnowledge.org/quantum)).
 
