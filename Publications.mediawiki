@@ -10,7 +10,7 @@ The following publications introduce CK concepts and describe different practica
 
 === Slides ===
 
-* [https://www.slideshare.net/GrigoriFursin/introducing-the-request-competitions-platform-scoreboard-and-longterm-vision Introducing the ReQuEST competitions, platform, scoreboard and long-term vision] (ACM ASPLOS'18)
+* [ https://www.slideshare.net/GrigoriFursin/introducing-the-request-competitions-platform-scoreboard-and-longterm-vision Introducing the ReQuEST competitions, platform, scoreboard and long-term vision] (ACM ASPLOS'18)
 * [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge] (ARM Research Summit'17)
 * [https://www.slideshare.net/GrigoriFursin/enabling-open-and-reproducible-computer-systems-research-the-good-the-bad-and-the-ugly Enabling open and reproducible computer systems research: the good, the bad and the ugly] (CNRS'17)
 

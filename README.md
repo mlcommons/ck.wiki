@@ -3,14 +3,14 @@ Linux/MacOS: [![Build Status](https://travis-ci.org/ctuning/ck.svg?branch=master
 Windows: [![Windows Build status](https://ci.appveyor.com/api/projects/status/iw2k4eajy54xrvqc?svg=true)](https://ci.appveyor.com/project/gfursin/ck)
 Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge.svg)](https://coveralls.io/github/ctuning/ck)
 
-Collective Knowledge (CK) is a community effort to develop the universal, portable and customizable 
-workflow framework with "plug&play" components to enable collaborative and reproducible R&D
+Collective Knowledge (CK) is a community effort to develop the universal, portable, customizable 
+and automated workflow framework with "plug&play" components to enable collaborative and reproducible R&D
 based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles
 (see [CK motivation](https://github.com/ctuning/ck/wiki/Motivation) and [main features](https://github.com/ctuning/ck/wiki/Features)).
 
 CK supports [our long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows) 
 to connect academia and industry to solve the real-world challenges.
-For example, see a few real-world CK use cases from [our partners](http://cKnowledge.org/partners.html):
+For example, see several important use cases from [our partners](http://cKnowledge.org/partners.html):
 * IBM: ["Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/);
 * General Motors: ["Collaboratively Benchmarking and Optimizing Deep Learning Implementations"](https://www.youtube.com/watch?v=1ldgVZ64hEI);
 * Amazon: ["Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud"](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549);
@@ -42,13 +42,36 @@ via [public CK discussion group](https://groups.google.com/forum/#!forum/collect
 * [CK Mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
 * [CK slack](https://collective-knowledge.slack.com)
 
-# Minimal installation
+# Installation
 
-The minimal installation requires:
+## Dependencies
 
-* Python 2.7 or 3.3+ (limitation is mainly due to unitests)
+The minimal CK installation requires:
+
+* Python 2.7 or 3.3+ with PIP (limitation is mainly due to unitests)
 * Git command line client
 * wget (Linux/MacOS)
+
+### Ubuntu
+
+```
+$ sudo apt-get install python3 python3-pip git wget
+```
+
+### MacOS
+
+```
+$ brew install python3
+$ brew install git
+$ brew install wget
+```
+
+### Windows
+
+* Download and install Git from https://git-for-windows.github.io
+* Download and install Python from https://www.python.org/downloads/windows
+
+## Installation from Git
 
 ### Linux/MacOS
 
@@ -60,33 +83,7 @@ $ export PATH=$PWD/ck/bin:$PATH
 $ export PYTHONPATH=$PWD/ck:$PYTHONPATH
 ```
 
-You can also install CK via PIP with sudo to avoid setting up environment variables yourself:
-
-```
-$ sudo pip install ck
-```
-
-Finally, start from Ubuntu 18.10, you can install it via apt:
-```
-$ sudo apt install python-ck
- or
-$ sudo apt install python3-ck
-```
-
 ### Windows
-
-First you need to download and install a few dependencies from the following sites:
-
-* Git: https://git-for-windows.github.io
-* Minimal Python: https://www.python.org/downloads/windows
-
-You can then install CK as follows:
-```
- $ pip install ck
-```
-
-or
-
 
 ```
  $ git clone https://github.com/ctuning/ck.git ck-master
@@ -94,14 +91,36 @@ or
  $ set PYTHONPATH={CURRENT PATH}\ck-master;%PYTHONPATH%
 ```
 
-### Customization and troubleshooting
+## Installation via PIP
 
-You can find troubleshooting notes or other ways to install CK 
-such as via pip [here](https://github.com/ctuning/ck/wiki/Getting-started-guide#Quick_CK_installation).
-You can find how to customize your CK installation [here](https://github.com/ctuning/ck/wiki/Customization).
+### Ubuntu
 
-Getting first feeling about portable and customizable workflows for collaborative benchmarking
-==============================================================================================
+You can also install CK via PIP with sudo to avoid setting up environment variables yourself:
+
+```
+$ sudo pip install ck
+```
+
+Starting from Ubuntu 18.10, you can install it via apt:
+```
+$ sudo apt install python-ck
+ or
+$ sudo apt install python3-ck
+```
+
+### MacOS/Windows
+
+```
+$ pip install ck
+```
+
+# Customization
+
+Check [this documentation](https://github.com/ctuning/ck/wiki/Customization)
+about CK customization. For example, you can change directories with CK repositories
+and packages or change search paths during software detection (useful for HPC setups).
+
+# Basic usage example
 
 Test ck:
 
@@ -233,8 +252,7 @@ Further details:
 * [ReQuEST tournaments](http://cKnowledge.org/request)
 * [ReQuEST live scoreboard with benchmarking results](http://cKnowledge.org/repo)
 
-Trying CK using Docker image
-============================
+# Trying CK from Docker images
 
 You can try CK using the following Docker image:
 
@@ -271,66 +289,23 @@ improve common experimental workflows while making them
 [adaptable to latest environments and hardware](https://github.com/ctuning/ck/wiki/Portable-workflows),
 and gradually fixing reproducibility issues as described [here](http://cknowledge.org/rpi-crowd-tuning)!
 
-Citing CK (BibTeX)
-==================
+# Citing CK
 
-* [PDF 1](https://arxiv.org/abs/1801.08024)
+See [CK publications](https://github.com/ctuning/ck/wiki/Publications).
 
-```
-@inproceedings{ck-date16,
-    title = {{Collective Knowledge}: towards {R\&D} sustainability},
-    author = {Fursin, Grigori and Lokhmotov, Anton and Plowman, Ed},
-    booktitle = {Proceedings of the Conference on Design, Automation and Test in Europe (DATE'16)},
-    year = {2016},
-    month = {March},
-    url = {https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability}
-}
-```
+# CK authors
 
-* [PDF 2](https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability)
-
-```
-@inproceedings{cm:29db2248aba45e59:c4b24bff57f4ad07,
-   author = {{Fursin}, Grigori and {Lokhmotov}, Anton and {Savenko}, Dmitry and {Upton}, Eben},
-    title = "{A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques}",
-  journal = {ArXiv e-prints},
-archivePrefix = "arXiv",
-   eprint = {1801.08024},
- primaryClass = "cs.CY",
- keywords = {Computer Science - Computers and Society, Computer Science - Software Engineering},
-     year = 2018,
-    month = jan,
-    url = {https://arxiv.org/abs/1801.08024},
-   adsurl = {http://adsabs.harvard.edu/abs/2018arXiv180108024F}
-}
-
-```
-
-Some ideas were originally presented in this [article from 2009](https://hal.inria.fr/inria-00436029).
-
-Discussions/questions/comments
-==============================
-* Slack channel: https://collective-knowledge.slack.com ; please send an email to admin@cTuning.org with a subject "invitation to the CK Slack channel" to get an invite.
-* Mailing list about CK, common experimental workflows and artifact/workflows sharing, customization and reuse:
-  http://groups.google.com/group/collective-knowledge
-* Mailing list related to collaborative optimization and co-design of efficient SW/HW stack for emerging workloads:
-  http://groups.google.com/group/ctuning-discussions
-* Public wiki with CK-powered open challenges in computer engineering:
-  https://github.com/ctuning/ck/wiki/Research-and-development-challenges
-
-CK authors
-==========
 * [Grigori Fursin](http://fursin.net/research.html), cTuning foundation / dividiti
-* [Anton Lokhmotov](https://www.hipeac.net/~anton), dividiti
+* [Anton Lokhmotov](https://uk.linkedin.com/in/lokhmotov), dividiti
 
-License
-=======
+# License
+
 * Permissive 3-clause BSD license. (See `LICENSE.txt` for more details).
 
-Acknowledgments
-===============
+# Acknowledgments
 
-CK development is coordinated by the [cTuning foundation](http://cTuning.org) (non-profit research organization)
+CK development is coordinated by the [cTuning foundation](https://en.wikipedia.org/wiki/CTuning_foundation)
 and [dividiti](http://dividiti.com). We would like to thank the [TETRACOM 609491 Coordination Action](http://tetracom.eu) 
 for initial funding and [all our partners](http://cKnowledge.org/partners.html) for continuing support. 
 We are also extremely grateful to all volunteers for their valuable feedback and contributions.
+
