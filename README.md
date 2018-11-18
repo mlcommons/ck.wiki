@@ -21,7 +21,7 @@ For example, see a few real-world CK use cases from [our partners](http://cKnowl
 * ACM and dividiti:[ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning across diverse models, data sets and platforms from cloud to edge](http://cKnowledge.org/request), [organizers' report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf);
 * dividiti: [CK-based public benchmarking of Quantum systems and algorithms](http://cKnowledge.org/quantum).
 
-Just '''[give it a try](https://github.com/ctuning/ck/wiki/First-feeling.mediawiki)''' 
+Just **[give it a try](https://github.com/ctuning/ck/wiki/First-feeling.mediawiki)** 
 and do not hesitate to provide your feedback to the CK community
 via this [public discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
 
