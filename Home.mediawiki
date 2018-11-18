@@ -1,6 +1,6 @@
-''This CK documentation is continuously evolving based on [[Contacts|feedback]] !''
+''This CK documentation is continuously evolving based on [[Contacts|your feedback]] !''
 
-'''Hot link: [[First-steps|Getting started guide with a few examples]]'''
+'''Hot link: [[First-steps|Getting started guide with a few examples]]!'''
 
 * Introduction
 ** [http://cKnowledge.org '''CK website: cKnowledge.org''']
