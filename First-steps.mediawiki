@@ -14,7 +14,7 @@ Here is a simple example of how to compile and run programs with multiple datase
 on different platforms via CK workflows.
 
 First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4+, pip, git and wget
-(see [https://github.com/ctuning/ck#minimal-installation minimal CK installation guide] 
+(see [https://github.com/ctuning/ck#installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
 You can install CK via PIP with sudo (skip sudo on Windows):
