@@ -3,8 +3,6 @@ Linux/MacOS: [![Build Status](https://travis-ci.org/ctuning/ck.svg?branch=master
 Windows: [![Windows Build status](https://ci.appveyor.com/api/projects/status/iw2k4eajy54xrvqc?svg=true)](https://ci.appveyor.com/project/gfursin/ck)
 Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge.svg)](https://coveralls.io/github/ctuning/ck)
 
-# Introduction
-
 Collective Knowledge (CK) is a community effort to develop the universal, portable and customizable 
 workflow framework with "plug&play" components to enable collaborative and reproducible R&D
 based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles.
@@ -23,7 +21,7 @@ For example, see a few real-world CK use cases from [our partners](http://cKnowl
 
 Just **[give it a try](https://github.com/ctuning/ck/wiki/First-feeling.mediawiki)** 
 and do not hesitate to provide your feedback to the CK community
-via this [public discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
+via [public CK discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
 
 # CK resources
 
