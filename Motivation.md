@@ -1,7 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
 **We strongly believe in the power of collaborative, systematic
-and reproducible R&D to solve the world's most challenging problems.**
+and reproducible R&D to solve the world's most challenging problems
+(see [our slides with long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows).**
 
 Unfortunately, interdisciplinary researchers often struggle to apply novel 
 techniques and reuse research artifacts developed for one domain to another 
@@ -19,14 +20,13 @@ from shared components and crowdsource complex experiments across
 diverse models, data sets, environments and platforms with Linux, MacOS,
 Windows and Android.
 
-**See articles, presentations and videos featuring CK from 
-IBM [("Reproducing Quantum results from Nature - how hard could it be?")](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/),
-General Motors [("Collaboratively Benchmarking and Optimizing Deep Learning Implementations")](https://www.youtube.com/watch?v=1ldgVZ64hEI),
-Amazon [("Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud")](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549),
-Arm [(ARM Demonstration of Collaboratively Optimizing Deep Learning Applications)](https://www.youtube.com/watch?v=f4CfMrGPJPY),
-ACM [(ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning)](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf),
-dividiti/cTuning foundation[(CK long-term vision)](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows),
-and just [give it a try](https://github.com/ctuning/ck/wiki/First-steps)!**
+For example, see a few real-world CK use cases from [our partners](http://cKnowledge.org/partners.html):
+* IBM (["Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/));
+* General Motors (["Collaboratively Benchmarking and Optimizing Deep Learning Implementations"](https://www.youtube.com/watch?v=1ldgVZ64hEI));
+* Amazon (["Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud"](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549));
+* Arm ([ARM Demonstration of Collaboratively Optimizing Deep Learning Applications](https://www.youtube.com/watch?v=f4CfMrGPJPY));
+* Raspberry Pi foundation ([interactive and reproducible article about "a Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"](http://cKnowledge.org/rpi-crowd-tuning));
+* ACM ([ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning](http://cKnowledge.org/request) , [organizers' report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)).
 
 Having a common experimental infrastructure also simplifies
 validation of research techniques from numerous papers 
