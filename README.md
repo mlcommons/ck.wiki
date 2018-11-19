@@ -23,7 +23,7 @@ across different platforms, environments and datasets:
 * Carsten Uphoff, TUM
 * Michael Bader, TUM
 
-# CK Installation
+# CK installation and customization
 
 First you need to install Collective Knowledge framework (CK) as described 
 [here](https://github.com/ctuning/ck#Installation). 
