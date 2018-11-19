@@ -28,7 +28,7 @@ For example, see several important use cases from [our partners](http://cKnowled
 
 Just **[give it a try](https://github.com/ctuning/ck/wiki/First-steps)** 
 and do not hesitate to provide your feedback to the CK community
-via [public CK discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
+via this [public CK discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
 
 # CK resources
 
@@ -236,7 +236,7 @@ $ ck benchmark program:cbench-automotive-susan
 $ ck crowdtune program:cbench-automotive-susan
 ```
 
-You can also quickly your own program/workflow using provided templates as follows:
+You can also add and later customize your own program/workflow using provided templates as follows:
 ```
 $ ck add program:my-new-program
 ```
@@ -249,19 +249,6 @@ $ ck compile program:my-new-program --speed
 $ ck run program:my-new-program
 $ ck run program:my-new-program --env.CK_VAR1=222
 ```
-
-Find and reuse other shared CK workflows and artifacts:
-
-* [Shared CK repositories](https://github.com/ctuning/ck/wiki/Shared-repos)
-* [Shared CK deep learning workflows from ReQuEST tournaments](https://github.com/ctuning/ck-request-asplos18-results)
-* [Shared CK modules (plugins)](https://github.com/ctuning/ck/wiki/Shared-modules)
-* [Shared software detection plugins](https://github.com/ctuning/ck/wiki/Shared-soft-descriptions)
-* [Shared CK packages to automate installation of workflows across diverse platforms](https://github.com/ctuning/ck/wiki/Shared-packages)
-
-Further details:
-* [Getting Started Guides](https://github.com/ctuning/ck/wiki),
-* [ReQuEST tournaments](http://cKnowledge.org/request)
-* [ReQuEST live scoreboard with benchmarking results](http://cKnowledge.org/repo)
 
 # Trying CK from Docker images
 
@@ -283,17 +270,6 @@ simply as follows:
 ```
 
 You can then browse top shared optimization results on the live CK scoreboard: http://cKnowledge.org/repo
-
-Open ACM ReQuEST tournaments are now using our approach and technology 
-to co-design efficient SW/HW stack for deep learning and other emerging workloads: http://cKnowledge.org/request
-
-You can also download and view one of our CK-based interactive and reproducible articles as follows:
-```
- $ ck pull repo:ck-docker
- $ ck run docker:ck-interactive-article --browser (--sudo)
-```
-
-See the list of other CK-related Docker images [here](https://hub.docker.com/u/ctuning).
 
 # Citing CK
 
