@@ -40,7 +40,7 @@ when adapting workflows to your platform particularly if you are using
 [Spack](http://spack.io) or [EasyBuild](https://easybuild.readthedocs.io) package managers:
 
 ```
-$ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}, ..."
+$ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}..."
 ```
 
 # CK workflow installation
