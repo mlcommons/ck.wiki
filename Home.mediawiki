@@ -1,4 +1,4 @@
-''This CK documentation is continuously evolving based on [[Contacts|your feedback]] !''
+''This CK documentation is continuously evolving and is mainly example-based as suggested by our users. Feel free to extend it or discuss how to improve it with the [https://groups.google.com/forum/#!forum/collective-knowledge CK community]!''
 
 '''Hot link: [[First-steps|Getting started guide with a few examples]]!'''
 
