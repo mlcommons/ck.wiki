@@ -4,14 +4,13 @@
 
 * Introduction
 ** [http://cKnowledge.org '''CK website: cKnowledge.org''']
-** [[Motivation|Motivation]] and [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Long-term vision]
-** **[https://michel-steuwer.github.io/About-CK CK basics]**
+** [[Motivation|Motivation]] and [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows long-term vision]
+** '''[https://michel-steuwer.github.io/About-CK CK basics]'''
 ** [[Features|CK features]]
 ** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible article about CK'''] and other [[Publications|CK publications]]
 
 * Trying CK
 ** '''[[First-steps|First steps: installing CK and running shared AI workflows]]'''
-** [https://michel-steuwer.github.io/About-CK Understanding CK basics]
 ** '''[[Portable-workflows|Using integrated CK package manager to enable portable CK workflows]]'''
 ** [[Compiler-autotuning|Trying portable compiler autotuning]]
 ** [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl Trying MobileNets model/sw/hw co-design on Arm GPGPUs with OpenCL]
