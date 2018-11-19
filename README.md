@@ -221,7 +221,7 @@ $ ck run program:caffe --cmd_key=classify
 You can see how to install Caffe for Linux, MacOS, Windows and Android via CK
 [here](https://github.com/dividiti/ck-caffe/wiki/Installation).
 
-Finally, compile, run, benchmark and crowd-tune some C program (see shared optimization cases in http://cKnowledge.org/repo):
+Finally, compile, run, benchmark and crowd-tune some C program.
 ```
 $ ck pull repo:ck-crowdtuning
 
@@ -235,6 +235,8 @@ $ ck benchmark program:cbench-automotive-susan
 
 $ ck crowdtune program:cbench-automotive-susan
 ```
+
+You can then browse top shared optimization results on the live CK scoreboard: http://cKnowledge.org/repo .
 
 You can also add and later customize your own program/workflow using provided templates as follows:
 ```
@@ -262,14 +264,13 @@ Note that we added Docker automation to CK to help evaluate
 artifacts at the conferences, share interactive 
 and reproducible articles, crowdsource experiments and so on.
 
-For example, you can participate in GCC or LLVM crowd-tuning on your machine
-simply as follows:
+For example, you can participate in GCC or LLVM crowd-tuning on your machine as follows:
 ```
  $ (sudo) docker run ck-crowdtune-gcc
  $ (sudo) docker run ck-crowdtune-llvm
 ```
 
-You can then browse top shared optimization results on the live CK scoreboard: http://cKnowledge.org/repo
+Top optimization results are continuously aggregated in the live CK repository: http://cKnowledge.org/repo .
 
 # Citing CK
 
