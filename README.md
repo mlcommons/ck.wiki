@@ -34,10 +34,14 @@ to the [public mailing list](https://groups.google.com/forum/#!forum/collective-
 open tickets in related [CK GitHub repositories](http://cKnowledge.org/shared-repos.html),
 or even contribute patches, updates, new workflows and research components!
 
-You may also want to check [CK customization](https://github.com/ctuning/ck/wiki/Customization)
-to specify directories where CK should search for already installed software
+You may also want to check [CK customization](https://github.com/ctuning/ck/wiki/Customization).
+For example, you can specify directories where CK should search for already installed software
 when adapting workflows to your platform particularly if you are using 
-[Spack](http://spack.io) or [EasyBuild](https://easybuild.readthedocs.io) package managers!
+[Spack](http://spack.io) or [EasyBuild](https://easybuild.readthedocs.io) package managers:
+
+```
+$ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}, ..."
+```
 
 # CK workflow installation
 

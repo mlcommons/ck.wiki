@@ -60,7 +60,7 @@ and [EasyBuild](https://easybuild.readthedocs.io)), it is possible
 to force CK to search software in specific directories as follows:
 
 <pre>
-$ ck set kernel var.soft_search_dirs=dir1,dir2,...
+$ ck set kernel var.soft_search_dirs="dir1,dir2,..."
 </pre>
 
 == Installing packages to env entries rather than to CK_TOOLS directory ==
