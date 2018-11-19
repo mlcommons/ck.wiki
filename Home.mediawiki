@@ -7,7 +7,6 @@
 ** [[Features|CK features]]
 ** [[Motivation|Motivation]]
 ** [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Long-term vision]
-** CK intro from users: [https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish IBM], [https://michel-steuwer.github.io/About-CK Edinburgh University]
 ** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible article about CK''']
 ** [[Publications|CK publications]]
 
@@ -23,6 +22,7 @@
 <a id="ck-plug-and-play-artifacts">
 <a id="reusable-ck-components">
 *  Using CK
+** [https://michel-steuwer.github.io/About-CK CK basics]
 ** '''Reusing shared CK workflows and components:'''
 *** [http://cKnowledge.org/shared-repos.html Shared CK-powered repositories]
 *** [http://cKnowledge.org/shared-programs.html Shared CK programs (workflows)]
