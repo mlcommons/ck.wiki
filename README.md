@@ -1,297 +1,320 @@
+[![compatibility](https://github.com/ctuning/ck-guide-images/blob/master/ck-compatible.svg)](https://github.com/ctuning/ck)
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-Linux/MacOS: [![Build Status](https://travis-ci.org/ctuning/ck.svg?branch=master)](https://travis-ci.org/ctuning/ck)
-Windows: [![Windows Build status](https://ci.appveyor.com/api/projects/status/iw2k4eajy54xrvqc?svg=true)](https://ci.appveyor.com/project/gfursin/ck)
-Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge.svg)](https://coveralls.io/github/ctuning/ck)
 
-*Note that we just completed a proof-of-concept stage for CK with our [partners](http://cKnowledge.org/partners.html)
-and plan to gradually improve CK documentation, specification and APIs in Q1 2019. Please be patient, stay tuned 
-or help the CK community via this [open CK forum](https://groups.google.com/forum/#!forum/collective-knowledge)!*
+This repository contains a beta [Collective Knowledge](https://github.com/ctuning/ck) 
+workflow to automate installation, execution and customization of SeisSol application 
+from the [SC18 Student Cluster Competition Reproducibility Challenge](https://sc18.supercomputing.org/sc18-announces-selected-paper-for-next-student-cluster-competition-reproducibility-challenge)
+across different platforms, environments and datasets:
 
-Collective Knowledge (CK) is a community effort to develop the universal, portable, customizable 
-and automated workflow framework with "plug&play" components to enable collaborative and reproducible R&D
-based on agile, DevOps, [FAIR](https://www.nature.com/articles/sdata201618) and Wikipedia principles
-(see [CK motivation](https://github.com/ctuning/ck/wiki/Motivation), 
-[main features](https://github.com/ctuning/ck/wiki/Features)
-and [RESCUE-HPC workshop](http://rescue-hpc.org)).
+* SeisSol paper: [Extreme scale multi-physics simulations of the tsunamigenic 2004 sumatra megathrust earthquake](https://dl.acm.org/citation.cfm?id=3126948)
+* Original SeisSol application: https://github.com/SeisSol/SeisSol
+* Collective Knowledge project: http://cKnowledge.org
+* Collective Knowledge vision: https://bit.ly/reboot-open-science
+* Collective Knowledge Getting Started Guide: https://github.com/ctuning/ck/wiki/First-steps
+* Related RESCUE-HPC@SC18 workshop: http://rescue-hpc.org
 
-The idea is to let the community collaboratively improve common experimental workflows and components
-via Git while making them [adaptable to new environments and platforms](https://github.com/ctuning/ck/wiki/Portable-workflows),
-and gradually fixing [reproducibility issues](http://cknowledge.org/rpi-crowd-tuning)!
+*Note that this is an ongoing and evolving project!*
 
-CK supports [our long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows) 
-to connect academia and industry to solve the real-world challenges.
-For example, see several important use cases from [our partners](http://cKnowledge.org/partners.html):
-* IBM: ["Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/)
-* General Motors: ["Collaboratively Benchmarking and Optimizing Deep Learning Implementations"](https://www.youtube.com/watch?v=1ldgVZ64hEI)
-* Amazon: ["Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud"](https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549)
-* Arm: [ARM Demonstration of Collaboratively Optimizing Deep Learning Applications](https://www.youtube.com/watch?v=f4CfMrGPJPY)
-* Raspberry Pi foundation: [interactive and reproducible article about "a Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques"](http://cKnowledge.org/rpi-crowd-tuning)
-* ACM, IEEE and NIPS conferences: [automated artifact evaluation](http://cTuning.org/ae), [CGO'17 paper](https://github.com/SamAinsworth/reproduce-cgo2017-paper), [ReQuEST'18 papers](https://dl.acm.org/citation.cfm?doid=3229762)
-* ACM and dividiti:[ReQuEST tournaments to co-design efficient SW/HW stacks for deep learning across diverse models, data sets and platforms from cloud to edge](http://cKnowledge.org/request), [organizers' report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)
-* dividiti: [CK-based public benchmarking of Quantum systems and algorithms](http://cKnowledge.org/quantum)
+# Workflow authors and contributors
 
-Just **[give it a try](https://github.com/ctuning/ck/wiki/First-steps)** 
-and do not hesitate to provide your feedback to the CK community
-via this [public CK discussion group](https://groups.google.com/forum/#!forum/collective-knowledge)!
+* Grigori Fursin, dividiti/cTuning foundation
+* Flavio Vella, Free University of Bozen-Bolzano
+* Stephen Herbein, LLNL
+* Carsten Uphoff, TUM
+* Michael Bader, TUM
 
-# CK resources
+# CK Installation
 
-* Project website: [cKnowledge.org](http://cKnowledge.org)
-* [Real world use cases from the CK community](http://cKnowledge.org/partners.html)
-* **[CK documentation](https://github.com/ctuning/ck/wiki)**
-  * [Motivation](https://github.com/ctuning/ck/wiki/Motivation) and [main features](https://github.com/ctuning/ck/wiki/Features)
-  * [CK basics](https://michel-steuwer.github.io/About-CK)
-  * [Getting started guide](https://github.com/ctuning/ck/wiki/First-steps)
-  * [Adding new CK components](https://github.com/ctuning/ck/wiki/Adding-new-workflows)
-* Shared CK components
-  * [Program workflows](http://cKnowledge.org/shared-programs.html)
-  * [Repositories with reusable workflows and artifacts](http://cKnowledge.org/shared-repos.html)
-  * [Reusable CK modules (plugins)](http://cKnowledge.org/shared-modules.html)
-    * [Exposed CK kernel productivity functions](http://cKnowledge.org/ck-kernel-functions.html)
-  * [Reusable software detection plugins](http://cKnowledge.org/shared-soft-detection-plugins.html)
-  * [Packages to automate installation of workflows across diverse platforms](http://cKnowledge.org/shared-packages.html)
-* Examples of collaborative R&D
-  * [Public scoreboard with results from crowd-sourced experiments such as SW/HW co-design of deep learning](http://cKnowledge.org/repo)
-  * [Reproducible SW/HW co-design competitions for deep learning and other emerging workloads using CK](http://cKnowledge.org/request)
-  * [Open benchmarking of quantum algorithms](http://cKnowledge.org/quantum)
-* [CK publications](https://github.com/ctuning/ck/wiki/Publications)
-* [Open discussion group](https://groups.google.com/forum/#!forum/collective-knowledge) and [Slack](https://collective-knowledge.slack.com)
+First you need to install Collective Knowledge framework (CK) as described 
+[here](https://github.com/ctuning/ck#Installation). 
 
-# Installation
+Note that [CK](https://github.com/ctuning/ck/wiki) is a continuously evolving community project similar to Wikipedia,
+so if you don't like something or something is not working, please do not hesitate to send your feedback
+to the [public mailing list](https://groups.google.com/forum/#!forum/collective-knowledge),
+open tickets in related [CK GitHub repositories](http://cKnowledge.org/shared-repos.html),
+or even contribute patches, updates, new workflows and research components!
 
-## Dependencies
+You may also want to check [CK customization](https://github.com/ctuning/ck/wiki/Customization)
+to specify directories where CK should search for already installed software
+when adapting workflows to your platform particularly if you are using 
+[Spack](http://spack.io) or [EasyBuild](https://easybuild.readthedocs.io) package managers!
 
-The minimal CK installation requires:
-
-* Python 2.7 or 3.3+ with PIP (limitation is mainly due to unitests)
-* Git command line client
-* wget (Linux/MacOS)
-
-### Ubuntu
+# CK workflow installation
 
 ```
-$ sudo apt-get install python3 python3-pip git wget
+$ ck pull repo:ck-scc18
 ```
 
-### MacOS
+Note that since we strongly encourage reuse of shared code and data, 
+CK will automatically check dependencies 
+on other [CK repositories](http://cKnowledge.org/shared-repos.html) 
+based on this [.ckr.json](https://github.com/ctuning/ck-scc18/blob/master/.ckr.json#L9),
+and will also install them in a user environment. 
+In this way, we a user can take advantage of all other CK [modules](http://cKnowledge.org/shared-modules.html),
+[software detection plugins](http://cKnowledge.org/shared-soft-detection-plugins.html)
+and [packages](http://cKnowledge.org/shared-packages.html) shared by the community!
 
+You can update all CK components (including CK framework if you installed it from GitHub) 
+at any time as follows:
 ```
-$ brew install python3
-$ brew install git
-$ brew install wget
-```
-
-### Windows
-
-* Download and install Git from https://git-for-windows.github.io
-* Download and install Python from https://www.python.org/downloads/windows
-
-## Installation from GitHub
-
-### Linux/MacOS
-
-You can install CK in your local user space as follows:
-
-```
-$ git clone http://github.com/ctuning/ck
-$ export PATH=$PWD/ck/bin:$PATH
-$ export PYTHONPATH=$PWD/ck:$PYTHONPATH
+$ ck pull all --kernel
 ```
 
-### Windows
+# SeisSol proxy execution via CK workflow while adapting to a user environment
+
+Now you can try to run a simple 1-node SeisSol proxy application just to test CK workflow:
 
 ```
- $ git clone https://github.com/ctuning/ck.git ck-master
- $ set PATH={CURRENT PATH}\ck-master\bin;%PATH%
- $ set PYTHONPATH={CURRENT PATH}\ck-master;%PYTHONPATH%
+ck run program:seissol-proxy
 ```
 
-## Installation via PIP
+CK original approach is to detect all existing software dependencies (code, data sets, models, etc) 
+installed in a user environment via [shared software plugins](http://cKnowledge.org/shared-soft-detection-plugins.html),
+registering all versions in a CK light-weight virtual environment 
+(automatically generated environment script with preset environment variables
+for a given version of a given software), and then using these virtual environments
+to build an application. 
 
-### Ubuntu
-
-You can also install CK via PIP with sudo to avoid setting up environment variables yourself:
-
-```
-$ sudo pip install ck
-```
-
-Starting from Ubuntu 18.10, you can install it via apt:
-```
-$ sudo apt install python-ck
- or
-$ sudo apt install python3-ck
-```
-
-### MacOS/Windows
-
-```
-$ pip install ck
-```
-
-## Installation customization
-
-Check [this documentation](https://github.com/ctuning/ck/wiki/Customization)
-about CK customization. For example, you can change directories with CK repositories
-and packages or change search paths during software detection (useful for HPC setups).
-
-# Basic usage example
-
-Test ck:
-
-```
-$ ck version
-```
-
-Get shared [ck-tensorflow](https://github.com/ctuning/ck-tensorflow) repo with all dependencies:
-```
-$ ck pull repo:ck-tensorflow
-```
-
-List CK repos:
-```
-$ ck ls repo | sort
-```
-
-Find where CK repos are installed on your machine:
-```
-$ ck where repo:ck-tensorflow
-```
-
-Detect your platform properties via extensible CK plugins as follows 
-(needed to unify benchmarking across diverse platforms
-with Linux, Windows, MacOS and Android):
-
-```
-$ ck detect platform
-```
-
-Now detect available compilers on your machine and register virtual environments in the CK:
-```
-$ ck detect soft --tags=compiler,gcc
-$ ck detect soft --tags=compiler,llvm
-$ ck detect soft --tags=compiler,icc
-```
-
-See virtual environments in the CK:
+You can see all detected environments as follows:
 ```
 $ ck show env
 ```
 
-We recommend to setup CK to install new packages inside CK virtual env entries:
-```
-$ ck set kernel var.install_to_env=yes
-```
+Only when a given software dependency is not found, CK will attempt to automatically
+install missing software via [CK packages](http://cKnowledge.org/shared-packages.html)
+which are just wrappers with a unified API to other build tools and package managers 
+such as [spack](https://spack.io), [easybuild](https://easybuild.readthedocs.io/en/latest/), make, cmake, scons, etc.
 
-Now install CPU-version of TensorFlow via CK packages:
-```
-$ ck install package --tags=lib,tensorflow,vcpu,vprebuilt
-```
+The whole point of CK is to let researchers reuse past workflows in a new environment 
+and adapt to it even if it can fail, rather than enforcing the use of fixed and quickly
+outdated dependencies (such as when sharing Docker/VM images). At the same time,
+CK also allows stable versions of workflows with fixed versions of software dependencies!
 
-Check that it's installed fine:
+*Therefore, if something fails, the idea is to collaboratively fix shared workflows,
+modules, software detection plugins and packages, thus continuously improving and adapting
+them to new platforms and environments, in the spirit of Wikipedia!*
 
-```
-$ ck show env --tags=lib,tensorflow
-```
+For example, our LLNL colleagues already noticed that current software detection is very slow
+on NFS or some software detection plugins can hang, and opened a ticket 
+which we will be resolving soon: https://github.com/ctuning/ck-env/issues/85.
+Feel free to join our [active CK Slack channel]() to monitor the progress and 
+participate in discussions!
 
-You can find a path to a given entry (with TF installation) as follows:
-```
-$ ck find env:{env UID from above list}
-```
 
-Run CK virtual environment and test TF:
-```
-$ ck virtual env --tags=lib,tensorflow
-$ ipython
-> import tensorflow as tf
-```
+# Helping CK detect software dependencies
 
-Run CK classification workflow example using installed TF:
+Sometimes CK software detection plugins can't find a given software if it's in an unusual path,
+or if it simply takes too long to find it (see above issue with NFS). In such case, you
+can help CK to manually detect and register a given software.
 
-```
-$ ck run program:tensorflow --cmd_key=classify
-```
-
-Now you can try a more complex example to build Caffe with CUDA support
-and run classification. Note that CK should automatically detect your CUDA compilers, 
-libraries and other deps or install missing packages:
+For example, you can force CK to detect and register a given python version as follows:
 
 ```
-$ ck pull repo --url=https://github.com/dividiti/ck-caffe
-$ ck install package:lib-caffe-bvlc-master-cuda-universal
-$ ck run program:caffe --cmd_key=classify
+$ ck detect soft --tags=compiler,python --full_path={full path to a given python compiler}
+$ ck show env --tags=compiler
 ```
 
-You can see how to install Caffe for Linux, MacOS, Windows and Android via CK
-[here](https://github.com/dividiti/ck-caffe/wiki/Installation).
+## Intel compilers
 
-Finally, compile, run, benchmark and crowd-tune some C program.
-```
-$ ck pull repo:ck-crowdtuning
-
-$ ck ls program
-$ ck ls dataset
-
-$ ck compile program:cbench-automotive-susan --speed
-$ ck run program:cbench-automotive-susan
-
-$ ck benchmark program:cbench-automotive-susan
-
-$ ck crowdtune program:cbench-automotive-susan
-```
-
-You can then browse top shared optimization results on the live CK scoreboard: http://cKnowledge.org/repo .
-
-You can also add and later customize your own program/workflow using provided templates as follows:
-```
-$ ck add program:my-new-program
-```
-
-When CK asks you to select a template, please choose "C program "Hello world". 
-You can then immediately compile and run your C program as follows:
+If you do not yet have Intel compilers installed on your system, you can download them from [here](https://software.intel.com/en-us/intel-compilers).
+You can then automatically detect and register them via CK as follows:
 
 ```
-$ ck compile program:my-new-program --speed
-$ ck run program:my-new-program
-$ ck run program:my-new-program --env.CK_VAR1=222
+$ ck detect soft --tags=compiler,icc
 ```
 
-# Trying CK from Docker images
-
-You can try CK using the following Docker image:
-
+Note that if Intel compiler was not automatically found, you can provide a path to Intel installation as follows:
 ```
- $ (sudo) docker run -it ctuning/ck
+$ ck detect soft --tags=compiler,icc --search-dirs={INSTALLATION_PATH}
 ```
 
-Note that we added Docker automation to CK to help evaluate 
-artifacts at the conferences, share interactive 
-and reproducible articles, crowdsource experiments and so on.
-
-For example, you can participate in GCC or LLVM crowd-tuning on your machine as follows:
+If automatic detection is too slow (on NFS), use the following command:
 ```
- $ (sudo) docker run ck-crowdtune-gcc
- $ (sudo) docker run ck-crowdtune-llvm
+$ ck detect soft --tags=compiler,icc --full_path={full path to compilervars.sh}
 ```
 
-Top optimization results are continuously aggregated in the live CK repository: http://cKnowledge.org/repo .
+## Intel MPI library
 
-# Citing CK
+Install Intel MPI lib following the instruction [here](https://software.seek.intel.com/performance-libraries)
+or via [**apt**](https://software.intel.com/en-us/articles/installing-intel-free-libs-and-python-apt-repo)
 
-See [CK publications](https://github.com/ctuning/ck/wiki/Publications).
+```
+1. wget https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
+2. apt-key add GPG-PUB-KEY-INTEL-SW-PRODUCTS-2019.PUB
 
-# CK authors
+3. sudo wget https://apt.repos.intel.com/setup/intelproducts.list -O /etc/apt/sources.list.d/intelproducts.list
+4. sudo sh -c 'echo deb https://apt.repos.intel.com/mpi all main > /etc/apt/sources.list.d/intel-mpi.list'
+5. sudo apt-get update
+6. sudo apt-get install intel-mpi
 
-* [Grigori Fursin](http://fursin.net/research.html), cTuning foundation and dividiti
-* [Anton Lokhmotov](https://uk.linkedin.com/in/lokhmotov), dividiti
+7. ck detect soft --tags=lib,mpi,intel
+```
 
-# License
+Note that if this library is installed in an unusual path, you can help CK detect it as follows:
+```
+7. ck detect soft --tags=lib,mpi,intel --search_dirs={INSTALLATION_PATH}
+```
 
-* Permissive 3-clause BSD license. (See `LICENSE.txt` for more details).
+If automatic detection is too slow (on NFS), use the following command:
+```
+$ ck detect soft --tags=lib,mpi,intel --full_path={full path to mpiicc}
+```
 
-# Acknowledgments
+## GCC
 
-CK development is coordinated by the [cTuning foundation](https://en.wikipedia.org/wiki/CTuning_foundation)
-and [dividiti](http://dividiti.com). We would like to thank the [TETRACOM 609491 Coordination Action](http://tetracom.eu) 
-for initial funding and [all our partners](http://cKnowledge.org/partners.html) for continuing support. 
-We are also extremely grateful to all volunteers for their valuable feedback and contributions.
+You can detect and register different GCC versions in the CK as follows:
+```
+$ ck detect soft --tags=compiler,gcc
+```
+
+OpenMPI will be later automatically detected or installed when you run seissol program for the first time.
+
+## SeisSol lib
+
+You can also try to install SeisSol library yourself via CK (useful for debugging)
+before running the workflow:
+
+```
+ck install package:lib-seissol-scc18-proxy --reuse_deps
+```
+
+
+
+# Running the workflow again
+
+If all software dependencies were detected or installed successfully, 
+they will be automatically picked up by CK when you run the same workflow again:
+
+```
+ck run program:seissol-proxy
+```
+
+Furthermore, all these environments will be now reused across all other CK workflows!
+
+
+# Installing SeisSol MPI version
+
+For example, you can now try to install full SeisSol application as follows:
+
+```
+ck install package:lib-seissol-scc18 --reuse_deps
+```
+
+You can see that CK now reuses all registered environments, and attempt to detect
+or install the new ones:
+
+```
+$ ck show env
+```
+
+## Troubleshooting
+
+If compilation fails due to incompatible GCC (we had some issues building SeisSol using GCC 7.3 on a few platforms), 
+you can detect other GCC versions via CK and then use them with above workflows as follows:
+```
+$ ck detect soft:compiler.gcc
+
+```
+
+and then restart SeisSol installation;
+```
+ck install package:lib-seissol-scc18 --reuse_deps --rebuild
+```
+
+
+If required GCC is in an unusual path, you can help CK detect it by providing a search path as follows:
+```
+$ ck detect soft:compiler.gcc --search_dirs={path to GCC installation}
+```
+or
+```
+$ ck detect soft:compiler.gcc --full_path={full path to gcc}
+```
+
+If you still encounter problems, please feel free to get in touch with the 
+[CK community](https://github.com/ctuning/ck/wiki/Contacts) and we will help you fix them. 
+You feedback is very important since the whole point of CK is to continuously and collaboratively 
+improve all shared research workflows and components thus gradually improving 
+their stability and reproducibility across diverse platforms and environments!
+
+# Running SeisSol MPI workflow
+
+*We are now working with the community to automate execution of this application via mpirun - 
+please join our [CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
+to follow the news!*
+
+In the mean time, you can try to run beta SeisSol workflow as follows:
+
+```
+$ ck run program:seissol-netcdf
+```
+
+You can also start a CK virtual environment and run the code yourself as follows:
+```
+$ ck virtual env --tags=lib,seissol
+
+> cd ${CK_ENV_LIB_SEISSOL_BIN}
+> ls
+
+> echo ${CK_ENV_LIB_SEISSOL_BINARY}
+> echo ${CK_ENV_LIB_SEISSOL_BINARY_FULL}
+> echo ${CK_ENV_LIB_SEISSOL_MAPLE}
+> echo ${CK_ENV_LIB_SEISSOL_SET}
+> echo ${CK_ENV_LIB_SEISSOL_SRC}
+```
+
+# Customizing SeisSol workflow
+
+```
+$ ck run program:seissol-netcdf --env.MPI_NUM_PROCESSES=16 --env.OMP_NUM_THREADS=54
+```
+
+## SuperMUC  Phase 2
+
+```
+$ ck run program:seissol-netcdf --env.MPI_NUM_PROCESSES=<<processes>> --env.OMP_NUM_THREADS=54 --env.KMP_AFFINITY="compact,granularity=thread"
+```
+
+## Shaheen  II
+
+```
+$ ck run program:seissol-netcdf --env.MPI_NUM_PROCESSES=<<processes>> --env.OMP_NUM_THREADS=62 --env.KMP_AFFINITY="compact,granularity=thread"
+```
+
+## Cori
+
+```
+$ ck run program:seissol-netcdf --env.MPI_NUM_PROCESSES=<<processes>> --env.OMP_NUM_THREADS=65 --env.KMP_AFFINITY="proclist =[2-66],explicit,granularity=thread"
+```
+
+## Extra parameters
+
+```
+$ export XDMFWRITER_ALIGNMENT=8388608
+$ export XDMFWRITER_BLOCK_SIZE=8388608
+$ export SEISSOL_CHECKPOINT_ALIGNMENT=8388608
+$ export SEISSOL_CHECKPOINT_DIRECT=1
+$ export ASYNC_MODE=THREAD
+$ export ASYNC_BUFFER_ALIGNMENT=8388608
+```
+
+or via CK
+
+```
+$ ck run program:seissol-netcdf ... --env.XDMFWRITER_ALIGNMENT=8388608 \
+    --env.XDMFWRITER_BLOCK_SIZE=8388608 \
+    --env.SEISSOL_CHECKPOINT_ALIGNMENT=8388608 \
+    --env.SEISSOL_CHECKPOINT_DIRECT=1 \
+    --env.ASYNC_MODE=THREAD \
+    --env.ASYNC_BUFFER_ALIGNMENT=8388608
+```
+
+# Next steps
+
+Adding CK modules and scripts to automatically run and validate all experiments, share results 
+and generate interactive article similar to [this one](http://cKnowledge.org/rpi-crowd-tuning).
+
+* LLNL: add installation of all SeisSol dependencies with fixed versions (!) via [spack](https://github.com/spack/spack);
+* LLNL+dividiti: automate execution of SeisSol MPI via [Flux](https://github.com/flux-framework/flux-core);
+* UGent: check installation of dependencies via [easybuild](https://easybuild.readthedocs.io/en/latest);
+* dividiti: add public [CK scoreboard](http://cKnowledge.org/repo) to exchange results.
