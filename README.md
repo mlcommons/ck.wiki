@@ -10,9 +10,12 @@ Related resources:
 
 * SeisSol paper: [Extreme scale multi-physics simulations of the tsunamigenic 2004 sumatra megathrust earthquake](https://dl.acm.org/citation.cfm?id=3126948)
 * Original SeisSol application: https://github.com/SeisSol/SeisSol
+
 * Collective Knowledge project: http://cKnowledge.org
+* Collective Knowledge documentation: https://github.com/ctuning/ck/wiki
 * Collective Knowledge vision: https://bit.ly/reboot-open-science
 * Collective Knowledge Getting Started Guide: https://github.com/ctuning/ck/wiki/First-steps
+
 * Related RESCUE-HPC@SC18 workshop: http://rescue-hpc.org
 
 *Note that this is an ongoing and evolving project!*
@@ -51,13 +54,6 @@ open tickets in related [CK GitHub repositories](http://cKnowledge.org/shared-re
 or even contribute patches, updates, new workflows and research components!
 
 You may also want to check [CK customization](https://github.com/ctuning/ck/wiki/Customization).
-For example, you can specify directories where CK should search for already installed software
-when adapting workflows to your platform particularly if you are using 
-[Spack](http://spack.io) or [EasyBuild](https://easybuild.readthedocs.io) package managers:
-
-```
-$ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}..."
-```
 
 
 
@@ -94,45 +90,82 @@ $ ck pull all --kernel
 
 # Testing SeisSol proxy application via CK
 
-
-
-Now you can try to run a simple 1-node SeisSol proxy application just to test CK workflow:
+Now you can try to automatically build and run a simple 1-node 
+SeisSol proxy application to understand how portable CK program workflow works:
 
 ```
 ck run program:seissol-proxy
 ```
 
-CK original approach is to detect all existing software dependencies (code, data sets, models, etc) 
-installed in a user environment via [shared software plugins](http://cKnowledge.org/shared-soft-detection-plugins.html),
-registering all versions in a CK light-weight virtual environment 
-(automatically generated environment script with preset environment variables
-for a given version of a given software), and then using these virtual environments
-to build an application. 
+CK concept of [portable workflows](https://github.com/ctuning/ck/wiki/Portable-workflows) 
+is to let users describe software dependencies (libraries, frameworks, data sets, models)
+required to build and run their applications using semantic tags and version ranges. 
+See example of such dependencies 
+in this [meta.json file](https://github.com/ctuning/ck-scc18/blob/master/program/seissol-proxy/.cm/meta.json#L20) 
+of the above workflow.
 
-You can see all detected environments as follows:
+CK will then attempt to automatically detect all dependencies 
+using [shared CK software plugins](http://cKnowledge.org/shared-soft-detection-plugins.html)
+and performing an exhaustive search in system and user directories. 
+Whenever multiple acceptable versions of a given dependency are found,
+CK will ask you to choose which one to use. 
+Based on your selection, CK will then register this version 
+in the CK "local" repository  (CK scratch pad) using "env" entry. 
+
+You can see all detected and registered dependencies as follows:
+
 ```
 $ ck show env
 ```
 
-Only when a given software dependency is not found, CK will attempt to automatically
+You can also prune this search using semantic tags:
+```
+$ ck show env --tags=compiler
+```
+
+Next time you run the same workflow, CK will attempt to resolve dependencies using "env" entries
+instead of searching in system and user paths. 
+Furthermore, other CK workflows can also reuse the same dependencies.
+
+The pros of such approach is that you can automatically 
+adapt your workflow to any environment. 
+This is particularly important for research workflows which should
+be able to run on continuously evolving software and hardware.
+
+**However the cons is that such workflows may be prepared 
+with some untested dependencies and thus fail. 
+In such case, the CK concept is to let the community
+collaboratively improve such shared workflows and all related components
+in spirit of Wikipedia and similar to any agile development in open source projects.**
+
+For example, our LLNL colleagues noticed some unexpected behavior in the python detection
+plugin and opened this [https://github.com/ctuning/ck-env/issues/85](ticket) 
+which we collaboratively resolved shortly afterwords.
+Therefore, if you experience any troubles or don't understand something
+feel free to open tickets or get in touch with the [CK community](CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
+
+Furthermore, you can use [Spack](http://spack.io) and [EasyBuild](https://easybuild.readthedocs.io) 
+to pre-install software dependencies on your platform. You can then force 
+CK to search for software dependencies only in specific paths as follows:
+
+```
+$ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}..."
+```
+
+Finally, if required software is still not found, CK will attempt to automatically
 install missing software via [CK packages](http://cKnowledge.org/shared-packages.html)
 which are just wrappers with a unified API to other build tools and package managers 
-such as [spack](https://spack.io), [easybuild](https://easybuild.readthedocs.io/en/latest/), make, cmake, scons, etc.
+including [spack](https://spack.io), [easybuild](https://easybuild.readthedocs.io/en/latest/), 
+make, cmake, scons, etc.
 
-The whole point of CK is to let researchers reuse past workflows in a new environment 
-and adapt to it even if it can fail, rather than enforcing the use of fixed and quickly
-outdated dependencies (such as when sharing Docker/VM images). At the same time,
-CK also allows stable versions of workflows with fixed versions of software dependencies!
+If you encounter any problems during building and fix the, you can just restart 
+the same workflow until it detects or rebuilds all dependencies and runs this code:
+```
+ck run program:seissol-proxy
+```
 
-*Therefore, if something fails, the idea is to collaboratively fix shared workflows,
-modules, software detection plugins and packages, thus continuously improving and adapting
-them to new platforms and environments, in the spirit of Wikipedia!*
 
-For example, our LLNL colleagues already noticed that current software detection is very slow
-on NFS or some software detection plugins can hang, and opened a ticket 
-which we will be resolving soon: https://github.com/ctuning/ck-env/issues/85.
-Feel free to join our [active CK Slack channel]() to monitor the progress and 
-participate in discussions!
+
 
 
 # Helping CK detect software dependencies
