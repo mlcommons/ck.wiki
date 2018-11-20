@@ -92,7 +92,7 @@ $ ck pull all --kernel
 
 
 
-# Testing SeisSol proxy application via CK workflow
+# Testing SeisSol proxy application via CK
 
 
 
