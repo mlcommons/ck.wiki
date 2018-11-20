@@ -141,8 +141,6 @@ in spirit of Wikipedia and similar to any agile development in open source proje
 For example, our LLNL colleagues noticed some unexpected behavior in the python detection
 plugin and opened this [https://github.com/ctuning/ck-env/issues/85](ticket) 
 which we collaboratively resolved shortly afterwords.
-Therefore, if you experience any troubles or don't understand something
-feel free to open tickets or get in touch with the [CK community](CK mailing list](https://groups.google.com/forum/#!forum/collective-knowledge)
 
 Furthermore, you can use [Spack](http://spack.io) and [EasyBuild](https://easybuild.readthedocs.io) 
 to pre-install software dependencies on your platform. You can then force 
@@ -158,12 +156,18 @@ which are just wrappers with a unified API to other build tools and package mana
 including [spack](https://spack.io), [easybuild](https://easybuild.readthedocs.io/en/latest/), 
 make, cmake, scons, etc.
 
+For example, see the [meta.json](https://github.com/ctuning/ck-scc18/blob/master/package/lib-seissol-scc18-proxy/.cm/meta.json) 
+of the SeisSol Proxy Library with other sub-dependencies.
+
 If you encounter any problems during building and fix the, you can just restart 
 the same workflow until it detects or rebuilds all dependencies and runs this code:
 ```
 ck run program:seissol-proxy
 ```
 
+**If you still experience troubles or don't understand something,
+do not hesitate to open tickets or get in touch with the CK
+community using this [public Google group](https://groups.google.com/forum/#!forum/collective-knowledge)!**
 
 
 
