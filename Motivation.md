@@ -2,7 +2,7 @@
 
 **We strongly believe in the power of collaborative, systematic
 and reproducible R&D to solve the world's most challenging problems
-(see [our slides with long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows).**
+(see [our slides with long-term vision](https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows)).**
 
 Unfortunately, interdisciplinary researchers often struggle to apply novel 
 techniques and reuse research artifacts developed for one domain to another 
