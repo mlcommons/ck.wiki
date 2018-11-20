@@ -17,7 +17,7 @@ First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4
 (see [https://github.com/ctuning/ck#installation minimal CK installation guide] 
 how to install such dependencies on Linux, MacOS and Windows):
 
-You can install CK via PIP with sudo (skip sudo on Windows):
+You can install CK via PIP with sudo (skip sudo on Windows or MacOS):
 
 ```
 $ sudo pip install ck
@@ -32,9 +32,12 @@ $ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
 
 ```
 
-On MacOS we also suggest you to install complete LLVM along with the native one as follows:
-```
+On MacOS we also suggest you to install wget with complete python and LLVM:
+```                                     
+$ brew install python3
+$ brew install wget
 $ brew install llvm
+
 ```
 
 Note that we also recommend to setup CK to install new packages inside CK virtual env entries (we will provide more details further):

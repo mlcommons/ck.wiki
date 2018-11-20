@@ -34,7 +34,7 @@ Related resources:
 
 
 
-# CK installation and customization
+# Installing and customizing CK
 
 First you need to install Collective Knowledge framework (CK) as described 
 [here](https://github.com/ctuning/ck#Installation). 
@@ -63,7 +63,7 @@ $ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},
 
 
 
-# CK workflow installation
+# Installing this workflow
 
 ```
 $ ck pull repo:ck-scc18
@@ -92,7 +92,9 @@ $ ck pull all --kernel
 
 
 
-# SeisSol proxy execution via CK workflow while adapting to a user environment
+# Testing SeisSol proxy application via CK workflow
+
+
 
 Now you can try to run a simple 1-node SeisSol proxy application just to test CK workflow:
 
