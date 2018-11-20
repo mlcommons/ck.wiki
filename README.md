@@ -15,6 +15,11 @@ across different platforms, environments and datasets:
 
 *Note that this is an ongoing and evolving project!*
 
+
+
+
+
+
 # Workflow authors and contributors
 
 * Grigori Fursin, dividiti/cTuning foundation
@@ -23,10 +28,17 @@ across different platforms, environments and datasets:
 * Carsten Uphoff, TUM
 * Michael Bader, TUM
 
+
+
+
+
 # CK installation and customization
 
 First you need to install Collective Knowledge framework (CK) as described 
 [here](https://github.com/ctuning/ck#Installation). 
+
+If you have never used CK, we also suggest you to check 
+[CK getting started guide](https://github.com/ctuning/ck/wiki/First-Steps).
 
 Note that [CK](https://github.com/ctuning/ck/wiki) is a continuously evolving community project similar to Wikipedia,
 so if you don't like something or something is not working, please do not hesitate to send your feedback
@@ -43,6 +55,10 @@ when adapting workflows to your platform particularly if you are using
 $ ck set kernel var.soft_search_dirs="{path1 to already installed dependencies},{path2}..."
 ```
 
+
+
+
+
 # CK workflow installation
 
 ```
@@ -58,11 +74,19 @@ In this way, we a user can take advantage of all other CK [modules](http://cKnow
 [software detection plugins](http://cKnowledge.org/shared-soft-detection-plugins.html)
 and [packages](http://cKnowledge.org/shared-packages.html) shared by the community!
 
-You can update all CK components (including CK framework if you installed it from GitHub) 
+You can find where CK stores all such repositories as follows:
+```
+$ ck find repo:ck-scc18
+```
+
+You can also update all CK components (including CK framework if you installed it from GitHub) 
 at any time as follows:
 ```
 $ ck pull all --kernel
 ```
+
+
+
 
 # SeisSol proxy execution via CK workflow while adapting to a user environment
 
