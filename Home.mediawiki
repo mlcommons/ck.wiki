@@ -38,7 +38,7 @@
 *  Contributing to CK (under revision)
 ** [[Development|CK specification and development]]
 ** [https://michel-steuwer.github.io/About-CK CK basics]
-** [[First-steps|Getting started guide with a few examples]
+** [[First-steps|Getting started guide with a few examples]]
 ** [http://cKnowledge.org/shared-modules.html APIs of reusable CK modules]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 
