@@ -27,7 +27,7 @@
 *** [http://cKnowledge.org/shared-packages.html Shared packages to automate installation of required software deps]
 *** [https://github.com/ctuning/ck-env/tree/master/os Shared descriptions of operating systems]
 *** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
-*** [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
+*** [http://cKnowledge.org/shared-modules.html Reusable CK modules with their actions and APIs]
 **** [http://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
@@ -39,6 +39,7 @@
 ** [[Development|CK specification and development]]
 ** [https://michel-steuwer.github.io/About-CK CK basics]
 ** [[First-steps|Getting started guide with a few examples]ú
+** [http://cKnowledge.org/shared-modules.html APIs of reusable CK modules]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 
 <a id="ck-use-cases">
