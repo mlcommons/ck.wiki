@@ -29,13 +29,18 @@
 *** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
 *** [http://cKnowledge.org/shared-modules.html Shared CK modules and their actions]
 **** [http://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
-** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
 ** [[Interactive-articles|Generating (interactive) articles]]
 ** '''[[Customization|Customizing CK]]'''
 
-* [http://cKnowledge.org/partners.html '''CK partners and their real-world use cases:''']
+<a id="contributing">
+*  Contributing to CK
+** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
+** [[Development|CK specification and development]]
+
+<a id="ck-use-cases">
+* [http://cKnowledge.org/partners.html '''Exploring CK real-world use cases:''']
 ** [https://www.youtube.com/watch?v=1ldgVZ64hEI General Motors]
 ** [https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549 Amazon]
 ** [https://www.youtube.com/watch?v=f4CfMrGPJPY Arm]
@@ -45,7 +50,6 @@
 ** [http://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences]
 ** [https://github.com/SamAinsworth/reproduce-cgo2017-paper automating experiments for published papers]
 
-* [[Development|CK specification and development]]
 * [[Enabling-open-science|CK support for open science]]
 * [[Glossary|CK glossary and abbreviations]]
 
