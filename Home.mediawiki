@@ -36,11 +36,13 @@
 
 <a id="contributing">
 *  Contributing to CK (under revision)
-** [[Development|CK specification and development]]
 ** [https://michel-steuwer.github.io/About-CK CK basics]
 ** [[First-steps|Getting started guide with a few examples]]
+** [[Portable-workflows|Understanding and using portable CK workflows]]
 ** [http://cKnowledge.org/shared-modules.html APIs of reusable CK modules]
+** [http://cKnowledge.org/ck-kernel-functions.html APIs of CK kernel]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
+** [[Development|CK specification and development]]
 
 <a id="ck-use-cases">
 * [http://cKnowledge.org/partners.html '''Exploring CK real-world use cases:''']
