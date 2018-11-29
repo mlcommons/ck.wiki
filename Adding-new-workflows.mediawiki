@@ -739,7 +739,7 @@ the CK package manager. In the past 4 years we added many practical features
 based on the feedback from our [http://cKnowledge.org/partners.html partners]
 and end-users. Feel free to look at existing packages and reuse them:
 
-* [https://github.com/ctuning/ck-env/tree/master/package/compiler-llvm-6.0.0-universal compiler-llvm-6.0.0-universal]
+* [ https://github.com/ctuning/ck-env/tree/master/package/compiler-llvm-6.0.0-universal compiler-llvm-6.0.0-universal]
 * [https://github.com/ctuning/ck-env/tree/master/package/compiler-llvm-5.0.1-spack-linux compiler-llvm-5.0.1-spack-linux]
 * [https://github.com/ctuning/ck-math/blob/master/package/lib-armcl-opencl-18.05 lib-armcl-opencl-18.05]
 * [https://github.com/ctuning/ck-math/tree/master/package/lib-boost-1.66.0 lib-boost-1.66.0]
@@ -750,6 +750,18 @@ and end-users. Feel free to look at existing packages and reuse them:
 * [https://github.com/ctuning/ck-tensorflow/tree/master/package/dataset-kitti-min dataset-kitti-min]
 * [https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tensorflow-1.8.0-cuda lib-tensorflow-1.8.0-cuda]
 * [https://github.com/ctuning/ck-tensorflow/tree/master/package/lib-tflite-1.7.0-src-static lib-tflite-1.7.0-src-static]
+
+If you want to create a package which will simply fetch a source repo, configure it, and build it with a make file,
+please use this [https://github.com/ctuning/ck-env/tree/master/package/lib-openmpi-1.10.3-universal lib-openmpi-1.10.3-universal] CK package.
+* "PACKAGE_URL": "https://www.open-mpi.org/software/ompi/v1.10/downloads"
+* "PACKAGE_NAME": "openmpi-1.10.3.tar.gz"
+* "PACKAGE_NAME1": "openmpi-1.10.3.tar"
+* "PACKAGE_NAME2": "openmpi-1.10.3"
+* "PACKAGE_SUB_DIR": "openmpi-1.10.3"
+* "PACKAGE_SUB_DIR1": "openmpi-1.10.3"
+* "linux": "install/lib/libmpi.so"
+
+Note that the community plans to improve our package manager and simplify it in 2019!
 
 Don't hesitate to contact the [[Contacts|CK community]] if you have problems and questions -
 we always help CK users to add new packages!
