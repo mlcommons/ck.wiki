@@ -63,6 +63,18 @@ to force CK to search software in specific directories as follows:
 $ ck set kernel var.soft_search_dirs="dir1,dir2,..."
 </pre>
 
+== Forcing directory search depth when detecting software ==
+
+<pre>
+$ ck set kernel var.force_soft_search_depth={num}
+</pre>
+
+== Minimizing output during software detection ==
+
+<pre>
+$ ck set kernel var.minimize_soft_detect_output=yes
+</pre>
+
 == Installing packages to env entries rather than to CK_TOOLS directory ==
 
 There is an experimental mode to install packages directly to CK "env" entries 
