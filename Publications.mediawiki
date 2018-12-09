@@ -8,7 +8,7 @@ The following publications introduce CK concepts and describe different practica
 * 2018: '''Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments'''<br>[ [ http://cknowledge.org/repo/web.php?wcid=report:request-overview '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.06378 View ArXiv] ] [ [http://cKnowledge.org/_resources/ck3.bib Download BibTex] ]
 * 2016: '''Collective Knowledge: towards R&D sustainability'''<br>[ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability '''View PDF'''] ] [ [http://cKnowledge.org/_resources/ck1.bib Download BibTex] ]
 
-* 2014: "Community-driven reviewing and validation of publications"<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] [http://adapt-workshop.org ADAPT workshop] [http://cKnowledge.org/request ACM ReQuEST tournaments] ]
+* 2014: "Community-driven reviewing and validation of publications"<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ] [ [http://adapt-workshop.org ADAPT workshop] ] [ [http://cKnowledge.org/request ACM ReQuEST tournaments] ]
 * 2009: "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems"<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
 === Slides ===
