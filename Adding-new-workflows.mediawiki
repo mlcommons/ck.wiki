@@ -4,7 +4,10 @@
 
 == Introduction ==
 
-Here we describe how to add new CK program (benchmark) workflows, software detection plugins and packages either in a new CK repository or in already existing one. 
+Here we describe how to add new CK program workflows, software detection plugins and packages 
+either in a new CK repository or in already existing ones. 
+These are the most commonly used CK workflows to compile, run and validate 
+different programs (benchmarks) with different compilers, libraries, data sets and models.
 
 We strongly suggest you to check [[First-steps|CK getting started guide]], [https://michel-steuwer.github.io/About-CK CK basics] and
 [[Home#user-content-reusable-ck-components|available reusable CK components (programs, workflows, packages, software detection plugins, etc)]] before moving further.
@@ -877,6 +880,24 @@ We recently started documenting this functionality [[Interactive-articles|here]]
 and will continue improving it. In the mean time, if you interested to automate
 generation of your paper, don't hesitate to get in touch with the [[Contacts|CK community]].
 
+== Archiving a given repository ==
+
+You can archive a given repository (for example with experimental results) as follows:
+```
+$ ck zip repo:my-new-repo
+```
+
+This command will create ckr-my-new-repo.zip which you can send to your colleagues or archive at Zenodo, etc.
+Other colleagues can then add it to their local user space as follows:
+```
+$ ck add repo --zip=ckr-my-new-repo.zip
+```
+
+They can also unzip entries to an existing repository (local by default) as follows:
+```
+$ ck unzip repo --zip
+
+
 == Preparing CK artifact pack for Digital Libraries ==
 
 During the [http://cKnowledge.org/request 1st ACM ReQuEST-ASPLOS'18 tournament] 
@@ -913,6 +934,20 @@ to the ReQuEST tournament included Docker image with CK workflows which you can 
 
 You can see instructions about how to build and share a Docker image 
 for your CK repository in the [https://github.com/ctuning/ck-docker Readme of the ck-docker repository].
+
+
+== Preparing more sophisticated workflows ==
+
+Researchers can create even more complex CK workflows which will automatically compile, run and validate
+multiple applications with different compilers, data sets and models across different platforms while
+sharing, visualizing and comparing experimental results via a customizable dashboard, 
+and automatically generating interactive and reproducible article as show in the following CK-powered projects:
+* https://github.com/SamAinsworth/reproduce-cgo2017-paper (see [CK workflow module](https://github.com/SamAinsworth/reproduce-cgo2017-paper/blob/master/module/workflow-from-cgo2017-paper/module.py))
+* http://cKnowledge.org/rpi-crowd-tuning
+* https://github.com/ctuning/ck-scc18/wiki
+* https://github.com/ctuning/ck-request-asplos18-results
+
+
 
 == Questions, comments and next steps ==
 
