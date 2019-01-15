@@ -3,7 +3,8 @@
 ''This pages requires an update.''
 
 === Our events with open challenges ===
-* [http://cKnowledge.org/request ReQuEST: 1st tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
+* [http://cKnowledge.org/quantum CK-Quantum: challenges and hackathons to enable efficient quantum computing]
+* [http://cKnowledge.org/request ACM ReQuEST: tournament on reproducible SW/HW co-design of deep learning (speed,accuracy,energy,costs) at ACM ASPLOS'18]
 * [https://mozillafestival.org/ Mozilla Open Science Festival'16 (London, UK)]
 * [[Demo-ARM-TechCon'16|ARM TechCon'16 (Santa Clara, USA)]]
 * [http://adapt-workshop.org ADAPT'16 (Prague, Czech Republic)]
