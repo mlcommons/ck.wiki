@@ -45,7 +45,7 @@ and our [https://www.linkedin.com/groups/7433414 LinkedIn group on reproducibili
 * We organized [http://cTuning.org/ae/ppopp2017.html PPoPP'17 artifact evaluation]
 * We organized [http://cTuning.org/ae/cgo2017.html CGO'17 artifact evaluation]
 * [http://drops.dagstuhl.de/opus/volltexte/2016/5762 Dagstuhl report on Artifact Evaluation] is online
-* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP,CGO,PACT,RTSS,SuperComputing
+* [http://cTuning.org/ae Artifact Evaluation] for computer systems' conferences, workshops and journals including PPoPP, CGO, PACT, RTSS, SuperComputing and SysML
 * [http://adapt-workshop.org ADAPT'16 @ HiPEAC'16] featured for the first time [http://dl.acm.org/citation.cfm?id=2618142 our open publication model with community-driven reviewing, public Reddit-based discussions and artifact evaluation]
 * [http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=15452 Dagstuhl perspective workshop on artifact evaluation for conferences and journals]
 
@@ -68,9 +68,9 @@ software and hardware:
 * developing [http://github.com/ctuning/ck collaborative research and experimentation infrastructure] that can share artifacts as reusable components together with the whole experimental setups (see [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2];
 * developing public and open source repositories of knowledge (see our [http://cknowledge.org live repository] and our vision papers [http://arxiv.org/abs/1506.06256 P1], [http://hal.inria.fr/hal-01054763 P2]);
 * evangelizing and enabling new open publication model for online workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
-* setting up and improving procedure for sharing and evaluating experimental results and all related material for workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
+* setting up and improving the procedure for sharing and evaluating experimental results and all related material for workshops, conferences and journals (see our proposal [http://arxiv.org/abs/1406.4020 arXiv] / [http://dl.acm.org/citation.cfm?id=2618142 ACM DL]);
 * improving sharing, description of dependencies, and statistical reproducibility of experimental results and related material;
-* supporting and improving [http://cTuning.org/ae Artifact Evaluation] for major workshops and conferences including PPoPP, CGO and PACT.
+* supporting and improving [http://cTuning.org/ae Artifact Evaluation] for major workshops and conferences including PPoPP, CGO,  PACT, Supercomputing and SysML.
 
 == Resources ==
 
