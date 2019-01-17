@@ -81,11 +81,11 @@ software and hardware:
 * [[Enabling-open-science-jokes|Collection of jokes]]
 * [[Enabling-open-science-events|Collection of related events]]
 
-== Blog ==
-* [[Enabling-open-science-blog-20160919|Summer'16 digest]]
-
 == Our events ==
 
+* [http://cKnowledge.org/quantum Quantum hackathons] - collaborative and reproducible quantum computing hackathons and open challenges using CK
+* [https://fosdem.org/2019/schedule/track/hpc,_big_data_and_data_science FOSDEM'19 presentation about Collective Knowledge vision]
+* [http://rescue-hpc.org RESCUE-HPC at Supercomputing'18]
 * [http://cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
 * [http://cTuning.org/ae/ppopp2018.html PPoPP'18 artifact evaluation]
 * [http://cTuning.org/ae/cgo2018.html CGO'18 artifact evaluation]
@@ -110,6 +110,12 @@ software and hardware:
 * [http://exadapt.org/2012/program.html ASPLOS/EXADAPT'12 panel] @ ASPLOS'12
 * [http://ctuning.org/lab/education cTuning lectures (2008-2010)]
 * [http://hal.inria.fr/inria-00436029 GCC Summit'09 discussion]
+
+== Our blog articles ==
+* [https://ctuning-foundation.blogspot.com/2018/03/digest-of-reproducibility-activities.html Digest of reproducibility activities from the non-profit cTuning foundation and dividiti (2018)]
+* [https://dividiti.blogspot.com/2017/03/enabling-open-and-reproducible-computer.html Enabling open and reproducible computer systems research: the good, the bad and the ugly (2017)]
+* [[Enabling-open-science-blog-20160919|Summer'16 digest]]
+
 
 == Community-driven research ==
 
@@ -153,7 +159,7 @@ to enable open research:
 
 == Acknowledgments ==
 
-''We would like to thank our colleagues from the [http://cTuning.org cTuning foundation], [http://dividiti.com dividiti], [http://www.artifact-eval.org artifact-eval.org], [https://occam.cs.pitt.edu/ OCCAM project] for their help, feedback, participation and support.''
+''We would like to thank our colleagues from the [http://cTuning.org cTuning foundation] and [http://dividiti.com dividiti] for their help, feedback, participation and support.''
 
 == Questions and comments ==
 
