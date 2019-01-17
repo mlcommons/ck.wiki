@@ -22,14 +22,17 @@ Note that our idea is not just to solve some problems, but also to share all art
 as [https://github.com/ctuning/ck/wiki#user-content-reusable-ck-components reusable components] 
 with a unified API to let the community easily build upon them while contributing to 
 [http://cknowledge.org Collective Knowledge] thus enabling truly open science! 
-We also collect links to various related initiatives, repositories, tools, articles and events - feel free to help us update it
+We also collect links to various related initiatives, repositories, tools, articles, and events - feel free to help us update it
 or discuss this community-driven initiative via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list] 
-and our [https://www.linkedin.com/groups?home=&gid=7433414 LinkedIn group on reproducibility]!
+and our [https://www.linkedin.com/groups/7433414 LinkedIn group on reproducibility]!
 
 == News ==
 
-* [http://cKnowledge.org/request ReQuEST] - 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
-* We received [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html CGO test of time award]
+* We organize [http://cKnowledge.org/quantum Quantum hackathons] - collaborative and reproducible quantum computing hackathons and open challenges using CK;
+* We will present Collective Knowledge vision at the [https://fosdem.org/2019/schedule/track/hpc,_big_data_and_data_science FOSDEM'19]!
+* We organized successful [http://rescue-hpc.org RESCUE-HPC workshop] at Supercomputing'18;
+* We organized successful [http://cKnowledge.org/request ReQuEST competition] - the 1st open ACM tournament on reproducible co-design of Pareto-efficient software and hardware for emerging workloads in terms of speed, accuracy, energy and various costs using CK
+* We received the [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html ACM CGO test of time award]
 * CK-powered artifact received distinguished award at CGO'17 (Austin,TX): [http://cTuning.org/ae/resources/paper-with-distinguished-ck-artifact-and-ae-appendix-cgo2017.pdf paper with AE appendix and CK workflow], [https://github.com/SamAinsworth/reproduce-cgo2017-paper GitHub sources], [https://github.com/SamAinsworth/reproduce-cgo2017-paper/files/618737/ck-aarch64-dashboard.pdf CK interactive dashboard snapshot]
 * We discussed how to improve future Artifact Evaluation at the [http://dividiti.blogspot.fr/2017/01/artifact-evaluation-discussion-session.html joint CGO-PPoPP'17 AE panel] (Monday, 17:15-17:45, Austin, TX, USA)
 * We improved [http://ctuning.org/ae/submission.html Artifact Evaluation Appendices] now used at the [http://sc17.supercomputing.org/submitters/technical-papers/reproducibility-initiatives-for-technical-papers SuperComputing conference]
