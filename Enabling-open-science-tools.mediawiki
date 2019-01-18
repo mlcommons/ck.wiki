@@ -10,18 +10,18 @@
 ** [http://cKnowledge.org/shared-soft-detection-plugins.html Browse and reuse]  software detection plugins
 ** [http://cKnowledge.org/shared-packages.html Browse and reuse] portable CK packages to automate installation of workflows across diverse platforms and operating systems
 ** [http://cKnowledge.org/ai-artifacts  Browse and reuse] unified AI components (experimental beta browser)
-**[http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
-**[http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
-**[http://cKnowledge.org/android-apps.html Android app connected to CK to crowdsource experiments via mobile phones and tablets]
-**[http://github.com/ctuning/ck-wa CK front-end developed by ARM and cTuning foundation for systematic and reproducible benchmarking and tuning of real workloads]
-**[http://github.com/dividiti/ck-caffe CK worklow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization]
-**[http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK (OpenCL crowd-testing)]
-**[http://github.com/ctuning/reproduce-pamela-project PACT'16 artifact converted to CK (multi-objective SLAM autotuning)]
-**[http://github.com/ctuning/reproduce-carp-project Artifact repository for EU FP7 CARP project (polyhedral optimization)]
-**[http://github.com/ctuning/ctuning-programs Example of benchmarks shared in CK format]
-**[http://github.com/ctuning/ctuning-datasets-min Example of data sets shared in CK format]
-**[https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
-**[http://github.com/ctuning/ck/wiki Full documentation]
+** [http://cknowledge.org/blog-2016-09-15-summer-CK-digest CK summer news] including several open projects with ARM and General Motors on artifact sharing and reproducible experimentation
+** [http://cknowledge.org/repo open optimization repository to collaboratively crowd-tune shared workloads among platforms provided by volunteers]
+** [http://cKnowledge.org/android-apps.html Android app connected to CK to crowdsource experiments via mobile phones and tablets]
+** [http://github.com/ctuning/ck-wa CK front-end developed by ARM and cTuning foundation for systematic and reproducible benchmarking and tuning of real workloads]
+** [http://github.com/dividiti/ck-caffe CK worklow for Caffe (CNN framework) shared by General Motors and dividiti to crowdsource its benchmarking and optimization]
+** [http://github.com/ctuning/reproduce-clsmith PLDI'15 artifact converted to CK (OpenCL crowd-testing)]
+** [http://github.com/ctuning/reproduce-pamela-project PACT'16 artifact converted to CK (multi-objective SLAM autotuning)]
+** [http://github.com/ctuning/reproduce-carp-project Artifact repository for EU FP7 CARP project (polyhedral optimization)]
+** [http://github.com/ctuning/ctuning-programs Example of benchmarks shared in CK format]
+** [http://github.com/ctuning/ctuning-datasets-min Example of data sets shared in CK format]
+** [https://drive.google.com/folderview?id=0B-wXENVfIO82dzYwaUNIVElxaGc&usp=sharing Examples of CK repositories shared as zip files]
+** [http://github.com/ctuning/ck/wiki Full documentation]
 
 * [https://github.com/llnl/spack Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers] (we plan to connect CK and Spack in the future)
 * [https://github.com/facebook/buck Facebook Buck (a fast build system)]
@@ -47,30 +47,30 @@
 * [https://travis-ci.org Travis CI: Test and Deploy with Confidence]
 * [http://pythonhosted.org/Sumatra Sumatra: automated tracking of scientific computations]
 * [https://ropensci.org R+OpenScience: Transforming science through open data]
-*[https://www.docker.io Docker tool] - pack, ship and run applications as a lightweight container
-*[http://www.virtualbox.org VirtualBox] - create VM images
-*[https://occam.cs.pitt.edu OCCAM] - open curation for computer architecture modeling
-*[http://vida-nyu.github.io/reprozip ReproZip] - automatically packing experiments ([https://www.usenix.org/conference/tapp13/technical-sessions/presentation/chirigati related article])
-*[http://reproducible.io CARE tool] - Comprehensive Archiver for Reproducible Execution
-*[http://rr-project.org RR] - Mozilla project: records nondeterministic executions and debugs them deterministically
-*[http://www.pgbovine.net/cde.html CDE tool] - automatically create portable Linux applications with all dependencies
-*[http://ipython.org/notebook.html IPython Notebook] - a web-based interactive computational environment where you can combine code execution, text, mathematics, plots and rich media into a single document
-*[http://www.rstudio.com R-studio] - open source and enterprise-ready professional software for R
-*[https://www.codalab.org Codelab] - an experimental platform for collaboration and competition
-*[https://www.grid5000.fr Grid5000]  - large-scale and versatile testbed for experiment-driven research in all areas of computer science, with a focus on parallel and distributed computing including Cloud, HPC and Big Data
-*[http://www.mygrid.org.uk MyGrid] - develops a suite of tools designed to "help e-Scientists get on with science and get on with scientists"
-*[http://figshare.com FigShare] - managing research in a cloud
-*[http://www.runmycode.org RunMyCode] - online workflows
-*[https://www.aptlab.net AptLab] - online workflows
-*[http://www.taverna.org.uk Taverna] - designing and executing workflows
-*[http://boinc.berkeley.edu BOINC] - open-source software for volunteer computing and grid computing
-*[https://mulcyber.toulouse.inra.fr/projects/ngspipelines NGS pipelines] - integrates pipelines and user interfaces to help biologists to analyse data outputed from biological applications such as RNAseq, sRNAseq, ChipSeq, BS-seq
-*[http://www.seek4science.org SEEK for Science] - finding, sharing and exchanging Data, Models, Simulations and Processes in Science
-*[http://www.cs.umd.edu/projects/skoll/Skoll/Home.html Skoll] - a process & Infrastructure for Distributed, continuous Quality assurance
-*[http://nepi.inria.fr NEPI] - simplifying network experimentation
-*[http://pgbovine.net/burrito.html Burrito] - rethinking the Electronic Lab Notebook
-*[http://orgmode.org Org mode] - keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system
-*[http://hal.inria.fr/inria-00436029 open source cTuning technology] - enabling collaborative and reproducible performance autotuning via public repository of optimization knowledge, crowdsourcing, machine learning and collective intelligence (2006-cur.)
-
+* [https://www.docker.io Docker tool] - pack, ship and run applications as a lightweight container
+* [http://www.virtualbox.org VirtualBox] - create VM images
+* [https://occam.cs.pitt.edu OCCAM] - open curation for computer architecture modeling
+* [http://vida-nyu.github.io/reprozip ReproZip] - automatically packing experiments ([https://www.usenix.org/conference/tapp13/technical-sessions/presentation/chirigati related article])
+* [http://reproducible.io CARE tool] - Comprehensive Archiver for Reproducible Execution
+* [http://rr-project.org RR] - Mozilla project: records nondeterministic executions and debugs them deterministically
+* [http://www.pgbovine.net/cde.html CDE tool] - automatically create portable Linux applications with all dependencies
+* [http://ipython.org/notebook.html IPython Notebook] - a web-based interactive computational environment where you can combine code execution, text, mathematics, plots and rich media into a single document
+* [http://www.rstudio.com R-studio] - open source and enterprise-ready professional software for R
+* [https://www.codalab.org Codelab] - an experimental platform for collaboration and competition
+* [https://www.grid5000.fr Grid5000]  - large-scale and versatile testbed for experiment-driven research in all areas of computer science, with a focus on parallel and distributed computing including Cloud, HPC and Big Data
+* [http://www.mygrid.org.uk MyGrid] - develops a suite of tools designed to "help e-Scientists get on with science and get on with scientists"
+* [http://figshare.com FigShare] - managing research in a cloud
+* [http://www.runmycode.org RunMyCode] - online workflows
+* [https://www.aptlab.net AptLab] - online workflows
+* [http://www.taverna.org.uk Taverna] - designing and executing workflows
+* [http://boinc.berkeley.edu BOINC] - open-source software for volunteer computing and grid computing
+* [https://mulcyber.toulouse.inra.fr/projects/ngspipelines NGS pipelines] - integrates pipelines and user interfaces to help biologists to analyse data outputed from biological applications such as RNAseq, sRNAseq, ChipSeq, BS-seq
+* [http://www.seek4science.org SEEK for Science] - finding, sharing and exchanging Data, Models, Simulations and Processes in Science
+* [http://www.cs.umd.edu/projects/skoll/Skoll/Home.html Skoll] - a process & Infrastructure for Distributed, continuous Quality assurance
+* [http://nepi.inria.fr NEPI] - simplifying network experimentation
+* [http://pgbovine.net/burrito.html Burrito] - rethinking the Electronic Lab Notebook
+* [http://orgmode.org Org mode] - keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system
+* [http://hal.inria.fr/inria-00436029 open source cTuning technology] - enabling collaborative and reproducible performance autotuning via public repository of optimization knowledge, crowdsourcing, machine learning and collective intelligence (2006-cur.)
+* [https://conan.io Conan package manager]
 
 ''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

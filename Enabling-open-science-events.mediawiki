@@ -2,6 +2,12 @@
 
 === Assorted events ===
 
+==== 2018 ====
+
+* [https://conf.researchr.org/track/ecoop-issta-2018/benchwork-2018-talks BenchWork 2018]
+* [http://www.cs.fsu.edu/~cre Computational Reproducibility at Exascale (SC18 Workshop (CRE2018))]
+* [https://p-recs.github.io/2018 P-RECS 2018: 1st International Workshop on Practical Reproducible Evaluation of Computer Systems]
+
 ==== 2017 ====
 
 * [https://nurture.ai/nips-challenge NIPS’17 paper implementation challenge]

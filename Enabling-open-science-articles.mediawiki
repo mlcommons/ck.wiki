@@ -1,9 +1,13 @@
 &#91; [[Home|Home]] &gt; [[Enabling-open-science|Reproducibility]] &#93;
 
-=== Assorted articles and presentations  ===
+=== Assorted articles, presentations and discussions ===
 
-* [http://cKnowledge.org/rpi-crowd-tuning Example of an interactive and reproducible article on autotuning and machine learning]
-* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
+* [http://cKnowledge.org/rpi-crowd-tuning Example of an interactive and reproducible article with reusable artifacts on collaborative autotuning and machine learning]
+* [https://www.reddit.com/r/MachineLearning/comments/9jhhet/discussion_i_tried_to_reproduce_results_from_a I tried to reproduce results from a CVPR18 paper, here's what I found]
+* [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-015-0850-7 Five selfish reasons to work reproducibly]
+* [https://dl.acm.org/citation.cfm?doid=3229066.3208157 Viewpoint: Effectiveness of Anonymization in Double-Blind Review]
+* [https://hal.archives-ouvertes.fr/hal-01865790v3 Identifiers for Digital Objects: the Case of Software Source Code Preservation]
+* [https://dl.acm.org/citation.cfm?doid=3210350.3201219 Toward Sustainable Access: Where are we now]
 * [http://www.ntnu.no/wiki/download/attachments/98080956/Lasse_What_is_a_Good_PhD_22_Mars_2017.pdf What is a Good PhD? By Lasse Natvig]
 * [https://osf.io/c5n6y/ Addressing threats to reproducibility through research transparency]
 * [http://www.knosof.co.uk/ESEUR Empirical Software Engineering using R]
@@ -88,15 +92,35 @@
 * [http://dl.acm.org/citation.cfm?id=2723872 ACM SIGOPS Operating Systems Review - Special Issue on Repeatability and Sharing of Experimental Artifacts]
 * [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=5768098 Vinton G. Cerf. "Bit Rot: Long-Term Preservation of Digital Information" [Point of View]]
 * [http://www.nature.com/news/the-top-100-papers-1.16224 About citations: less related though interesting]
-
-=== Books with shared artifacts ===
-* [http://www.knosof.co.uk/ESEUR Empirical Software Engineering using R]
+* [https://dl.acm.org/citation.cfm?id=3186266 Reproducibility in Scientific Computing]
+* [https://danielskatzblog.wordpress.com/2018/02/06/compact-identifiers-for-software-the-last-missing-link-in-user-oriented-software-citation/Compact identifiers for software: The last missing link in user-oriented software citation?]
+* [https://acm-fca.org/2018/11/14/artefactreview Artefact Review and Badging: Improving Confidence in our Experimental Results]
+* [https://www.slideshare.net/GrigoriFursin/adapting-to-a-cambrian-aiswhw-explosion-with-open-codesign-competitions-and-collective-knowledge Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
+* [https://timharris.uk/misc/five-ways.pdf Five ways not to fool yourself or: designing experiments for understanding performance]
+* [https://zenodo.org/record/1172988#.XEHo_817lPZ Recommendations on the development, use and provision of Research Software]
+* [https://arxiv.org/abs/1808.04919 Gistable: Evaluating the Executability of Python Code Snippets on GitHub]
+* [https://blog.conan.io/2018/01/30/Cross-building-Boost-Android.html Cross building Boost C++ libraries to Android with Conan]
+* [http://www.blakemcshane.com/Papers/mgmtsci_pvalue.pdf Blinding Us to the Obvious? The Effect of Statistical Training on the Evaluation of Evidence]
+* [https://cacm.acm.org/magazines/2018/6/228040-documentation-is-automation/abstract Documentation Is Automation]
+* [https://www.nature.com/articles/sdata201618 The FAIR Guiding Principles for scientific data management and stewardship]
+* [https://cacm.acm.org/blogs/blog-cacm/169199-data-science-workflow-overview-and-challenges/fulltext Data Science Workflow: Overview and Challenges]
+* [https://www.juliabloggers.com/datadeps-jl-repeatabled-data-setup-for-repeatable-science DataDeps.jl — Repeatabled Data Setup for Repeatable Science] - it can complement well [http://cKnowledge.org/shared-packages.html dataset and model dependencies] in the [https://github.com/ctuning/ck CK]
+* [https://www.sciencemag.org/news/2018/02/missing-data-hinder-replication-artificial-intelligence-studies Missing data hinder replication of artificial intelligence studies] - we hope that our [http://cTuning.org/ae/sysml2019.html Artifact Evaluation at SysML'19] can become the first step towards wider AI/ML reproducibility
 
 === Journals with artifact sharing and evaluation ===
 
 * [http://www.ipol.im IPOL Journal: Image Processing On Line<br/>]
 * [http://netlib.org/toms ACM TRANSACTIONS ON MATHEMATICAL SOFTWARE (TOMS)]
 * [http://db-reproducibility.seas.harvard.edu ACM SIGMOD 2015]
+* [https://github.com/ReScience/ReScience The ReScience journal]
+* [https://paperswithcode.com Papers with code]
+* [https://joss.theoj.org the Journal of Open Source Software] - great to see that [https://hal.inria.fr/hal-01006563 our vision] is gradually becoming a reality
+
+=== Books ===
+* [http://go.gwu.edu/jupyter4edu Teaching and Learning with Jupyter]
+
+=== Books with shared artifacts ===
+* [http://www.knosof.co.uk/ESEUR Empirical Software Engineering using R]
 
 === National requirements ===
 * [https://www.epsrc.ac.uk/files/aboutus/standards/clarificationsofexpectationsresearchdatamanagement UK EPSRC expectations on research data management]

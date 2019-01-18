@@ -2,47 +2,48 @@
 
 === Assorted misc repositories and initiatives ===
 
-*[http://github.com/ctuning/ck Collective Knowledge (CK)] - sharing and reusing artifacts with a common API and distributed ID
-**[https://github.com/ctuning/ck/wiki/Shared-repos Share CK repositories] 
-**[http://cknowledge.org/repo CK-based open repository] - results of crowdsourced experiments across diverse devices provided by volunteers
-**[http://github.com/ctuning/ck/wiki CK documentation]
-*[https://researchdata.springernature.com Research Data at Springer Nature]
+* [http://github.com/ctuning/ck Collective Knowledge (CK)] - sharing and reusing artifacts with a common API and distributed ID
+** [http://cKnowledge.org/shared-repos.html Share CK repositories with automated, portable, customizable, reproducible and reusable workflows and components] 
+** [http://cknowledge.org/repo CK-based open repository] - results of crowdsourced experiments across diverse devices provided by volunteers
+** [http://github.com/ctuning/ck/wiki CK documentation]
+* [https://researchdata.springernature.com Research Data at Springer Nature]
 *Permanent archives acceptable for ACM “artifacts available” badge:
-**[https://zenodo.org Zenodo]
-**[https://figshare.com FigShare]
-**[http://datadryad.org Dryad]
-*[http://gigadb.org (GIGA)n DB]
-*[http://galaxyproject.org Data Intensive Biology]
-*[http://www.galaxyzoo.org/?lang=en GalaxyZoo] (classification of galaxies)
-*[https://olivearchive.org Olive Archive] (preserving executable content)
-*[http://openscience.us/repo Tera-PROMISE]
-*[https://www.openaire.eu OpenAire (CERN)]
-*[https://zenodo.org Zenodo]
-*[http://fair-dom.org FAIRDOM - establish a data and model management service facility for Systems Biology]
-*[http://researchcompendia.org ResearchCompendia]
-*[http://www.researchobject.org ResearchObject]
-*[http://www.researchobject.org/initiative Other initiatives related to ResearchObject]
-*[https://archive.org Internet Archive]
-*[http://www.nationalarchives.gov.uk The national archives]
-*[http://www.dcc.ac.uk Digital Curation Center]
-*[http://riojournal.com Research Ideas and Outcome Journal] - controversial
-*[http://www.wikidata.org/wiki/Wikidata:Introduction WikiData]
-*[http://www.dpn.org The digital preservation network]
-*[http://www.ddialliance.org Data Documentation Initiative]
-*[http://recomputation.org recomputation.org]
-*[https://open-data.europa.eu Open datasets]
-*[http://rmap-project.info/rmap RMap PROJECT] - preserve the many-to-many complex relationships among scholarly publications and their underlying data
-*[http://datahub.io DataHub]
-*[http://www.execandshare.org/CompanionSite www.execandshare.org] - creates a companion website associated with a submitted paper to implement the methodology presented in the paper
-*[https://www.datacite.org/contact Datacite] (citing data as DOI, Germany, has connections with CERN)
-*[http://www.crossref.org CrossRef]
-*[http://www.knowledge-exchange.info Knowledge Exchange]
-*[http://www.doi.org International DOI Foundation]
-*[https://occam.cs.pitt.edu OCCAM project] - open curation for computer architecture modeling
+** [https://zenodo.org Zenodo]
+** [https://figshare.com FigShare]
+** [http://datadryad.org Dryad]
+* [http://gigadb.org (GIGA)n DB]
+* [http://galaxyproject.org Data Intensive Biology]
+* [http://www.galaxyzoo.org/?lang=en GalaxyZoo] (classification of galaxies)
+* [https://olivearchive.org Olive Archive] (preserving executable content)
+* [http://openscience.us/repo Tera-PROMISE]
+* [https://www.openaire.eu OpenAire (CERN)]
+* [https://zenodo.org Zenodo]
+* [http://fair-dom.org FAIRDOM - establish a data and model management service facility for Systems Biology]
+* [http://researchcompendia.org ResearchCompendia]
+* [http://www.researchobject.org ResearchObject]
+* [http://www.researchobject.org/initiative Other initiatives related to ResearchObject]
+* [https://archive.org Internet Archive]
+* [http://www.nationalarchives.gov.uk The national archives]
+* [http://www.dcc.ac.uk Digital Curation Center]
+* [http://riojournal.com Research Ideas and Outcome Journal] - controversial
+* [http://www.wikidata.org/wiki/Wikidata:Introduction WikiData]
+* [http://www.dpn.org The digital preservation network]
+* [http://www.ddialliance.org Data Documentation Initiative]
+* [http://recomputation.org recomputation.org]
+* [https://open-data.europa.eu Open datasets]
+* [http://rmap-project.info/rmap RMap PROJECT] - preserve the many-to-many complex relationships among scholarly publications and their underlying data
+* [http://datahub.io DataHub]
+* [http://www.execandshare.org/CompanionSite www.execandshare.org] - creates a companion website associated with a submitted paper to implement the methodology presented in the paper
+* [https://www.datacite.org/contact Datacite] (citing data as DOI, Germany, has connections with CERN)
+* [http://www.crossref.org CrossRef]
+* [http://www.knowledge-exchange.info Knowledge Exchange]
+* [http://www.doi.org International DOI Foundation]
+* [https://occam.cs.pitt.edu OCCAM project] - open curation for computer architecture modeling
+* [https://github.com/repology/repology Index of all software packages]
 
 === Archive ===
-*[http://c-mind.org/repo Collective Mind pilot live repository] (deprecated in 2014 for [http://cknowledge.org/repo Collective Knowledge])
-*[http://ctuning.org/repo cTuning.org (performance tuning database, outdated)]
+* [http://c-mind.org/repo Collective Mind pilot live repository] (deprecated in 2014 for [http://cknowledge.org/repo Collective Knowledge])
+* [http://ctuning.org/repo cTuning.org (performance tuning database, outdated)]
 
 
 ''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
