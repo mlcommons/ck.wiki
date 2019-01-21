@@ -104,8 +104,12 @@
 * [https://cacm.acm.org/magazines/2018/6/228040-documentation-is-automation/abstract Documentation Is Automation]
 * [https://www.nature.com/articles/sdata201618 The FAIR Guiding Principles for scientific data management and stewardship]
 * [https://cacm.acm.org/blogs/blog-cacm/169199-data-science-workflow-overview-and-challenges/fulltext Data Science Workflow: Overview and Challenges]
+* [https://conferences.oreilly.com/artificial-intelligence/ai-eu-2018/public/schedule/detail/71549 Scaling deep learning on AWS using C5 instances with MXNet, TensorFlow, and BigDL: From the edge to the cloud]
 * [https://www.juliabloggers.com/datadeps-jl-repeatabled-data-setup-for-repeatable-science DataDeps.jl — Repeatabled Data Setup for Repeatable Science] - it can complement well [http://cKnowledge.org/shared-packages.html dataset and model dependencies] in the [https://github.com/ctuning/ck CK]
 * [https://www.sciencemag.org/news/2018/02/missing-data-hinder-replication-artificial-intelligence-studies Missing data hinder replication of artificial intelligence studies] - we hope that our [http://cTuning.org/ae/sysml2019.html Artifact Evaluation at SysML'19] can become the first step towards wider AI/ML reproducibility
+* [https://doi.org/10.5281/zenodo.2544262 Accelerating open science and AI with automated, portable, customizable and reusable research components and workflows]
+* [https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish Reproducing Quantum results from Nature – how hard could it be?]
+* [https://medium.com/@gfursin/acm-ppopp19-artifact-evaluation-report-and-hotcrp-configuration-f529134ab17c ACM PPoPP’19 artifact evaluation report and HotCRP configuration]
 
 === Journals with artifact sharing and evaluation ===
 

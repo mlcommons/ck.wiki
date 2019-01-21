@@ -53,8 +53,11 @@
 * [https://rd-alliance.org Research Data Alliance]
 * [http://opendatainstitute.org Open Data institute]
 * [https://en.wikipedia.org/wiki/Reproducibility_Project The Reproducibility Project: Psychology]
+* [https://webdocs.cs.ualberta.ca/~amaral/AlbertaWorkloadsForSPECCPU2017 The Alberta Workloads for the SPEC CPU® 2017 Benchmark Suite]
 * [https://github.com/repology/repology Repology: index of all software packages]
 * [https://github.com/EpistasisLab/penn-ml-benchmarks PMLB: A large, curated repository of benchmark datasets for evaluating supervised machine learning algorithms]
+* [http://cKnowledge.org/request ACM ReQuEST]: the 1st tournament on reproducible co-design of efficient software/hardware stacks for deep learning (see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf organizers’ report] and the [http://cknowledge.org/dashboard/request.asplos18 public interactive dashboard])
 * [https://mlperf.org MLPerf: a broad ML benchmark suite for measuring performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms]
+* [http://cKnowledge.org/quantum Reproducible quantum computing hackathons]
 
 ''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''
