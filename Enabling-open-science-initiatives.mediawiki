@@ -59,5 +59,6 @@
 * [http://cKnowledge.org/request ACM ReQuEST]: the 1st tournament on reproducible co-design of efficient software/hardware stacks for deep learning (see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf organizers’ report] and the [http://cknowledge.org/dashboard/request.asplos18 public interactive dashboard])
 * [https://mlperf.org MLPerf: a broad ML benchmark suite for measuring performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms]
 * [http://cKnowledge.org/quantum Reproducible quantum computing hackathons]
+* [https://github.com/ctuning/ck-scc18 Automating Student Cluster Competition Reproducibility Challenge at Supercomputing]
 
 ''If you would like to discuss our open science initiative, do not hesitate to get in touch via [https://groups.google.com/forum/#!forum/collective-knowledge CK mailing list]!''

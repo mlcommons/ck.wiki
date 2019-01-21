@@ -4,9 +4,11 @@
 
 ==== 2018 ====
 
+* [http://cKnowledge.org/request ACM ReQuEST]: the 1st tournament on reproducible co-design of efficient software/hardware stacks for deep learning (see [https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf organizers’ report] and the [http://cknowledge.org/dashboard/request.asplos18 public interactive dashboard])
 * [https://conf.researchr.org/track/ecoop-issta-2018/benchwork-2018-talks BenchWork 2018]
-* [http://www.cs.fsu.edu/~cre Computational Reproducibility at Exascale (SC18 Workshop (CRE2018))]
+* [http://www.cs.fsu.edu/~cre Computational Reproducibility at Exascale workshop at Supercomputing'18 (CRE2018)]
 * [https://p-recs.github.io/2018 P-RECS 2018: 1st International Workshop on Practical Reproducible Evaluation of Computer Systems]
+* [http://rescue-hpc.org RESCUE-HPC workshop on Reproducible, Customizable and Portable Workflows for HPC at Supercomputing’18]
 
 ==== 2017 ====
 
