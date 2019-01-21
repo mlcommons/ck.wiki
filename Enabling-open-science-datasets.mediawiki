@@ -2,6 +2,7 @@
 
 === Assorted free and open source benchmarks and data sets related to computer engineering ===
 
+* [https://mlperf.org MLPerf: a broad ML benchmark suite for measuring performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms]
 * [https://github.com/caesar0301/awesome-public-datasets Big list of various datasets]
 * [https://www.archer.ac.uk/documentation/white-papers/benchmarks/UK_National_HPC_Benchmarks.pdf UK National HPC Benchmarks]
 * [http://cacm.acm.org/magazines/2016/2/197425-yfcc100m/fulltext Yfcc100m: The New Data in Multimedia Research]
