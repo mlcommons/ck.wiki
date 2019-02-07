@@ -2,49 +2,20 @@
 
 = Demonstrating portable and customizable CK benchmarking workflows =
 
-We originally developed CK to help our colleagues and partners (researchers, developers) 
-implement portable, customizable and reusable workflows for collaborative and reproducible 
-experimentation.
+We originally developed CK to help our [partners](http://cKnowledge.org/partners.html) 
+implement modular, portable, customizable and reusable workflows 
+for collaborative and reproducible experimentation such
+as [deep learning benchmarking and SW/HW co-design](http://cKnowledge.org/request).
 
-We use such CK workflows to automate systems, ML and AI research 
-which often includes tedious and repetitive benchmarking, optimization 
-and software/hardware co-design (see [http://cKnowledge.org/request ACM ReQuEST tournaments]).
+Such workflows automate tedious and repetitive R&D tasks as
+described in our [FOSDEM'19 presentation](https://github.com/ctuning/ck#installation).
 
-Here is a simple example of how to compile and run programs with multiple datasets 
-on different platforms via CK workflows.
+Here is a simple example of how to automatically prepare a program workflow 
+on any platform without the need for containers, i.e. to automatically detect 
+software dependencies, and compile and run programs with multiple datasets
+in a unified way. 
 
-First you need to install CK with a few minimal dependencies: Python 2.7+ or 3.4+, pip, git and wget
-(see [https://github.com/ctuning/ck#installation minimal CK installation guide] 
-how to install such dependencies on Linux, MacOS and Windows):
-
-You can install CK via PIP with sudo (skip sudo on Windows or MacOS):
-
-```
-$ sudo pip install ck
-```
-
-However, if you don't have root access, you can install CK in your local user space as follows:
-
-```
-$ git clone https://github.com/ctuning/ck ck-master
-$ export PATH=$PWD/ck-master/bin:$PATH
-$ export PYTHONPATH=$PWD/ck-master:$PYTHONPATH
-
-```
-
-On MacOS we also suggest you to install wget with complete python and LLVM:
-```                                     
-$ brew install python3
-$ brew install wget
-$ brew install llvm
-
-```
-
-Note that we also recommend to setup CK to install new packages inside CK virtual env entries (we will provide more details further):
-
-```
-$ ck set kernel var.install_to_env=yes
-```
+First install CK on Linux, MacOS or Windows as described [here](https://github.com/ctuning/ck#installation).
 
 Now you can pull CK repo with multiple benchmarks in the CK format.
 
