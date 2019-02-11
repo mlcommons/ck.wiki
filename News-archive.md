@@ -1,10 +1,15 @@
 &#91; [[Home|Home]] &#93;
 
 # 2019.November
-* [We will be leading reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
+* [We are helping with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
+
+# 2019.February
+* [We had a great time at FOSDEM'19 presenting and discussing CK](https://fosdem.org/2019/schedule/event/collective_knowledge/) - see this [tweet about our live demo](https://twitter.com/kehoste/status/1091993159704424448)
+* [We had a great discussion about CK and automating HPC R&D at the 4th EasyBuild meeting](https://github.com/easybuilders/easybuild/wiki/4th-EasyBuild-User-Meeting)
+* [CK powered fantastic Quantum Machine Learning hackathon in Paris at Ecole 42](https://www.linkedin.com/feed/update/urn:li:activity:6495752583158788096)
 
 # 2019.January
-* [We will co-chair Artifact Evaluation at SysML'19](http://sysml.cc)
+* [We are helping with the Artifact Evaluation at SysML'19](http://sysml.cc)
 
 # 2019.November
 * [IBM blog post featuring CK: "Reproducing Quantum results from Nature - how hard could it be?"](https://www.linkedin.com/pulse/reproducing-quantum-results-from-nature-how-hard-could-lickorish/)
