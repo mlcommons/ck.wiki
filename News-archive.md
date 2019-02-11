@@ -7,6 +7,7 @@
 * [We had a great time at FOSDEM'19 presenting and discussing CK](https://fosdem.org/2019/schedule/event/collective_knowledge/) - see this [tweet about our live demo](https://twitter.com/kehoste/status/1091993159704424448)
 * [We had a great discussion about CK and automating HPC R&D at the 4th EasyBuild meeting](https://github.com/easybuilders/easybuild/wiki/4th-EasyBuild-User-Meeting)
 * [CK powered fantastic Quantum Machine Learning hackathon in Paris at Ecole 42](https://www.linkedin.com/feed/update/urn:li:activity:6495752583158788096)
+* [Our SIGARCH blog about Artifact Evaluation for Reproducible Quantitative Research](https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research/)
 
 # 2019.January
 * [We are helping with the Artifact Evaluation at SysML'19](http://sysml.cc)
