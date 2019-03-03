@@ -1,6 +1,41 @@
 &#91; [[Home|Home]] &#93;
 
-= Available actions =
+# CK repositories with portable, reusable and automated workflows and pipelines
+
+Users share their reusable CK components (code, data, models) and workflows/pipelines using CK-compatible repositories and archives (for example, see this [CK repository](https://github.com/dividiti/ck-rpi-optimization) with a complete compiler crowd-tuning workflow, an [automatically generated interactive article](http://cknowledge.org/rpi-crowd-tuning), and a [public interactive dashboard](http://cknowledge.org/dashboard)). Most of them are shared with the permissive 3-clause BSD license or CC-BY to accelerate technology transfer!
+
+You can run and reuse workflows, [modules](http://reuseresearch.com/c.php?c=module) and other components with a common API from below repositories:
+
+` ck pull repo:{Repo UOA - see below}`
+
+You can add dependency on a given repository in your own CK repository by editing your .ckr.json file as follows:
+
+```
+ {
+   ...
+   "dict": {
+      "repo_deps": [
+         {
+           "repo_uoa": "ck-tensorflow",
+           "repo_url": "https://github.com/ctuning/ck-tensorflow"
+         }
+         ...
+      ]
+      ...
+   }
+}
+```
+
+### Additional resources
+* [CK GitHub](https://github.com/ctuning/ck)
+* [CK documentation](https://github.com/ctuning/ck/wiki)
+* [CK "Getting Started Guide"](https://github.com/ctuning/ck/wiki/First-steps)
+* ["how to contribute"](https://github.com/ctuning/ck/wiki#contributing)
+* [CK papers](https://github.com/ctuning/ck/wiki/Publications)
+
+## Possibly outdated notes
+
+### Available actions
 
 * add - register repository in CK
 * create - register repository in CK
@@ -16,15 +51,15 @@
 
 See [http://cknowledge.org/soft/docs/ck_modules_api/html/repo_2module_8py.html CK repo API] for more details (can be invoked using ''ck webapi repo'').
 
-= Examples =
+## Examples
 
-== Creating empty local repo ==
+### Creating empty local repo
 Creating empty "ck-experiments" repo for some experiments:
 <pre>
 $ ck add repo:ck-experiments --quiet
 </pre>
 
-== Unregistering repo from CK ==
+### Unregistering repo from CK
 Removing link to "ck-experiments" repo from CK (for example, when it is outdated and needs to be replaced or deleted)
 <pre>
 $ ck rm repo:ck-experiments
@@ -35,7 +70,7 @@ Note, that repository will not be deleted itself. You may add --with_files to de
 $ ck rm repo:ck-experiments --with_files
 </pre>
 
-== Pulling repo from GIT or GITHUB ==
+### Pulling repo from GIT or GITHUB
 Pulling shared repos from GITHUB can be done as follows:
 <pre>
 $ ck pull repo:ck-datasets-min
@@ -71,13 +106,13 @@ It is also possible to update the whole CK using:
 $ ck pull all
 </pre>
 
-== Importing repository to CK from current directory ==
+### Importing repository to CK from current directory
 After unlinking a given repo from CK or when someone send you a new repo (with experiments or plugins), it is possible to easily add it back. Just go to the root directory of this repo and execute:
 <pre>
 $ ck add repo:<some name> --here --quiet
 </pre>
 
-== Archiving CK repo or individual entries to a zip file ==
+### Archiving CK repo or individual entries to a zip file
 Besides GIT/GITHUB, you can share archives as zip files. You can archive a given repo using the following command:
 <pre>
 $ ck zip repo:ck-experiments
@@ -106,7 +141,7 @@ or
 $ ck zip repo data=module:
 </pre>
 
-== Archiving CK repo for BitTorrent ==
+### Archiving CK repo for BitTorrent
 You can zip a given repository with a name prepared for BitTorrent sharing via:
 <pre>
 $ ck zip repo:<repo UOA> --bittorrent
@@ -116,7 +151,7 @@ This command will create a ''ckr-<repo UID>-YYYYMMDD.zip'' archive of a given re
 ready to be shared via BitTorrent. See the list of current CK repositories shared via 
 BitTorrent [[Shared-repos|here]].
 
-== Importing zip archive as a new CK repo ==
+### Importing zip archive as a new CK repo
 If you received a zipped archive from your colleagues or downloaded from web (it may contain artifacts and supplement material for papers, for example), you can easily import it as CK repo (and create new CK repository) as follows:
 <pre>
 $ ck add repo:ck-experiments --zip=ck-experiments.zip --quiet
@@ -127,7 +162,7 @@ Note, that you can also automatically download zip archive from the web and impo
 $ ck add repo:ck-experiments --zip=http://<url with zip archive> --quiet 
 <pre>
 
-== Importing zip archive to an existing CK repo ==
+### Importing zip archive to an existing CK repo
 You may import zip archive to an existing CK repo using 
 <pre>
 $ ck unzip repo:<CK repo UOA> --zip=<archive or URL>
