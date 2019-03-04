@@ -5,8 +5,8 @@
 
 === Slides ===
 
-* [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments at HPC conferences] (FOSDEM'19)
-* [https://doi.org/10.5281/zenodo.2544204 Enabling open and reproducible computer systems research: the good, the bad and the ugly] (CNRS'17)
+* [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments] (FOSDEM'19)
+* [https://doi.org/10.5281/zenodo.2544204 '''Enabling open and reproducible computer systems research: the good, the bad and the ugly'''] (CNRS'17)
 * [https://doi.org/10.5281/zenodo.2544258 Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge] (ARM Research Summit'17)
 * [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Accelerating open science and AI with automated, portable, customizable and reusable research components and workflows]
 
