@@ -11,6 +11,9 @@ The following publications introduce CK concepts and describe different practica
 * 2014: "Community-driven reviewing and validation of publications"<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ] [ [http://adapt-workshop.org ADAPT workshop] ] [ [http://cKnowledge.org/request ACM ReQuEST tournaments] ]
 * 2009: "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems"<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
+=== Blogs ===
+* 2019: ["Artifact Evaluation for Reproducible Quantitative Research"](https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research)
+
 === Slides ===
 
 * [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows Accelerating open science and AI with automated, portable, customizable and reusable research components and workflows]
