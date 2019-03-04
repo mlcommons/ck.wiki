@@ -12,7 +12,7 @@ The following publications introduce CK concepts and describe different practica
 * 2009: "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems"<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
 === Blogs ===
-* 2019: [https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research "Artifact Evaluation for Reproducible Quantitative Research"]
+* 2019: ACM SIGARCH blog: [https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research "Artifact Evaluation for Reproducible Quantitative Research"]
 
 === Slides ===
 
