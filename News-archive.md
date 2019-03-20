@@ -4,7 +4,7 @@
 * [We are helping with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
 
 # 2019.March
-* [[We will demonstrate customizable and reusable pipelines to automate and reproduce SysML experiments|Demo-SysML19.md]]
+* [[We will demonstrate customizable and reusable pipelines to automate and reproduce SysML experiments|Demo-SysML19]]
 * [We will have an open Artifact Evaluation and reproducibility discussion at SysML'19](http://cTuning.org/ae/sysml2019.html)
 
 # 2019.February
