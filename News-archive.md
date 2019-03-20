@@ -3,6 +3,10 @@
 # 2019.November
 * [We are helping with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
 
+# 2019.March
+* [[We will demonstrate customizable and reusable pipelines to automate and reproduce SysML experiments|Demo-SysML19.md]]
+* [We will have an open Artifact Evaluation and reproducibility discussion at SysML'19](http://cTuning.org/ae/sysml2019.html)
+
 # 2019.February
 * [We had a great time at FOSDEM'19 presenting and discussing CK](https://fosdem.org/2019/schedule/event/collective_knowledge/) - see this [tweet about our live demo](https://twitter.com/kehoste/status/1091993159704424448)
 * [We had a great discussion about CK and automating HPC R&D at the 4th EasyBuild meeting](https://github.com/easybuilders/easybuild/wiki/4th-EasyBuild-User-Meeting)
