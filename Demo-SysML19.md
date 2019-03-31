@@ -12,7 +12,7 @@ Reproducing, comparing and reusing results from machine learning
 and systems papers is a very tedious, ad hoc and time-consuming process.
 
 This demo shows how to automate this process using open-source,
-portable, customizable and CLI-based [Collective Knowledge](http://cKnowledge.org)
+portable, customizable and CLI-based [Collective Knowledge (CK)](http://cKnowledge.org)
 workflows and pipelines developed by the community.
 
 You can run several real-world non-virtualized CK workflows from
@@ -44,7 +44,10 @@ The participants will need the following software for this demo:
 
 ## Collective Knowledge framework
 
+Please check out this [FOSDEM'19 CK presentation](https://fosdem.org/2019/schedule/event/collective_knowledge) to better understand our long-term vision. 
 
+You can then follow this simple [https://github.com/ctuning/ck#installation simple guide to install CK] 
+and [[getting started Guide|Getting-started-guide]] to grasp more concepts behind CK.
 
 
 
