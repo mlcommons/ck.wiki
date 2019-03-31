@@ -28,7 +28,22 @@ while enabling artifact evaluators and end-users
 to automatically validate experimental results 
 from published papers in a standard and portable way.
 
+See full demo description at SysML'19 website: [http://www.sysml.cc/doc/2019/demo_23.pdf]
+
+### Prerequisites
+
+The participants will need the following software for this demo:
+
+* Linux or MacOS with bash (CK also supports Windows but several third-party tools used in my demo work only on Unix)
+* Python 2.7 or 3.3+ 
+* Git client
+* [CK CLI](https://github.com/ctuning/ck#installation)
+* Any GCC, LLVM or ICC
+* Internet access
+* Optional: [Android NDK](https://developer.android.com/ndk/downloads) and [Android SDK](https://developer.android.com/studio) to test ML pipelines on Android devices
+
 ### Introduction
+
 
 
 
