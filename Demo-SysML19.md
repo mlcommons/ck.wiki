@@ -28,7 +28,7 @@ while enabling artifact evaluators and end-users
 to automatically validate experimental results 
 from published papers in a standard and portable way.
 
-See full demo description at SysML'19 website: [http://www.sysml.cc/doc/2019/demo_23.pdf]
+See full demo description at the SysML'19 website: http://www.sysml.cc/doc/2019/demo_23.pdf
 
 ## Prerequisites
 
