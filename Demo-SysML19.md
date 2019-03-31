@@ -35,4 +35,4 @@ from published papers in a standard and portable way.
 
 ### Feedback
 
-Feel free to get in touch with the [[Contacts|CK community]] if you have questions or comments!
+Feel free to get in touch with the [[CK community|Contacts]] if you have questions or comments!
