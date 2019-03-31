@@ -128,23 +128,34 @@ Such approach allows authors to automate their experiments and share portable an
 You can find examples of such workflows shared during [Artifact Evaluation at systems and machine learning conferences](http://cTuning.org/ae) 
 at http://reproducible-research.com !
 
-For example, you can run some experiments via CK from two [SysML'19](http://sysml.cc) articles:
-* "AggregaThor: Byzantine Machine Learning via Robust Gradient Aggregation" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-aggregathor)
-* "Priority-based Parameter Propagation for Distributed DNN Training" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-p3)
+For example, you can run some experiments via CK from the [SysML'19](http://sysml.cc) article 
+"AggregaThor: Byzantine Machine Learning via Robust Gradient Aggregation" using the following 
+[CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-aggregathor).
 
 You can also rebuild and run experiments via CK from the [ACM ReQuEST tournament at ASPLOS'18](http://cKnowledge.org/request):
 
-1. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
+1. Image classification using ArmCL and TensorFlow with OpenCL on HiKey 960 ([CK GitHub workflow](https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl), [paper DOI](https://doi.org/10.1145/3229762.3229767), [CK workflow snapshot DOI](https://doi.org/10.1145/3229773))
 2. Image classification using TVM on FPGA ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga), [paper DOI](https://doi.org/10.1145/3229762.3229766), [CK workflow snapshot DOI](https://doi.org/10.1145/3229772))
-3. Image classification using ArmCL and TensorFlow with OpenCL on HiKey 960 ([CK GitHub workflow](https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl), [paper DOI](https://doi.org/10.1145/3229762.3229767), [CK workflow snapshot DOI](https://doi.org/10.1145/3229773))
+3. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
 
 You can see the [live ReQuEST scoreboard](http://cknowledge.org/dashboard/request.asplos18) 
 ([old dashboard](http://cKnowledge.org/request-results))
 as well as [ReQuEST report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)
 and the [ACM proceedings](https://doi.org/10.1145/3229762).
 
+### Crowdsourcing SW/HW co-design for ML using mobile devices
 
+The modular CK approach allows to crowdsource benchmarking and co-design of efficient SW and HW for ML using mobile devices provided by volunteers.
+You can download beta Android app here connected with the public CK repository [here](http://cknowledge.org/android-apps.html).
+You can see shared results [here](http://cKnowledge.org/repo-beta).
 
+### Using user-friendly GUI to benchmark different AI frameworks, models and data sets
+
+Please, check out [this repository](https://github.com/dividiti/ck-crowdsource-dnn-optimization) 
+to see an example of a GUI to benchmark different AI frameworks, models and data sets via CK. 
+
+[[http://cknowledge.org/_resources/partners/ck-dnn-driving.jpg]]
+[[http://cknowledge.org/_resources/partners/ck-dnn-live-crowd-optimization-dashboard-2.jpg]]
 
 ## Feedback
 
