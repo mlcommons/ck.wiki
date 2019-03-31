@@ -2,7 +2,7 @@
 
 ### SysML'19 demo: customizable and reusable Collective Knowledge pipelines to automate and reproduce machine learning and systems experiments
 
-**[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA**
+*[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
 
 Reproducing, comparing and reusing results from machine learning 
 and systems papers is a very tedious, ad hoc and time-consuming process.
