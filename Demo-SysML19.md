@@ -27,3 +27,12 @@ when sharing reusable and extensible research artifacts
 while enabling artifact evaluators and end-users 
 to automatically validate experimental results 
 from published papers in a standard and portable way.
+
+### Introduction
+
+
+
+
+### Feedback
+
+Feel free to get in touch with the [[Contacts|CK community]] if you have questions or comments!
