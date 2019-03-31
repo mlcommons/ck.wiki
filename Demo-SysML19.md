@@ -51,6 +51,56 @@ and [["getting started" notes|Getting-started-guide]] to understand the basics o
 
 
 
+## Demonstrations
+
+### Simple image classification workflow via TensorFlow (CPU version)
+
+Pull public [ck-tensorflow](https://github.com/ctuning/ck-tensorflow) repository with all dependencies via CK:
+
+```
+$ ck pull repo:ck-tensorflow
+```
+
+Configure CK to install package to virtual environment:
+```
+$ ck set kernel var.install_to_env=yes
+```
+
+Now install CPU-version of TensorFlow via CK:
+```
+$ ck install package --tags=lib,tensorflow,vcpu,vprebuilt
+```
+
+CK will attempt to detect and install extra dependencies including TensorFlow itself:
+```
+$ ck show env
+```
+
+Now you can run CK classification workflow example using installed TF:
+
+```
+$ ck run program:tensorflow --cmd_key=classify
+```
+
+CK will attempt to automatically detect or install models compatible with TensorFlow and image classification
+
+If needed, you can find a path to CK virtual environment entries as follows:
+
+```
+$ ck show env --tags=lib,tensorflow
+$ ck find env:{env UID from above list}
+```
+
+You can also run CK virtual environment and test TF even without CK workflows 
+(for example, if you installed multiple versions of TF):
+```
+$ ck virtual env --tags=lib,tensorflow
+$ ipython
+> import tensorflow as tf
+```
+
+
+
 
 
 ## Feedback
