@@ -4,6 +4,8 @@
 
 *[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
 
+[[http://cKnowledge.org/_resources/logo-help2.png]]
+
 Reproducing, comparing and reusing results from machine learning 
 and systems papers is a very tedious, ad hoc and time-consuming process.
 
