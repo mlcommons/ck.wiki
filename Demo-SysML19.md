@@ -135,8 +135,7 @@ For example, you can run some experiments via CK from the [SysML'19](http://sysm
 You can also rebuild and run experiments via CK from the [ACM ReQuEST tournament at ASPLOS'18](http://cKnowledge.org/request):
 
 1. Image classification using ArmCL and TensorFlow with OpenCL on HiKey 960 ([CK GitHub workflow](https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl), [paper DOI](https://doi.org/10.1145/3229762.3229767), [CK workflow snapshot DOI](https://doi.org/10.1145/3229773))
-2. Image classification using TVM on FPGA ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga), [paper DOI](https://doi.org/10.1145/3229762.3229766), [CK workflow snapshot DOI](https://doi.org/10.1145/3229772))
-3. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
+2. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
 
 You can see the [live ReQuEST scoreboard](http://cknowledge.org/dashboard/request.asplos18) 
 ([old dashboard](http://cKnowledge.org/request-results))
