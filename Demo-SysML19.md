@@ -121,14 +121,18 @@ $ ck run program:tensorflow --cmd_key=classify
 
 Please follow [this guide](https://github.com/ctuning/ck-mxnet#ck-workflow-installation-for-mxnet)!
 
-### Workflows from published papers
+### Workflows from published papers (SysML, ReQuEST, etc)
 
 Such approach allows authors to automate their experiments and share portable and customizable workflows.
 
 You can find examples of such workflows shared during [Artifact Evaluation at systems and machine learning conferences](http://cTuning.org/ae) 
 at http://reproducible-research.com !
 
-For example, check the following CK workflows from the [ACM ReQuEST-ASPLOS'18 tournament](http://cKnowledge.org/request):
+For example, you can run some experiments via CK from two [SysML'19](https://sysml.cc) articles:
+* "AggregaThor: Byzantine Machine Learning via Robust Gradient Aggregation" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-aggregathor)
+* "Priority-based Parameter Propagation for Distributed DNN Training" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-p3)
+
+You can also rebuild and run experiments via CK from the [ACM ReQuEST tournament at ASPLOS'18](http://cKnowledge.org/request):
 
 1. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
 2. Image classification using MXNet/TVM/NNVM on ARM GPU ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-mobilenets-tvm-arm), [paper DOI](https://doi.org/10.1145/3229762.3229764), [CK workflow snapshot DOI](https://doi.org/10.1145/3229770))
