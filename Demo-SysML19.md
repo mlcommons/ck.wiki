@@ -44,8 +44,10 @@ The participants will need the following software for this demo:
 
 ## Collective Knowledge framework
 
-Please check out this [FOSDEM'19 CK presentation](https://fosdem.org/2019/schedule/event/collective_knowledge) to better understand our long-term vision. 
-You can then follow this [guide to install CK] and [["getting started" notes|Getting-started-guide]] to understand the basics of CK.
+Please check out this [FOSDEM'19 CK presentation](https://fosdem.org/2019/schedule/event/collective_knowledge) 
+to better understand our long-term vision. 
+You can then follow this [guide to install CK](https://github.com/ctuning/ck#installation) 
+and [["getting started" notes|Getting-started-guide]] to understand the basics of CK.
 
 
 
