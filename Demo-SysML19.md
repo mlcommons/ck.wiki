@@ -49,8 +49,6 @@ to better understand our long-term vision.
 You can then follow this [guide to install CK](https://github.com/ctuning/ck#installation) 
 and [["getting started" notes|Getting-started-guide]] to understand the basics of CK.
 
-
-
 ## Demonstrations
 
 ### Simple image classification workflow via TensorFlow (CPU version)
@@ -76,7 +74,7 @@ CK will attempt to detect and install extra dependencies including TensorFlow it
 $ ck show env
 ```
 
-Now you can run CK classification workflow example using installed TF:
+Now you can run CK classification workflow (pipeline) example using installed TF:
 
 ```
 $ ck run program:tensorflow --cmd_key=classify
@@ -99,8 +97,29 @@ $ ipython
 > import tensorflow as tf
 ```
 
+Check other available CK program workflows (pipelines):
+```
+$ ck search program | sort
+```
 
+### Simple image classification workflow via TensorFlow (CUDA version)
 
+We expect that you have CUDA and cuDNN installed on your system.
+
+You can first test that CK can detect your CUDA-enabled device as follows:
+```
+$ ck detect platform.gpgpu --cuda
+```
+
+You can then install and run CUDA-version of TensorFlow via CK as follows:
+```
+$ ck install package --tags=lib,tensorflow,vcuda,vprebuilt
+$ ck run program:tensorflow --cmd_key=classify
+```
+
+### Simple image classification workflow via MXNet (CPU and GPU version)
+
+Please follow the Guide [here](https://github.com/ctuning/ck-mxnet#ck-workflow-installation-for-mxnet)!
 
 
 ## Feedback
