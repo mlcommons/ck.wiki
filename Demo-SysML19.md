@@ -128,7 +128,7 @@ Such approach allows authors to automate their experiments and share portable an
 You can find examples of such workflows shared during [Artifact Evaluation at systems and machine learning conferences](http://cTuning.org/ae) 
 at http://reproducible-research.com !
 
-For example, you can run some experiments via CK from two [SysML'19](https://sysml.cc) articles:
+For example, you can run some experiments via CK from two [SysML'19](http://sysml.cc) articles:
 * "AggregaThor: Byzantine Machine Learning via Robust Gradient Aggregation" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-aggregathor)
 * "Priority-based Parameter Propagation for Distributed DNN Training" [CK ReadMe](https://github.com/ctuning/reproduce-sysml19-paper-p3)
 
