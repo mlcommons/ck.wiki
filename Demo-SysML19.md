@@ -1,10 +1,10 @@
 &#91; [[Home|Home]] &#93;
 
-### 
+## Introduction
 
-**Demo**: customizable and reusable Collective Knowledge pipelines to automate and reproduce machine learning and systems experiments
+### SysML'19 demo: customizable and reusable Collective Knowledge pipelines to automate and reproduce machine learning and systems experiments
 
-**Event:**: *[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
+*[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
 
 **Shortcut:** [http://bit.ly/sysml19](https://bit.ly/sysml19)
 
@@ -32,7 +32,7 @@ from published papers in a standard and portable way.
 
 See full demo description at SysML'19 website: [http://www.sysml.cc/doc/2019/demo_23.pdf]
 
-### Prerequisites
+## Prerequisites
 
 The participants will need the following software for this demo:
 
@@ -44,12 +44,12 @@ The participants will need the following software for this demo:
 * Internet access
 * Optional: [Android NDK](https://developer.android.com/ndk/downloads) and [Android SDK](https://developer.android.com/studio) to test ML pipelines on Android devices
 
-### Introduction
+## Collective Knowledge framework
 
 
 
 
 
-### Feedback
+## Feedback
 
 Feel free to get in touch with the [[CK community|Contacts]] if you have questions or comments!
