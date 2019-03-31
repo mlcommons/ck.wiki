@@ -4,9 +4,9 @@
 
 *[The Conference on Systems and Machine Learning (SysML)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
 
-<div style="text-align:center">
+<p align="center">
 **Shortcut: [http://bit.ly/sysml2019](https://bit.ly/sysml2019)**
-</div>
+</p>
 
 [[http://cKnowledge.org/_resources/logo-help2.png]]
 
