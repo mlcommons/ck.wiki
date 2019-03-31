@@ -4,6 +4,7 @@
 
 * Introduction
 ** [http://cKnowledge.org '''CK website: cKnowledge.org''']
+** [[News-archive|News]]
 ** [[Motivation|Motivation]] and [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows long-term vision]
 ** '''[https://michel-steuwer.github.io/About-CK CK basics]'''
 ** [[Features|CK features]]
