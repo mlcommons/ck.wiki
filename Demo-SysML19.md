@@ -119,7 +119,45 @@ $ ck run program:tensorflow --cmd_key=classify
 
 ### Simple image classification workflow via MXNet (CPU and GPU version)
 
-Please follow the Guide [here](https://github.com/ctuning/ck-mxnet#ck-workflow-installation-for-mxnet)!
+Please follow [this guide](https://github.com/ctuning/ck-mxnet#ck-workflow-installation-for-mxnet)!
+
+### Workflows from published papers
+
+Such approach allows authors to automate their experiments and share portable and customizable workflows.
+
+You can find examples of such workflows shared during [Artifact Evaluation at systems and machine learning conferences](http://cTuning.org/ae) 
+at http://reproducible-research.com !
+
+For example, check the following CK workflows from the [ACM ReQuEST-ASPLOS'18 tournament](http://cKnowledge.org/request):
+
+1. Image classification using Intel Caffe on Intel-based servers (AWS) ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-caffe-intel), [paper DOI](https://dl.acm.org/citation.cfm?doid=3229762.3229763), [CK workflow snapshot DOI](https://doi.org/10.1145/3229769))
+2. Image classification using MXNet/TVM/NNVM on ARM GPU ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-mobilenets-tvm-arm), [paper DOI](https://doi.org/10.1145/3229762.3229764), [CK workflow snapshot DOI](https://doi.org/10.1145/3229770))
+3. Image classification using TensorFlow and Apache Avro on IoT farms (5..11 Raspberry Pi 3 devices) vs NVIDIA Jetson TX2 ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-iot-farm), [paper DOI](https://doi.org/10.1145/3229762.3229765), [CK workflow snapshot DOI](https://doi.org/10.1145/3229771))
+4. Image classification using TVM on FPGA ([CK GitHub workflow](https://github.com/ctuning/ck-request-asplos18-resnet-tvm-fpga), [paper DOI](https://doi.org/10.1145/3229762.3229766), [CK workflow snapshot DOI](https://doi.org/10.1145/3229772))
+5. Image classification using ArmCL and TensorFlow with OpenCL on HiKey 960 ([CK GitHub workflow](https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl), [paper DOI](https://doi.org/10.1145/3229762.3229767), [CK workflow snapshot DOI](https://doi.org/10.1145/3229773))
+
+You can see associated [results report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf),
+[ACM proceedings](https://doi.org/10.1145/3229762)
+and the [live ReQuEST scoreboard](http://cKnowledge.org/request-results).
+
+All above workflows implement image classification across a very diverse model/software/hardware stack:
+
+* **Models:** MobileNets, ResNet-18, ResNet-50, Inception-v3, VGG16, SSD and AlexNet.
+* **Data types:** 8-bit integer, 16-bit floating-point (half), 32-bit floating-point (float).
+* **AI frameworks and libraries:** MXNet, TensorFlow, Caffe, Keras, Arm Compute Library, cuDNN, TVM and NNVM.
+* **Platforms:** Xilinx Pynq-Z1 FPGA, Arm Cortex CPUs and Arm Mali GPGPUs (Linaro HiKey960 and T-Firefly RK3399), a farm of Raspberry Pi devices, NVIDIA Jetson TX2, and Intel Xeon servers in Amazon Web Services, Google Cloud and Microsoft Azure.
+
+The reproduced results, available on the [ReQuEST scoreboard](http://cKnowledge.org/request-results), also exhibit amazing diversity:
+* **Latency:** 4 .. 500 ms
+* **Throughput:** 2 .. 465 images/sec
+* **Top 1 accuracy:** 41 .. 75 %
+* **Top 5 accuracy:** 65 .. 93 %
+* **Platform cost:** 40 .. 1200 $
+* **Device frequency:** 100 .. 2600 MHz
+* **Peak power consumption:** 2.5 .. 180 Watts
+* **Trained model size (weights):** 2 .. 130 MB
+* **Cloud usage cost per inference:** 2.6E-6 .. 9.5E-6 $
+
 
 
 ## Feedback
