@@ -148,6 +148,35 @@ We collaborative with [MLPerf](https://mlperf.org) to provide automated ML workf
 You can find current workflows and guidelines how to run them in the [ck-mlperf](https://github.com/ctuning/ck-mlperf) repository
 and in the [MLPerf inference GitHub](https://github.com/mlperf/inference/tree/master/edge/object_classification/mobilenets/tflite).
 
+You can also share your result with the community as follows (just substitute {your-name} with some ID):
+```
+$ ck install package:lib-tflite-1.13.1-src-static [--target_os=android23-arm64]
+$ ck install package --tags=tensorflowmodel,mobilenet,tflite
+$ ck compile program:image-classification-tflite [--target_os=android23-arm64]
+$ ck run program:image-classification-tflite [--target_os=android23-arm64]
+
+# Benchmark the performance
+
+$ ck benchmark program:image-classification-tflite \
+--repetitions=10 --env.CK_BATCH_SIZE=1 --env.CK_BATCH_COUNT=2 \
+--record --record_repo=remote-ck --record_experiment_repo=ck-mlperf-sysml-demo-20190402 \
+--record_uoa={your-name}-mlperf-mobilenet-tflite-performance \
+--tags=image-classification,mlperf,mobilenet,tflite,performance \
+--skip_print_timers --skip_stat_analysis --process_multi_keys
+
+# Benchmark the accuracy
+
+$ ck benchmark program:image-classification-tflite \
+--repetitions=1  --env.CK_BATCH_SIZE=1 --env.CK_BATCH_COUNT=500 \
+--record --record_repo=remote-ck --record_experiment_repo=ck-mlperf-sysml-demo-20190402 \
+--record_uoa={your-name}-mlperf-mobilenet-tflite-accuracy \
+--tags=image-classification,mlperf,mobilenet,tflite,accuracy \
+--skip_print_timers --skip_stat_analysis --process_multi_keys
+```
+
+You can then see you results at the public dashboard: http://cKnowledge.org/dashboard 
+(select "MLPerf inference demo at SysML'19")
+
 ### Crowdsourcing SW/HW co-design for ML using mobile devices
 
 The modular CK approach allows to crowdsource benchmarking and co-design of efficient SW and HW for ML using mobile devices provided by volunteers.
