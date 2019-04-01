@@ -28,7 +28,9 @@ while enabling artifact evaluators and end-users
 to automatically validate experimental results 
 from published papers in a standard and portable way.
 
-See full demo description at the SysML'19 website: http://www.sysml.cc/doc/2019/demo_23.pdf
+See full demo description at the SysML'19 website: http://www.sysml.cc/doc/2019/demo_23.pdf .
+
+*Join us for an open discussion about the [SysML'19 reproducibility initiative](http://cTuning.org/ae/sysml2019.html) on April 2nd, 1:15-1:45pm, Fisher Conference Center*
 
 ## Prerequisites
 
