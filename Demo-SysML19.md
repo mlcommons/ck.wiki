@@ -142,6 +142,12 @@ You can see the [live ReQuEST scoreboard](http://cknowledge.org/dashboard/reques
 as well as [ReQuEST report](https://portalparts.acm.org/3230000/3229762/fm/frontmatter.pdf)
 and the [ACM proceedings](https://doi.org/10.1145/3229762).
 
+### ML workflows for MLPerf benchmark
+
+We collaborative with [MLPerf](https://mlperf.org) to provide automated ML workflows (pipelines) for some benchmarks.
+You can find current workflows and guidelines how to run them in the [ck-mlperf](https://github.com/ctuning/ck-mlperf) repository
+and in the [MLPerf inference GitHub](https://github.com/mlperf/inference/tree/master/edge/object_classification/mobilenets/tflite).
+
 ### Crowdsourcing SW/HW co-design for ML using mobile devices
 
 The modular CK approach allows to crowdsource benchmarking and co-design of efficient SW and HW for ML using mobile devices provided by volunteers.
