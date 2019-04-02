@@ -4,7 +4,11 @@
 
 *[The Conference on Systems and Machine Learning (SysML'19)](http://sysml.cc), March 31 - April 2, 2019, Stanford, CA*
 
-**Shortcut:** [http://bit.ly/sysml19](https://bit.ly/sysml19)
+**Shortcut:** [bit.ly/sysml19](https://bit.ly/sysml19)
+
+**Full description:** [arxiv.org/abs/1904.00324](https://arxiv.org/abs/1904.00324)
+
+**CK website:** [cKnowledge.org](http://cKnowledge.org)
 
 [[http://cKnowledge.org/_resources/logo-help2.png]]
 
@@ -28,7 +32,7 @@ while enabling artifact evaluators and end-users
 to automatically validate experimental results 
 from published papers in a standard and portable way.
 
-See full demo description at the SysML'19 website: http://www.sysml.cc/doc/2019/demo_23.pdf .
+See full demo description [here](https://arxiv.org/abs/1904.00324).
 
 *Join us for an open discussion about the [SysML'19 reproducibility initiative](http://cTuning.org/ae/sysml2019.html) on April 2nd, 1:15-1:45pm, Fisher Conference Center*
 
