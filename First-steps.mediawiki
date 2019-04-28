@@ -8,7 +8,7 @@ for collaborative and reproducible experimentation such
 as [http://cKnowledge.org/request deep learning benchmarking and SW/HW co-design].
 
 Such workflows automate tedious and repetitive R&D tasks as
-described in our [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY).
+described in our [https://zenodo.org/record/2556147#.XMViWKRS9PY FOSDEM'19 presentation].
 
 Here is a simple example of how to automatically prepare a program workflow 
 on any platform without the need for containers, i.e. to automatically detect 
