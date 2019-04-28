@@ -2,20 +2,20 @@
 
 = Demonstrating portable and customizable CK benchmarking workflows =
 
-We originally developed CK to help our [partners](http://cKnowledge.org/partners.html) 
+We originally developed CK to help our [http://cKnowledge.org/partners.html partners]
 implement modular, portable, customizable and reusable workflows 
 for collaborative and reproducible experimentation such
-as [deep learning benchmarking and SW/HW co-design](http://cKnowledge.org/request).
+as [http://cKnowledge.org/request deep learning benchmarking and SW/HW co-design].
 
 Such workflows automate tedious and repetitive R&D tasks as
-described in our [FOSDEM'19 presentation](https://github.com/ctuning/ck#installation).
+described in our [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY).
 
 Here is a simple example of how to automatically prepare a program workflow 
 on any platform without the need for containers, i.e. to automatically detect 
 software dependencies, and compile and run programs with multiple datasets
 in a unified way. 
 
-First install CK on Linux, MacOS or Windows as described [here](https://github.com/ctuning/ck#installation).
+First install CK on Linux, MacOS or Windows as described [https://github.com/ctuning/ck#installation here].
 
 Now you can pull CK repo with multiple benchmarks in the CK format.
 
