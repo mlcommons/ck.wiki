@@ -25,7 +25,7 @@ to compile MILEPOST GCC via CK:
 
 Then you can try to install all tools via:
 
- $ ck install package:compiler-ctuning-cc-2.5-plugins-src-linux
+ $ ck install package:compiler-ctuning-cc-2.5-plugins-src
 
 Note, that above command should normally install
 all dependencies needed for MILEPOST GCC (including GMP, MPFR, MPC, etc)
