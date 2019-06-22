@@ -2,6 +2,7 @@
 
 === Assorted articles, presentations and discussions ===
 
+* [https://ReproIndex.com/papers Papers with reproduced results and standardized workflows]
 * [http://cKnowledge.org/rpi-crowd-tuning Example of an interactive and reproducible article with reusable artifacts on collaborative autotuning and machine learning]
 * [https://www.reddit.com/r/MachineLearning/comments/9jhhet/discussion_i_tried_to_reproduce_results_from_a I tried to reproduce results from a CVPR18 paper, here's what I found]
 * [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-015-0850-7 Five selfish reasons to work reproducibly]

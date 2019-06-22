@@ -20,7 +20,7 @@ portable, customizable and CLI-based [Collective Knowledge (CK)](http://cKnowled
 workflows and pipelines developed by the community.
 
 You can run several real-world non-virtualized CK workflows from
-the [SysML'19 conference](http://reproducible-research.com), 
+the [SysML'19 conference](https://reproindex.com/papers/&a=papers-sysml-2019), 
 companies ([General Motors, Arm](http://cKnowledge.org/partners.html)) 
 and [the MLPerf benchmark](https://github.com/ctuning/ck-mlperf) 
 to automate benchmarking and co-design of efficient software/hardware 
@@ -176,7 +176,7 @@ You can find the CK workflows with guidelines how to run them here: https://gith
 Such approach allows authors to automate their experiments and share portable and customizable workflows.
 
 You can find examples of such workflows shared during [Artifact Evaluation at systems and machine learning conferences](http://cTuning.org/ae) 
-at http://reproducible-research.com !
+at https://ReproIndex.com/components !
 
 For example, you can run some experiments via CK from the [SysML'19](http://sysml.cc) article 
 "AggregaThor: Byzantine Machine Learning via Robust Gradient Aggregation" using the following 
