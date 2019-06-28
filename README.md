@@ -39,7 +39,7 @@ and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY)):
   for emerging AI, ML and quantum computing workloads in terms of speed, accuracy, energy and costs: 
   see [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
 
-**Thanks to your feedback we are brainstorming the new and backwards-compatible version of CK - please stay tuned!**
+***Thanks to your feedback we are brainstorming the new and backwards-compatible version of CK - please stay tuned!***
 
 ## Our community
 
