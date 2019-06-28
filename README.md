@@ -31,7 +31,7 @@ and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY)):
   see the [list of shared repositories with CK workflows and actions](https://reproindex.com/components)
   and real use-cases from our [partners](http://cKnowledge.org/partners.html).
 
-* CK also helps to implement reproducible articles with reusable research components:
+* CK also helps to implement reproducible papers with reusable research components:
   see [the list of articles with CK workflows](https://ReproIndex.com) and 
   the [CK-based interactive report with Raspberry Pi foundation](https://cKnowledge.org/rpi-crowd-tuning).
 
@@ -39,20 +39,20 @@ and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY)):
   for emerging AI, ML and quantum computing workloads in terms of speed, accuracy, energy and costs: 
   see [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
 
-***Thanks to your feedback we are brainstorming the new and backwards-compatible version of CK - please stay tuned!***
+***Thanks to your feedback we are brainstorming a new and backward-compatible version of CK - please stay tuned!***
 
 ## Our community
-
-You are welcome to help the community fix or improve third-party components (actions, modules, packages, software plugins, workflows) 
-when they fail on new platforms or miss some functionality - you can provide your feedback and report bugs 
-in the respective [GitHub repositories](https://ReproIndex.com/components)!
 
 Don't hesitate to ask questions using our [public mailing list](https://groups.google.com/forum/#!forum/collective-knowledge) 
 and the [Slack channel](http://bit.ly/ck-slack) with 100+ active members.
 
+You are also welcome to help the community fix or improve third-party components (actions, modules, packages, software plugins, workflows) 
+when they fail on new platforms or miss some functionality - you can provide your feedback and report bugs 
+in the respective [GitHub repositories](https://ReproIndex.com/components)!
+
 ## Documentation
 
-[CK wiki](https://github.com/ctuning/ck/wiki) - a major revision is planned in 2019.
+[CK wiki](https://github.com/ctuning/ck/wiki) - a major revision is planned.
 
 ## Installation
 
