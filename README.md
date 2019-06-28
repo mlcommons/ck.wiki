@@ -18,7 +18,9 @@ Collective Knowledge helps you to automate repetitive tasks
 in the form of "actions" and Python modules with a unified API, CLI, JSON meta-description, 
 web interface and connectors from other languages. 
 
-Our long-term goal is to enable collaborative and reproducible research based on DevOps principles:
+Our long-term goal is to enable collaborative and reproducible research based on DevOps principles
+(see our [publications](https://github.com/ctuning/ck/wiki/Publications)
+and the [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY)):
 
 For example, such actions can be shared and reused across research projects: 
 see the [list of shared actions and modules](https://reproindex.com/components/&?c=module).
@@ -33,11 +35,8 @@ CK can also help to implement reproducible articles with reusable research compo
 see [the list of articles with CK workflows](https://ReproIndex.com) and 
 the [CK-based interactive report with Raspberry Pi foundation](https://cKnowledge.org/rpi-crowd-tuning).
 
-CK is also used to crowdsource autotuning and co-design of efficient software and hardware
-for emerging workloads: see [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
-
-You can find more about our long-term vision in [CK publications](https://github.com/ctuning/ck/wiki/Publications)
-and the [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY).
+The community also uses CK to crowdsource autotuning and co-design of efficient software, hardware and models
+for emerging AI, ML and quantum computing workloads: see [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
 
 ## Our community
 
