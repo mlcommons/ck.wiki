@@ -14,13 +14,15 @@ Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge
 
 ## Introduction
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/test.gif]]
+
 Collective Knowledge framework helps you to automate repetitive tasks 
 in the form of "actions" and Python modules with a unified API, CLI, JSON meta-description, 
 web interface and connectors from other languages. 
 
 Our long-term goal is to enable collaborative and reproducible research based on DevOps principles
-([CK publications](https://github.com/ctuning/ck/wiki/Publications)
-and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY)):
+(see [CK publications](https://github.com/ctuning/ck/wiki/Publications)
+and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY) for more details):
 
 * Such actions can be shared and reused across research projects:
   see the [list of shared actions and modules](https://reproindex.com/components/&?c=module).
