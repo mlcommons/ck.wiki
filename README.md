@@ -12,6 +12,8 @@ Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge
 
 **[cKnowledge.org](https://cKnowledge.org) and [ReproIndex.com](https://ReproIndex.com)**
 
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-example.gif]]
+
 ## Introduction
 
 Collective Knowledge is a small, cross-platform and community driven framework 
@@ -40,8 +42,6 @@ and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY) for
 * CK can be used to crowdsource autotuning and co-design of efficient software, hardware and models
   for emerging AI, ML and quantum computing workloads in terms of speed, accuracy, energy and costs: 
   see the [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
-
-[[https://github.com/ctuning/ck-guide-images/blob/master/ck-example.gif]]
 
 ***Thanks to your feedback we are brainstorming a new and backward-compatible version of CK - please stay tuned!***
 
