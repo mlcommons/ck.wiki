@@ -14,18 +14,18 @@ Coverage: [![Coverage Status](https://coveralls.io/repos/github/ctuning/ck/badge
 
 ## Introduction
 
-[[https://github.com/ctuning/ck-guide-images/blob/master/test.gif]]
-
-Collective Knowledge framework helps you to automate repetitive tasks 
-in the form of "actions" and Python modules with a unified API, CLI, JSON meta-description, 
-web interface and connectors from other languages. 
+Collective Knowledge is a small, cross-platform and community driven framework 
+that can help you to automate repetitive tasks 
+in the form of reusable "actions" and Python modules 
+with a unified API, CLI, JSON meta-description, 
+web interface and UID.
 
 Our long-term goal is to enable collaborative and reproducible research based on DevOps principles
 (see [CK publications](https://github.com/ctuning/ck/wiki/Publications)
 and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY) for more details):
 
 * Such actions can be shared and reused across research projects:
-  see the [list of shared actions and modules](https://reproindex.com/components/&?c=module).
+  see the [list of available actions and modules](https://reproindex.com/components/&?c=module).
 
 * Standardized APIs and meta-descriptions allow users to connect such CK actions together 
   into automated, portable and customizable workflows, 
@@ -33,20 +33,22 @@ and [FOSDEM'19 presentation](https://zenodo.org/record/2556147#.XMViWKRS9PY) for
   see the [list of shared repositories with CK workflows and actions](https://reproindex.com/components)
   and real use-cases from our [partners](http://cKnowledge.org/partners.html).
 
-* CK also helps to implement reproducible papers with reusable research components:
-  see [the list of articles with CK workflows](https://ReproIndex.com) and 
-  the [CK-based interactive report with Raspberry Pi foundation](https://cKnowledge.org/rpi-crowd-tuning).
+* CK can help to implement reproducible papers with reusable research components:
+  see [the list of articles with CK workflows](https://ReproIndex.com/papers) and 
+  the [CK-based interactive report with the Raspberry Pi foundation](https://cKnowledge.org/rpi-crowd-tuning).
 
-* The community uses CK to crowdsource autotuning and co-design of efficient software, hardware and models
+* CK can be used to crowdsource autotuning and co-design of efficient software, hardware and models
   for emerging AI, ML and quantum computing workloads in terms of speed, accuracy, energy and costs: 
-  see [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
+  see the [live CK dashboard with results from different Hackathons, tournaments and crowd-tuning campaigns](http://cKnowledge.org/dashboard).
+
+[[https://github.com/ctuning/ck-guide-images/blob/master/ck-example.gif]]
 
 ***Thanks to your feedback we are brainstorming a new and backward-compatible version of CK - please stay tuned!***
 
 ## Our community
 
 Don't hesitate to ask questions using our [public mailing list](https://groups.google.com/forum/#!forum/collective-knowledge) 
-and the [Slack channel](http://bit.ly/ck-slack) with 100+ active members.
+and the [Slack channel](http://bit.ly/ck-slack).
 
 You are also welcome to help the community fix or improve third-party components (actions, modules, packages, software plugins, workflows) 
 when they fail on new platforms or miss some functionality - you can provide your feedback and report bugs 
@@ -58,7 +60,7 @@ in the respective [GitHub repositories](https://ReproIndex.com/components)!
 
 ## Installation
 
-You can install CK from PyPi via ``pip install ck`` or ``pip install ck --user``.
+You can install CK from PyPi via ``pip install ck`` or ``pip install ck --user``. Just check that your "$HOME/.local/bin" directory is in your PATH if you install CK locally on a Unix-based platform.
 
 You can then test that it works from the command line via ``ck version`` or from your python environment as follows:
 ```
