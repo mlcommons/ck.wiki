@@ -1,6 +1,6 @@
-''Note that we just completed a proof-of-concept stage for CK with our [http://cKnowledge.org/partners.html partners] and plan to improve CK documentation, specification and APIs in Q1 2019. Please be patient, stay tuned and feel free to share your ideas and feedback using this [https://groups.google.com/forum/#!forum/collective-knowledge open CK forum]''!
+''This documentation is updated based on your feedback - feel free to share your ideas and feedback using our [https://groups.google.com/forum/#!forum/collective-knowledge open Google group]''
 
-'''Hot links: [http://cknowledge.org/high-level-overview.pdf Slide with high level CK overview] and [[First-steps|Getting started guide with a few examples]]!'''
+'''Hot links: [https://ReproIndex.com/components ReproIndex.com], the [http://cknowledge.org/high-level-overview.pdf high level CK overview] and the [[First-steps|Getting started guide]]!'''
 
 * Introduction
 ** Project websites: [https://cKnowledge.org '''cKnowledge.org'''] and [https://ReproIndex.com '''ReproIndex.com''']
