@@ -1,4 +1,4 @@
-''This documentation is updated based on your feedback - feel free to share your ideas and feedback using our [https://groups.google.com/forum/#!forum/collective-knowledge open Google group]''
+''We plan to rewrite this documentation using [http://www.sphinx-doc.org Sphinx]. If you would like to help or have some feedback feel free to get [https://groups.google.com/forum/#!forum/collective-knowledge in touch]!''
 
 '''Hot links: the [http://cknowledge.org/high-level-overview.pdf high level CK overview] and the [[First-steps|"Getting started" guide]]!'''
 
