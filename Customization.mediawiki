@@ -164,7 +164,7 @@ and then re-caching repositories using the following command:
 ck recache repo
 ```
 
-== Speeding up search via ElasticSearch ==
+== Speeding up search using ElasticSearch ==
 
 You can turn on and off transparent indexing of JSON meta information of CK entries 
 via third-party ElasticSearch as described [[Indexing-entries|here]].
