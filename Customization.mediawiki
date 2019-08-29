@@ -16,17 +16,22 @@ However, if needed, you can customize CK as described below.
 When CK is executed for the first time, it creates a ''kernel:default'' entry
 in the ''local'' repository. The meta of this entry can be used to customize
 CK behavior. You can update it via user-friendly command line front-end as follows:
-<pre>
- # ck setup kernel
-</pre>
+
+```
+ ck setup kernel
+```
+
 or edit it as JSON directly via
-<pre>
- $ ck edit kernel:default
-</pre>
+
+```
+ ck edit kernel:default
+```
+
 or using any editor via
-<pre>
- $ vim $CK_ROOT/CK/local/kernel/default/.cm/meta.json
-</pre>
+
+```
+ vim $CK_ROOT/CK/local/kernel/default/.cm/meta.json
+```
 
 You can specify the default authorship and copyright of the newly created modules and entries
 (otherwise cTuning info will be used), turn on or off indexing, configure web front-end, and
@@ -38,18 +43,18 @@ If you would like to define default copyright, license and authors
 when creating new module and data entries in the CK (for example,
 when using CK in an organization), you can preset them as follows:
 
-<pre>
-$ ck setup kernel --var.default_license="See CK LICENSE.txt for licensing details"
-$ ck setup kernel --var.default_copyright="See CK COPYRIGHT.txt for copyright details"
-$ ck setup kernel --var.default_developer="cTuning foundation"
-$ ck setup kernel --var.default_developer_email="admin@cTuning.org"
-$ ck setup kernel --var.default_developer_webpage="http://cTuning.org"
-</pre>
+```
+ck setup kernel --var.default_license="See CK LICENSE.txt for licensing details"
+ck setup kernel --var.default_copyright="See CK COPYRIGHT.txt for copyright details"
+ck setup kernel --var.default_developer="cTuning foundation"
+ck setup kernel --var.default_developer_email="admin@cTuning.org"
+ck setup kernel --var.default_developer_webpage="http://cTuning.org"
+```
 
 You can also use a shorter command line as follows:
-<pre>
-$ ck set kernel var.default_license="See CK LICENSE.txt for licensing details"
-</pre>
+```
+ck set kernel var.default_license="See CK LICENSE.txt for licensing details"
+```
 
 == Forcing search paths to detect soft ==
 
@@ -59,21 +64,21 @@ However, if a user already have all software pre-installed in one place
 and [EasyBuild](https://easybuild.readthedocs.io)), it is possible 
 to force CK to search software in specific directories as follows:
 
-<pre>
-$ ck set kernel var.soft_search_dirs="dir1,dir2,..."
-</pre>
+```
+ck set kernel var.soft_search_dirs="dir1,dir2,..."
+```
 
 == Forcing directory search depth when detecting software ==
 
-<pre>
-$ ck set kernel var.force_soft_search_depth={num}
-</pre>
+```
+ck set kernel var.force_soft_search_depth={num}
+```
 
 == Minimizing output during software detection ==
 
-<pre>
-$ ck set kernel var.minimize_soft_detect_output=yes
-</pre>
+```
+ck set kernel var.minimize_soft_detect_output=yes
+```
 
 == Installing packages to env entries rather than to CK_TOOLS directory ==
 
@@ -82,17 +87,22 @@ rather than to CK_TOOLS directories. This simplify removal
 of packages - whenever you remove a given env, package will be also automatically removed.
 
 You can turn on this mode simply via
+
 ```
- $ ck setup kernel --var.install_to_env=yes
+ ck setup kernel --var.install_to_env=yes
+```
+
 or               
- $ ck set kernel var.install_to_env=yes
+
+```
+ ck set kernel var.install_to_env=yes
 ```
 
 You can turn it off via
 ```
- $ ck setup kernel --var.install_to_env=no
+ ck setup kernel --var.install_to_env=no
 or
- $ ck set kernel var.install_to_env=no
+ ck set kernel var.install_to_env=no
 ```
 
 Note that when package installation starts (and not yet completed), 
@@ -100,7 +110,7 @@ CK adds 'tmp' tag to a newly created entry. This means that if package
 installation failed, you will still have a temporal env entry which can
 be easily deleted via
 ```
- $ ck rm env:* --tags=tmp -f
+ ck rm env:* --tags=tmp -f
 ```
 
 == Selecting stable channel for packages ==
@@ -109,14 +119,49 @@ We added beta functionality to select different channels when installing package
 For example, you can specify to use only "stable" channel as follows:
 
 ```
-$ ck set kernel var.package_channel=stable
+ck set kernel var.package_channel=stable
 ```
 
 In such case, CK will add tag "channel-stable" when installing all packages.
 You can revert back to development mode (all packages are visible) via
 
 ```
-$ ck set kernel var.package_channel=
+ck set kernel var.package_channel=
+```
+
+== Splitting directories to support millions of entries ==
+
+Since it is not efficient to keep millions of CK entries 
+in one directory, we provided a mechanism to add a sub-directory
+with first N characters of a given CK entry name 
+which will contain all CK entries starting
+with the same N characters (similar to MediaWiki).
+
+This mode works for a given module and can be turned on globally
+by adding the following JSON to the kernel:default entry:
+
+```
+{
+  "split_dirs": {
+    "{module UOA}":N
+  }
+}
+```
+
+or for a given repository by editing its .ckr.json description:
+
+```
+{
+  "dict": {
+     "split_dirs": {
+       "{module UOA}":N
+    }
+  }
+}
+
+and then re-caching repositories using the following command:
+```
+ck recache repo
 ```
 
 == Speeding up search via ElasticSearch ==
