@@ -158,6 +158,7 @@ or for a given repository by editing its .ckr.json description:
     }
   }
 }
+```
 
 and then re-caching repositories using the following command:
 ```
