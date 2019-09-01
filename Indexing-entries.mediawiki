@@ -10,6 +10,15 @@ tunnel search queries to the ElasticSearch!
 * Java RT or JAVA SDK (see [ https://www.elastic.co ElasticSearch] requirements)
 * [https://www.elastic.co/ ElasticSearch] running as web-service in background
 
+We suggest you to use Python ElasticSearch client (tested on 20190901). 
+You can install it as follows:
+
+```
+$ pip install elasticsearch
+```
+
+Note that other methods (curl, web) were not tested for some time now ...
+
 == Usage ==
 
 * Test indexing server: ''ck test index''

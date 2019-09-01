@@ -56,6 +56,24 @@ You can also use a shorter command line as follows:
 ck set kernel var.default_license="See CK LICENSE.txt for licensing details"
 ```
 
+== Forcing to use lower case for all CK entries ==
+
+```
+ck set kernel var.force_lower=yes
+```
+
+== Setting up Regex string to test allowed characters for CK entries ==
+
+```
+ck set kernel var.allowed_entry_names="^[A-Za-z0-9_@. -]*$"
+```
+
+== Setting up Regex string to test allowed characters in CK actions ==
+
+```
+ck set kernel var.allowed_action_names="^[A-Za-z_-]*$"
+```
+
 == Forcing search paths to detect soft ==
 
 By default, CK will perform an extensive search for installed software in system and user spaces.
