@@ -1,7 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
 # 2019.November
-* [We are helping with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
+* We partnered with [CodeReef](https://codereef.ai) to build an [open reproducibility platform](https://dev.codereef.ai/portal/c/cr-solution/demo-obj-detection-coco-tf-cpu-webcam-linux-azure) while simplifying the creation, testing, benchmarking and optimizing of complex AI, ML and other HPC workflows
+* [We helped with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
 
 # 2019.March
 * [[We will demonstrate customizable and reusable pipelines to automate and reproduce SysML experiments|Demo-SysML19]]
