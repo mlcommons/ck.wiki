@@ -1,8 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
 # 2019.November
-* We partnered with [CodeReef](https://codereef.ai) to build an [open reproducibility platform](https://dev.codereef.ai/portal/c/cr-solution/demo-obj-detection-coco-tf-cpu-webcam-linux-azure) while simplifying the creation, testing, benchmarking and optimization of complex AI, ML and other HPC workflows
-* [We helped with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
+* We have partnered with [CodeReef](https://codereef.ai) to build an [open reproducibility platform](https://dev.codereef.ai/portal/c/cr-solution/demo-obj-detection-coco-tf-cpu-webcam-linux-azure) while simplifying the creation, testing, benchmarking and optimization of complex AI, ML and other HPC workflows
+* [We have helped with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)
 
 # 2019.March
 * [[We will demonstrate customizable and reusable pipelines to automate and reproduce SysML experiments|Demo-SysML19]]
@@ -131,22 +131,22 @@
 * Our [Collective Knowledge approach](https://arxiv.org/abs/1506.06256) for collaborative and reproducible experimentation was presented at the [Smart Anything Everywhere Workshop: Enhancing digital transformation in European SMEs](https://ec.europa.eu/digital-single-market/en/news/smart-anything-everywhere-workshop-enhancing-digital-transformation-european-smes)!
 
 # 2016.May
-* We presented Collective Knowledge technology and Artifact Evaluation at the ACM, IBM and MIT!
-* We released new CK version and Android app to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](http://cKnowledge.org/android-apps.html), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
+* We presented the Collective Knowledge technology and Artifact Evaluation at ACM, IBM and MIT!
+* We have released the new CK version and our Android application to crowdsource GCC/LLVM tuning (see online [crowd results](http://ctuning.org/crowd-results), [new Android app](http://cKnowledge.org/android-apps.html), [CK framework](http://github.com/ctuning/ck), [participation info](https://github.com/ctuning/ck/wiki/Crowdsourcing-optimization) ).
 
 # 2016.April
-* We presented CK concept to enable efficient and reliable computing and made several demos at [DATE'16](http://www.date-conference.com) ( [pdf](http://bit.ly/ck-date16 pdf) ).
+* We presented the CK concept to enable efficient and reliable computing and made several demos at [DATE'16](http://www.date-conference.com) ( [pdf](http://bit.ly/ck-date16 pdf) ).
 
 # 2016.March
-* We supported [artifact evaluation](http://cTuning.org/ae) for CGO/PPoPP'16 (March 2016).
+* We helped to organize [artifact evaluation](http://cTuning.org/ae) for CGO/PPoPP'16 (March 2016).
 
 # 2016.January
 * We presented our CK-based customizable and multi-objective OpenCL autotuner combined with machine learning and run-time adaptation ( [PDF](http://bit.ly/ck-multiprog16) ) at MULTIPROG'16 (January 2016).
-* Ed Plowman (director of performance analysis strategy in ARM): contribute to CK and workload automation [Slides](https://twitter.com/dividiti/status/690502057036480512)!
-* We've organized [ADAPT workshop](http://adapt-workshop.org) with new publication module where artifacts and publications are reviewed by the community via Reddit! Several colleagues used CK for artifact sharing!
+* Ed Plowman (director of performance analysis strategy in ARM): "contribute to CK and workload automation" [Slides](https://twitter.com/dividiti/status/690502057036480512)!
+* We've organized the [ADAPT workshop](http://adapt-workshop.org) with the new publication model where artifacts and publications are reviewed by the community via Reddit! Several colleagues used CK for artifact sharing!
 
 # 2014.December
 * CK and ARM received [HiPEAC technology transfer award](https://www.hipeac.net/research/technology-transfer-awards/2014).
 
 # 2014.November
-* [Grigori Fursin](http://twitter.com/grigori_fursin) started development of Collective Knowledge (open research framework) from scratch under BSD-license in the [cTuning foundation](http://cTuning.org) (non-profit research organization registered in France) funded by [EU TETRACOM project](http://tetracom.eu)!
+* [Grigori Fursin](http://twitter.com/grigori_fursin) started the development of the Collective Knowledge framework under BSD-license in the [cTuning foundation](http://cTuning.org) (non-profit research organization registered in France) funded by the [EU TETRACOM project](http://tetracom.eu)!
