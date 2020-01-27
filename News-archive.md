@@ -1,5 +1,13 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.January
+* We have completed our reprorucibility initiative at [ACM ASPLOS'20](https://codereef.ai/portal/c/cr-event/repro-asplos2020) reproducing 46 artifacts! 
+  There is a clear need for the CK-based standardization and automation!
+* The paper ["CodeReef: an open platform for portable MLOps, reusable automation actions and reproducible benchmarking"](https://arxiv.org/abs/2001.07935)
+  based on the open-source CK and CodeReef technology  was accepted for the [workshop on MLOps systems](https://mlops-systems.github.io) 
+  at [MLSys'20](https://mlsys.org/Conferences/2020)
+* [CodeReef](https://CodeReef.ai) have released a demo to [automate MLPerf benchmark submissions](https://CodeReef.ai/demo) using open-source CK and CodeReef technology.
+
 # 2019.November
 * We have partnered with [CodeReef](https://codereef.ai) to build an [open reproducibility platform](https://dev.codereef.ai/portal/c/cr-solution/demo-obj-detection-coco-tf-cpu-webcam-linux-azure) while simplifying the creation, testing, benchmarking and optimization of complex AI, ML and other HPC workflows
 * [We have helped with the reproducibility effort at Supercomputing'19 and will be preparing use-cases of automated workflows and package managers (CK, Spack, Flux, etc)](http://sc19.supercomputing.org)

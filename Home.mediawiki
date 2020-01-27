@@ -1,9 +1,6 @@
-''We plan to rewrite this documentation using [http://www.sphinx-doc.org Sphinx]. If you would like to help or have some feedback feel free to get [https://groups.google.com/forum/#!forum/collective-knowledge in touch]!''
-
-'''Hot links: the [http://cknowledge.org/high-level-overview.pdf high level CK overview] and the [[First-steps|"Getting started" guide]]!'''
+''We plan to rewrite this documentation completely using [http://www.sphinx-doc.org Sphinx]. If you would like to help or have some feedback feel free to get [https://groups.google.com/forum/#!forum/collective-knowledge in touch]!''
 
 * Introduction
-** Project websites: [https://cKnowledge.org '''cKnowledge.org'''] and [https://ReproIndex.com '''ReproIndex.com''']
 ** [[News-archive|News]]
 ** [[Motivation|Motivation]] and [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows long-term vision]
 ** '''[https://michel-steuwer.github.io/About-CK CK basics]'''
