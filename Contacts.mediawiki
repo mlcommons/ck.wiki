@@ -6,4 +6,4 @@ You can get in touch with the CK community using
 * [https://groups.google.com/group/artifact-evaluation artifact-evaluation Google Group] to discuss how to improve and automate [https://cTuning.org/ae Artifact Evaluation] at AI/ML/systems conferences;
 * [https://groups.google.com/group/ctuning-discussions cTuning foundation Google group] to discuss how to enable faster, smaller, more power efficient and reliable computer systems's (crowd-tuning);
 
-Feel free to contact [Grigori.Fursin@cTuning.org] (the CK author) about our long-term vision and development plans.
+Feel free to contact [mailto:Grigori.Fursin@cTuning.org Grigori Fursin] (the CK author) about our long-term vision and development plans.
