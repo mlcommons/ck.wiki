@@ -3,7 +3,7 @@
 == Introduction ==
 
 Here we describe how we enable portable, customizable and reusable [https://CodeReef.ai/portal/c/program program workflows] based on
-* CK software detection plugins with a unified JSON API to automatically detect already installed software across different platforms in a unified way. See the list of stable software plugins at the [https://CodeReef.ai/portal/c/soft CK software detection plugins].
+* CK software detection plugins with a unified JSON API to automatically detect already installed software across different platforms in a unified way. See the list of stable software plugins at the [https://CodeReef.ai/portal/c/soft CodeReef platform].
 * CK meta packages to automatically install and/or rebuild packages (models, data sets, libraries, frameworks, scripts, etc) and mix them with with automatically detected ones (using above software detection plugins). Note that we do not substitute existing package managers (Spack, EasyBuild) but provide a unified CLI/Python API for them across Linux, Windows, MacOS and Android, and connect them with portable workflows. See the list of stable meta packages at the [https://CodeReef.ai/portal/c/package CodeReef portal].
 * CK virtual environment similar to Python virtuanenv to install above packages for portable workflows while supporting different versions of different packages and workflows.
 
