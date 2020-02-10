@@ -14,7 +14,7 @@
 
 The following publications introduce CK concepts and describe different practical use cases (if you find CK useful, feel free to reference any of these publications):
 
-* 2020: "CodeReef: an open platform for portable MLOps, reusable automation actions and reproducible benchmarking"<br>[ [ [https://arxiv.org/abs/2001.07935 View ArXiv] ]  [ [https://CodeReef.ai/static/docs Check docs] ] [ [https://CodeReef.ai/demo See MLPerf demo] ] ]
+* 2020: "CodeReef: an open platform for portable MLOps, reusable automation actions and reproducible benchmarking"<br>[ [https://arxiv.org/abs/2001.07935 View ArXiv] ]  [ [https://CodeReef.ai/static/docs Check docs] ] [ [https://CodeReef.ai/demo See MLPerf demo] ]
 * 2018: '''A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques'''<br>[ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.08024 View ArXiv] ]  [ [http://cKnowledge.org/_resources/ck2.bib Download BibTex] ] 
 * 2018: '''Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments'''<br>[ [ http://cknowledge.org/repo/web.php?wcid=report:request-overview '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.06378 View ArXiv] ] [ [http://cKnowledge.org/_resources/ck3.bib Download BibTex] ]
 * 2016: '''Collective Knowledge: towards R&D sustainability'''<br>[ [https://www.researchgate.net/publication/304010295_Collective_Knowledge_Towards_RD_Sustainability '''View PDF'''] ] [ [http://cKnowledge.org/_resources/ck1.bib Download BibTex] ]
