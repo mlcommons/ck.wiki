@@ -1,8 +1,5 @@
 &#91; [[Home|Home]] &#93;
 
-=== Blogs ===
-* 2019: ACM SIGARCH blog: [https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research "Artifact Evaluation for Reproducible Quantitative Research"]
-
 === Slides ===
 
 * FOSDEM'19: [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments]
@@ -23,7 +20,7 @@ The following publications introduce CK concepts and describe different practica
 
 === Articles with CK workflows and components ===
 
-* [http://cTuning.org/ae/artifacts.html Articles passed Artifact Evaluation] - see related [http://cKnowledge.org/shared-repos.html CK repositories]
+* [https://codereef.ai/portal/search/?q=%22reproduced-results%22 Articles passed Artifact Evaluation] - see related [https://CodeReef.ai/portal/c/cr-repo CK repositories]
 * [https://doi.org/10.1145/3229762 ACM DL articles from the 1st ACM ReQuEST-ASPLOS'18 tournament on SW/HW co-design of Pareto efficient Deep Learning]
 
 === All CK articles (concepts and use cases) ===
@@ -51,6 +48,10 @@ Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-i
 * "Community-driven reviewing and validation of publications", TRUST'14 at PLDI'14, Edinburgh, UK, 2014<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ]
 
 * "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems", Proceedings of the GCC Summit, Montreal, Canada, 2009<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
+
+=== Blogs ===
+
+* 2019: ACM SIGARCH blog: [https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research "Artifact Evaluation for Reproducible Quantitative Research"]
 
 === All research publications from the CK authors ===
 
