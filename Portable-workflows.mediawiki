@@ -2,26 +2,26 @@
 
 == Introduction ==
 
-Here we describe how we enable portable, customizable and reusable [https://CodeReef.ai/portal/c/program program workflows] based on
-* CK software detection plugins with a unified JSON API to automatically detect already installed software across different platforms in a unified way. '''See the list of stable software plugins at the [https://CodeReef.ai/portal/c/soft CodeReef platform]'''.
-* CK meta packages to automatically install and/or rebuild packages (models, data sets, libraries, frameworks, scripts, etc) and mix them with with automatically detected ones (using above software detection plugins). Note that we do not substitute existing package managers (Spack, EasyBuild) but provide a unified CLI/Python API for them across Linux, Windows, MacOS and Android, and connect them with portable workflows. '''See the list of stable meta packages at the [https://CodeReef.ai/portal/c/package CodeReef portal]'''.
+Here we describe how we enable portable, customizable and reusable [https://cKnowledge.io/programs program workflows] based on
+* CK software detection plugins with a unified JSON API to automatically detect already installed software across different platforms in a unified way. '''See the list of stable software plugins at the [https://cKnowledge.io/soft CK platform]'''.
+* CK meta packages to automatically install and/or rebuild packages (models, data sets, libraries, frameworks, scripts, etc) and mix them with with automatically detected ones (using above software detection plugins). Note that we do not substitute existing package managers (Spack, EasyBuild) but provide a unified CLI/Python API for them across Linux, Windows, MacOS and Android, and connect them with portable workflows. '''See the list of stable meta packages at the [https://cKnowledge.io/packages CK portal]'''.
 * CK virtual environment similar to Python virtuanenv to install above packages for portable workflows while supporting different versions of different packages and workflows.
 
-Such approach helps create portable [https://CodeReef.ai/portal/c/program program workflows or benchmarks] with a unified input and output as JSON files and Python APIs.
-We use CK, portable workflows and the [https://CodeReef.ai/static/docs open CodeReef platform] for our [https://cTuning.org/ae reproducibility initiatives at ML and systems conferences] 
+Such approach helps create portable [https://cKnowledge.io/programs program workflows or benchmarks] with a unified input and output as JSON files and Python APIs.
+We use CK, portable workflows and the [https://cKnowledge.io/static/docs open CK platform] for our [https://cTuning.org/ae reproducibility initiatives at ML and systems conferences] 
 to let researchers share artifacts from their research papers as human-readable packages with a unified API, JSON input/output.
 
 See our [https://zenodo.org/record/2556147#.XjRMRiN7lPY FOSDEM'19 presentation] and the [https://arxiv.org/pdf/2001.07935.pdf white paper] 
 about how we fight the SW/HW chaos and enable collaborative and reproducible R&D with the help of the community.
 
-See real examples of portable workflows from [https://codereef.ai/portal/search/?q=%22reproduced-papers%22%20AND%20%22portable-workflow-ck%22 different research papers (2015-now)]
-and the demo of the [https://CodeReef.ai/demo MLPerf benchmark automation].
+See real examples of portable workflows from [https://cKnowledge.io/?q=%22reproduced-papers%22%20AND%20%22portable-workflow-ck%22 different research papers (2015-now)]
+and the demo of the [https://cknowledge.io/solution/demo-obj-detection-coco-tf-cpu-benchmark-linux-portable-workflows MLPerf benchmark automation].
 
 == Technical details ==
 
 Researchers share and reuse best practices about how to detect different software
 required for their projects as CK software detection plugins.
-See the list of shared plugins at the [https://CodeReef.ai/portal/c/soft open CodeReef platform].
+See the list of shared plugins at the [https://cKnowledge.io/soft open CK platform].
 
 For example, CK can help you find automatically detect all different versions of gcc or llvm 
 on Windows, Linux or MacOS as follows:

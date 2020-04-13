@@ -1,5 +1,9 @@
 &#91; [[Home|Home]] &#93;
 
+=== Reproducibility checklist ===
+
+* 2015-cur: [Our artifact sharing and reproducibility checklist](https://ctuning.org/ae/submission_extra.html)
+
 === Slides ===
 
 * FOSDEM'19: [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments]
