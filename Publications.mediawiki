@@ -2,7 +2,7 @@
 
 === Reproducibility checklist ===
 
-* 2015-cur: [https://ctuning.org/ae/submission_extra.html Our artifact sharing and reproducibility checklist for systems and ML conferences]
+* 2015-cur: [https://ctuning.org/ae/submission_extra.html Our unified artifact appendix with the reproducibility checklist for systems and ML conferences]
 
 === Slides ===
 
