@@ -6,6 +6,7 @@
 
 === Slides ===
 
+* Linux Foundation'20: [https://doi.org/10.5281/zenodo.3865242 The Collective Knowledge project: closing the gap between ML&systems research and practice with portable workflows, reusable automation actions, and reproducible crowd-benchmarking]
 * FOSDEM'19: [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments]
 * CNRS'17: [https://doi.org/10.5281/zenodo.2544204 '''Enabling open and reproducible computer systems research: the good, the bad and the ugly''']
 * ARM Research Summit'17: [https://doi.org/10.5281/zenodo.2544258 Adapting to a Cambrian AI/SW/HW explosion with open co-design competitions and Collective Knowledge]
@@ -23,9 +24,11 @@ The following publications introduce CK concepts and describe different practica
 * 2014: "Community-driven reviewing and validation of publications"<br>[ [http://arxiv.org/abs/1406.4020 PDF and BibTex] ] [ [http://adapt-workshop.org ADAPT workshop] ] [ [http://cKnowledge.org/request ACM ReQuEST tournaments] ]
 * 2009: "Collective Tuning Initiative: automating and accelerating development and optimization of computing systems"<br>[ [https://hal.inria.fr/inria-00436029 PDF and BibTex] ] 
 
+* Other publications from the CK author: [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Google Scholar]
+
 === Articles with CK workflows and components ===
 
-* [https://codereef.ai/portal/search/?q=%22reproduced-results%22 Articles passed Artifact Evaluation] - see related [https://CodeReef.ai/portal/c/cr-repo CK repositories]
+* [https://cKnowledge.io/reproduced-papers Articles passed Artifact Evaluation] - see online [https://cKnowledge.io/reproduced-results results] and related [https://cKnowledge.io/repos CK repos]
 * [https://doi.org/10.1145/3229762 ACM DL articles from the 1st ACM ReQuEST-ASPLOS'18 tournament on SW/HW co-design of Pareto efficient Deep Learning]
 
 === All CK articles (concepts and use cases) ===
@@ -60,6 +63,4 @@ Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-i
 
 === All research publications from the CK authors ===
 
-* [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Grigori Fursin (Google Scholar)]
-* [http://dividiti.blogspot.fr/2017/02/we-received-test-of-time-award-for-our.html Test of time award for our CGO'07 paper]
 
