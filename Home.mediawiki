@@ -1,4 +1,4 @@
-''We are in the process of rewriting this documentation completely - please stay tuned!''
+''We are in the process of rewriting this documentation completely - see the current state [https://ck.readthedocs.io here] and help us to improve it!''
 
 * Introduction
 ** [[News-archive|News]]
