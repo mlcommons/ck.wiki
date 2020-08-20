@@ -19,13 +19,14 @@
 <a id="reusable-ck-components">
 *  Using CK
 ** '''Reusing shared CK workflows and components:'''
-*** [https://reproindex.com/components/&c=repo Shared CK-powered repositories]
-*** [https://reproindex.com/components/&c=program Shared CK programs (workflows)]
-*** [https://reproindex.com/components/&c=soft Shared software detection plugins to enable portable workflows]
-*** [https://reproindex.com/components/&c=package Shared packages to automate installation of required software deps]
-*** [https://github.com/ctuning/ck-env/tree/master/os Shared descriptions of operating systems]
-*** [https://github.com/ctuning/ck-autotuning/tree/master/compiler Shared descriptions of different compilers]
-*** [https://reproindex.com/components/&c=module Reusable CK modules with their actions and APIs]
+*** [https://cKnowledge.io/repos Shared CK-powered repositories]
+*** [https://cKnowledge.io/programs Shared CK programs (workflows)]
+*** [https://cKnowledge.io/soft Shared software detection plugins to enable portable workflows]
+*** [https://cKnowledge.io/packages Shared packages to automate installation of required software deps]
+*** [https://cknowledge.io/c/os Shared descriptions of operating systems]
+*** [https://cknowledge.io/c/compiler Shared descriptions of different compilers]
+*** [https://cknowledge.io/modules Reusable CK modules with their actions and APIs]
+*** [https://cknowledge.io/actions all reusable automation actions]
 **** [https://cKnowledge.org/ck-kernel-functions.html Reusable productivity functions in the CK kernel]
 ** [[Farms-of-CK-machines|Setting up a cluster of CK machines to crowdsource experiments (such as benchmarking and autotuning)]]
 ** [[Unifying-predictive-analytics|Unifying predictive analytics]]
@@ -34,30 +35,30 @@
 
 <a id="contributing">
 *  Contributing to CK (under revision)
-** [http://cknowledge.org/high-level-overview.pdf Slide with high level CK overview]
+** [https://cknowledge.org/high-level-overview.pdf Slide with high level CK overview]
 ** [https://michel-steuwer.github.io/About-CK CK basics]
 ** [[First-steps|Getting started guide with a few examples]]
 ** [[Portable-workflows|Understanding and using portable CK workflows]]
-** [https://reproindex.com/components/&c=module APIs of reusable CK modules]
+** [https://cKnowledge.io/modules APIs of reusable CK modules]
 ** [https://cKnowledge.org/ck-kernel-functions.html APIs of CK kernel]
 ** '''[[Adding-new-workflows|Adding new repositories, workflows and components]]'''
 ** [[Development|CK specification and development]]
 
 <a id="ck-use-cases">
-* [http://cKnowledge.org/partners.html '''Exploring CK real-world use cases:''']
+* [https://cKnowledge.org/partners.html '''Exploring CK real-world use cases:''']
 ** [https://www.youtube.com/watch?v=1ldgVZ64hEI General Motors]
 ** [https://conferences.oreilly.com/artificial-intelligence/ai-eu/public/schedule/detail/71549 Amazon]
 ** [https://www.youtube.com/watch?v=f4CfMrGPJPY Arm]
-** [http://cKnowledge.org/quantum Quantum Hackathons]
-** [http://cKnowledge.org/rpi-crowd-tuning Raspberry Pi foundation]
-** [http://cknowledge.org/request.html ACM DNN SW/HW co-design competitions]
-** [http://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences]
+** [https://cKnowledge.org/quantum Quantum Hackathons]
+** [https://cKnowledge.org/rpi-crowd-tuning Raspberry Pi foundation]
+** [https://cknowledge.org/request.html ACM DNN SW/HW co-design competitions]
+** [https://cTuning.org/ae automating artifact evaluation at ACM/IEEE/NIPS conferences]
 ** [https://github.com/SamAinsworth/reproduce-cgo2017-paper automating experiments for published papers]
 
 * [[Enabling-open-science|CK support for open science]]
 * [[Glossary|CK glossary and abbreviations]]
 
-* '''[[Contacts|Contact us]]'''
+* '''[https://cKnowledge.org/contacts.html Contact us]'''
 
 <br>
 <br>
