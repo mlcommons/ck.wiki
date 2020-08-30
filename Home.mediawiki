@@ -1,6 +1,5 @@
 ''We are in the process of rewriting this documentation completely! See the current state [https://ck.readthedocs.io here] and feel free to extend and improve it!''
 
-* [Introduction
 * [[News-archive|News]]
 
 * [Introduction https://ck.readthedocs.io/en/latest/src/introduction.html]
