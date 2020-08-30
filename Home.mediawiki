@@ -1,11 +1,16 @@
-''We are in the process of rewriting this documentation completely - see the current state [https://ck.readthedocs.io here] and help us to improve it!''
+''We are in the process of rewriting this documentation completely! See the current state [https://ck.readthedocs.io here] and feel free to extend and improve it!''
 
-* Introduction
-** [[News-archive|News]]
-** [[Motivation|Motivation]] and [https://www.slideshare.net/GrigoriFursin/accelerating-open-science-and-ai-with-automated-portable-customizable-and-reusable-research-components-and-workflows long-term vision]
-** '''[https://michel-steuwer.github.io/About-CK CK basics]'''
-** [[Features|CK features]]
-** [http://cKnowledge.org/rpi-crowd-tuning '''Interactive and reproducible article about CK'''] and other [[Publications|CK publications]]
+* [Introduction
+* [[News-archive|News]]
+
+* [Introduction https://ck.readthedocs.io/en/latest/src/introduction.html]
+
+* [Installation https://ck.readthedocs.io/en/latest/src/installation.html]
+
+* [Getting started https://ck.readthedocs.io/en/latest/src/getting-started.html]
+
+
+----
 
 * Trying CK
 ** '''[[First-steps|Getting started]]'''

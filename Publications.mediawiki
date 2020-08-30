@@ -6,6 +6,8 @@
 
 === Slides ===
 
+* FastPath'20 @ ISPASS'20: [https://doi.org/10.5281/zenodo.4005588 Enabling reproducible ML and systems research: the good, the bad, and the ugly]
+* Google compiler seminar'20: [https://doi.org/10.5281/zenodo.4005600 MILEPOST Project Experience: building ML-based self-optimizing compiler]
 * Linux Foundation'20: [https://doi.org/10.5281/zenodo.3865242 The Collective Knowledge project: closing the gap between ML&systems research and practice with portable workflows, reusable automation actions, and reproducible crowd-benchmarking]
 * FOSDEM'19: [https://fosdem.org/2019/schedule/event/collective_knowledge CK: an open-source framework to automate, reproduce, crowdsource and reuse experiments]
 * CNRS'17: [https://doi.org/10.5281/zenodo.2544204 '''Enabling open and reproducible computer systems research: the good, the bad and the ugly''']
@@ -26,14 +28,16 @@ The following publications introduce CK concepts and describe different practica
 
 * Other publications from the CK author: [https://scholar.google.com/citations?user=IwcnpkwAAAAJ Google Scholar]
 
-=== Articles with CK workflows and components ===
+=== Reproducible articles with CK workflows and components ===
 
 * [https://cKnowledge.io/reproduced-papers Articles passed Artifact Evaluation] - see online [https://cKnowledge.io/reproduced-results results] and related [https://cKnowledge.io/repos CK repos]
 * [https://doi.org/10.1145/3229762 ACM DL articles from the 1st ACM ReQuEST-ASPLOS'18 tournament on SW/HW co-design of Pareto efficient Deep Learning]
 
-=== All CK articles (concepts and use cases) ===
+=== All CK-related articles ===
 
-Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-images/master/collective-knowledge-refs.bib one BibTex file].
+* "The Collective Knowledge project: making ML models more portable and reproducible with open APIs, reusable best practices and MLOps", Grigori Fursin, ArXiv 2006.07161<br>[ [https://arxiv.org/abs/2006.07161 View ArXiv] ]  [ [https://cKnowledge.io/docs Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
+
+* "CodeReef: an open platform for portable MLOps, reusable automation actions and reproducible benchmarking", Grigori Fursin, Herve Guillou, Nicolas Essayan, ArXiv 2001.07935<br>[ [https://arxiv.org/abs/2001.07935 View ArXiv] ]  [ [https://CodeReef.ai/demo See MLPerf demo] ]
 
 * "Multi-objective autotuning of MobileNets across the full software/hardware stack", Anton Lokhmotov, Nikolay Chunosov, Flavio Vella, Grigori Fursin, Proceedings of the 1st on Reproducible Quality-Efficient Systems Tournament on Co-designing Pareto-efficient Deep Learning (ACM ReQuEST-ASPLOS'18)<br>[ [https://dl.acm.org/citation.cfm?id=3229767 ACM DL with BibTex] [https://github.com/dividiti/ck-request-asplos18-mobilenets-armcl-opencl CK workflow] ]
 
@@ -60,7 +64,4 @@ Download all references in [https://raw.githubusercontent.com/ctuning/ck-guide-i
 === Blogs ===
 
 * 2019: ACM SIGARCH blog: [https://www.sigarch.org/artifact-evaluation-for-reproducible-quantitative-research "Artifact Evaluation for Reproducible Quantitative Research"]
-
-=== All research publications from the CK authors ===
-
-
+* 2018: Blog by Michel Steuwer: [https://michel.steuwer.info/About-CK About CK]

@@ -1,5 +1,15 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.August
+
+* The CK founder gave an invited talk at [FastPath'20 at ISPASS'20]( https://fastpath2020.github.io/Program ) 
+  ("Enabling reproducible ML and systems research: the good, the bad, and the ugly").
+  The presentation is available [here](https://doi.org/10.5281/zenodo.4005588).
+
+# 2020.July
+
+* We gave an [invited talk](https://doi.org/10.5281/zenodo.4005600) about "MILEPOST Project Experience: building ML-based self-optimizing compiler" at Google compiler+ML seminar.
+
 # 2020.June
 * We have successfully completed the prototyping phase of the Collective Knowledge technology
   to make it easier to reproduce AI&ML and deploy it in production with the help of portable CK workflows, reusable artifacts and MLOps
