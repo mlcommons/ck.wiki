@@ -1,5 +1,8 @@
 &#91; [[Home|Home]] &#93;
 
+''This page may be outdated - please check the [https://ck.readthedocs.io/en/latest/src/getting-started.html new page].''
+
+
 = Demonstrating portable and customizable CK benchmarking workflows =
 
 We originally developed CK to help our [http://cKnowledge.org/partners.html partners]
