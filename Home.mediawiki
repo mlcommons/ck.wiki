@@ -2,11 +2,11 @@
 
 * [[News-archive|News]]
 
-* [Introduction https://ck.readthedocs.io/en/latest/src/introduction.html]
+* [https://ck.readthedocs.io/en/latest/src/introduction.html Introduction]
 
-* [Installation https://ck.readthedocs.io/en/latest/src/installation.html]
+* [https://ck.readthedocs.io/en/latest/src/installation.html Installation]
 
-* [Getting started https://ck.readthedocs.io/en/latest/src/getting-started.html]
+* [https://ck.readthedocs.io/en/latest/src/getting-started.html Getting started]
 
 
 ----
