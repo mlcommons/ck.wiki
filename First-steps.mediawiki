@@ -1,6 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-'''This page is outdated - please check the [https://ck.readthedocs.io/en/latest/src/getting-started.html new page].'''
+'''This page is outdated - please check the [https://ck.readthedocs.io/en/latest/src/first-steps.html new page].'''
 
 
 = Demonstrating portable and customizable CK benchmarking workflows =

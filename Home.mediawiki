@@ -6,7 +6,7 @@
 
 * [https://ck.readthedocs.io/en/latest/src/installation.html Installation]
 
-* [https://ck.readthedocs.io/en/latest/src/getting-started.html Getting started]
+* [https://ck.readthedocs.io/en/latest/src/first-steps.html Getting started]
 
 
 ----
