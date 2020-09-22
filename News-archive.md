@@ -1,5 +1,11 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.September
+
+* Our [Reddit discussion](https://www.reddit.com/r/MachineLearning/comments/ioq8do/n_reproducing_150_research_papers_the_problems/) 
+  about Reproducing 150 research papers: the problems and solutions.
+* Our [preprint](https://doi.org/10.6084/m9.figshare.12988361) of the journal article about the CK project.
+
 # 2020.August
 
 * The CK founder gave an invited talk at [FastPath'20 at ISPASS'20]( https://fastpath2020.github.io/Program ) 

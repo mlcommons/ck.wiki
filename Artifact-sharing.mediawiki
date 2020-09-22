@@ -1,16 +1,6 @@
 &#91; [[Home|Home]] &#93;
 
-'''This page is outdated. Please check these new resources:'''
-
-* [http://cKnowledge.org Collective Knowledge (CK) website]
-
-* [[First-steps|CK getting started guide]]
-* [https://michel-steuwer.github.io/About-CK CK basics]
-
-* '''[[Adding-new-workflows|Adding and sharing new CK workflows, components and articles]]'''
-
-* [https://groups.google.com/forum/#!forum/artifact-evaluation Artifact Evaluation google group]
-* [http://groups.google.com/group/collective-knowledge Collective Knowledge google group]
+'''This page is outdated. Please check the [https://ck.readthedocs.io/en/latest new documentation]!'''
 
 <br>
 <br>
@@ -19,7 +9,6 @@
 <br>
 <br>
 <br>
-
 
 == Introduction ==
 
