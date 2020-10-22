@@ -1,5 +1,12 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.October
+
+* [MLPerf Inference v0.7 results are available](https://mlperf.org/). The CK framework helped to automate and reproduce 
+  many MLPerf submissions to the open division for edge devices. Please take 
+  [this quick questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSevHBo4EGItvqzhQ8c3SmlS7TLwjvMQQBjNevK7T7UiIYvjnQ/viewform)
+  to help us shape the future of the CK project! 
+
 # 2020.September
 
 * Our [Reddit discussion](https://www.reddit.com/r/MachineLearning/comments/ioq8do/n_reproducing_150_research_papers_the_problems/) 
