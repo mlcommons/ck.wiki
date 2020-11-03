@@ -18,7 +18,7 @@
 
 The following publications introduce CK concepts and describe different practical use cases (if you find CK useful, feel free to reference any of these publications):
 
-* 2020: "Collective Knowledge:  organizing research projects as a database of reusable components and portable workflows with common APIs"<br>[ [https://doi.org/10.6084/m9.figshare.12988361 View PDF] ]  [ [https://ck.readthedocs.io Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
+* 2020: "Collective Knowledge:  organizing research projects as a database of reusable components and portable workflows with common APIs"<br>[ [https://arxiv.org/abs/2011.01149 View PDF] ]  [ [https://ck.readthedocs.io Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
 * 2020: "The Collective Knowledge project: making ML models more portable and reproducible with open APIs, reusable best practices and MLOps"<br>[ [https://arxiv.org/abs/2006.07161 View ArXiv] ]  [ [https://cKnowledge.io/docs Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
 * 2018: '''A Collective Knowledge workflow for collaborative research into multi-objective autotuning and machine learning techniques'''<br>[ [http://cknowledge.org/repo/web.php?wcid=report:rpi3-crowd-tuning-2017-interactive '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.08024 View ArXiv] ]  [ [http://cKnowledge.org/_resources/ck2.bib Download BibTex] ] 
 * 2018: '''Introducing ReQuEST: an Open Platform for Reproducible and Quality-Efficient Systems-ML Tournaments'''<br>[ [ http://cknowledge.org/repo/web.php?wcid=report:request-overview '''View interactive CK article'''] ] [ [https://arxiv.org/abs/1801.06378 View ArXiv] ] [ [http://cKnowledge.org/_resources/ck3.bib Download BibTex] ]
@@ -35,7 +35,7 @@ The following publications introduce CK concepts and describe different practica
 
 === All CK-related articles ===
 
-* "Collective Knowledge:  organizing research projects as a database of reusable components and portable workflows with common APIs"<br>[ [https://doi.org/10.6084/m9.figshare.12988361 View PDF] ]  [ [https://ck.readthedocs.io Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
+* "Collective Knowledge:  organizing research projects as a database of reusable components and portable workflows with common APIs"<br>[ [https://arxiv.org/abs/2011.01149 View PDF] ]  [ [https://ck.readthedocs.io Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
 
 * "The Collective Knowledge project: making ML models more portable and reproducible with open APIs, reusable best practices and MLOps", Grigori Fursin, ArXiv 2006.07161<br>[ [https://arxiv.org/abs/2006.07161 View ArXiv] ]  [ [https://cKnowledge.io/docs Check docs] ] [ [https://cKnowledge.io/demo See MLPerf and live webcam demos] ]
 

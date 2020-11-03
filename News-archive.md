@@ -11,7 +11,7 @@
 
 * Our [Reddit discussion](https://www.reddit.com/r/MachineLearning/comments/ioq8do/n_reproducing_150_research_papers_the_problems/) 
   about Reproducing 150 research papers: the problems and solutions.
-* Our [preprint](https://doi.org/10.6084/m9.figshare.12988361) of the journal article about the CK project.
+* Our [preprint](https://arxiv.org/abs/2011.01149) of the journal article about the CK project.
 
 # 2020.August
 
