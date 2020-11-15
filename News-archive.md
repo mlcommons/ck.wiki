@@ -3,7 +3,7 @@
 # 2020.November
 
 * We collected all portable AI and ML workflows in one [GitHub repository](https://github.com/ctuning/ai)
-  and this [Docker container](https://hub.docker.com/r/ctuning/ck-ai)
+  and this [adaptive CK Docker container](https://hub.docker.com/r/ctuning/ck-ai)
   as suggested by [our users](https://cKnowledge.io/questionnaire/20201020).
 
 
