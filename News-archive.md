@@ -1,5 +1,12 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.November
+
+* We collected all portable AI and ML workflows in one [GitHub repository](https://github.com/ctuning/ai)
+  and this [Docker container](https://hub.docker.com/r/ctuning/ck-ai)
+  as suggested by [our users](https://cKnowledge.io/questionnaire/20201020).
+
+
 # 2020.October
 
 * [MLPerf Inference v0.7 results are available](https://mlperf.org/). The CK framework helped to automate and reproduce 
