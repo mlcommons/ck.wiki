@@ -1,5 +1,19 @@
 &#91; [[Home|Home]] &#93;
 
+# 2020.December
+
+* [The cTuning foundation](https://cTuning.org) is honored to join [MLCommons](https://mlcommons.org/en/news/mlcommons-launch)
+     as a founding member to accelerate machine learning innovation along with leading companies and universities 
+     including AMD, Alibaba, Arm, Baidu, Cerebras Systems, Centaur Technology,
+     Cisco, Dell, d-Matrix, Facebook AI, Fujitsu, FuriosaAI, Gigabyte, Google, Grai Matter Labs, Graphcore, Groq, HPE, 
+     Horizon Robotics, Inspur, Intel, Kalray, Landing AI, MediaTek, Microsoft, Myrtle.ai, Neuchips Corporation, 
+     Nettrix Information Industry, Nvidia, Qualcomm, Red Hat, SambaNova Systems, Samsung, Shanghai Enflame Technology,
+     Syntiant, Tenstorrent, VerifAI, VMind Technologies, Xilinx, Gungdong Oppo Mobile Telecommunications Corp,
+     Harvard University, Indiana University, Stanford University, University of California, Berkeley, University of Toronto,
+     and University of York.
+
+* We are organizing artifact evaluation at [ACM ASPLOS'21](https://cTuning.org/ae/asplos2021.html).
+
 # 2020.November
 
 * We collected all portable AI and ML workflows in one [GitHub repository](https://github.com/ctuning/ai)
