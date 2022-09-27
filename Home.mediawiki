@@ -1,4 +1,12 @@
-''We are in the process of rewriting this documentation completely! See the current state [https://ck.readthedocs.io here] and feel free to extend and improve it!''
+'''This wiki is outdated and not used anymore! Please check the README and docs inside [https://github.com/mlcommons/ck GitHub repository] for our latest automation meta-framework!'''
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 * [[News-archive|News]]
 
